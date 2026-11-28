@@ -40,6 +40,18 @@ The scheduled network audit verifies pinned documents and flags newer repository
 - [v0.7.0 semantic audit](docs/semantic-audit-v0.7.md)
 - [v0.6.0 semantic audit](docs/semantic-audit-v0.6.md)
 - [Continuation and remaining source work](docs/continuation.md)
+- [Native formal-knowledge foundation and pilot](docs/formal-knowledge-foundation.md)
+
+The complementary native Lean pilot is checked independently from the six-file
+SKOS release. It preserves source declarations, elaborated types, proof and
+definition dependencies, and reviewed concept links without treating formal
+declarations as curriculum concepts:
+
+    python -m pipeline.formal check
+
+Re-extraction requires the exact Lean toolchain pin documented in
+`formal/sources.json`; normalization from a captured JSONL extraction is
+`python -m pipeline.formal build --input PATH`.
 
 The daily revision-proposal workflow rotates through fifteen ontology sources and accepts a source ID via manual dispatch. For a local proposal, use a disposable checkout and run `python -m pipeline.refresh SOURCE`. It verifies that the new snapshot parses, generates candidates and opens a draft PR on GitHub when the source bytes change. Sources with reviewed mapping decisions require explicit revision of the affected evidence before rebuilding. GitHub's workflow permission to create pull requests is required for automatic proposals. The read-only weekly audit covers all available sources.
 

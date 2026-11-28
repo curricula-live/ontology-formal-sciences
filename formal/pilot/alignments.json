@@ -1,0 +1,47 @@
+{
+  "profile": "reviewed-formal-alignment-v1",
+  "alignments": [
+    {
+      "id": "lean-core-nat-gcd",
+      "state": "reviewed",
+      "concept": "greatest-common-divisor",
+      "declaration": "Nat.gcd",
+      "rationale": "The elaborated declaration computes the greatest common divisor on natural-number inputs and is owned by Init.Data.Nat.Gcd."
+    },
+    {
+      "id": "lean-std-ordered-map",
+      "state": "reviewed",
+      "concept": "ordered-map-data-structure",
+      "declaration": "Std.TreeMap",
+      "rationale": "The declaration is the public Std finite map type whose operations are ordered by a comparison relation. The alignment is to an ordered-map concept, not to every implementation tree used internally."
+    },
+    {
+      "id": "lean-std-lrat-check",
+      "state": "reviewed",
+      "concept": "lrat-certificate-checking",
+      "declaration": "Std.Tactic.BVDecide.LRAT.check",
+      "rationale": "The declaration is the LRAT checking procedure in the pinned Std LRAT checker module; its separate check_sound theorem provides machine-checked correctness evidence."
+    },
+    {
+      "id": "lean-std-full-adder",
+      "state": "reviewed",
+      "concept": "full-adder-circuit",
+      "declaration": "Std.Tactic.BVDecide.BVExpr.bitblast.mkFullAdder",
+      "rationale": "The definition constructs the full-adder circuit used by Std's bit-vector bit-blasting implementation."
+    },
+    {
+      "id": "lean-std-treemap-bst-candidate",
+      "state": "candidate",
+      "concept": "binary-search-tree",
+      "declaration": "Std.TreeMap",
+      "rationale": "TreeMap is implemented using an ordered balanced tree, but the public declaration denotes a finite map abstraction. A direct binary-search-tree alignment therefore remains a candidate."
+    },
+    {
+      "id": "lean-std-generated-auto-rejection",
+      "state": "rejected",
+      "concept": "ordered-map-data-structure",
+      "declaration": "Std.TreeMap._auto_1",
+      "rationale": "The generated helper is an implementation artifact and must not be promoted as an independent formalization of the ordered-map concept."
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "artifacts": {
+    "declarations.jsonl": "50e3be26f70e49ae8b7b4ebcbf86c63c6fb70bc5318fce9afda2428df67a66a4",
+    "formal-knowledge.nq.gz": "f00e521cdd619e923627f7eba2db8f28a097fc0e0a27f0b5f5472d828f6b4a87"
+  },
+  "contract": "curricula.formal-corpus/v1",
+  "declarations": 551,
+  "graph_statistics": {
+    "alignments": {
+      "candidate": 1,
+      "rejected": 1,
+      "reviewed": 4
+    },
+    "external_dependency_targets": 656,
+    "internal_dependency_edges": 2061
+  },
+  "identity_policy": {
+    "revision": "https://curricula.live/id/formal-sciences/formal/{source}/revision/{revision}/declaration/{qualified-name}",
+    "stable": "https://curricula.live/id/formal-sciences/formal/{source}/declaration/{qualified-name}"
+  },
+  "input": {
+    "extractor_summary": {
+      "discovered": 551,
+      "excluded": 0,
+      "failed": 0,
+      "imported": 551,
+      "modules": [
+        "Init.Data.Nat.Gcd",
+        "Init.Data.List.Sort.Basic",
+        "Init.Data.List.Sort.Impl",
+        "Std.Data.TreeMap.Basic",
+        "Std.Tactic.BVDecide.LRAT.Checker",
+        "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Add"
+      ],
+      "record_type": "extraction_summary",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean4-stdlib"
+    },
+    "raw_sha256": "20ef320b4f59744065030c612e4e63b4f8f431e2dda222001b78838e928ecbb1"
+  },
+  "rdf_quads": 24338,
+  "sources": {
+    "lean-core": {
+      "discovered": 322,
+      "documented": 17,
+      "excluded": 0,
+      "failed": 0,
+      "imported": 322,
+      "kinds": {
+        "abbreviation": 29,
+        "definition": 36,
+        "theorem": 257
+      },
+      "modules": 3,
+      "with_body": 322,
+      "with_source_range": 140
+    },
+    "lean-std": {
+      "discovered": 229,
+      "documented": 103,
+      "excluded": 0,
+      "failed": 0,
+      "imported": 229,
+      "kinds": {
+        "abbreviation": 36,
+        "constructor": 4,
+        "definition": 131,
+        "inductive": 4,
+        "recursor": 4,
+        "theorem": 50
+      },
+      "modules": 3,
+      "with_body": 217,
+      "with_source_range": 168
+    }
+  }
+}

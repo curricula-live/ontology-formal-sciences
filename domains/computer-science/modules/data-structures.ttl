@@ -18,6 +18,10 @@ c:hash-table a skos:Concept ; skos:prefLabel "Hash table"@en ;
 c:binary-search-tree a skos:Concept ; skos:prefLabel "Binary search tree"@en ;
     skos:inScheme scheme:computer-science ; skos:broader c:data-structures .
 
+c:ordered-map-data-structure a skos:Concept ; skos:prefLabel "Ordered map (data structure)"@en ;
+    skos:inScheme scheme:computer-science ; skos:broader c:data-structures ;
+    skos:definition "A finite key-value map that maintains keys under a specified ordering and supports order-sensitive lookup and traversal operations."@en .
+
 c:stack-data-structure a skos:Concept ; skos:prefLabel "Stack (data structure)"@en ;
     skos:inScheme scheme:computer-science ; skos:broader c:data-structures .
 

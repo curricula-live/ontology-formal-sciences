@@ -21,10 +21,13 @@ PIN = {
     "url": RELEASE,
 }
 DECLARATIONS = {"FormalSciences.booleanDeMorgan", "FormalSciences.wordAppendAssoc"}
+FIXTURE_NAMES = ("Inspect.lean", "Probe.lean")
 
 
 def fixture_digests():
-    return {path.name: checksum(path) for path in sorted(FIXTURES.glob("*.lean"))}
+    # The probe report covers only its two inputs. Other Lean tools may coexist
+    # in this directory without changing the evidence record for this fixture.
+    return {name: checksum(FIXTURES / name) for name in FIXTURE_NAMES}
 
 
 def validate_record(record):

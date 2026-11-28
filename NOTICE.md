@@ -3,6 +3,18 @@
 Project software is MIT. Project-authored RDF and editorial mappings are CC BY 4.0.
 External material retains its own terms. See [LICENSE](LICENSE).
 
+## Lean Core and Std formal declarations
+
+The complementary corpus under `formal/pilot` contains qualified declaration
+names, elaborated statement forms, selected documentation, dependency records,
+and content fingerprints extracted from Lean Core and Std at revision
+`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9` (Lean v4.36.0). Credit the Lean
+developers and contributors. Lean is distributed under Apache-2.0; the
+upstream source and license are at
+<https://github.com/leanprover/lean4/tree/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9>.
+Curricula's concept alignments and RDF organization are editorial additions,
+not upstream Lean classifications.
+
 ## OpenMath
 
 **The Curricula RDF projection is a derived work and is not the original

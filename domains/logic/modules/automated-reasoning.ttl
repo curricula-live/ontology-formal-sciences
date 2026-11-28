@@ -114,6 +114,10 @@ c:proof-checker a skos:Concept ; skos:prefLabel "Proof checker"@en ;
     skos:inScheme scheme:logic ; skos:broader c:automated-reasoning ;
     skos:definition "A procedure validating a proof or certificate against the inference rules of a formal system."@en .
 
+c:lrat-certificate-checking a skos:Concept ; skos:prefLabel "LRAT certificate checking"@en ;
+    skos:inScheme scheme:logic ; skos:broader c:proof-checker ;
+    skos:definition "Validation of a linear resolution asymmetric tautology certificate by replaying its clause additions and deletions and checking the required propagation or asymmetric-tautology conditions."@en .
+
 c:first-order-saturation a skos:Concept ; skos:prefLabel "First-order saturation"@en ;
     skos:inScheme scheme:logic ; skos:broader c:automated-reasoning ;
     skos:definition "A proof-search approach that iteratively derives consequences of a clause set under a chosen calculus, subject to its redundancy criteria."@en .

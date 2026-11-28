@@ -1,0 +1,211 @@
+{
+  "profile": "formal-disciplinary-coverage-matrix-v1",
+  "observed_at": "2026-11-28",
+  "measurement_note": "Imported declaration counts are module-slice proxies and are not disjoint or claims of comprehensive subject coverage. Reviewed canonical coverage counts only alignments accepted in formal/pilot/alignments.json.",
+  "pilot_total_declarations": 551,
+  "areas": [
+    {
+      "discipline": "mathematics", "area": "number theory",
+      "candidate_sources": ["mathlib4", "lean-core-std", "isabelle-afp", "metamath-set-mm"],
+      "verified_upstream_evidence": ["lean-core@611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9:Init.Data.Nat.Gcd"],
+      "existing_ontology_coverage": ["greatest-common-divisor", "number-theory"],
+      "imported_declaration_proxy": 135, "reviewed_canonical_alignments": 1,
+      "gaps": ["Mathlib algebraic and analytic number theory not natively extracted"],
+      "planned_sources": ["mathlib4"]
+    },
+    {
+      "discipline": "mathematics", "area": "algebra",
+      "candidate_sources": ["mathlib4", "mathcomp", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["algebra"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native algebra declaration slice"], "planned_sources": ["mathlib4"]
+    },
+    {
+      "discipline": "mathematics", "area": "geometry and topology",
+      "candidate_sources": ["mathlib4", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["geometry", "topology"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native geometry or topology declaration slice"], "planned_sources": ["mathlib4"]
+    },
+    {
+      "discipline": "mathematics", "area": "analysis",
+      "candidate_sources": ["mathlib4", "isabelle-afp", "mizar-mml"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["mathematical-analysis"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native analysis declaration slice"], "planned_sources": ["mathlib4"]
+    },
+    {
+      "discipline": "mathematics", "area": "probability",
+      "candidate_sources": ["mathlib4", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["probability-theory"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native probability declaration slice"], "planned_sources": ["mathlib4"]
+    },
+    {
+      "discipline": "mathematics", "area": "combinatorics",
+      "candidate_sources": ["mathlib4", "mathcomp", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["combinatorics"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native combinatorics declaration slice"], "planned_sources": ["mathlib4"]
+    },
+    {
+      "discipline": "mathematics", "area": "category theory",
+      "candidate_sources": ["mathlib4", "unimath"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": [],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No canonical category-theory root concept", "No native category-theory declaration slice", "Foundation-aware alignment policy needed for UniMath"],
+      "planned_sources": ["mathlib4", "unimath"]
+    },
+    {
+      "discipline": "mathematics", "area": "set theory",
+      "candidate_sources": ["mathlib4", "metamath-set-mm", "mizar-mml"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["set-theory"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native set-theory declaration slice"], "planned_sources": ["mathlib4", "metamath-set-mm"]
+    },
+    {
+      "discipline": "mathematics", "area": "foundations",
+      "candidate_sources": ["lean-core-std", "mathlib4", "rocq-stdlib", "isabelle", "metamath-set-mm"],
+      "verified_upstream_evidence": ["lean-core@611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"],
+      "existing_ontology_coverage": ["logic", "type-theoretic-proof-assistant"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["Pilot imports use Lean foundations but do not constitute a foundations slice", "Cross-foundation equivalence policy absent"],
+      "planned_sources": ["lean-core-std", "metamath-set-mm"]
+    },
+    {
+      "discipline": "computer science", "area": "algorithms",
+      "candidate_sources": ["cslib", "lean-core-std", "mathlib4", "isabelle-afp"],
+      "verified_upstream_evidence": ["lean-core@611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9:Init.Data.List.Sort.Basic", "lean-core@611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9:Init.Data.List.Sort.Impl"],
+      "existing_ontology_coverage": ["algorithm", "sorting-problem"],
+      "imported_declaration_proxy": 187, "reviewed_canonical_alignments": 0,
+      "gaps": ["Sorting slice has no reviewed concept alignment", "CSLib algorithm breadth not imported"],
+      "planned_sources": ["cslib", "lean-core-std"]
+    },
+    {
+      "discipline": "computer science", "area": "data structures",
+      "candidate_sources": ["cslib", "lean-core-std", "mathlib4"],
+      "verified_upstream_evidence": ["lean-std@611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9:Std.Data.TreeMap.Basic"],
+      "existing_ontology_coverage": ["data-structures", "ordered-map-data-structure", "binary-search-tree"],
+      "imported_declaration_proxy": 143, "reviewed_canonical_alignments": 1,
+      "gaps": ["TreeMap representation is not reviewed as a binary-search-tree alignment"],
+      "planned_sources": ["lean-core-std", "cslib"]
+    },
+    {
+      "discipline": "computer science", "area": "automata and formal languages",
+      "candidate_sources": ["cslib", "coq-library-undecidability", "isabelle-afp"],
+      "verified_upstream_evidence": ["cslib@22b39634cb3dc80d829683ad1f65c5680b722309 tag and toolchain pin; build experiment only"],
+      "existing_ontology_coverage": ["automata-theory", "opencs-c524"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["CSLib automata declarations not yet imported"], "planned_sources": ["cslib"]
+    },
+    {
+      "discipline": "computer science", "area": "complexity theory",
+      "candidate_sources": ["cslib", "tcslib", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["computational-complexity-theory"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native complexity declaration slice"], "planned_sources": ["cslib", "tcslib"]
+    },
+    {
+      "discipline": "computer science", "area": "programming languages and semantics",
+      "candidate_sources": ["cslib", "software-foundations", "compcert", "iris", "cakeml"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["programming-languages"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native semantics declaration slice"], "planned_sources": ["cslib", "software-foundations"]
+    },
+    {
+      "discipline": "computer science", "area": "compilers",
+      "candidate_sources": ["compcert", "cakeml", "cslib"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["opencs-c4321"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native compiler declaration slice", "CompCert redistribution gate"],
+      "planned_sources": ["cakeml"]
+    },
+    {
+      "discipline": "computer science", "area": "type systems",
+      "candidate_sources": ["cslib", "software-foundations", "fstar", "agda-stdlib"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["opencs-c38070", "opencs-c41754"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native type-system declaration slice"], "planned_sources": ["cslib", "software-foundations"]
+    },
+    {
+      "discipline": "computer science", "area": "program verification",
+      "candidate_sources": ["iris", "software-foundations", "compcert", "fstar", "dafny"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["formal-verification"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native program-verification declaration slice", "SMT discharge status model needed"],
+      "planned_sources": ["iris", "software-foundations"]
+    },
+    {
+      "discipline": "computer science", "area": "concurrent and distributed systems",
+      "candidate_sources": ["cslib", "iris", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["distributed-computing", "opencs-c2315"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native concurrency or distributed declaration slice"], "planned_sources": ["cslib", "iris"]
+    },
+    {
+      "discipline": "computer science", "area": "databases",
+      "candidate_sources": ["isabelle-afp", "cslib"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["databases"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No strong primary formal library selected", "No native database declaration slice"],
+      "planned_sources": ["isabelle-afp"]
+    },
+    {
+      "discipline": "computer science", "area": "cryptography",
+      "candidate_sources": ["cslib", "hacl-star", "fstar", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["cryptography"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No native cryptography declaration slice", "HACL* component rights not reviewed"],
+      "planned_sources": ["cslib", "hacl-star"]
+    },
+    {
+      "discipline": "computer science", "area": "computer security",
+      "candidate_sources": ["hacl-star", "fstar", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": [],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No canonical computer-security root concept", "No native security declaration slice"], "planned_sources": ["hacl-star"]
+    },
+    {
+      "discipline": "computer science", "area": "computer architecture",
+      "candidate_sources": ["lean-core-std", "acl2", "isabelle-afp"],
+      "verified_upstream_evidence": ["lean-std@611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9:Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit.Impl.Operations.Add"],
+      "existing_ontology_coverage": ["computer-architecture", "full-adder-circuit"],
+      "imported_declaration_proxy": 84, "reviewed_canonical_alignments": 1,
+      "gaps": ["Pilot covers one circuit-building implementation module only"],
+      "planned_sources": ["lean-core-std", "acl2"]
+    },
+    {
+      "discipline": "computer science", "area": "networks",
+      "candidate_sources": ["isabelle-afp", "cslib"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["computer-networks"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No strong primary formal library selected", "No native networking declaration slice"],
+      "planned_sources": ["isabelle-afp"]
+    },
+    {
+      "discipline": "computer science", "area": "operating systems",
+      "candidate_sources": ["isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["operating-systems"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No strong primary formal library selected", "No native operating-system declaration slice"],
+      "planned_sources": ["isabelle-afp"]
+    },
+    {
+      "discipline": "computer science", "area": "automated reasoning, SAT, and SMT",
+      "candidate_sources": ["lean-core-std", "leansat", "acl2", "isabelle"],
+      "verified_upstream_evidence": ["lean-std@611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9:Std.Tactic.BVDecide.LRAT.Checker"],
+      "existing_ontology_coverage": ["automated-reasoning", "lrat-certificate-checking", "satisfiability-modulo-theories"],
+      "imported_declaration_proxy": 2, "reviewed_canonical_alignments": 1,
+      "gaps": ["LeanSAT is superseded as primary source", "No SMT solver correctness slice"],
+      "planned_sources": ["lean-core-std", "isabelle"]
+    },
+    {
+      "discipline": "computer science", "area": "machine learning theory",
+      "candidate_sources": ["mathlib4", "isabelle-afp"],
+      "verified_upstream_evidence": [], "existing_ontology_coverage": ["machine-learning"],
+      "imported_declaration_proxy": 0, "reviewed_canonical_alignments": 0,
+      "gaps": ["No strong primary formal ML-theory library selected", "No native ML-theory declaration slice"],
+      "planned_sources": ["mathlib4", "isabelle-afp"]
+    }
+  ]
+}
