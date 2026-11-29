@@ -1,0 +1,6 @@
+@prefix c: <https://curricula.live/id/formal-sciences/concept/> .
+@prefix v: <https://curricula.live/id/formal-sciences/vocab/> .
+
+c:monoid-homomorphism v:uses c:monoid .
+c:semiring-module v:uses c:additive-commutative-monoid .
+c:semilinear-map v:uses c:semiring-module .

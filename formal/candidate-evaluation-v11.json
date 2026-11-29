@@ -1,0 +1,25 @@
+{
+  "profile": "native-formal-candidate-evaluation/v1",
+  "sample_corpus": "fd5d4542fbe3b8d6e77c4f7b9bc2970446f478a78beb8bdcb90a6c6e9045144a",
+  "method": "Among early production-run candidates with a canonical label hint, order within each source by SHA-256 of assignment-002-audit:<source>:<name> and inspect the first four. This samples exact label hints and does not estimate recall or evaluate the entire candidate queue.",
+  "fields": ["source", "declaration", "concept", "disposition", "scope"],
+  "judgments": [
+    ["cslib", "Cslib.Query.mergeSort", "opencs-c32507", "usable", "Query-model implementation of merge sort. The comparison oracle is explicit in the type."],
+    ["cslib", "Cslib.Logic.Modal.Axiom", "axiom", "uncertain", "Check the package’s typed modal axiom representation before choosing a general axiom relation."],
+    ["cslib", "PFunctor.monomial", "ontomath-pro-e2384", "rejected", "A monomial polynomial functor does not denote an algebraic monomial in the canonical source scope."],
+    ["cslib", "Cslib.Logic.HasTensor.tensor", "ontomath-pro-e1687", "rejected", "The logic connective’s overloaded label does not establish a link to the mathematical tensor concept."],
+    ["lean-core", "Lean.Parser.Tactic.Grind.ring", "ring", "rejected", "Parser grammar for a tactic does not formalize the algebraic carrier and laws."],
+    ["lean-core", "Lean.Doc.OrderedListItemView.number", "ontomath-pro-e2114", "rejected", "A numbered list-item projection has an unrelated referent."],
+    ["lean-core", "Lean.KVMap.subset", "subset", "rejected", "The function compares key-value maps in the metaprogramming runtime."],
+    ["lean-core", "List.IsPrefix.subset", "subset", "usable", "A restricted implication about membership in lists. It can serve as a property witness with this explicit scope."],
+    ["lean-std", "Std.WP.EPostSlot.set", "set", "rejected", "A setter for exception postconditions is an overloaded verb."],
+    ["lean-std", "Std.Tactic.BVDecide.LRAT.Internal.Assignment.unit_propagation", "unit-propagation", "usable", "The theorem provides a correctness result in the LRAT internal assignment model."],
+    ["lean-std", "Std.Do.Spec.UnfoldLift.set", "set", "rejected", "This is an operation on monadic state."],
+    ["lean-std", "Std.Internal.UV.UDP.Socket.setMembership", "set-membership", "rejected", "This socket operation controls multicast-group membership."],
+    ["mathlib4", "Pi.partialOrder", "partial-order", "usable", "A pointwise partial-order instance for dependent function types and a useful related formalization."],
+    ["mathlib4", "TopologicalSpace.IsSeparable.separableSpace", "ontomath-pro-e1166", "usable", "A property witness for a separable subset with the pseudo-metrizability hypothesis."],
+    ["mathlib4", "WithTop.WithBot.completeLattice", "complete-lattice", "usable", "A specialized instance adds top and bottom under the stated conditional-completeness requirement."],
+    ["mathlib4", "Multiset.count", "stato-0000047", "rejected", "Multiplicity of a chosen element is narrower than the statistical count term." ]
+  ],
+  "summary": {"usable_with_scoped_role": 6, "uncertain": 1, "rejected_as_label_hint": 9}
+}

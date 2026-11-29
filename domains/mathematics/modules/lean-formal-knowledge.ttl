@@ -1,0 +1,33 @@
+@prefix c: <https://curricula.live/id/formal-sciences/concept/> .
+@prefix scheme: <https://curricula.live/id/formal-sciences/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+c:submonoid a skos:Concept ;
+    skos:inScheme scheme:mathematics ; skos:broader c:monoid ;
+    skos:prefLabel "Submonoid"@en ;
+    skos:definition "A subset of a monoid containing the identity and closed under the monoid multiplication, with the inherited operation."@en .
+
+c:monoid-homomorphism a skos:Concept ;
+    skos:inScheme scheme:mathematics ; skos:broader c:algebra ;
+    skos:prefLabel "Monoid homomorphism"@en ;
+    skos:definition "A function between monoids preserving the identity and multiplication."@en .
+
+c:free-monoid a skos:Concept ;
+    skos:inScheme scheme:mathematics ; skos:broader c:monoid ;
+    skos:prefLabel "Free monoid"@en ;
+    skos:definition "The monoid of finite words on a generating set, with concatenation as multiplication and the empty word as identity."@en .
+
+c:additive-commutative-monoid a skos:Concept ;
+    skos:inScheme scheme:mathematics ; skos:broader c:monoid ;
+    skos:prefLabel "Additive commutative monoid"@en ;
+    skos:definition "A set with associative, commutative addition and a neutral element zero."@en .
+
+c:semiring-module a skos:Concept ;
+    skos:inScheme scheme:mathematics ; skos:broader c:algebra ;
+    skos:prefLabel "Module over a semiring"@en ;
+    skos:definition "An additive commutative monoid with a unital scalar action of a semiring distributing over both scalar and module addition."@en .
+
+c:semilinear-map a skos:Concept ;
+    skos:inScheme scheme:mathematics ; skos:broader c:algebra ;
+    skos:prefLabel "Semilinear map"@en ;
+    skos:definition "An additive map between modules that carries scalar multiplication to scalar multiplication through a specified homomorphism between their scalar semirings."@en .

@@ -19,6 +19,11 @@
 <https://curricula.live/id/formal-sciences/concept/abstract-transfer-function> <http://www.w3.org/2004/02/skos/core#definition> "A map of abstract program states that soundly approximates the effect of a concrete program operation."@en .
 <https://curricula.live/id/formal-sciences/concept/abstract-transfer-function> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/abstract-transfer-function> <http://www.w3.org/2004/02/skos/core#prefLabel> "Abstract transfer function"@en .
+<https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/monoid> .
+<https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> <http://www.w3.org/2004/02/skos/core#definition> "A set with associative, commutative addition and a neutral element zero."@en .
+<https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> <http://www.w3.org/2004/02/skos/core#prefLabel> "Additive commutative monoid"@en .
 <https://curricula.live/id/formal-sciences/concept/additive-identity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/additive-identity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algebra> .
 <https://curricula.live/id/formal-sciences/concept/additive-identity> <http://www.w3.org/2004/02/skos/core#definition> "The element zero satisfying a+0=0+a=a in an additive structure."@en .
@@ -109,6 +114,11 @@
 <https://curricula.live/id/formal-sciences/concept/all-pairs-shortest-paths> <http://www.w3.org/2004/02/skos/core#definition> "Find shortest-path distances between all ordered vertex pairs, where finite distances require absence of relevant negative cycles."@en .
 <https://curricula.live/id/formal-sciences/concept/all-pairs-shortest-paths> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/all-pairs-shortest-paths> <http://www.w3.org/2004/02/skos/core#prefLabel> "All-pairs shortest path problem"@en .
+<https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/2004/02/skos/core#definition> "A language-equation result. If A excludes the empty word, X = XA ∪ B has the unique solution X = BA*, with a corresponding left-concatenation form."@en .
+<https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/2004/02/skos/core#prefLabel> "Arden’s lemma"@en .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -140,6 +150,11 @@
 <https://curricula.live/id/formal-sciences/concept/automated-reasoning> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/logic> .
 <https://curricula.live/id/formal-sciences/concept/automated-reasoning> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/automated-reasoning> <http://www.w3.org/2004/02/skos/core#prefLabel> "Automated reasoning"@en .
+<https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c524> .
+<https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> <http://www.w3.org/2004/02/skos/core#definition> "The set of finite words over the input alphabet that satisfy a given automaton's acceptance condition."@en .
+<https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> <http://www.w3.org/2004/02/skos/core#prefLabel> "Language accepted by an automaton"@en .
 <https://curricula.live/id/formal-sciences/concept/axiom> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/axiom> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematical-foundations> .
 <https://curricula.live/id/formal-sciences/concept/axiom> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -509,6 +524,17 @@
 <https://curricula.live/id/formal-sciences/concept/compactness-topology> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/topology> .
 <https://curricula.live/id/formal-sciences/concept/compactness-topology> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/compactness-topology> <http://www.w3.org/2004/02/skos/core#prefLabel> "Compactness (topology)"@en .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c42615> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/2004/02/skos/core#definition> "Sorting modeled as a computation that learns the order of input elements through queries to a comparison oracle."@en .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/2004/02/skos/core#prefLabel> "Sorting in the comparison-query model"@en .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <https://curricula.live/id/formal-sciences/vocab/hasFormulationComponent> <https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> .
+<https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
+<https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> <http://www.w3.org/2004/02/skos/core#definition> "The specification that the returned list is a permutation of its input and is sorted when comparisons implement the required order."@en .
+<https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> <http://www.w3.org/2004/02/skos/core#prefLabel> "Correctness of comparison sorting"@en .
 <https://curricula.live/id/formal-sciences/concept/comparison-sort-decision-tree> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/comparison-sort-decision-tree> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computational-complexity-theory> .
 <https://curricula.live/id/formal-sciences/concept/comparison-sort-decision-tree> <http://www.w3.org/2004/02/skos/core#definition> "A tree of comparisons between input keys. Each reachable leaf identifies a possible output permutation under the modeled comparison outcomes."@en .
@@ -613,6 +639,11 @@
 <https://curricula.live/id/formal-sciences/concept/computer-science> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/computer-science> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/computer-science> <http://www.w3.org/2004/02/skos/core#prefLabel> "Computer Science"@en .
+<https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/machine-learning> .
+<https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/2004/02/skos/core#definition> "A binary concept class shatters a set of instances if it realizes every labeling of that set."@en .
+<https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/2004/02/skos/core#prefLabel> "Shattering by a binary concept class"@en .
 <https://curricula.live/id/formal-sciences/concept/condition-number> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/condition-number> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/numerical-analysis> .
 <https://curricula.live/id/formal-sciences/concept/condition-number> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -1152,6 +1183,12 @@
 <https://curricula.live/id/formal-sciences/concept/entropy-coding> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/entropy-coding> <http://www.w3.org/2004/02/skos/core#prefLabel> "Entropy coding"@en .
 <https://curricula.live/id/formal-sciences/concept/entropy-coding> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/shannon-entropy> .
+<https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/2004/02/skos/core#altLabel> "Epsilon-NFA"@en .
+<https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c30272> .
+<https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/2004/02/skos/core#definition> "A nondeterministic finite automaton that can take designated transitions without consuming a symbol."@en .
+<https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/2004/02/skos/core#prefLabel> "Nondeterministic finite automaton with ε-transitions"@en .
 <https://curricula.live/id/formal-sciences/concept/equal-degree-polynomial-factorization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/equal-degree-polynomial-factorization> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/polynomial-ring> .
 <https://curricula.live/id/formal-sciences/concept/equal-degree-polynomial-factorization> <http://www.w3.org/2004/02/skos/core#definition> "Splitting a square-free polynomial over a finite field into irreducible factors when all its irreducible factors have the same known degree."@en .
@@ -1290,6 +1327,19 @@
 <https://curricula.live/id/formal-sciences/concept/finite-field> <http://www.w3.org/2004/02/skos/core#definition> "A field with finitely many elements, necessarily a prime-power number of elements."@en .
 <https://curricula.live/id/formal-sciences/concept/finite-field> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/finite-field> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite field"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/operational-semantics> .
+<https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#definition> "A finite sequence of states and step labels in which each adjacent pair of states is connected by the corresponding labeled transition."@en .
+<https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite execution of a labeled transition system"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/2004/02/skos/core#altLabel> "Finite VC dimension"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/machine-learning> .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/2004/02/skos/core#definition> "The bounded case of the supremum of the sizes of finite sets shattered by a binary concept class."@en .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite Vapnik–Chervonenkis dimension"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/concept-class-shattering> .
 <https://curricula.live/id/formal-sciences/concept/first-order-compactness-theorem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/first-order-compactness-theorem> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/model-theory> .
 <https://curricula.live/id/formal-sciences/concept/first-order-compactness-theorem> <http://www.w3.org/2004/02/skos/core#definition> "A set of first-order sentences has a model whenever every finite subset has a model."@en .
@@ -1360,6 +1410,12 @@
 <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> <https://curricula.live/id/formal-sciences/vocab/containsSymbol> <https://curricula.live/id/formal-sciences/concept/real-floor> .
 <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> <https://curricula.live/id/formal-sciences/vocab/containsSymbol> <https://curricula.live/id/formal-sciences/concept/scalar-addition> .
 <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> <https://curricula.live/id/formal-sciences/vocab/containsSymbol> <https://curricula.live/id/formal-sciences/concept/strict-real-order> .
+<https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> <http://www.w3.org/2004/02/skos/core#altLabel> "FLP impossibility"@en .
+<https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-consensus> .
+<https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> <http://www.w3.org/2004/02/skos/core#definition> "In the asynchronous message-passing model with at least two processes, deterministic consensus cannot guarantee termination when even one process may crash."@en .
+<https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fischer–Lynch–Paterson consensus impossibility"@en .
 <https://curricula.live/id/formal-sciences/concept/ford-fulkerson-method> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/ford-fulkerson-method> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
 <https://curricula.live/id/formal-sciences/concept/ford-fulkerson-method> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -1400,6 +1456,11 @@
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fourier–Motzkin elimination"@en .
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <https://curricula.live/id/formal-sciences/vocab/solves> <https://curricula.live/id/formal-sciences/concept/linear-rational-conjunction-feasibility> .
+<https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/monoid> .
+<https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/2004/02/skos/core#definition> "The monoid of finite words on a generating set, with concatenation as multiplication and the empty word as identity."@en .
+<https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/2004/02/skos/core#prefLabel> "Free monoid"@en .
 <https://curricula.live/id/formal-sciences/concept/free-variable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/free-variable> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/predicate-logic> .
 <https://curricula.live/id/formal-sciences/concept/free-variable> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
@@ -1702,6 +1763,12 @@
 <https://curricula.live/id/formal-sciences/concept/inference-rule> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/proof-theory> .
 <https://curricula.live/id/formal-sciences/concept/inference-rule> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/inference-rule> <http://www.w3.org/2004/02/skos/core#prefLabel> "Inference rule"@en .
+<https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/operational-semantics> .
+<https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#definition> "A sequence indexed by the natural numbers whose consecutive states and corresponding labels satisfy the transition relation at every step."@en .
+<https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Infinite execution of a labeled transition system"@en .
+<https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
 <https://curricula.live/id/formal-sciences/concept/information-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/information-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/information-theory> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -1844,6 +1911,12 @@
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kullback–Leibler divergence"@en .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/expected-value> .
+<https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/2004/02/skos/core#altLabel> "Labelled transition system"@en .
+<https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/operational-semantics> .
+<https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/2004/02/skos/core#definition> "A state space with a transition relation whose steps carry labels such as actions or events."@en .
+<https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/2004/02/skos/core#prefLabel> "Labeled transition system"@en .
 <https://curricula.live/id/formal-sciences/concept/lambda-calculus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/lambda-calculus> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/programming-languages> .
 <https://curricula.live/id/formal-sciences/concept/lambda-calculus> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -2775,6 +2848,18 @@
 <https://curricula.live/id/formal-sciences/concept/moment-by-density> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
 <https://curricula.live/id/formal-sciences/concept/moment-by-density> <http://www.w3.org/2004/02/skos/core#prefLabel> "Moment with respect to a density"@en .
 <https://curricula.live/id/formal-sciences/concept/moment-by-density> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/density-moment-integral> .
+<https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c32507> .
+<https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#definition> "A list implementation of merge sort that sequences comparisons in a monad, allowing comparison effects to be recorded or executed."@en .
+<https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#prefLabel> "Monadic list merge sort"@en .
+<https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <https://curricula.live/id/formal-sciences/vocab/implementsAlgorithm> <https://curricula.live/id/formal-sciences/concept/opencs-c32507> .
+<https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algebra> .
+<https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#definition> "A function between monoids preserving the identity and multiplication."@en .
+<https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#prefLabel> "Monoid homomorphism"@en .
+<https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/monoid> .
 <https://curricula.live/id/formal-sciences/concept/monoid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/monoid> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algebra> .
 <https://curricula.live/id/formal-sciences/concept/monoid> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -2883,6 +2968,12 @@
 <https://curricula.live/id/formal-sciences/concept/mutual-information> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/joint-distribution> .
 <https://curricula.live/id/formal-sciences/concept/mutual-information> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> .
 <https://curricula.live/id/formal-sciences/concept/mutual-information> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/product-of-marginals> .
+<https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> <http://www.w3.org/2004/02/skos/core#definition> "A language of finite words is regular exactly when its Nerode right congruence has finitely many equivalence classes."@en .
+<https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> <http://www.w3.org/2004/02/skos/core#prefLabel> "Myhill–Nerode characterization of regular languages"@en .
+<https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> .
 <https://curricula.live/id/formal-sciences/concept/nand-definition-identity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/nand-definition-identity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
 <https://curricula.live/id/formal-sciences/concept/nand-definition-identity> <http://www.w3.org/2004/02/skos/core#definition> "Binary NAND of two Boolean operands equals negation of their conjunction."@en .
@@ -2949,6 +3040,17 @@
 <https://curricula.live/id/formal-sciences/concept/nelson-oppen-combination> <https://curricula.live/id/formal-sciences/vocab/requiresAssumption> <https://curricula.live/id/formal-sciences/concept/stable-infiniteness> .
 <https://curricula.live/id/formal-sciences/concept/nelson-oppen-combination> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/theory-purification> .
 <https://curricula.live/id/formal-sciences/concept/nelson-oppen-combination> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/theory-solver> .
+<https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> <http://www.w3.org/2004/02/skos/core#definition> "For a regular language, the DFA whose states are right-congruence classes of words, using the empty word’s class as the start and the classes of member words as accepting states."@en .
+<https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> <http://www.w3.org/2004/02/skos/core#prefLabel> "Minimal DFA from the Nerode quotient"@en .
+<https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> .
+<https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> <http://www.w3.org/2004/02/skos/core#definition> "For a language, the equivalence on words that relates two words exactly when appending any common suffix gives the same membership outcome."@en .
+<https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> <http://www.w3.org/2004/02/skos/core#prefLabel> "Nerode right congruence"@en .
 <https://curricula.live/id/formal-sciences/concept/network-topology> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/network-topology> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-networks> .
 <https://curricula.live/id/formal-sciences/concept/network-topology> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -11283,6 +11385,18 @@
 <https://curricula.live/id/formal-sciences/concept/semantic-entailment> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/formal-semantics> .
 <https://curricula.live/id/formal-sciences/concept/semantic-entailment> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/semantic-entailment> <http://www.w3.org/2004/02/skos/core#prefLabel> "Semantic entailment"@en .
+<https://curricula.live/id/formal-sciences/concept/semilinear-map> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/semilinear-map> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algebra> .
+<https://curricula.live/id/formal-sciences/concept/semilinear-map> <http://www.w3.org/2004/02/skos/core#definition> "An additive map between modules that carries scalar multiplication to scalar multiplication through a specified homomorphism between their scalar semirings."@en .
+<https://curricula.live/id/formal-sciences/concept/semilinear-map> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/semilinear-map> <http://www.w3.org/2004/02/skos/core#prefLabel> "Semilinear map"@en .
+<https://curricula.live/id/formal-sciences/concept/semilinear-map> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/semiring-module> .
+<https://curricula.live/id/formal-sciences/concept/semiring-module> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/semiring-module> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algebra> .
+<https://curricula.live/id/formal-sciences/concept/semiring-module> <http://www.w3.org/2004/02/skos/core#definition> "An additive commutative monoid with a unital scalar action of a semiring distributing over both scalar and module addition."@en .
+<https://curricula.live/id/formal-sciences/concept/semiring-module> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/semiring-module> <http://www.w3.org/2004/02/skos/core#prefLabel> "Module over a semiring"@en .
+<https://curricula.live/id/formal-sciences/concept/semiring-module> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> .
 <https://curricula.live/id/formal-sciences/concept/sequent-calculus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/sequent-calculus> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/proof-theory> .
 <https://curricula.live/id/formal-sciences/concept/sequent-calculus> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
@@ -12900,6 +13014,11 @@
 <https://curricula.live/id/formal-sciences/concept/subformula-property> <http://www.w3.org/2004/02/skos/core#definition> "The property that every formula in a derivation belongs to the set of subformulas of its concluding sequent, with quantifier instances accounted for in first-order formulations."@en .
 <https://curricula.live/id/formal-sciences/concept/subformula-property> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/subformula-property> <http://www.w3.org/2004/02/skos/core#prefLabel> "Subformula property"@en .
+<https://curricula.live/id/formal-sciences/concept/submonoid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/submonoid> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/monoid> .
+<https://curricula.live/id/formal-sciences/concept/submonoid> <http://www.w3.org/2004/02/skos/core#definition> "A subset of a monoid containing the identity and closed under the monoid multiplication, with the inherited operation."@en .
+<https://curricula.live/id/formal-sciences/concept/submonoid> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/submonoid> <http://www.w3.org/2004/02/skos/core#prefLabel> "Submonoid"@en .
 <https://curricula.live/id/formal-sciences/concept/submultiset-relation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/submultiset-relation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> .
 <https://curricula.live/id/formal-sciences/concept/submultiset-relation> <http://www.w3.org/2004/02/skos/core#definition> "A is a submultiset of B when every multiplicity in A is at most the corresponding multiplicity in B."@en .
@@ -13020,6 +13139,13 @@
 <https://curricula.live/id/formal-sciences/concept/theory-solver> <http://www.w3.org/2004/02/skos/core#definition> "A decision procedure that checks the consistency of a conjunction of literals in a specified background theory."@en .
 <https://curricula.live/id/formal-sciences/concept/theory-solver> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/theory-solver> <http://www.w3.org/2004/02/skos/core#prefLabel> "Theory solver"@en .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <http://www.w3.org/2004/02/skos/core#definition> "A recursive construction of an epsilon-NFA from a regular expression using automata for the base cases, union, concatenation, and Kleene star."@en .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <http://www.w3.org/2004/02/skos/core#prefLabel> "Thompson construction"@en .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/basic-string-regular-expression> .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> .
 <https://curricula.live/id/formal-sciences/concept/three-satisfiability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/three-satisfiability> <http://www.w3.org/2004/02/skos/core#altLabel> "3-SAT"@en .
 <https://curricula.live/id/formal-sciences/concept/three-satisfiability> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-satisfiability> .
@@ -14856,6 +14982,12 @@
 <https://curricula.live/id/formal-sciences/assertion/240c1cb0120ecac6a45b51a94e85ec77715f7171fe471cc9e48c3f5f7cfa7116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/conflict-driven-clause-learning> .
 <https://curricula.live/id/formal-sciences/assertion/240c1cb0120ecac6a45b51a94e85ec77715f7171fe471cc9e48c3f5f7cfa7116> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/240c1cb0120ecac6a45b51a94e85ec77715f7171fe471cc9e48c3f5f7cfa7116> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/links/semantic-resolution.ttl> .
+<https://curricula.live/id/formal-sciences/assertion/2427b31afca34d86b18997010df5eafe0dfed76b4b223d326021defdbf684f05> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L50-L79> .
+<https://curricula.live/id/formal-sciences/assertion/2427b31afca34d86b18997010df5eafe0dfed76b4b223d326021defdbf684f05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> .
+<https://curricula.live/id/formal-sciences/assertion/2427b31afca34d86b18997010df5eafe0dfed76b4b223d326021defdbf684f05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/2427b31afca34d86b18997010df5eafe0dfed76b4b223d326021defdbf684f05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/thompson-construction> .
+<https://curricula.live/id/formal-sciences/assertion/2427b31afca34d86b18997010df5eafe0dfed76b4b223d326021defdbf684f05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/2427b31afca34d86b18997010df5eafe0dfed76b4b223d326021defdbf684f05> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/24378e3dd31d7f6417ff56ee59c58169689160b6381267e89a3f63a60e97a0aa> <http://purl.org/dc/terms/source> <https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html> .
 <https://curricula.live/id/formal-sciences/assertion/24378e3dd31d7f6417ff56ee59c58169689160b6381267e89a3f63a60e97a0aa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/dependent-type> .
 <https://curricula.live/id/formal-sciences/assertion/24378e3dd31d7f6417ff56ee59c58169689160b6381267e89a3f63a60e97a0aa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
@@ -14889,6 +15021,12 @@
 <https://curricula.live/id/formal-sciences/assertion/24a5dce84ff7e18e5e5dd891948532a5d9d8fff95b6bb3eb1a5a15039a140460> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/logical-negation> .
 <https://curricula.live/id/formal-sciences/assertion/24a5dce84ff7e18e5e5dd891948532a5d9d8fff95b6bb3eb1a5a15039a140460> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/24a5dce84ff7e18e5e5dd891948532a5d9d8fff95b6bb3eb1a5a15039a140460> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/openmath/15bfce26fb101033f6b7783053e94cdd3285ba8e6e3494071601a5a6028710f2> .
+<https://curricula.live/id/formal-sciences/assertion/24f06101ba5b8482b3fb7f5c99eb342f675db31274f4b564aaf72b22cfc64a49> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L65-L74> .
+<https://curricula.live/id/formal-sciences/assertion/24f06101ba5b8482b3fb7f5c99eb342f675db31274f4b564aaf72b22cfc64a49> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/basic-string-regular-expression> .
+<https://curricula.live/id/formal-sciences/assertion/24f06101ba5b8482b3fb7f5c99eb342f675db31274f4b564aaf72b22cfc64a49> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/24f06101ba5b8482b3fb7f5c99eb342f675db31274f4b564aaf72b22cfc64a49> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/thompson-construction> .
+<https://curricula.live/id/formal-sciences/assertion/24f06101ba5b8482b3fb7f5c99eb342f675db31274f4b564aaf72b22cfc64a49> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/24f06101ba5b8482b3fb7f5c99eb342f675db31274f4b564aaf72b22cfc64a49> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/250f20d982d935fbd99b702d776937d9a6c190f3bd1cf0bda1d45c61b7a26d66> <http://purl.org/dc/terms/source> <https://doi.org/10.1002/047174882X> .
 <https://curricula.live/id/formal-sciences/assertion/250f20d982d935fbd99b702d776937d9a6c190f3bd1cf0bda1d45c61b7a26d66> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/conditional-distribution> .
 <https://curricula.live/id/formal-sciences/assertion/250f20d982d935fbd99b702d776937d9a6c190f3bd1cf0bda1d45c61b7a26d66> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
@@ -14970,6 +15108,12 @@
 <https://curricula.live/id/formal-sciences/assertion/2815cb2ae35bde29c9fd0c7e907544cf95567e7419263b7aabb4cc77bb1c6a1b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/opencs-c16904> .
 <https://curricula.live/id/formal-sciences/assertion/2815cb2ae35bde29c9fd0c7e907544cf95567e7419263b7aabb4cc77bb1c6a1b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/2815cb2ae35bde29c9fd0c7e907544cf95567e7419263b7aabb4cc77bb1c6a1b> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/assertion/976b5ad63686d23ab94ba93fddec36cc37c4ac1b22119353078a0a07b1819595> .
+<https://curricula.live/id/formal-sciences/assertion/2855353f571ce45278d6c9622679c173586f8f53439bc6cda8dd671987d11853> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean#L19-L34> .
+<https://curricula.live/id/formal-sciences/assertion/2855353f571ce45278d6c9622679c173586f8f53439bc6cda8dd671987d11853> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> .
+<https://curricula.live/id/formal-sciences/assertion/2855353f571ce45278d6c9622679c173586f8f53439bc6cda8dd671987d11853> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/hasFormulationComponent> .
+<https://curricula.live/id/formal-sciences/assertion/2855353f571ce45278d6c9622679c173586f8f53439bc6cda8dd671987d11853> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> .
+<https://curricula.live/id/formal-sciences/assertion/2855353f571ce45278d6c9622679c173586f8f53439bc6cda8dd671987d11853> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/2855353f571ce45278d6c9622679c173586f8f53439bc6cda8dd671987d11853> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/2861551b72c21f5566e030b867fedaf0b295c3fec20f2fe1477fe76c22b040a1> <http://purl.org/dc/terms/description> "The randomized equal-degree procedure factors square-free input polynomials over finite fields in the stated scope. The retained solves assertion identifies the factorization task without projecting a single polynomial as its general output."@en .
 <https://curricula.live/id/formal-sciences/assertion/2861551b72c21f5566e030b867fedaf0b295c3fec20f2fe1477fe76c22b040a1> <http://purl.org/dc/terms/source> <https://doi.org/10.1090/S0025-5718-1981-0606517-5> .
 <https://curricula.live/id/formal-sciences/assertion/2861551b72c21f5566e030b867fedaf0b295c3fec20f2fe1477fe76c22b040a1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/equal-degree-polynomial-factorization> .
@@ -15053,6 +15197,12 @@
 <https://curricula.live/id/formal-sciences/assertion/2b6b3ef0e09294339a085c83c05e5637d3b8e64cd83c46ba784433e3727a59e7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/2b6b3ef0e09294339a085c83c05e5637d3b8e64cd83c46ba784433e3727a59e7> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/openmath/5e7c092fb688fd25ce6d91b7c2ac35043918a8d926c9b1ee0561503c8e835c38> .
 <https://curricula.live/id/formal-sciences/assertion/2b6b3ef0e09294339a085c83c05e5637d3b8e64cd83c46ba784433e3727a59e7> <http://www.w3.org/ns/prov#wasRevisionOf> <https://curricula.live/id/formal-sciences/assertion/0c1e2927b004f915a804bc48181fcff1f3b1dd9f0d2ecf9e469c13a353b91d9c> .
+<https://curricula.live/id/formal-sciences/assertion/2b8045edf72aae114820e5817c4f2dbccdba89d0eb86205ba65fe25e73edadff> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/MyhillNerode.lean#L60-L76> .
+<https://curricula.live/id/formal-sciences/assertion/2b8045edf72aae114820e5817c4f2dbccdba89d0eb86205ba65fe25e73edadff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> .
+<https://curricula.live/id/formal-sciences/assertion/2b8045edf72aae114820e5817c4f2dbccdba89d0eb86205ba65fe25e73edadff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/2b8045edf72aae114820e5817c4f2dbccdba89d0eb86205ba65fe25e73edadff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> .
+<https://curricula.live/id/formal-sciences/assertion/2b8045edf72aae114820e5817c4f2dbccdba89d0eb86205ba65fe25e73edadff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/2b8045edf72aae114820e5817c4f2dbccdba89d0eb86205ba65fe25e73edadff> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/2b9631db286e836676385b76748f132170989ba8d295ff38988ff5cbfcb1b0bd> <http://purl.org/dc/terms/source> <http://www.openmath.org/cd/arith1.ocd> .
 <https://curricula.live/id/formal-sciences/assertion/2b9631db286e836676385b76748f132170989ba8d295ff38988ff5cbfcb1b0bd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/scalar-left-distributivity> .
 <https://curricula.live/id/formal-sciences/assertion/2b9631db286e836676385b76748f132170989ba8d295ff38988ff5cbfcb1b0bd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/hasProperty> .
@@ -16370,6 +16520,12 @@
 <https://curricula.live/id/formal-sciences/assertion/58543dfd2a26b0aeb7b1bccc17ef4fb5acc8255b52aff524e83b7d752c1b4e56> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/58543dfd2a26b0aeb7b1bccc17ef4fb5acc8255b52aff524e83b7d752c1b4e56> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/statistics/links/interdisciplinary.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/58543dfd2a26b0aeb7b1bccc17ef4fb5acc8255b52aff524e83b7d752c1b4e56> <http://www.w3.org/ns/prov#wasRevisionOf> <https://curricula.live/id/formal-sciences/assertion/ec49ba8caffd5bdce6944fec25395aa3bf41021150315f8d3fcacde44e85b156> .
+<https://curricula.live/id/formal-sciences/assertion/58774f5c88f49ddec91361cda581fe9d24636218d48424fe700c62e57d7a275c> <http://purl.org/dc/terms/source> <https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Module/LinearMap/Defs.lean#L66-L86> .
+<https://curricula.live/id/formal-sciences/assertion/58774f5c88f49ddec91361cda581fe9d24636218d48424fe700c62e57d7a275c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/semiring-module> .
+<https://curricula.live/id/formal-sciences/assertion/58774f5c88f49ddec91361cda581fe9d24636218d48424fe700c62e57d7a275c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/58774f5c88f49ddec91361cda581fe9d24636218d48424fe700c62e57d7a275c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/semilinear-map> .
+<https://curricula.live/id/formal-sciences/assertion/58774f5c88f49ddec91361cda581fe9d24636218d48424fe700c62e57d7a275c> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/58774f5c88f49ddec91361cda581fe9d24636218d48424fe700c62e57d7a275c> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/58b2fed50a42781d8ee8958c4bbac02b3dcfdb4a9e1687e1d3ac96548efc2e47> <http://purl.org/dc/terms/source> <http://www.openmath.org/cd/rounding1.ocd> .
 <https://curricula.live/id/formal-sciences/assertion/58b2fed50a42781d8ee8958c4bbac02b3dcfdb4a9e1687e1d3ac96548efc2e47> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/nonstrict-real-order> .
 <https://curricula.live/id/formal-sciences/assertion/58b2fed50a42781d8ee8958c4bbac02b3dcfdb4a9e1687e1d3ac96548efc2e47> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/containsSymbol> .
@@ -16636,6 +16792,12 @@
 <https://curricula.live/id/formal-sciences/assertion/6339e3adb7b5c10f6261809a8bcd612eeaea3b3d83d2c47e0c4a088a1b11f92a> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/f6f3e8a5c6e163c1f553189ec628876106e0363585fe836a4fc7520cc7b07537> .
 <https://curricula.live/id/formal-sciences/assertion/6339e3adb7b5c10f6261809a8bcd612eeaea3b3d83d2c47e0c4a088a1b11f92a> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/primary-passage/3a8d2a1688482d2b7d89770fd4325ab5d6162c87f7f3f73ed2070ce11125eb11> .
 <https://curricula.live/id/formal-sciences/assertion/6339e3adb7b5c10f6261809a8bcd612eeaea3b3d83d2c47e0c4a088a1b11f92a> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/primary-passage/df7e589c584fc13fc81a127ae015757d577b4aefd56b211eb2e7a2fc998ff604> .
+<https://curricula.live/id/formal-sciences/assertion/638ece4c24f0a6696e5d76dbbb128e8ee8db2b9902c16896101dfa71dbc6956f> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Algorithms/Lean/Sort/Merge.lean#L68-L86> .
+<https://curricula.live/id/formal-sciences/assertion/638ece4c24f0a6696e5d76dbbb128e8ee8db2b9902c16896101dfa71dbc6956f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/opencs-c32507> .
+<https://curricula.live/id/formal-sciences/assertion/638ece4c24f0a6696e5d76dbbb128e8ee8db2b9902c16896101dfa71dbc6956f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/implementsAlgorithm> .
+<https://curricula.live/id/formal-sciences/assertion/638ece4c24f0a6696e5d76dbbb128e8ee8db2b9902c16896101dfa71dbc6956f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> .
+<https://curricula.live/id/formal-sciences/assertion/638ece4c24f0a6696e5d76dbbb128e8ee8db2b9902c16896101dfa71dbc6956f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/638ece4c24f0a6696e5d76dbbb128e8ee8db2b9902c16896101dfa71dbc6956f> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/63d1108b2e4e3b1a018cfd23cf97d6accbac9c4a85faa9364762f4702c960132> <http://purl.org/dc/terms/source> <http://www.openmath.org/cd/calculus1.ocd> .
 <https://curricula.live/id/formal-sciences/assertion/63d1108b2e4e3b1a018cfd23cf97d6accbac9c4a85faa9364762f4702c960132> <http://purl.org/dc/terms/type> "superseded interpretation" .
 <https://curricula.live/id/formal-sciences/assertion/63d1108b2e4e3b1a018cfd23cf97d6accbac9c4a85faa9364762f4702c960132> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/additive-identity> .
@@ -17344,6 +17506,12 @@
 <https://curricula.live/id/formal-sciences/assertion/7c3915c4d585154512679bf2eff7d73216662a57e2f8bdf2cfa0607be2ee3990> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/opencs-c36813> .
 <https://curricula.live/id/formal-sciences/assertion/7c3915c4d585154512679bf2eff7d73216662a57e2f8bdf2cfa0607be2ee3990> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/7c3915c4d585154512679bf2eff7d73216662a57e2f8bdf2cfa0607be2ee3990> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/_shared/bridges/foundations.ttl> .
+<https://curricula.live/id/formal-sciences/assertion/7c5572e05d87ec23fb45f93c287112aac99c295506e749667a2ea121e699c2d1> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/MachineLearning/PACLearning/VCDimension.lean#L105-L119> .
+<https://curricula.live/id/formal-sciences/assertion/7c5572e05d87ec23fb45f93c287112aac99c295506e749667a2ea121e699c2d1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/concept-class-shattering> .
+<https://curricula.live/id/formal-sciences/assertion/7c5572e05d87ec23fb45f93c287112aac99c295506e749667a2ea121e699c2d1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/7c5572e05d87ec23fb45f93c287112aac99c295506e749667a2ea121e699c2d1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> .
+<https://curricula.live/id/formal-sciences/assertion/7c5572e05d87ec23fb45f93c287112aac99c295506e749667a2ea121e699c2d1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/7c5572e05d87ec23fb45f93c287112aac99c295506e749667a2ea121e699c2d1> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/7cc5c99ae1d011264270c59a28150cb79d810aaad0664acadaeb51ea9c7ab9d5> <http://purl.org/dc/terms/description> "For differentiable objectives in Euclidean space, a standard gradient-descent update steps in the negative gradient direction. This scope identifies the vector gradient."@en .
 <https://curricula.live/id/formal-sciences/assertion/7cc5c99ae1d011264270c59a28150cb79d810aaad0664acadaeb51ea9c7ab9d5> <http://purl.org/dc/terms/description> "The Euclidean multivariate update subtracts a positive step size times the gradient vector. A choice of step size affects descent and convergence."@en .
 <https://curricula.live/id/formal-sciences/assertion/7cc5c99ae1d011264270c59a28150cb79d810aaad0664acadaeb51ea9c7ab9d5> <http://purl.org/dc/terms/source> <https://github.com/d2l-ai/d2l-en/blob/23d7a5aecceee57d1292c56e90cce307f183bb0a/chapter_optimization/gd.md#L131-L144> .
@@ -17673,6 +17841,12 @@
 <https://curricula.live/id/formal-sciences/assertion/863ef19a8cbd7c28220d0fac4f3fa6cb66651babf617f79fb8d5c9430403152b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/mathmoddb-q6822168> .
 <https://curricula.live/id/formal-sciences/assertion/863ef19a8cbd7c28220d0fac4f3fa6cb66651babf617f79fb8d5c9430403152b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/863ef19a8cbd7c28220d0fac4f3fa6cb66651babf617f79fb8d5c9430403152b> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/dc364c3a8c74241766e6503fae7d68a7da79cd9ab658152641496b554c68414d> .
+<https://curricula.live/id/formal-sciences/assertion/866496658b0eaa6260aa379063c4b74991ebe9f47e66d6329d84790515ea6298> <http://purl.org/dc/terms/source> <https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Hom/Defs.lean#L341-L369> .
+<https://curricula.live/id/formal-sciences/assertion/866496658b0eaa6260aa379063c4b74991ebe9f47e66d6329d84790515ea6298> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/monoid> .
+<https://curricula.live/id/formal-sciences/assertion/866496658b0eaa6260aa379063c4b74991ebe9f47e66d6329d84790515ea6298> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/866496658b0eaa6260aa379063c4b74991ebe9f47e66d6329d84790515ea6298> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> .
+<https://curricula.live/id/formal-sciences/assertion/866496658b0eaa6260aa379063c4b74991ebe9f47e66d6329d84790515ea6298> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/866496658b0eaa6260aa379063c4b74991ebe9f47e66d6329d84790515ea6298> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/86e6c1a6e18bed7030e94f47ad765c27ba06a9d578581bf08fdb974c40ef58be> <http://purl.org/dc/terms/source> <https://www21.in.tum.de/~nipkow/TRaAT/> .
 <https://curricula.live/id/formal-sciences/assertion/86e6c1a6e18bed7030e94f47ad765c27ba06a9d578581bf08fdb974c40ef58be> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/critical-pair> .
 <https://curricula.live/id/formal-sciences/assertion/86e6c1a6e18bed7030e94f47ad765c27ba06a9d578581bf08fdb974c40ef58be> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
@@ -17909,6 +18083,12 @@
 <https://curricula.live/id/formal-sciences/assertion/8e4c42b14a73546848af479ebe3e8519c629ce0315ae1a6adedb8d3b8c38098a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> .
 <https://curricula.live/id/formal-sciences/assertion/8e4c42b14a73546848af479ebe3e8519c629ce0315ae1a6adedb8d3b8c38098a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/8e4c42b14a73546848af479ebe3e8519c629ce0315ae1a6adedb8d3b8c38098a> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/openmath/5121327f8b7600e34fdec792855e1e70d4edc74e87413c909047f88ad3e027bc> .
+<https://curricula.live/id/formal-sciences/assertion/8e77e8dff368fa55ad5f73b690254195cb2aa83585dde4a1f2bbfc5cf2bd146d> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/OmegaExecution.lean#L16-L25> .
+<https://curricula.live/id/formal-sciences/assertion/8e77e8dff368fa55ad5f73b690254195cb2aa83585dde4a1f2bbfc5cf2bd146d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
+<https://curricula.live/id/formal-sciences/assertion/8e77e8dff368fa55ad5f73b690254195cb2aa83585dde4a1f2bbfc5cf2bd146d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/8e77e8dff368fa55ad5f73b690254195cb2aa83585dde4a1f2bbfc5cf2bd146d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> .
+<https://curricula.live/id/formal-sciences/assertion/8e77e8dff368fa55ad5f73b690254195cb2aa83585dde4a1f2bbfc5cf2bd146d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/8e77e8dff368fa55ad5f73b690254195cb2aa83585dde4a1f2bbfc5cf2bd146d> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/8fe62f5521ce63d110d22e4fc39a586aa63ac2ee1b14a1888db0e01b52c8aa2f> <http://purl.org/dc/terms/source> <https://raw.githubusercontent.com/ML-Schema/core/4e1d90292509ed2a2ec52efc955e40e17fa92281/MLSchema.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/8fe62f5521ce63d110d22e4fc39a586aa63ac2ee1b14a1888db0e01b52c8aa2f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/mls-model-evaluation-result> .
 <https://curricula.live/id/formal-sciences/assertion/8fe62f5521ce63d110d22e4fc39a586aa63ac2ee1b14a1888db0e01b52c8aa2f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/documentsEvaluationOutput> .
@@ -17938,10 +18118,12 @@
 <https://curricula.live/id/formal-sciences/assertion/90295c3c83944b64db26ab4f1b4760efb5becf356cd55d4a0525932a0e080198> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/openmath/05216baa36e67021de04561f6d1b6b134ef35dac7fe8860d7084cfd266bc36a9> .
 <https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://purl.org/dc/terms/description> "The comparison procedure orders a finite array by its key comparator."@en .
 <https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://purl.org/dc/terms/source> <https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/Merge.java#L27-L41> .
+<https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean#L96-L105> .
 <https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/sorting-problem> .
 <https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/solves> .
 <https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/opencs-c32507> .
 <https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/903c82f4d5e2f2fb671fc0e05567505314d42f8ea6d1ba22f753865e72101722> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/primary-passage/7d1e65aff74dcbac8ad64e83dcbfe7c75eb7d07f0a733cf5b1ff45d238a84292> .
 <https://curricula.live/id/formal-sciences/assertion/9076aeec4d096592645f71658a0b3917563d1022f479638184167e2f5f4c2b0a> <http://purl.org/dc/terms/source> <https://doi.org/10.1145/512950.512973> .
 <https://curricula.live/id/formal-sciences/assertion/9076aeec4d096592645f71658a0b3917563d1022f479638184167e2f5f4c2b0a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/partial-order> .
@@ -18489,6 +18671,12 @@
 <https://curricula.live/id/formal-sciences/assertion/a293e514ba2e9f49fabfb33e668ab548ba255bc329a3b9de2b039fcf8641423e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/assignment-problem> .
 <https://curricula.live/id/formal-sciences/assertion/a293e514ba2e9f49fabfb33e668ab548ba255bc329a3b9de2b039fcf8641423e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/a293e514ba2e9f49fabfb33e668ab548ba255bc329a3b9de2b039fcf8641423e> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/coverage-v09.ttl> .
+<https://curricula.live/id/formal-sciences/assertion/a29d7822ec97da9c284f32e2f1ed5c34773c2f540d6b2f8249d608b1d0532c19> <http://purl.org/dc/terms/source> <https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Module/Defs.lean#L39-L53> .
+<https://curricula.live/id/formal-sciences/assertion/a29d7822ec97da9c284f32e2f1ed5c34773c2f540d6b2f8249d608b1d0532c19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> .
+<https://curricula.live/id/formal-sciences/assertion/a29d7822ec97da9c284f32e2f1ed5c34773c2f540d6b2f8249d608b1d0532c19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/a29d7822ec97da9c284f32e2f1ed5c34773c2f540d6b2f8249d608b1d0532c19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/semiring-module> .
+<https://curricula.live/id/formal-sciences/assertion/a29d7822ec97da9c284f32e2f1ed5c34773c2f540d6b2f8249d608b1d0532c19> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/a29d7822ec97da9c284f32e2f1ed5c34773c2f540d6b2f8249d608b1d0532c19> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/a2bb315d5f14c0dab64b171f0c11f29eaf20bf8caffb98d2af00a32dd430d1b3> <http://purl.org/dc/terms/description> "The reduction witness in the formal proof is g composed with f."@en .
 <https://curricula.live/id/formal-sciences/assertion/a2bb315d5f14c0dab64b171f0c11f29eaf20bf8caffb98d2af00a32dd430d1b3> <http://purl.org/dc/terms/source> <https://github.com/leanprover-community/mathlib4/blob/35f494609c32653bae53eb33f0cf2d899808909a/Mathlib/Computability/Reduce.lean#L37-L60> .
 <https://curricula.live/id/formal-sciences/assertion/a2bb315d5f14c0dab64b171f0c11f29eaf20bf8caffb98d2af00a32dd430d1b3> <http://purl.org/dc/terms/source> <https://github.com/leanprover-community/mathlib4/blob/35f494609c32653bae53eb33f0cf2d899808909a/Mathlib/Computability/Reduce.lean#L56-L60> .
@@ -18731,6 +18919,12 @@
 <https://curricula.live/id/formal-sciences/assertion/aa1c308fb541ca3ddc8a35fae1f31843ece3f227c0280663c0a09345154fc1cf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/stato-0000302> .
 <https://curricula.live/id/formal-sciences/assertion/aa1c308fb541ca3ddc8a35fae1f31843ece3f227c0280663c0a09345154fc1cf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/aa1c308fb541ca3ddc8a35fae1f31843ece3f227c0280663c0a09345154fc1cf> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/relation-evidence/6f70e343f844b704f501c55cc487055f1447b612141eab78a4bc662ac13586b0> .
+<https://curricula.live/id/formal-sciences/assertion/aa2304a0c50234d6be8c8b14c6e20b57297f2ed83fb5b4d5053791882369102e> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/Execution.lean#L25-L37> .
+<https://curricula.live/id/formal-sciences/assertion/aa2304a0c50234d6be8c8b14c6e20b57297f2ed83fb5b4d5053791882369102e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
+<https://curricula.live/id/formal-sciences/assertion/aa2304a0c50234d6be8c8b14c6e20b57297f2ed83fb5b4d5053791882369102e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/aa2304a0c50234d6be8c8b14c6e20b57297f2ed83fb5b4d5053791882369102e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> .
+<https://curricula.live/id/formal-sciences/assertion/aa2304a0c50234d6be8c8b14c6e20b57297f2ed83fb5b4d5053791882369102e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/aa2304a0c50234d6be8c8b14c6e20b57297f2ed83fb5b4d5053791882369102e> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/aa3b57ae54107b059cfd71cb3e759ac9e80b1b6bd1ebab454f7cdc54288b1b95> <http://purl.org/dc/terms/description> "A pushdown automaton augments finite state with stack-based storage for its transitions."@en .
 <https://curricula.live/id/formal-sciences/assertion/aa3b57ae54107b059cfd71cb3e759ac9e80b1b6bd1ebab454f7cdc54288b1b95> <http://purl.org/dc/terms/source> <https://github.com/OpenDSA/OpenDSA/blob/7f7d2baa355e0b649982d1c48d17705185bfc2ea/RST/en/PIFLA/PDA.rst#L53-L73> .
 <https://curricula.live/id/formal-sciences/assertion/aa3b57ae54107b059cfd71cb3e759ac9e80b1b6bd1ebab454f7cdc54288b1b95> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/stack-data-structure> .
@@ -19330,6 +19524,12 @@
 <https://curricula.live/id/formal-sciences/assertion/bd1f13d2b4c3c1b1f7ac43f65110dd41caf993c9df495ec5d1f60ea4ef0303b7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/gibbs-sampling> .
 <https://curricula.live/id/formal-sciences/assertion/bd1f13d2b4c3c1b1f7ac43f65110dd41caf993c9df495ec5d1f60ea4ef0303b7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
 <https://curricula.live/id/formal-sciences/assertion/bd1f13d2b4c3c1b1f7ac43f65110dd41caf993c9df495ec5d1f60ea4ef0303b7> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/statistics/links/scientific-methods.ttl> .
+<https://curricula.live/id/formal-sciences/assertion/bd2fad6ed274c12e9942c8a60a24715d98d84dc05d1971232c78007564add684> <http://purl.org/dc/terms/source> <https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/MyhillNerode.lean#L109-L119> .
+<https://curricula.live/id/formal-sciences/assertion/bd2fad6ed274c12e9942c8a60a24715d98d84dc05d1971232c78007564add684> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> .
+<https://curricula.live/id/formal-sciences/assertion/bd2fad6ed274c12e9942c8a60a24715d98d84dc05d1971232c78007564add684> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/uses> .
+<https://curricula.live/id/formal-sciences/assertion/bd2fad6ed274c12e9942c8a60a24715d98d84dc05d1971232c78007564add684> <http://www.w3.org/1999/02/22-rdf-syntax-ns#subject> <https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> .
+<https://curricula.live/id/formal-sciences/assertion/bd2fad6ed274c12e9942c8a60a24715d98d84dc05d1971232c78007564add684> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement> .
+<https://curricula.live/id/formal-sciences/assertion/bd2fad6ed274c12e9942c8a60a24715d98d84dc05d1971232c78007564add684> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/assertion/bd81836a1c8339e17d67217e874010ca81bf938341d18f699e36c7ad28535986> <http://purl.org/dc/terms/source> <https://raw.githubusercontent.com/MaRDI4NFDI/MathModDB/0c308b7888a12cd1103a6f7f0273b8554d039482/MathModDB_full.owl> .
 <https://curricula.live/id/formal-sciences/assertion/bd81836a1c8339e17d67217e874010ca81bf938341d18f699e36c7ad28535986> <http://www.w3.org/1999/02/22-rdf-syntax-ns#object> <https://curricula.live/id/formal-sciences/concept/mathmoddb-q6674148> .
 <https://curricula.live/id/formal-sciences/assertion/bd81836a1c8339e17d67217e874010ca81bf938341d18f699e36c7ad28535986> <http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate> <https://curricula.live/id/formal-sciences/vocab/hasFormulationComponent> .
@@ -21346,6 +21546,7 @@
 <https://curricula.live/id/formal-sciences/concept/a-star-search> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/artificial-intelligence.ttl> .
 <https://curricula.live/id/formal-sciences/concept/abstract-machine> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/foundations-of-computing.ttl> .
 <https://curricula.live/id/formal-sciences/concept/abstract-transfer-function> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/formal-verification.ttl> .
+<https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/additive-identity> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/openmath-structures.ttl> .
 <https://curricula.live/id/formal-sciences/concept/additive-inverse> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/algebra.ttl> .
 <https://curricula.live/id/formal-sciences/concept/additive-multiset-union-distributivity> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/openmath-structures.ttl> .
@@ -21362,12 +21563,14 @@
 <https://curricula.live/id/formal-sciences/concept/algorithm> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/foundations-of-computing.ttl> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/algorithms.ttl> .
 <https://curricula.live/id/formal-sciences/concept/all-pairs-shortest-paths> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/cs-evidence.ttl> .
+<https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/artificial-intelligence.ttl> .
 <https://curricula.live/id/formal-sciences/concept/assignment-problem> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/coverage-v09.ttl> .
 <https://curricula.live/id/formal-sciences/concept/automata-theoretic-ltl-model-checking> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/formal-verification.ttl> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/automata-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/automated-planning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/artificial-intelligence.ttl> .
 <https://curricula.live/id/formal-sciences/concept/automated-reasoning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
+<https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/axiom> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/mathematical-foundations.ttl> .
 <https://curricula.live/id/formal-sciences/concept/axiomatic-semantics> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/formal-semantics.ttl> .
 <https://curricula.live/id/formal-sciences/concept/axiomatic-system> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/mathematical-foundations.ttl> .
@@ -21436,6 +21639,8 @@
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/combinatorics> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/combinatorics.ttl> .
 <https://curricula.live/id/formal-sciences/concept/compactness-topology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/topology.ttl> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
+<https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/comparison-sort-decision-tree> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/coverage-v09.ttl> .
 <https://curricula.live/id/formal-sciences/concept/comparison-sorting-lower-bound> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/coverage-v09.ttl> .
 <https://curricula.live/id/formal-sciences/concept/complete-lattice> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/set-theory.ttl> .
@@ -21454,6 +21659,7 @@
 <https://curricula.live/id/formal-sciences/concept/computer-architecture> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/computer-architecture.ttl> .
 <https://curricula.live/id/formal-sciences/concept/computer-networks> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/computer-networks.ttl> .
 <https://curricula.live/id/formal-sciences/concept/computer-science> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/domain.ttl> .
+<https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/condition-number> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/numerical-analysis.ttl> .
 <https://curricula.live/id/formal-sciences/concept/conditional-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/statistics/modules/probability-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/conditional-entropy> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/information-theory.ttl> .
@@ -21552,6 +21758,7 @@
 <https://curricula.live/id/formal-sciences/concept/emptyset-intersection-annihilation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/set-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/emptyset-union-identity> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/set-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/entropy-coding> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/information-theory.ttl> .
+<https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/equal-degree-polynomial-factorization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/algebra.ttl> .
 <https://curricula.live/id/formal-sciences/concept/equality-relation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/set-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/equality-uninterpreted-functions> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
@@ -21580,6 +21787,8 @@
 <https://curricula.live/id/formal-sciences/concept/finite-automaton> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/automata-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/finite-element-stiffness-matrix> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/numerical-analysis.ttl> .
 <https://curricula.live/id/formal-sciences/concept/finite-field> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/algebra.ttl> .
+<https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
+<https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/first-order-compactness-theorem> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/model-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/first-order-logic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/predicate-logic.ttl> .
 <https://curricula.live/id/formal-sciences/concept/first-order-saturation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
@@ -21592,6 +21801,7 @@
 <https://curricula.live/id/formal-sciences/concept/fixed-point-semantics> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/formal-semantics.ttl> .
 <https://curricula.live/id/formal-sciences/concept/fixed-point> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/mathematical-analysis.ttl> .
 <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/openmath-structures.ttl> .
+<https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/ford-fulkerson-method> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/algorithms.ttl> .
 <https://curricula.live/id/formal-sciences/concept/formal-derivation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/formal-semantics> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/formal-semantics.ttl> .
@@ -21600,6 +21810,7 @@
 <https://curricula.live/id/formal-sciences/concept/forward-mode-automatic-differentiation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/machine-learning.ttl> .
 <https://curricula.live/id/formal-sciences/concept/foundations-of-computing> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/foundations-of-computing.ttl> .
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/linear-algebra.ttl> .
+<https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/free-variable> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/predicate-logic.ttl> .
 <https://curricula.live/id/formal-sciences/concept/full-adder-circuit> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/computer-architecture.ttl> .
 <https://curricula.live/id/formal-sciences/concept/full-conditional-distribution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/statistics/modules/bayesian-statistics.ttl> .
@@ -21658,6 +21869,7 @@
 <https://curricula.live/id/formal-sciences/concept/inductive-rule-learning> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/interdisciplinary.ttl> .
 <https://curricula.live/id/formal-sciences/concept/inductive-type> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/type-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/inference-rule> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
+<https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/information-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/information-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/inner-product> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/linear-algebra.ttl> .
 <https://curricula.live/id/formal-sciences/concept/instruction-pipeline> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/computer-architecture.ttl> .
@@ -21683,6 +21895,7 @@
 <https://curricula.live/id/formal-sciences/concept/kripke-model> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/modal-and-temporal-logic.ttl> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/algorithms.ttl> .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/information-theory.ttl> .
+<https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/lambda-calculus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/programming-languages.ttl> .
 <https://curricula.live/id/formal-sciences/concept/lattice-order-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/discrete-mathematics.ttl> .
 <https://curricula.live/id/formal-sciences/concept/least-fixed-point> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/set-theory.ttl> .
@@ -21953,6 +22166,8 @@
 <https://curricula.live/id/formal-sciences/concept/modular-arithmetic> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/number-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/modular-exponentiation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/number-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/moment-by-density> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/statistics/modules/openmath-structures.ttl> .
+<https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
+<https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/monoid> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/algebra.ttl> .
 <https://curricula.live/id/formal-sciences/concept/monotone-map> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/set-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/most-general-unifier> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
@@ -21972,6 +22187,7 @@
 <https://curricula.live/id/formal-sciences/concept/multivariate-statistics> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/statistics/modules/multivariate-statistics.ttl> .
 <https://curricula.live/id/formal-sciences/concept/mutual-exclusion> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/operating-systems.ttl> .
 <https://curricula.live/id/formal-sciences/concept/mutual-information> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/information-theory.ttl> .
+<https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/nand-definition-identity> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/propositional-logic.ttl> .
 <https://curricula.live/id/formal-sciences/concept/nand-gate-synthesis> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/interdisciplinary.ttl> .
 <https://curricula.live/id/formal-sciences/concept/natural-deduction-normalization> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
@@ -21981,6 +22197,8 @@
 <https://curricula.live/id/formal-sciences/concept/nearest-integer-ties-to-even> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/openmath-structures.ttl> .
 <https://curricula.live/id/formal-sciences/concept/nearest-neighbor-query> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/cs-evidence.ttl> .
 <https://curricula.live/id/formal-sciences/concept/nelson-oppen-combination> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
+<https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
+<https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/network-topology> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/computer-networks.ttl> .
 <https://curricula.live/id/formal-sciences/concept/newton-s-method> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/numerical-analysis.ttl> .
 <https://curricula.live/id/formal-sciences/concept/nfa-dfa-language-preservation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/cs-evidence.ttl> .
@@ -25747,6 +25965,8 @@
 <https://curricula.live/id/formal-sciences/concept/scalar-subtraction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/algebra.ttl> .
 <https://curricula.live/id/formal-sciences/concept/scc-decomposition-problem> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/cs-evidence.ttl> .
 <https://curricula.live/id/formal-sciences/concept/semantic-entailment> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/formal-semantics.ttl> .
+<https://curricula.live/id/formal-sciences/concept/semilinear-map> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> .
+<https://curricula.live/id/formal-sciences/concept/semiring-module> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/sequent-calculus> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/sequent> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/set-based-product-type-interpretation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/interdisciplinary.ttl> .
@@ -26438,6 +26658,7 @@
 <https://curricula.live/id/formal-sciences/concept/structural-induction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/structure-model-theory> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/model-theory.ttl> .
 <https://curricula.live/id/formal-sciences/concept/subformula-property> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/proof-theory.ttl> .
+<https://curricula.live/id/formal-sciences/concept/submonoid> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/submultiset-relation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/openmath-structures.ttl> .
 <https://curricula.live/id/formal-sciences/concept/submultiset-transitivity> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/openmath-structures.ttl> .
 <https://curricula.live/id/formal-sciences/concept/subset-relation> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/set-theory.ttl> .
@@ -26459,6 +26680,7 @@
 <https://curricula.live/id/formal-sciences/concept/theorem-prover> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
 <https://curricula.live/id/formal-sciences/concept/theory-purification> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
 <https://curricula.live/id/formal-sciences/concept/theory-solver> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/automated-reasoning.ttl> .
+<https://curricula.live/id/formal-sciences/concept/thompson-construction> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> .
 <https://curricula.live/id/formal-sciences/concept/three-satisfiability> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/logic/modules/boolean-satisfiability.ttl> .
 <https://curricula.live/id/formal-sciences/concept/topological-sorting> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/computer-science/modules/algorithms.ttl> .
 <https://curricula.live/id/formal-sciences/concept/topological-space> <http://www.w3.org/ns/prov#wasDerivedFrom> <https://curricula.live/id/formal-sciences/module/mathematics/modules/topology.ttl> .
@@ -26599,6 +26821,8 @@
 <https://curricula.live/id/formal-sciences/module/_shared/vocabulary/scientific-roles.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/computer-science/links/interdisciplinary.ttl> <http://purl.org/dc/terms/identifier> "9a090a88c1d0d9f1e36661cb43ca79fb8fe172456d1fbcae4457906ca1432f32" .
 <https://curricula.live/id/formal-sciences/module/computer-science/links/interdisciplinary.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> <http://purl.org/dc/terms/identifier> "b7fa0bddb2e3090a6250926bae49ec04b61163abbc05818cc444ec3fddf0effa" .
+<https://curricula.live/id/formal-sciences/module/computer-science/links/lean-formal-knowledge.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/computer-science/links/relations.ttl> <http://purl.org/dc/terms/identifier> "0e111f3d51d82c0f88d5506555067b4a54701e67adfdf526298f99d6bb19a01a" .
 <https://curricula.live/id/formal-sciences/module/computer-science/links/relations.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/computer-science/links/scientific-cohorts.ttl> <http://purl.org/dc/terms/identifier> "2551ce55e31c1e551664a9ee7ae397e07e051334da848e8a32855eaed6273734" .
@@ -26687,6 +26911,8 @@
 <https://curricula.live/id/formal-sciences/module/computer-science/modules/information-theory.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/computer-science/modules/interdisciplinary.ttl> <http://purl.org/dc/terms/identifier> "5f01360e22c7b044268d49598d2746855e9a6f7a4037c6fad3466a75e9377832" .
 <https://curricula.live/id/formal-sciences/module/computer-science/modules/interdisciplinary.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> <http://purl.org/dc/terms/identifier> "a88e9584870ce362aa536c2a9214cf71083f88f0eb940f7302e196f93019d239" .
+<https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/computer-science/modules/machine-learning.ttl> <http://purl.org/dc/terms/identifier> "1e5bb83bee69da7caeffd6bf06aa20876a490eb623e492f9365f74598f24240f" .
 <https://curricula.live/id/formal-sciences/module/computer-science/modules/machine-learning.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/computer-science/modules/operating-systems.ttl> <http://purl.org/dc/terms/identifier> "dd44b37a273f8f6ee1363dcb8da5337602860f472205fe9ed14e9501840aa2ad" .
@@ -26754,6 +26980,8 @@
 <https://curricula.live/id/formal-sciences/module/mathematics/links/foundations.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/mathematics/links/interdisciplinary.ttl> <http://purl.org/dc/terms/identifier> "56e4be924a9a4457b661be23c16c2ebc8ccee3a3f24f1c0e642ed6a503ac47e6" .
 <https://curricula.live/id/formal-sciences/module/mathematics/links/interdisciplinary.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://curricula.live/id/formal-sciences/module/mathematics/links/lean-formal-knowledge.ttl> <http://purl.org/dc/terms/identifier> "03d5b49920cf36be343ee2bf7ad7cdf948fa408e8f02b9216e1d3a4e67e70dda" .
+<https://curricula.live/id/formal-sciences/module/mathematics/links/lean-formal-knowledge.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/mathematics/links/relations.ttl> <http://purl.org/dc/terms/identifier> "b67b0c0e4c35a1d2a941625c0c6a587bac5c802a5fae986757c2f36f3df5cbcb" .
 <https://curricula.live/id/formal-sciences/module/mathematics/links/relations.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/mathematics/links/scientific-cohorts.ttl> <http://purl.org/dc/terms/identifier> "2f8227ef9f66cf1797dd9f93ea36efe9533016ad9134d5c3be3fecd43066be9b" .
@@ -26828,6 +27056,8 @@
 <https://curricula.live/id/formal-sciences/module/mathematics/modules/graph-theory.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/mathematics/modules/interdisciplinary.ttl> <http://purl.org/dc/terms/identifier> "779ab80ea2cf298824b106417877dedd9a06cbf09c960d679d6a3677232b6833" .
 <https://curricula.live/id/formal-sciences/module/mathematics/modules/interdisciplinary.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
+<https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> <http://purl.org/dc/terms/identifier> "e6128c6b6b0afd27c024dfc09d50be49da362dc7710bde4c3118af68f1fdfc41" .
+<https://curricula.live/id/formal-sciences/module/mathematics/modules/lean-formal-knowledge.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/mathematics/modules/linear-algebra.ttl> <http://purl.org/dc/terms/identifier> "a77fa0e0471949e4e72e4922e2d278d90d56ddc03ea6c050cec4dc53fc74b137" .
 <https://curricula.live/id/formal-sciences/module/mathematics/modules/linear-algebra.ttl> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/prov#Entity> .
 <https://curricula.live/id/formal-sciences/module/mathematics/modules/mathematical-analysis.ttl> <http://purl.org/dc/terms/identifier> "57b9cfdbd9cbe45c7bf0f1d75c51ef46e16ee3c9b45d72063fda62d16d783e58" .
@@ -33534,6 +33764,7 @@
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/imaginary-unit-square> .
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/imaginary-unit> .
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/integer-power-operation> .
+<https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/monoid-homomorphism> .
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/monoid> .
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/multiplicative-identity> .
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/nonzero-scalar-self-division> .
@@ -33624,6 +33855,8 @@
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/scalar-multiplication> .
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/scalar-subtraction-identity> .
 <https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/scalar-subtraction> .
+<https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/semilinear-map> .
+<https://curricula.live/id/formal-sciences/concept/algebra> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/semiring-module> .
 <https://curricula.live/id/formal-sciences/concept/algebraic-topology> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/based-loop> .
 <https://curricula.live/id/formal-sciences/concept/algebraic-topology> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/betti-number> .
 <https://curricula.live/id/formal-sciences/concept/algebraic-topology> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/euler-characteristic> .
@@ -33635,6 +33868,7 @@
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/bellman-ford-algorithm> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/binary-search> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/breadth-first-search> .
+<https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/comparison-sort-correctness> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/depth-first-search> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/depth-first-topological-sort> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/dijkstra-all-pairs-repeated> .
@@ -33891,6 +34125,7 @@
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/sorting-problem> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/stable-sort-order> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/substring-search-problem> .
+<https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/thompson-construction> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/topological-sorting> .
 <https://curricula.live/id/formal-sciences/concept/algorithms> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/unweighted-shortest-paths> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/a-star-search> .
@@ -33899,6 +34134,7 @@
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/heuristic-search> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/knowledge-representation> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/sum-product-algorithm> .
+<https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/ardens-lemma> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/basic-string-regular-expression> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/buchi-automaton> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/context-free-grammar> .
@@ -33907,6 +34143,9 @@
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/dfa-concatenation-evaluation> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/finite-automaton> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/kleene-star-membership-law> .
+<https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/myhill-nerode-regularity> .
+<https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/nerode-minimal-dfa> .
+<https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/nerode-right-congruence> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/nfa-dfa-language-preservation> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/nfa-subset-construction> .
 <https://curricula.live/id/formal-sciences/concept/automata-theory> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/nondeterministic-pushdown-automaton> .
@@ -34592,6 +34831,7 @@
 <https://curricula.live/id/formal-sciences/concept/distributed-computing> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c9872> .
 <https://curricula.live/id/formal-sciences/concept/distributed-computing> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/postgres-log-shipping-replication> .
 <https://curricula.live/id/formal-sciences/concept/distributed-computing> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/state-machine-replication> .
+<https://curricula.live/id/formal-sciences/concept/distributed-consensus> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/flp-consensus-impossibility> .
 <https://curricula.live/id/formal-sciences/concept/distributed-consensus> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/raft-consensus> .
 <https://curricula.live/id/formal-sciences/concept/distributed-consensus> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/raft-majority-quorum> .
 <https://curricula.live/id/formal-sciences/concept/eigenvalue> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/graph-laplacian> .
@@ -35182,8 +35422,10 @@
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/backpropagation> .
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/bagging-resampled-ensemble> .
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/binary-hypothesis-classifier> .
+<https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/concept-class-shattering> .
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/data-clustering-problem> .
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/decision-tree-learning> .
+<https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> .
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/forward-mode-automatic-differentiation> .
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/gradient-descent> .
 <https://curricula.live/id/formal-sciences/concept/machine-learning> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/inductive-rule-learning> .
@@ -35519,6 +35761,9 @@
 <https://curricula.live/id/formal-sciences/concept/modular-arithmetic> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/chinese-remainder-construction> .
 <https://curricula.live/id/formal-sciences/concept/modular-arithmetic> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/chinese-remainder-theorem> .
 <https://curricula.live/id/formal-sciences/concept/modular-arithmetic> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/pairwise-coprime-moduli> .
+<https://curricula.live/id/formal-sciences/concept/monoid> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/additive-commutative-monoid> .
+<https://curricula.live/id/formal-sciences/concept/monoid> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/free-monoid> .
+<https://curricula.live/id/formal-sciences/concept/monoid> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/submonoid> .
 <https://curricula.live/id/formal-sciences/concept/multiset> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/multiset-multiplicity> .
 <https://curricula.live/id/formal-sciences/concept/multivariate-statistics> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/covariance-matrix> .
 <https://curricula.live/id/formal-sciences/concept/multivariate-statistics> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/factor-analysis> .
@@ -35718,9 +35963,11 @@
 <https://curricula.live/id/formal-sciences/concept/opencs-c28080> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c33203> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c28080> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c37447> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c2885> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c18860> .
+<https://curricula.live/id/formal-sciences/concept/opencs-c30272> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c30921> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c40905> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c30921> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c42877> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c30921> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c45431> .
+<https://curricula.live/id/formal-sciences/concept/opencs-c32507> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c32507> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c44526> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c3391> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c14160> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c3391> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c17580> .
@@ -35733,6 +35980,7 @@
 <https://curricula.live/id/formal-sciences/concept/opencs-c36500> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c41312> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c36671> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c44610> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c424> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c24136> .
+<https://curricula.live/id/formal-sciences/concept/opencs-c42615> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c4321> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c15309> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c4321> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c17667> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c4321> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c21201> .
@@ -35743,6 +35991,7 @@
 <https://curricula.live/id/formal-sciences/concept/opencs-c490> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c27546> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c490> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c28190> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c490> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c29125> .
+<https://curricula.live/id/formal-sciences/concept/opencs-c524> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c7465> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c28950> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c7476> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c27721> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c8564> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/opencs-c17875> .
@@ -35789,6 +36038,9 @@
 <https://curricula.live/id/formal-sciences/concept/operating-systems> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/page-replacement> .
 <https://curricula.live/id/formal-sciences/concept/operating-systems> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/process-scheduling> .
 <https://curricula.live/id/formal-sciences/concept/operating-systems> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/virtual-memory> .
+<https://curricula.live/id/formal-sciences/concept/operational-semantics> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/finite-transition-system-execution> .
+<https://curricula.live/id/formal-sciences/concept/operational-semantics> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> .
+<https://curricula.live/id/formal-sciences/concept/operational-semantics> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
 <https://curricula.live/id/formal-sciences/concept/orthogonal-projection> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/least-squares> .
 <https://curricula.live/id/formal-sciences/concept/partial-order> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/galois-connection> .
 <https://curricula.live/id/formal-sciences/concept/partial-order> <http://www.w3.org/2004/02/skos/core#narrower> <https://curricula.live/id/formal-sciences/concept/monotone-map> .

@@ -50,7 +50,7 @@ def source_for_module(module: str, fallback: str) -> str:
     if module == "Std" or module.startswith("Std."):
         return "lean-std"
     if module == "Mathlib" or module.startswith("Mathlib."):
-        return "mathlib4-cslib"
+        return "mathlib4"
     if module == "Cslib" or module.startswith("Cslib."):
         return "cslib"
     if module == "Batteries" or module.startswith("Batteries."):

@@ -1,0 +1,13 @@
+@prefix c: <https://curricula.live/id/formal-sciences/concept/> .
+@prefix v: <https://curricula.live/id/formal-sciences/vocab/> .
+
+c:finite-transition-system-execution v:uses c:labeled-transition-system .
+c:infinite-transition-system-execution v:uses c:labeled-transition-system .
+c:comparison-query-sorting v:hasFormulationComponent c:comparison-sort-correctness .
+c:monadic-list-merge-sort v:implementsAlgorithm c:opencs-c32507 .
+c:opencs-c32507 v:solves c:sorting-problem .
+c:thompson-construction v:uses c:basic-string-regular-expression .
+c:thompson-construction v:uses c:epsilon-nondeterministic-automaton .
+c:myhill-nerode-regularity v:uses c:nerode-right-congruence .
+c:nerode-minimal-dfa v:uses c:nerode-right-congruence .
+c:finite-vc-dimension v:uses c:concept-class-shattering .

@@ -1,0 +1,87 @@
+@prefix c: <https://curricula.live/id/formal-sciences/concept/> .
+@prefix scheme: <https://curricula.live/id/formal-sciences/scheme/> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+c:labeled-transition-system a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:operational-semantics ;
+    skos:prefLabel "Labeled transition system"@en ;
+    skos:altLabel "Labelled transition system"@en ;
+    skos:definition "A state space with a transition relation whose steps carry labels such as actions or events."@en .
+
+c:finite-transition-system-execution a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:operational-semantics ;
+    skos:prefLabel "Finite execution of a labeled transition system"@en ;
+    skos:definition "A finite sequence of states and step labels in which each adjacent pair of states is connected by the corresponding labeled transition."@en .
+
+c:infinite-transition-system-execution a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:operational-semantics ;
+    skos:prefLabel "Infinite execution of a labeled transition system"@en ;
+    skos:definition "A sequence indexed by the natural numbers whose consecutive states and corresponding labels satisfy the transition relation at every step."@en .
+
+c:automaton-accepted-language a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:opencs-c524 ;
+    skos:prefLabel "Language accepted by an automaton"@en ;
+    skos:definition "The set of finite words over the input alphabet that satisfy a given automaton's acceptance condition."@en .
+
+c:ardens-lemma a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:automata-theory ;
+    skos:prefLabel "Arden’s lemma"@en ;
+    skos:definition "A language-equation result. If A excludes the empty word, X = XA ∪ B has the unique solution X = BA*, with a corresponding left-concatenation form."@en .
+
+c:comparison-query-sorting a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:opencs-c42615 ;
+    skos:prefLabel "Sorting in the comparison-query model"@en ;
+    skos:definition "Sorting modeled as a computation that learns the order of input elements through queries to a comparison oracle."@en .
+
+c:comparison-sort-correctness a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:algorithms ;
+    skos:prefLabel "Correctness of comparison sorting"@en ;
+    skos:definition "The specification that the returned list is a permutation of its input and is sorted when comparisons implement the required order."@en .
+
+c:monadic-list-merge-sort a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:opencs-c32507 ;
+    skos:prefLabel "Monadic list merge sort"@en ;
+    skos:definition "A list implementation of merge sort that sequences comparisons in a monad, allowing comparison effects to be recorded or executed."@en .
+
+c:epsilon-nondeterministic-automaton a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:opencs-c30272 ;
+    skos:prefLabel "Nondeterministic finite automaton with ε-transitions"@en ;
+    skos:altLabel "Epsilon-NFA"@en ;
+    skos:definition "A nondeterministic finite automaton that can take designated transitions without consuming a symbol."@en .
+
+c:thompson-construction a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:algorithms ;
+    skos:prefLabel "Thompson construction"@en ;
+    skos:definition "A recursive construction of an epsilon-NFA from a regular expression using automata for the base cases, union, concatenation, and Kleene star."@en .
+
+c:nerode-right-congruence a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:automata-theory ;
+    skos:prefLabel "Nerode right congruence"@en ;
+    skos:definition "For a language, the equivalence on words that relates two words exactly when appending any common suffix gives the same membership outcome."@en .
+
+c:myhill-nerode-regularity a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:automata-theory ;
+    skos:prefLabel "Myhill–Nerode characterization of regular languages"@en ;
+    skos:definition "A language of finite words is regular exactly when its Nerode right congruence has finitely many equivalence classes."@en .
+
+c:nerode-minimal-dfa a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:automata-theory ;
+    skos:prefLabel "Minimal DFA from the Nerode quotient"@en ;
+    skos:definition "For a regular language, the DFA whose states are right-congruence classes of words, using the empty word’s class as the start and the classes of member words as accepting states."@en .
+
+c:flp-consensus-impossibility a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:distributed-consensus ;
+    skos:prefLabel "Fischer–Lynch–Paterson consensus impossibility"@en ;
+    skos:altLabel "FLP impossibility"@en ;
+    skos:definition "In the asynchronous message-passing model with at least two processes, deterministic consensus cannot guarantee termination when even one process may crash."@en .
+
+c:concept-class-shattering a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:machine-learning ;
+    skos:prefLabel "Shattering by a binary concept class"@en ;
+    skos:definition "A binary concept class shatters a set of instances if it realizes every labeling of that set."@en .
+
+c:finite-vc-dimension a skos:Concept ;
+    skos:inScheme scheme:computer-science ; skos:broader c:machine-learning ;
+    skos:prefLabel "Finite Vapnik–Chervonenkis dimension"@en ;
+    skos:altLabel "Finite VC dimension"@en ;
+    skos:definition "The bounded case of the supremum of the sizes of finite sets shattered by a binary concept class."@en .

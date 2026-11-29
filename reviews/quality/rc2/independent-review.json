@@ -1662,7 +1662,7 @@
     "scientific_statements_without_citation": []
   },
   "evidence_note": "A stored rationale records the producer judgment. Compare RDF terms, source snapshot and actual scientific scope before completing an assessment.",
-  "manifest_sha256": "2a571b6ed4fe5eb274da80c36fb4da8df46f4ace720f8606a072e7214708b0e4",
+  "manifest_sha256": "0a6f7654b48dbc9cdf04b653a8dce87d38611a90c88353bcdeb53a85aa329488",
   "method": "Largest-remainder allocation proportional to stratum size, followed by hash ranking without replacement. Zero allocations are recorded. Census and targeted cases are separate and cannot estimate an overall error rate.",
   "representative": {
     "alignments": {
@@ -2221,7 +2221,7 @@
       ]
     },
     "concepts": {
-      "population": 2943,
+      "population": 2965,
       "sample": [
         {
           "assessment": {
@@ -2277,6 +2277,38 @@
           "native_sources": [],
           "origins": [
             "https://curricula.live/id/formal-sciences/module/computer-science/modules/machine-learning.ttl"
+          ],
+          "stratum": [
+            "computer-science",
+            "authored"
+          ]
+        },
+        {
+          "assessment": {
+            "correction_or_followup": null,
+            "evidence_checked": [],
+            "reason": null,
+            "reviewer": null,
+            "verdict": "unassessed"
+          },
+          "concept": {
+            "definitions": [
+              "For a language, the equivalence on words that relates two words exactly when appending any common suffix gives the same membership outcome."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/nerode-right-congruence",
+            "labels": [
+              "Nerode right congruence"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/automata-theory"
+            ],
+            "roles": [],
+            "scheme": "computer-science"
+          },
+          "id": "https://curricula.live/id/formal-sciences/concept/nerode-right-congruence",
+          "native_sources": [],
+          "origins": [
+            "https://curricula.live/id/formal-sciences/module/computer-science/modules/lean-formal-knowledge.ttl"
           ],
           "stratum": [
             "computer-science",
@@ -3205,44 +3237,12 @@
             "statistics",
             "stato"
           ]
-        },
-        {
-          "assessment": {
-            "correction_or_followup": null,
-            "evidence_checked": [],
-            "reason": null,
-            "reviewer": null,
-            "verdict": "unassessed"
-          },
-          "concept": {
-            "definitions": [],
-            "iri": "https://curricula.live/id/formal-sciences/concept/stato-0000464",
-            "labels": [
-              "Linear mixed model"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/stato-0000189"
-            ],
-            "roles": [],
-            "scheme": "statistics"
-          },
-          "id": "https://curricula.live/id/formal-sciences/concept/stato-0000464",
-          "native_sources": [
-            "http://purl.obolibrary.org/obo/STATO_0000464"
-          ],
-          "origins": [
-            "https://curricula.live/id/formal-sciences/module/statistics/modules/batches/stato-statistical-models.ttl"
-          ],
-          "stratum": [
-            "statistics",
-            "stato"
-          ]
         }
       ],
       "strata": [
         {
-          "population": 219,
-          "selected": 2,
+          "population": 235,
+          "selected": 3,
           "stratum": [
             "computer-science",
             "authored"
@@ -3289,7 +3289,7 @@
           ]
         },
         {
-          "population": 245,
+          "population": 251,
           "selected": 3,
           "stratum": [
             "mathematics",
@@ -3346,7 +3346,7 @@
         },
         {
           "population": 316,
-          "selected": 4,
+          "selected": 3,
           "stratum": [
             "statistics",
             "stato"
@@ -3355,7 +3355,7 @@
       ]
     },
     "scientific_relations": {
-      "population": 687,
+      "population": 699,
       "sample": [
         {
           "assessment": {
@@ -4820,6 +4820,85 @@
             "verdict": "unassessed"
           },
           "citations": [
+            "http://www.openmath.org/cd/logic1.ocd"
+          ],
+          "evidence": [
+            {
+              "evidence_type": [
+                "OpenMath formal mathematical property"
+              ],
+              "extraction_level": [],
+              "id": "https://curricula.live/id/formal-sciences/relation-evidence/openmath/15bfce26fb101033f6b7783053e94cdd3285ba8e6e3494071601a5a6028710f2",
+              "identifier_or_digest": [
+                "4bcd5e40a5985f1bd29b0aea8f3bf172ecaf2392be44edf4b7b4eb4756340ac2"
+              ],
+              "native_terms": {
+                "22-rdf-syntax-ns#object": [],
+                "22-rdf-syntax-ns#predicate": [],
+                "22-rdf-syntax-ns#subject": []
+              },
+              "source_link": [
+                "http://www.openmath.org/cd/logic1.ocd"
+              ],
+              "source_resource": [
+                "https://curricula.live/id/formal-sciences/source/openmath"
+              ]
+            }
+          ],
+          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+          "id": "https://curricula.live/id/formal-sciences/assertion/24a5dce84ff7e18e5e5dd891948532a5d9d8fff95b6bb3eb1a5a15039a140460",
+          "object": {
+            "definitions": [
+              "Applying Boolean negation twice returns the original truth value."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law",
+            "labels": [
+              "Boolean double-negation law"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/propositional-logic"
+            ],
+            "roles": [],
+            "scheme": "logic"
+          },
+          "previous_interpretations": [],
+          "review_scopes": [],
+          "stratum": [
+            "logic",
+            "formal-results-and-conditions"
+          ],
+          "subject": {
+            "definitions": [
+              "The Boolean connective that exchanges truth and falsity."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/logical-negation",
+            "labels": [
+              "Logical negation"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/propositional-logic"
+            ],
+            "roles": [],
+            "scheme": "logic"
+          },
+          "triple": [
+            "https://curricula.live/id/formal-sciences/concept/logical-negation",
+            "https://curricula.live/id/formal-sciences/vocab/hasProperty",
+            "https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law"
+          ],
+          "witnesses": [
+            "https://curricula.live/id/formal-sciences/relation-evidence/openmath/15bfce26fb101033f6b7783053e94cdd3285ba8e6e3494071601a5a6028710f2"
+          ]
+        },
+        {
+          "assessment": {
+            "correction_or_followup": null,
+            "evidence_checked": [],
+            "reason": null,
+            "reviewer": null,
+            "verdict": "unassessed"
+          },
+          "citations": [
             "https://doi.org/10.1023/B:FORM.0000017714.23371.5e"
           ],
           "evidence": [
@@ -5640,6 +5719,77 @@
             "verdict": "unassessed"
           },
           "citations": [
+            "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Hom/Defs.lean#L341-L369"
+          ],
+          "evidence": [
+            {
+              "evidence_type": [],
+              "extraction_level": [],
+              "id": "https://curricula.live/id/formal-sciences/module/mathematics/links/lean-formal-knowledge.ttl",
+              "identifier_or_digest": [
+                "03d5b49920cf36be343ee2bf7ad7cdf948fa408e8f02b9216e1d3a4e67e70dda"
+              ],
+              "native_terms": {
+                "22-rdf-syntax-ns#object": [],
+                "22-rdf-syntax-ns#predicate": [],
+                "22-rdf-syntax-ns#subject": []
+              },
+              "source_link": [],
+              "source_resource": []
+            }
+          ],
+          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+          "id": "https://curricula.live/id/formal-sciences/assertion/866496658b0eaa6260aa379063c4b74991ebe9f47e66d6329d84790515ea6298",
+          "object": {
+            "definitions": [],
+            "iri": "https://curricula.live/id/formal-sciences/concept/monoid",
+            "labels": [
+              "Monoid"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/algebra"
+            ],
+            "roles": [],
+            "scheme": "mathematics"
+          },
+          "previous_interpretations": [],
+          "review_scopes": [],
+          "stratum": [
+            "mathematics",
+            "methods-and-dependencies"
+          ],
+          "subject": {
+            "definitions": [
+              "A function between monoids preserving the identity and multiplication."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/monoid-homomorphism",
+            "labels": [
+              "Monoid homomorphism"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/algebra"
+            ],
+            "roles": [],
+            "scheme": "mathematics"
+          },
+          "triple": [
+            "https://curricula.live/id/formal-sciences/concept/monoid-homomorphism",
+            "https://curricula.live/id/formal-sciences/vocab/uses",
+            "https://curricula.live/id/formal-sciences/concept/monoid"
+          ],
+          "witnesses": [
+            "https://curricula.live/id/formal-sciences/module/mathematics/links/lean-formal-knowledge.ttl"
+          ]
+        },
+        {
+          "assessment": {
+            "correction_or_followup": null,
+            "evidence_checked": [],
+            "reason": null,
+            "reviewer": null,
+            "verdict": "unassessed"
+          },
+          "citations": [
             "https://doi.org/10.1137/1.9780898719574"
           ],
           "evidence": [
@@ -5795,79 +5945,6 @@
           "witnesses": [
             "https://curricula.live/id/formal-sciences/module/mathematics/links/relations.ttl",
             "https://curricula.live/id/formal-sciences/relation-evidence/primary-passage/c6109ec0c733339fbd0b012b3989962085523ac6677c5632d12b2797c8f5eeb8"
-          ]
-        },
-        {
-          "assessment": {
-            "correction_or_followup": null,
-            "evidence_checked": [],
-            "reason": null,
-            "reviewer": null,
-            "verdict": "unassessed"
-          },
-          "citations": [
-            "https://www.dealii.org/current/doxygen/deal.II/step_3.html"
-          ],
-          "evidence": [
-            {
-              "evidence_type": [],
-              "extraction_level": [],
-              "id": "https://curricula.live/id/formal-sciences/module/mathematics/links/semantic-resolution.ttl",
-              "identifier_or_digest": [
-                "d119adaf7c702918095481fc5d6555f1fcb161ffe67551ed8c04668b2e0d4748"
-              ],
-              "native_terms": {
-                "22-rdf-syntax-ns#object": [],
-                "22-rdf-syntax-ns#predicate": [],
-                "22-rdf-syntax-ns#subject": []
-              },
-              "source_link": [],
-              "source_resource": []
-            }
-          ],
-          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
-          "id": "https://curricula.live/id/formal-sciences/assertion/da7cb8d58390527bd638e3004441804fb3c7b9baf3770df6e9b64d80fe2d72e9",
-          "object": {
-            "definitions": [
-              "The matrix whose entries evaluate the weak-form bilinear term on pairs of finite element basis functions."
-            ],
-            "iri": "https://curricula.live/id/formal-sciences/concept/finite-element-stiffness-matrix",
-            "labels": [
-              "Finite element stiffness matrix"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/linear-galerkin-finite-element-method"
-            ],
-            "roles": [],
-            "scheme": "mathematics"
-          },
-          "previous_interpretations": [],
-          "review_scopes": [],
-          "stratum": [
-            "mathematics",
-            "methods-and-dependencies"
-          ],
-          "subject": {
-            "definitions": [
-              "Discretize a linear weak equation by restricting trial and test functions to finite-dimensional element spaces, producing a linear algebraic system in their basis coordinates."
-            ],
-            "iri": "https://curricula.live/id/formal-sciences/concept/linear-galerkin-finite-element-method",
-            "labels": [
-              "Galerkin finite element method for a linear equation"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/ontomath-pro-e3187"
-            ],
-            "roles": [],
-            "scheme": "mathematics"
-          },
-          "triple": [
-            "https://curricula.live/id/formal-sciences/concept/linear-galerkin-finite-element-method",
-            "https://curricula.live/id/formal-sciences/vocab/computes",
-            "https://curricula.live/id/formal-sciences/concept/finite-element-stiffness-matrix"
-          ],
-          "witnesses": [
-            "https://curricula.live/id/formal-sciences/module/mathematics/links/semantic-resolution.ttl"
           ]
         },
         {
@@ -6707,89 +6784,6 @@
             "verdict": "unassessed"
           },
           "citations": [
-            "https://raw.githubusercontent.com/MaRDI4NFDI/MathModDB/0c308b7888a12cd1103a6f7f0273b8554d039482/MathModDB_full.owl"
-          ],
-          "evidence": [
-            {
-              "evidence_type": [
-                "direct"
-              ],
-              "extraction_level": [],
-              "id": "https://curricula.live/id/formal-sciences/relation-evidence/1f85b3f5f096a84c5a3d83c966a9775b69ca542791478e04c55e40d08849a554",
-              "identifier_or_digest": [
-                "acf15d06ae49aea4d81977b7bee30d159eb3931efa922dddb2af538d917ae63d"
-              ],
-              "native_terms": {
-                "22-rdf-syntax-ns#object": [
-                  "https://portal.mardi4nfdi.de/entity/Q6673772"
-                ],
-                "22-rdf-syntax-ns#predicate": [
-                  "https://portal.mardi4nfdi.de/entity/P1560"
-                ],
-                "22-rdf-syntax-ns#subject": [
-                  "https://portal.mardi4nfdi.de/entity/Q6684561"
-                ]
-              },
-              "source_link": [
-                "https://raw.githubusercontent.com/MaRDI4NFDI/MathModDB/0c308b7888a12cd1103a6f7f0273b8554d039482/MathModDB_full.owl"
-              ],
-              "source_resource": [
-                "https://curricula.live/id/formal-sciences/source/mathmoddb"
-              ]
-            }
-          ],
-          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
-          "id": "https://curricula.live/id/formal-sciences/assertion/28107710ec2be20fad123dc583df39b9ef98a7e6c8824b98d0026ad54796e096",
-          "object": {
-            "definitions": [
-              "The matrix mapping the external input to its additive contribution to the state equation in a linear state-space model."
-            ],
-            "iri": "https://curricula.live/id/formal-sciences/concept/state-space-input-matrix",
-            "labels": [
-              "Input matrix of a control system"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/control-systems-theory"
-            ],
-            "roles": [],
-            "scheme": "mathematics"
-          },
-          "previous_interpretations": [],
-          "review_scopes": [],
-          "stratum": [
-            "mathematics",
-            "representations-and-models"
-          ],
-          "subject": {
-            "definitions": [],
-            "iri": "https://curricula.live/id/formal-sciences/concept/mathmoddb-q6684561",
-            "labels": [
-              "control system time evolution (bi-linear)"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/control-systems-theory"
-            ],
-            "roles": [],
-            "scheme": "mathematics"
-          },
-          "triple": [
-            "https://curricula.live/id/formal-sciences/concept/mathmoddb-q6684561",
-            "https://curricula.live/id/formal-sciences/vocab/hasFormulationComponent",
-            "https://curricula.live/id/formal-sciences/concept/state-space-input-matrix"
-          ],
-          "witnesses": [
-            "https://curricula.live/id/formal-sciences/relation-evidence/1f85b3f5f096a84c5a3d83c966a9775b69ca542791478e04c55e40d08849a554"
-          ]
-        },
-        {
-          "assessment": {
-            "correction_or_followup": null,
-            "evidence_checked": [],
-            "reason": null,
-            "reviewer": null,
-            "verdict": "unassessed"
-          },
-          "citations": [
             "https://stat.ethz.ch/R-manual/R-devel/library/stats/html/Hypergeometric.html"
           ],
           "evidence": [
@@ -7178,7 +7172,7 @@
           ]
         },
         {
-          "population": 197,
+          "population": 205,
           "selected": 14,
           "stratum": [
             "computer-science",
@@ -7186,7 +7180,7 @@
           ]
         },
         {
-          "population": 16,
+          "population": 17,
           "selected": 1,
           "stratum": [
             "computer-science",
@@ -7203,7 +7197,7 @@
         },
         {
           "population": 21,
-          "selected": 1,
+          "selected": 2,
           "stratum": [
             "logic",
             "formal-results-and-conditions"
@@ -7234,7 +7228,7 @@
           ]
         },
         {
-          "population": 36,
+          "population": 39,
           "selected": 3,
           "stratum": [
             "mathematics",
@@ -7243,7 +7237,7 @@
         },
         {
           "population": 151,
-          "selected": 11,
+          "selected": 10,
           "stratum": [
             "mathematics",
             "representations-and-models"

@@ -1,0 +1,251 @@
+"""Extract a revision-pinned Lean library, then build and verify formal partitions."""
+from __future__ import annotations
+
+import argparse
+import fcntl
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+import time
+
+from pipeline.common import ROOT, checksum, read, write
+from pipeline.formal import SOURCES
+
+LIBRARIES = {
+    "lean-core": ("Init", "Lean"),
+    "lean-std": ("Std",),
+    "mathlib4": ("Mathlib",),
+    "cslib": ("Cslib",),
+    "batteries": ("Batteries",),
+}
+EXTRACTOR = ROOT / "pipeline/lean/FormalExtract.lean"
+MODULE_NAME = re.compile(r"[A-Za-z_][A-Za-z_0-9]*(?:\.[A-Za-z_][A-Za-z_0-9]*)*")
+
+
+def git(directory: Path, *args: str) -> str:
+    return subprocess.check_output(["git", "-C", directory, *args], text=True).strip()
+
+
+def discover(directory: Path, roots: tuple[str, ...], *, tracked: bool) -> dict[str, str]:
+    """Use release source files or the checkout's tracked library files."""
+    if tracked:
+        paths = git(directory, "ls-files", "-z", "--", *roots, *(r + ".lean" for r in roots)).split("\0")
+    else:
+        paths = [str(p.relative_to(directory)) for root in roots
+                 for p in (directory / root).rglob("*.lean")]
+        paths.extend(root + ".lean" for root in roots)
+    modules = {}
+    for path in sorted(set(paths)):
+        if not path.endswith(".lean"):
+            continue
+        module = path[:-5].replace("/", ".")
+        if not MODULE_NAME.fullmatch(module):
+            raise ValueError(f"Unsupported Lean module path: {path}")
+        modules[module] = path
+    if not modules:
+        raise ValueError(f"No module sources in {directory} for {roots}")
+    return modules
+
+
+def package_context(lake_dir: Path, env: dict) -> tuple[list[Path], dict[str, dict]]:
+    """Resolve Lake's artifact path and record the exact checked-out packages."""
+    manifest = read(lake_dir / "lake-manifest.json")
+    path = subprocess.check_output(["lake", "env", "printenv", "LEAN_PATH"],
+                                   cwd=lake_dir, env=env, text=True).strip()
+    package_root = lake_dir / manifest["packagesDir"]
+    packages = {manifest["name"]: (lake_dir, git(lake_dir, "rev-parse", "HEAD"))}
+    for package in manifest["packages"]:
+        directory = package_root / package["name"]
+        actual = git(directory, "rev-parse", "HEAD")
+        if actual != package["rev"]:
+            raise ValueError(f"Lake dependency {package['name']} does not match its lock")
+        packages[package["name"]] = directory, actual
+    revisions = {}
+    registered = {"mathlib": "mathlib4", "cslib": "cslib", "batteries": "batteries"}
+    for name, (directory, revision) in packages.items():
+        if git(directory, "status", "--porcelain", "--untracked-files=no"):
+            raise ValueError(f"Dirty Lake package: {name}")
+        source = registered.get(name, "lake-" + name.lower())
+        artifact_dir = directory / ".lake/build/lib/lean"
+        modules = sorted(str(file.relative_to(artifact_dir))[:-6].replace("/", ".")
+                         for file in artifact_dir.rglob("*.olean"))
+        revisions[source] = {"revision": revision, "modules": modules}
+    return [Path(p).resolve() for p in path.split(os.pathsep) if p], revisions
+
+
+def atomic_write(path: Path, payload: dict) -> None:
+    with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as stream:
+        temp = Path(stream.name)
+    try:
+        write(temp, payload)
+        temp.replace(path)
+    finally:
+        temp.unlink(missing_ok=True)
+
+
+def run_native(command: list, env: dict, log: Path) -> dict:
+    start = time.monotonic()
+    with log.open("wb") as output, subprocess.Popen(
+            command, env=env, stdout=output, stderr=subprocess.STDOUT) as child:
+        _, status, usage = os.wait4(child.pid, 0)
+        child.returncode = os.waitstatus_to_exitcode(status)
+    return {"seconds": round(time.monotonic() - start, 3),
+            "peak_rss_kib": usage.ru_maxrss, "returncode": child.returncode}
+
+
+def extract(args) -> dict:
+    registry = read(SOURCES)["sources"]
+    pin = registry[args.source]
+    revision = args.revision or pin["revision"]
+    if revision not in {pin["revision"], pin.get("historical_evidence_revision")}:
+        raise ValueError(f"Revision is not registered for {args.source}: {revision}")
+    lean = args.lean.resolve(strict=True)
+    env = {**os.environ, "PATH": str(lean.parent) + os.pathsep + os.environ["PATH"]}
+    env.pop("LEAN_PATH", None)
+    lean_pin = registry["lean-core"]["revision"]
+    version = subprocess.check_output([lean, "--version"], env=env, text=True).strip()
+    if f"commit {lean_pin}," not in version:
+        raise ValueError(f"Lean executable does not match profile: {version}")
+    bundled = args.source in {"lean-core", "lean-std"}
+    sysroot = lean.parent.parent
+    if bundled:
+        directory = sysroot / "src/lean"
+        search, context = [], {}
+        own_artifacts = sysroot / "lib/lean"
+    else:
+        if not args.checkout:
+            raise ValueError("A pinned --checkout is required for a Lake package")
+        directory = args.checkout.resolve(strict=True)
+        if git(directory, "rev-parse", "HEAD") != revision:
+            raise ValueError(f"Checkout does not match revision for {args.source}")
+        if (directory / "lean-toolchain").read_text().strip() != "leanprover/lean4:v4.36.0":
+            raise ValueError("Library lean-toolchain does not match the profile")
+        search, context = package_context((args.lake_workspace or directory).resolve(), env)
+        own_artifacts = directory / ".lake/build/lib/lean"
+        if own_artifacts not in search:
+            raise ValueError("Lake workspace does not select the requested checkout")
+    for source in ("lean-core", "lean-std"):
+        context[source] = {"revision": registry[source]["revision"],
+                           "modules": sorted(discover(sysroot / "src/lean", LIBRARIES[source], tracked=False))}
+    modules = discover(directory, LIBRARIES[args.source], tracked=not bundled)
+    if args.module:
+        unknown = set(args.module) - modules.keys()
+        if unknown:
+            raise ValueError(f"Unknown owned modules: {sorted(unknown)}")
+    selected = sorted(set(args.module or modules))
+    absent, ready = [], []
+    for module in selected:
+        relative = Path(*module.split(".")).with_suffix(".olean")
+        artifact = next((p / relative for p in [*search, sysroot / "lib/lean"]
+                         if (p / relative).is_file()), None)
+        if artifact is None:
+            absent.append(module)
+        elif artifact != own_artifacts / relative:
+            raise ValueError(f"Unexpected artifact owner for {module}: {artifact}")
+        else:
+            ready.append(module)
+    if absent and not args.available:
+        raise ValueError(f"{len(absent)} modules lack .olean files: {absent[:8]}. "
+                         "Use --available to publish an explicitly incomplete inventory.")
+    dest = args.output.resolve() / args.source
+    dest.mkdir(parents=True, exist_ok=True)
+    batch_size = args.batch_size or max(len(ready), 1)
+    groups = [ready[i:i + batch_size] for i in range(0, len(ready), batch_size)]
+    report = {"source": args.source, "revision": revision, "toolchain": version,
+              "modules": modules, "eligible": sorted(modules), "selected": selected,
+              "missing_compiled_artifact": absent, "context": context, "batches": []}
+    with (dest / ".extract.lock").open("w") as lock, tempfile.TemporaryDirectory(prefix="formal-lean-") as scratch:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        scratch = Path(scratch)
+        env["LEAN_PATH"] = os.pathsep.join(map(str, [scratch, *search]))
+        subprocess.run([lean, "-DwarningAsError=true", "-o", scratch / "FormalExtract.olean",
+                        EXTRACTOR], env=env, check=True, timeout=180)
+        for group in groups:
+            plan = [args.source, revision, version, checksum(EXTRACTOR), group, context]
+            key = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
+            raw = dest / (key + ".jsonl")
+            mark = dest / (key + ".json")
+            if mark.exists() and raw.exists() and read(mark)["sha256"] == checksum(raw):
+                report["batches"].append(read(mark))
+                continue
+            inventory = scratch / "modules.txt"
+            inventory.write_text("\n".join(group) + "\n", encoding="utf-8")
+            driver = scratch / "Library.lean"
+            staged = dest / (key + ".partial")
+            operands = " ".join(json.dumps(str(v), ensure_ascii=False)
+                                for v in (args.source, revision, inventory, staged))
+            driver.write_text("import FormalExtract\n"
+                              + "".join(f"import {module}\n" for module in group)
+                              + "set_option maxHeartbeats 0\n"
+                              + "set_option maxRecDepth 4096\n"
+                              + f"#formal_library {operands}\n", encoding="utf-8")
+            stats = run_native([lean, driver], env, dest / (key + ".log"))
+            batch = {"modules": group, **stats, "log": key + ".log"}
+            if stats["returncode"] == 0:
+                staged.replace(raw)
+                batch.update(raw=raw.name, sha256=checksum(raw), raw_bytes=raw.stat().st_size)
+                atomic_write(mark, batch)
+            else:
+                staged.unlink(missing_ok=True)
+            report["batches"].append(batch)
+        atomic_write(dest / "extraction.json", report)
+    return {key: report[key] for key in ("source", "revision", "toolchain")} | {
+        "modules_discovered": len(modules), "modules_selected": len(selected),
+        "modules_missing_compiled_artifact": len(absent),
+        "batches": [{"module_count": len(batch["modules"]), **{k: v for k, v in batch.items()
+                                                              if k != "modules"}}
+                    for batch in report["batches"]],
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    commands = parser.add_subparsers(dest="command", required=True)
+    native = commands.add_parser("extract")
+    native.add_argument("--source", choices=LIBRARIES, required=True)
+    native.add_argument("--revision")
+    native.add_argument("--lean", type=Path, required=True)
+    native.add_argument("--checkout", type=Path)
+    native.add_argument("--lake-workspace", type=Path)
+    native.add_argument("--output", type=Path, required=True)
+    native.add_argument("--module", action="append")
+    native.add_argument("--batch-size", type=int, default=0)
+    native.add_argument("--available", action="store_true")
+    build_parser = commands.add_parser("build")
+    build_parser.add_argument("--raw", type=Path, action="append", required=True)
+    build_parser.add_argument("--output", type=Path, required=True)
+    build_parser.add_argument("--require-complete", action="store_true")
+    build_parser.add_argument("--rebuild", action="store_true")
+    verify = commands.add_parser("check")
+    verify.add_argument("corpus", type=Path)
+    verify.add_argument("--checksums-only", action="store_true")
+    search = commands.add_parser("search")
+    search.add_argument("corpus", type=Path)
+    filters = search.add_mutually_exclusive_group(required=True)
+    filters.add_argument("--concept")
+    filters.add_argument("--declaration")
+    filters.add_argument("--terms")
+    search.add_argument("--limit", type=int, default=20)
+    args = parser.parse_args()
+    if args.command == "extract":
+        if args.batch_size < 0:
+            parser.error("batch size must be nonnegative")
+        result = extract(args)
+    else:
+        from pipeline import formal_partitions
+        if args.command == "build":
+            result = formal_partitions.build(args.raw, args.output, require_complete=args.require_complete,
+                                             rebuild=args.rebuild)
+        elif args.command == "check":
+            result = formal_partitions.check(args.corpus, parse_rdf=not args.checksums_only)
+        else:
+            result = formal_partitions.search(args)
+    print(json.dumps(result, ensure_ascii=False, indent=2))
+
+
+if __name__ == "__main__":
+    main()

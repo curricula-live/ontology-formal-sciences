@@ -1570,5 +1570,57 @@
     "represents",
     "joint-distribution",
     "https://mitpress.mit.edu/9780262013192/probabilistic-graphical-models/"
+  ],
+  [
+    "finite-transition-system-execution", "uses", "labeled-transition-system",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/Execution.lean#L25-L37"
+  ],
+  [
+    "infinite-transition-system-execution", "uses", "labeled-transition-system",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/OmegaExecution.lean#L16-L25"
+  ],
+  [
+    "comparison-query-sorting", "hasFormulationComponent", "comparison-sort-correctness",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Algorithms/Lean/Query/Sort/IsSort.lean#L19-L34"
+  ],
+  [
+    "monadic-list-merge-sort", "implementsAlgorithm", "opencs-c32507",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Algorithms/Lean/Sort/Merge.lean#L68-L86"
+  ],
+  [
+    "opencs-c32507", "solves", "sorting-problem",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Algorithms/Lean/MergeSort/MergeSort.lean#L96-L105"
+  ],
+  [
+    "monoid-homomorphism", "uses", "monoid",
+    "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Hom/Defs.lean#L341-L369"
+  ],
+  [
+    "semiring-module", "uses", "additive-commutative-monoid",
+    "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Module/Defs.lean#L39-L53"
+  ],
+  [
+    "semilinear-map", "uses", "semiring-module",
+    "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Module/LinearMap/Defs.lean#L66-L86"
+  ],
+  [
+    "thompson-construction", "uses", "basic-string-regular-expression",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L65-L74"
+  ],
+  [
+    "thompson-construction", "uses", "epsilon-nondeterministic-automaton",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/EpsilonNA/OfRegularExpression.lean#L50-L79"
+  ],
+  [
+    "myhill-nerode-regularity", "uses", "nerode-right-congruence",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/MyhillNerode.lean#L109-L119"
+  ],
+  [
+    "nerode-minimal-dfa", "uses", "nerode-right-congruence",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/MyhillNerode.lean#L60-L76"
+  ],
+  [
+    "finite-vc-dimension", "uses", "concept-class-shattering",
+    "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/MachineLearning/PACLearning/VCDimension.lean#L105-L119"
   ]
 ]
