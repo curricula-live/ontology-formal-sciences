@@ -59,11 +59,11 @@
   },
   "domains": {
     "computer-science": {
-      "canonical_subjects": 1230,
+      "canonical_subjects": 1241,
       "direct_branches": {
         "algorithms": {
           "label": "Algorithms",
-          "members_including_branch": 272
+          "members_including_branch": 274
         },
         "artificial-intelligence": {
           "label": "Artificial intelligence",
@@ -75,7 +75,7 @@
         },
         "computability-theory": {
           "label": "Computability theory",
-          "members_including_branch": 28
+          "members_including_branch": 31
         },
         "computational-complexity-theory": {
           "label": "Computational complexity theory",
@@ -95,7 +95,7 @@
         },
         "data-structures": {
           "label": "Data structures",
-          "members_including_branch": 88
+          "members_including_branch": 94
         },
         "databases": {
           "label": "Databases",
@@ -133,31 +133,32 @@
       "minimum_same_scheme_taxonomic_depth": {
         "0": 1,
         "1": 17,
-        "2": 1157,
-        "3": 46,
+        "2": 1161,
+        "3": 53,
         "4": 9
       },
       "reviewed_roles": {
-        "Algorithm": 5,
-        "Assumption": 2,
+        "Algorithm": 9,
+        "Assumption": 3,
+        "Formalism": 2,
         "Implementation": 1,
         "Method": 10,
         "Model": 11,
         "Problem": 1,
         "Property": 24,
-        "Result": 30,
-        "Structure": 11
+        "Result": 31,
+        "Structure": 14
       },
       "unclassified": 1142,
       "unreachable_from_owner_root": 0,
-      "with_definition": 220
+      "with_definition": 231
     },
     "logic": {
-      "canonical_subjects": 203,
+      "canonical_subjects": 212,
       "direct_branches": {
         "automated-reasoning": {
           "label": "Automated reasoning",
-          "members_including_branch": 43
+          "members_including_branch": 46
         },
         "boolean-satisfiability": {
           "label": "Boolean satisfiability",
@@ -169,7 +170,7 @@
         },
         "formal-verification": {
           "label": "Formal verification",
-          "members_including_branch": 19
+          "members_including_branch": 23
         },
         "modal-logic": {
           "label": "Modal logic",
@@ -185,11 +186,11 @@
         },
         "proof-theory": {
           "label": "Proof theory",
-          "members_including_branch": 28
+          "members_including_branch": 29
         },
         "propositional-logic": {
           "label": "Propositional logic",
-          "members_including_branch": 31
+          "members_including_branch": 32
         },
         "type-theory": {
           "label": "Type theory",
@@ -199,19 +200,22 @@
       "minimum_same_scheme_taxonomic_depth": {
         "0": 1,
         "1": 10,
-        "2": 139,
-        "3": 50,
-        "4": 3
+        "2": 141,
+        "3": 53,
+        "4": 7
       },
       "reviewed_roles": {
+        "Algorithm": 1,
+        "Assumption": 1,
+        "Formalism": 2,
         "Method": 1,
         "Property": 1,
-        "Result": 2,
+        "Result": 7,
         "Structure": 3
       },
       "unclassified": 196,
       "unreachable_from_owner_root": 0,
-      "with_definition": 155
+      "with_definition": 164
     },
     "mathematics": {
       "canonical_subjects": 1149,
@@ -384,7 +388,7 @@
     "Connected components measure edge participation. They do not measure scientific importance, scope fidelity or overall completeness.",
     "Role counts apply only to the explicitly reviewed subset. Missing types are unresolved."
   ],
-  "manifest_sha256": "46fd2cf00aea5bffe7e2badf752fc2bc893b7e75d5af3120d6e96c4d95881b56",
+  "manifest_sha256": "62ad2335063a7434fe1b2ef10af5431e6bbfedd41c11788d9936d82a62d6d8e2",
   "mapping_dispositions": {
     "approved_mappings": 234,
     "batch_pending_entities": 49,
@@ -449,17 +453,17 @@
     }
   },
   "scientific_connectivity_profile": {
-    "cited_relations": 756,
+    "cited_relations": 763,
     "coverage_by_scheme": {
       "computer-science": {
-        "canonical": 1230,
-        "evidence_backed_participating": 300,
-        "participating": 300
+        "canonical": 1241,
+        "evidence_backed_participating": 306,
+        "participating": 306
       },
       "logic": {
-        "canonical": 203,
-        "evidence_backed_participating": 146,
-        "participating": 146
+        "canonical": 212,
+        "evidence_backed_participating": 150,
+        "participating": 150
       },
       "mathematics": {
         "canonical": 1149,
@@ -473,6 +477,6 @@
       }
     },
     "cross_domain_relations": 102,
-    "relations": 756
+    "relations": 763
   }
 }

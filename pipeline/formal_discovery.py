@@ -50,12 +50,15 @@ def label_variants(label):
 
 
 def score(alias, leaf, qualified, opening, signature, context, role, group):
+    phrase = " " + " ".join(alias) + " "
     if alias == leaf:
         rank = 9 if len(alias) > 1 else 6
     elif alias == qualified[-len(alias):] and len(alias) > 1:
         rank = 6
-    elif len(alias) > 1 and " " + " ".join(alias) + " " in opening:
-        rank = 4
+    elif len(alias) > 1 and (opening.startswith(phrase) or opening.startswith(" define" + phrase)):
+        rank = 7
+    elif len(alias) > 1 and phrase in opening:
+        rank = 3
     else:
         return 0
     rank += min(2, len(context & (set(qualified) | signature)))
@@ -136,6 +139,13 @@ def search(corpus, output, per_concept=8):
     hits, contextual, hit_counts, groups = defaultdict(list), defaultdict(list), Counter(), {}
     scanned, excluded, eligible = Counter(), Counter(), Counter()
     with closing(sqlite3.connect(root.joinpath("catalog.sqlite3").as_uri() + "?mode=ro", uri=True)) as db:
+        decisions = {
+            (concept, source, revision, name): state
+            for concept, source, revision, name, state in db.execute("""
+                SELECT concept,source,revision,name,state FROM alignments
+                ORDER BY CASE state WHEN 'reviewed' THEN 2 WHEN 'rejected' THEN 1 ELSE 0 END
+            """)
+        }
         for s, rev, name, module, kind, statement, doc, fp, private, internal, structure, cls in db.execute("""
             SELECT source,revision,name,module,kind,statement,documentation,fingerprint,
                    private,internal,structure,type_class FROM declarations
@@ -173,9 +183,12 @@ def search(corpus, output, per_concept=8):
                         match[cid] = max(rank, match.get(cid, 0))
             identity = dict(source=s, revision=rev, name=name, module=module, fingerprint=fp, kind=kind)
             for cid, rank in match.items():
+                state = decisions.get((cid, s, rev, name), "unreviewed")
+                if state == "rejected":
+                    continue
                 hit_counts[cid] += 1
                 pool = hits[cid]
-                pool.append((-rank, s, name, identity))
+                pool.append((-rank, s, name, dict(identity, review_state=state)))
                 pool.sort(key=lambda row: row[:3])
                 del pool[per_concept:]
             for cid, signals in indirect.items():

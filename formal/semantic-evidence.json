@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548",
+  "decisions_sha256": "96424c37a4c26516b00473df0baa0b6f856942fa5693ace144a84c2d4a8f5068",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -792,6 +792,36 @@
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/WF.lean"
     },
     {
+      "fingerprint": "f811707bf2cb8912a58bc214de6c9bf4de0b719affe78407f9b3717bfa2ee121",
+      "kind": "definition",
+      "module": "Init.Data.Array.BinSearch",
+      "name": "Array.binSearch",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "{α : Type} → (as : Array α) → α → (α → α → Bool) → optParam Nat 0 → optParam Nat (as.size - 1) → Option α",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/Array/BinSearch.lean"
+    },
+    {
+      "fingerprint": "6f26bec3eafc105a05f75502d19336af06e073e31aa101819e140da9f980af5b",
+      "kind": "definition",
+      "module": "Init.Data.Array.BinSearch",
+      "name": "Array.binSearchContains",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "{α : Type} → (as : Array α) → α → (α → α → Bool) → optParam Nat 0 → optParam Nat (as.size - 1) → Bool",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/Array/BinSearch.lean"
+    },
+    {
+      "fingerprint": "82e9c0e5dd90975dec598fcc8fff4129e651fc9394737f456f0a002d3ff7a6ad",
+      "kind": "inductive",
+      "module": "Init.Data.LawfulHashable",
+      "name": "LawfulHashable",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "(α : Type u) → [BEq α] → [Hashable α] → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/LawfulHashable.lean"
+    },
+    {
       "fingerprint": "7ebba426fbaba6efe58121b7a17d811f41097c803e33ae95cf88fd347fc7d678",
       "kind": "theorem",
       "module": "Init.Data.List.Sort.Lemmas",
@@ -809,6 +839,16 @@
       "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
       "source": "lean-core",
       "statement": "(Type u → Type v) → Type (max (u + 1) v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Prelude.lean"
+    },
+    {
+      "fingerprint": "abe056305d138fa3e89b0c297b3b888ce8d4ae7d40ba5cf93066a315a6a0f5b3",
+      "kind": "inductive",
+      "module": "Init.Prelude",
+      "name": "Prod",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "Type u → Type v → Type (max u v)",
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Prelude.lean"
     },
     {
@@ -842,6 +882,26 @@
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/WF.lean"
     },
     {
+      "fingerprint": "043aec3fe9e7c95a01d0bdbf492224e8132a092c89c7b22842f053fda4175863",
+      "kind": "theorem",
+      "module": "Smt.Preprocess.Normalize.Prop",
+      "name": "Smt.Preprocess.Normalize.ite_congr'",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {c₁ c₂ : Prop} {α : Sort u_1} [inst : Decidable c₁] [inst_1 : Decidable c₂] {x₁ x₂ y₁ y₂ : α},\n  c₁ = c₂ → x₁ = x₂ → y₁ = y₂ → (if c₁ then x₁ else y₁) = if c₂ then x₂ else y₂",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Preprocess/Normalize/Prop.lean"
+    },
+    {
+      "fingerprint": "a05714202f09af494d0f100ba4e35b59eee027b7ba5aac3917b9f506ce4c9ae1",
+      "kind": "definition",
+      "module": "Smt.Preprocess.Normalize",
+      "name": "Smt.Preprocess.normalize",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "Lean.MVarId → Array Lean.Expr → Lean.MetaM Smt.Preprocess.Result",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Preprocess/Normalize.lean"
+    },
+    {
       "fingerprint": "66bbfe270f28cb06db384bea041b23d30cc94c4bd73b8c03cb918843a551e0ba",
       "kind": "theorem",
       "module": "Smt.Reconstruct.Bool.Lemmas",
@@ -862,6 +922,16 @@
       "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Bool/Lemmas.lean"
     },
     {
+      "fingerprint": "26e76078196268b49e43fa06f6d9c826e8124da1e67f92a6603031f3a2999345",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Int.Lemmas",
+      "name": "Smt.Reconstruct.Int.sum_ub₁",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {a b c d : Int}, a < b → c < d → a + c < b + d",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Int/Lemmas.lean"
+    },
+    {
       "fingerprint": "fb0f17513d3dfd55ed2c6e3042ca4510366e0720ac29e316e3b2abb44fa1a097",
       "kind": "theorem",
       "module": "Smt.Reconstruct.Prop.Lemmas",
@@ -869,6 +939,16 @@
       "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
       "source": "lean-smt",
       "statement": "∀ {l : List Prop}, orN (andN l :: notN l)",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Lemmas.lean"
+    },
+    {
+      "fingerprint": "ae8db88b0765f01fbd11aa1a5f625207e9124b9ca0559df4ca548fe36364e684",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Prop.Lemmas",
+      "name": "Smt.Reconstruct.Prop.congrIte",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {c₁ c₂ : Prop} {α : Sort u_1} [inst : Decidable c₁] [inst_1 : Decidable c₂] {t₁ t₂ e₁ e₂ : α},\n  c₁ = c₂ → t₁ = t₂ → e₁ = e₂ → (if c₁ then t₁ else e₁) = if c₂ then t₂ else e₂",
       "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Lemmas.lean"
     },
     {
@@ -880,6 +960,16 @@
       "source": "lean-smt",
       "statement": "∀ {ps qs : List Prop} {i j : Nat},\n  orN ps → orN qs → ∀ (hi : i < ps.length) (hj : j < qs.length), ps[i] = ¬qs[j] → orN (ps.eraseIdx i ++ qs.eraseIdx j)",
       "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Lemmas.lean"
+    },
+    {
+      "fingerprint": "4ce296aa056cbb09c95331ef3fc0b53f5e8335d53bf309102dc478e21b46a76d",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Rat.Lemmas",
+      "name": "Smt.Reconstruct.Rat.sum_ub₁",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {a b c d : Rat}, a < b → c < d → a + c < b + d",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Rat/Lemmas.lean"
     },
     {
       "fingerprint": "681dc2db3b63a1afdff66b34223967aded557955e58b8add12cef3e59d0ab0cd",
@@ -902,6 +992,16 @@
       "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Core.lean"
     },
     {
+      "fingerprint": "318a3bd7bda4891c99c5cd2777c95c771755cd99b0042b679849ab0afbdc2a0a",
+      "kind": "inductive",
+      "module": "Std.Data.DHashMap.Basic",
+      "name": "Std.DHashMap",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "(α : Type u) → (α → Type v) → [BEq α] → [Hashable α] → Type (max u v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/DHashMap/Basic.lean"
+    },
+    {
       "fingerprint": "2ba6bcc2149726f515e50af2ba4922a9e48c91712a221f66e431e57f59ee3db4",
       "kind": "inductive",
       "module": "Std.Data.DTreeMap.Basic",
@@ -920,6 +1020,86 @@
       "source": "lean-std",
       "statement": "{α : Type u} →\n  {β : α → Type v} → {cmp : α → α → Ordering} → Std.DTreeMap α β cmp → (a : α) → β a → Bool × Std.DTreeMap α β cmp",
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/DTreeMap/Basic.lean"
+    },
+    {
+      "fingerprint": "332f63c722c86f90655096d09d22016095e491da21cb37c66129df3660ebbf91",
+      "kind": "definition",
+      "module": "Std.Do.Triple.Basic",
+      "name": "Std.Do.Triple",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "{m : Type u → Type v} →\n  {ps : Std.Do.PostShape} → [Std.Do.WP m ps] → {α : Type u} → m α → Std.Do.Assertion ps → Std.Do.PostCond α ps → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Do/Triple/Basic.lean"
+    },
+    {
+      "fingerprint": "d00a76211fe1a88684d373c3a44267bca516772439e585ca62c4d45261f7e45a",
+      "kind": "theorem",
+      "module": "Std.Do.Triple.Basic",
+      "name": "Std.Do.Triple.bind",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "∀ {m : Type u → Type v} {ps : Std.Do.PostShape} [inst : Monad m] [inst_1 : Std.Do.WPMonad m ps] {α β : Type u}\n  {P : Std.Do.Assertion ps} {Q : α → Std.Do.Assertion ps} {R : Std.Do.PostCond β ps} (x : m α) (f : α → m β),\n  ⦃P⦄ x ⦃(Q, R.snd)⦄ → (∀ (b : α), ⦃Q b⦄ f b ⦃R⦄) → ⦃P⦄ (x >>= f) ⦃R⦄",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Do/Triple/Basic.lean"
+    },
+    {
+      "fingerprint": "c12ca233365b191e9b027b8fa8ebf7e3d4f1e557704628e615114836d60bd173",
+      "kind": "theorem",
+      "module": "Std.Do.Triple.Basic",
+      "name": "Std.Do.Triple.pure",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "∀ {m : Type u → Type v} {ps : Std.Do.PostShape} {P : Std.Do.SPred ps.args} [inst : Monad m]\n  [inst_1 : Std.Do.WPMonad m ps] {α : Type u} {Q : Std.Do.PostCond α ps} (a : α), (P ⊢ₛ Q.fst a) → ⦃P⦄ pure a ⦃Q⦄",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Do/Triple/Basic.lean"
+    },
+    {
+      "fingerprint": "9432ea0dcd561ff8c16209caa6569449c72d5914ce0619c4a888811ceb5270fc",
+      "kind": "inductive",
+      "module": "Std.Do.WP.Monad",
+      "name": "Std.Do.WPMonad",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "(m : Type u → Type v) → outParam Std.Do.PostShape → [Monad m] → Type (max (u + 1) v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Do/WP/Monad.lean"
+    },
+    {
+      "fingerprint": "41c166843934a367f2f7733250aae7ec4f03c42426cdef6c7573fc6f8ae37d73",
+      "kind": "inductive",
+      "module": "Std.Data.HashMap.Basic",
+      "name": "Std.HashMap",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "(α : Type u) → Type v → [BEq α] → [Hashable α] → Type (max u v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/HashMap/Basic.lean"
+    },
+    {
+      "fingerprint": "87ed8d353d1068dd3e4baeb1820e56b3866b56e529559189de34d65348f84746",
+      "kind": "theorem",
+      "module": "Std.Data.HashMap.Lemmas",
+      "name": "Std.HashMap.contains_insert",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "∀ {α : Type u} {β : Type v} {x : BEq α} {x_1 : Hashable α} {m : Std.HashMap α β} [EquivBEq α] [LawfulHashable α]\n  {k a : α} {v : β}, (m.insert k v).contains a = (k == a || m.contains a)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/HashMap/Lemmas.lean"
+    },
+    {
+      "fingerprint": "8af03b545a4f5e21990e24f0b07b7e9233840c43183d3e28d7b3c47213956dfe",
+      "kind": "definition",
+      "module": "Std.Data.HashMap.Basic",
+      "name": "Std.HashMap.insert",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "{α : Type u} → {β : Type v} → {x : BEq α} → {x_1 : Hashable α} → Std.HashMap α β → α → β → Std.HashMap α β",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/HashMap/Basic.lean"
+    },
+    {
+      "fingerprint": "c16bb9862277082458c07d731d305aa39184e23fcb3f4c112be611486b03182d",
+      "kind": "inductive",
+      "module": "Std.Data.HashSet.Basic",
+      "name": "Std.HashSet",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "(α : Type u) → [BEq α] → [Hashable α] → Type u",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/HashSet/Basic.lean"
     },
     {
       "fingerprint": "fd7936825e98fdbf9fdd627dbbb3d7c71481fe7b83085c6e2f0897fe2984b237",
@@ -1580,10 +1760,173 @@
       "source": "mathlib4",
       "statement": "(α : Type u_2) → [CommMonoidWithZero α] → Prop",
       "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean"
+    },
+    {
+      "fingerprint": "a0cfa0563c2e7d1ea7e6eaf11a22ee1fc86b402a36c5a19ae6ff459af645dff2",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-bi",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis wps: wff ps\n|- -. ( ( ( ph <-> ps ) -> -. ( ( ph -> ps ) -> -. ( ps -> ph ) ) ) -> -. ( -. ( ( ph -> ps ) -> -. ( ps -> ph ) ) -> ( ph <-> ps ) ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "9f0058c1595397b5662de8c711ed7d526543421e24b9944ffcd421cd0b98c61f",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-dif",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis cA: class A\nHypothesis cB: class B\nDisjoint: A x\nDisjoint: B x\n|- ( A \\ B ) = { x | ( x e. A /\\ -. x e. B ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "24f983c4eecaa44d7113efba3d5fabd6277e48cc2e6f11bdad296ca47bfeffb9",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-fac",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "|- ! = ( { <. 0 , 1 >. } u. seq 1 ( x. , _I ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "dc76c814854ce5040eeff2ccc54136a5e8ea66a427151077f5f97d2f27f9789b",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-gcd",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis vn: setvar n\nDisjoint: n x\nDisjoint: n y\nDisjoint: x y\n|- gcd = ( x e. ZZ , y e. ZZ |-> if ( ( x = 0 /\\ y = 0 ) , 0 , sup ( { n e. ZZ | ( n || x /\\ n || y ) } , RR , < ) ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "ddf6bfeab0ea88b73895bc717a6d3b50df554bc67499be90c00cda6ca16a82b9",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-grp",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vg: setvar g\nHypothesis vm: setvar m\nHypothesis va: setvar a\nDisjoint: a g\nDisjoint: a m\nDisjoint: g m\n|- Grp = { g e. Mnd | A. a e. ( Base ` g ) E. m e. ( Base ` g ) ( m ( +g ` g ) a ) = ( 0g ` g ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "291cfb69f4b6c3213d72e976e204dd47760e3096996caf455033b1e9dfda40a7",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-in",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis cA: class A\nHypothesis cB: class B\nDisjoint: A x\nDisjoint: B x\n|- ( A i^i B ) = { x | ( x e. A /\\ x e. B ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "5ad4e481b77b42f3befb49d0f51df9e64bba873c1f6aa4302e920a3964246199",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-met",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis vz: setvar z\nHypothesis vw: setvar w\nHypothesis vd: setvar d\nDisjoint: d w\nDisjoint: d x\nDisjoint: d y\nDisjoint: d z\nDisjoint: w x\nDisjoint: w y\nDisjoint: w z\nDisjoint: x y\nDisjoint: x z\nDisjoint: y z\n|- Met = ( x e. _V |-> { d e. ( RR ^m ( x X. x ) ) | A. y e. x A. z e. x ( ( ( y d z ) = 0 <-> y = z ) /\\ A. w e. x ( y d z ) <_ ( ( w d y ) + ( w d z ) ) ) } )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "8a16d559a0f97b6e56ede0c8d08488b3b89b29bd27e12f936a99124fc65180bf",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-mnd",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis ve: setvar e\nHypothesis vg: setvar g\nHypothesis vp: setvar p\nHypothesis vb: setvar b\nDisjoint: b e\nDisjoint: b g\nDisjoint: b p\nDisjoint: b x\nDisjoint: e g\nDisjoint: e p\nDisjoint: e x\nDisjoint: g p\nDisjoint: g x\nDisjoint: p x\n|- Mnd = { g e. Smgrp | [. ( Base ` g ) / b ]. [. ( +g ` g ) / p ]. E. e e. b A. x e. b ( ( e p x ) = x /\\ ( x p e ) = x ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "101e1caaecbefa5a79fe0731f58afed5beb32241f619c3d57d32b9c144fb2f1c",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-po",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis vz: setvar z\nHypothesis cA: class A\nHypothesis cR: class R\nDisjoint: A x\nDisjoint: A y\nDisjoint: A z\nDisjoint: R x\nDisjoint: R y\nDisjoint: R z\nDisjoint: x y\nDisjoint: x z\nDisjoint: y z\n|- ( R Po A <-> A. x e. A A. y e. A A. z e. A ( -. x R x /\\ ( ( x R y /\\ y R z ) -> x R z ) ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "35a5f439a57b343af622c16ab6c5a41f021db78e8bf368f6eecd777e0d042cda",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-ring",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis vz: setvar z\nHypothesis vt: setvar t\nHypothesis vf: setvar f\nHypothesis vr: setvar r\nHypothesis vp: setvar p\nDisjoint: f p\nDisjoint: f r\nDisjoint: f t\nDisjoint: f x\nDisjoint: f y\nDisjoint: f z\nDisjoint: p r\nDisjoint: p t\nDisjoint: p x\nDisjoint: p y\nDisjoint: p z\nDisjoint: r t\nDisjoint: r x\nDisjoint: r y\nDisjoint: r z\nDisjoint: t x\nDisjoint: t y\nDisjoint: t z\nDisjoint: x y\nDisjoint: x z\nDisjoint: y z\n|- Ring = { f e. Grp | ( ( mulGrp ` f ) e. Mnd /\\ [. ( Base ` f ) / r ]. [. ( +g ` f ) / p ]. [. ( .r ` f ) / t ]. A. x e. r A. y e. r A. z e. r ( ( x t ( y p z ) ) = ( ( x t y ) p ( x t z ) ) /\\ ( ( x p y ) t z ) = ( ( x t z ) p ( y t z ) ) ) ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "d78c66b76085a1e46f6dd48f8c1e9695a8ca9c37a88522e4c42914700c216d5f",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-top",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis vz: setvar z\nDisjoint: x y\nDisjoint: x z\nDisjoint: y z\n|- Top = { x | ( A. y e. ~P x U. y e. x /\\ A. y e. x A. z e. x ( y i^i z ) e. x ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "7887dc109a3fff6308597e90a187623527e648fe4f04e285bc690c7f7a5dc9aa",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-un",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis cA: class A\nHypothesis cB: class B\nDisjoint: A x\nDisjoint: B x\n|- ( A u. B ) = { x | ( x e. A \\/ x e. B ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "d801002a23e2582fab2e42d3e36d894117114a940384bdf136e909a283c203ec",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-xp",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis cA: class A\nHypothesis cB: class B\nDisjoint: A x\nDisjoint: A y\nDisjoint: B x\nDisjoint: B y\nDisjoint: x y\n|- ( A X. B ) = { <. x , y >. | ( x e. A /\\ y e. B ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "9e9c2a28324b2c94596a6eddd182d2bf2e6b80ca5a7f8472d474f4983a7b8fe2",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "syl",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis wps: wff ps\nHypothesis wch: wff ch\nHypothesis syl.1: |- ( ph -> ps )\nHypothesis syl.2: |- ( ps -> ch )\n|- ( ph -> ch )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "kind": "inductive",
+      "module": "TCSlib.Programs.WordRAM.Basic",
+      "name": "WordRAM.Instr",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "Type",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Programs/WordRAM/Basic.lean"
+    },
+    {
+      "fingerprint": "58bd9ff3f8a85f738822d446cdf32dece38f95680110a7c2de16a45c9e73dcd0",
+      "kind": "definition",
+      "module": "TCSlib.Programs.WordRAM.Basic",
+      "name": "WordRAM.exec",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{W : Nat} → List WordRAM.Instr → Nat → Nat → (Int → BitVec W) → Option (Bool × (Int → BitVec W))",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Programs/WordRAM/Basic.lean"
     }
   ],
   "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
   "supplemental_generations": [
-    "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492"
+    "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492",
+    "80763009b356c6daf6c27abc40835df80a0b483fc793e8f5125ef57b52441a6d",
+    "84a9f0ce0da356900c049666d36da6c356baecc7a7356e7edc655cea00911cc5",
+    "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
   ]
 }

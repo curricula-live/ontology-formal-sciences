@@ -138,6 +138,18 @@
 <https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/2004/02/skos/core#definition> "A language-equation result. If A excludes the empty word, X = XA ∪ B has the unique solution X = BA*, with a corresponding left-concatenation form."@en .
 <https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/ardens-lemma> <http://www.w3.org/2004/02/skos/core#prefLabel> "Arden’s lemma"@en .
+<https://curricula.live/id/formal-sciences/concept/array-binary-membership-search> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/array-binary-membership-search> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/binary-search> .
+<https://curricula.live/id/formal-sciences/concept/array-binary-membership-search> <http://www.w3.org/2004/02/skos/core#definition> "A Boolean membership test that applies binary search over a sorted array interval."@en .
+<https://curricula.live/id/formal-sciences/concept/array-binary-membership-search> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/array-binary-membership-search> <http://www.w3.org/2004/02/skos/core#prefLabel> "Binary membership test on a sorted array"@en .
+<https://curricula.live/id/formal-sciences/concept/array-binary-membership-search> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Algorithm> .
+<https://curricula.live/id/formal-sciences/concept/array-range-binary-search> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/array-range-binary-search> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/binary-search> .
+<https://curricula.live/id/formal-sciences/concept/array-range-binary-search> <http://www.w3.org/2004/02/skos/core#definition> "A search in a sorted array interval that returns an equivalent stored element when one is found."@en .
+<https://curricula.live/id/formal-sciences/concept/array-range-binary-search> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/array-range-binary-search> <http://www.w3.org/2004/02/skos/core#prefLabel> "Binary search over an array index range"@en .
+<https://curricula.live/id/formal-sciences/concept/array-range-binary-search> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Algorithm> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/artificial-intelligence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -1108,6 +1120,12 @@
 <https://curricula.live/id/formal-sciences/concept/dependent-function-type> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/dependent-function-type> <http://www.w3.org/2004/02/skos/core#prefLabel> "Dependent function type"@en .
 <https://curricula.live/id/formal-sciences/concept/dependent-function-type> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/dependent-type> .
+<https://curricula.live/id/formal-sciences/concept/dependent-hash-table-map> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/dependent-hash-table-map> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/data-structures> .
+<https://curricula.live/id/formal-sciences/concept/dependent-hash-table-map> <http://www.w3.org/2004/02/skos/core#definition> "A hash-table map whose stored value type can depend on its key."@en .
+<https://curricula.live/id/formal-sciences/concept/dependent-hash-table-map> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/dependent-hash-table-map> <http://www.w3.org/2004/02/skos/core#prefLabel> "Dependent hash-table map"@en .
+<https://curricula.live/id/formal-sciences/concept/dependent-hash-table-map> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/dependent-pair-type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/dependent-pair-type> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/dependent-type> .
 <https://curricula.live/id/formal-sciences/concept/dependent-pair-type> <http://www.w3.org/2004/02/skos/core#definition> "A pair type whose second component type may depend on the value of the first component."@en .
@@ -1880,11 +1898,44 @@
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computability-theory> .
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Halting problem"@en .
+<https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> .
+<https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/2004/02/skos/core#definition> "A compatibility condition requiring Boolean equality of two keys to imply equality of their hash values."@en .
+<https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hash congruence for key equality"@en .
+<https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Assumption> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> <http://www.w3.org/2004/02/skos/core#definition> "After an insertion a queried key is present if it equals the inserted key or was already present."@en .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> <http://www.w3.org/2004/02/skos/core#prefLabel> "Membership after hash-map insertion"@en .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> <https://curricula.live/id/formal-sciences/vocab/requiresAssumption> <https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insertion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insertion> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insertion> <http://www.w3.org/2004/02/skos/core#definition> "The operation that associates a value to a key, replacing the previous association for a key already present."@en .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insertion> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insertion> <http://www.w3.org/2004/02/skos/core#prefLabel> "Insertion into a hash-table map"@en .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insertion> <https://curricula.live/id/formal-sciences/vocab/guarantees> <https://curricula.live/id/formal-sciences/concept/hash-map-insert-membership-law> .
+<https://curricula.live/id/formal-sciences/concept/hash-map-insertion> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Algorithm> .
 <https://curricula.live/id/formal-sciences/concept/hash-ring-local-remapping> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/hash-ring-local-remapping> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
 <https://curricula.live/id/formal-sciences/concept/hash-ring-local-remapping> <http://www.w3.org/2004/02/skos/core#definition> "With existing ring positions fixed and distinct, adding a token remaps only keys between that token and its previous predecessor around the ring."@en .
 <https://curricula.live/id/formal-sciences/concept/hash-ring-local-remapping> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/hash-ring-local-remapping> <http://www.w3.org/2004/02/skos/core#prefLabel> "Local key remapping under hash-ring insertion"@en .
+<https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/data-structures> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> <http://www.w3.org/2004/02/skos/core#definition> "A key–value map using a hash to select a bucket and key equality to find an entry in that bucket."@en .
+<https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hash-table map with bucket chaining"@en .
+<https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> <https://curricula.live/id/formal-sciences/vocab/supportsOperation> <https://curricula.live/id/formal-sciences/concept/hash-map-insertion> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-set-representation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-set-representation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/data-structures> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-set-representation> <http://www.w3.org/2004/02/skos/core#definition> "A finite set representation using hash-table keys to store membership."@en .
+<https://curricula.live/id/formal-sciences/concept/hash-table-set-representation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/hash-table-set-representation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hash-table set representation"@en .
+<https://curricula.live/id/formal-sciences/concept/hash-table-set-representation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/hash-table> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/hash-table> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/data-structures> .
 <https://curricula.live/id/formal-sciences/concept/hash-table> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -1929,12 +1980,27 @@
 <https://curricula.live/id/formal-sciences/concept/hmac-message-authentication> <http://www.w3.org/2004/02/skos/core#prefLabel> "HMAC message authentication"@en .
 <https://curricula.live/id/formal-sciences/concept/hmac-message-authentication> <https://curricula.live/id/formal-sciences/vocab/computes> <https://curricula.live/id/formal-sciences/concept/message-authentication-code> .
 <https://curricula.live/id/formal-sciences/concept/hmac-message-authentication> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/cryptographic-hash-function> .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <http://www.w3.org/2004/02/skos/core#definition> "A rule for sequencing two computations by using the first computation's postcondition to establish the second computation's precondition."@en .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <http://www.w3.org/2004/02/skos/core#prefLabel> "Bind rule for monadic Hoare triples"@en .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <https://curricula.live/id/formal-sciences/vocab/guarantees> <https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/hoare-bind-rule> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/lawful-monadic-weakest-precondition> .
 <https://curricula.live/id/formal-sciences/concept/hoare-logic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/hoare-logic> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/formal-verification> .
 <https://curricula.live/id/formal-sciences/concept/hoare-logic> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/hoare-logic> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hoare logic"@en .
 <https://curricula.live/id/formal-sciences/concept/hoare-logic> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/axiomatic-semantics> .
 <https://curricula.live/id/formal-sciences/concept/hoare-logic> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/program-correctness> .
+<https://curricula.live/id/formal-sciences/concept/hoare-pure-rule> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hoare-pure-rule> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> .
+<https://curricula.live/id/formal-sciences/concept/hoare-pure-rule> <http://www.w3.org/2004/02/skos/core#definition> "If a precondition entails the postcondition on a returned value, the pure computation satisfies the corresponding triple."@en .
+<https://curricula.live/id/formal-sciences/concept/hoare-pure-rule> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/hoare-pure-rule> <http://www.w3.org/2004/02/skos/core#prefLabel> "Pure rule for monadic Hoare triples"@en .
+<https://curricula.live/id/formal-sciences/concept/hoare-pure-rule> <https://curricula.live/id/formal-sciences/vocab/guarantees> <https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> .
+<https://curricula.live/id/formal-sciences/concept/hoare-pure-rule> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/homeomorphism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/homeomorphism> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/topology> .
 <https://curricula.live/id/formal-sciences/concept/homeomorphism> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -2219,6 +2285,12 @@
 <https://curricula.live/id/formal-sciences/concept/lattice-order-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> .
 <https://curricula.live/id/formal-sciences/concept/lattice-order-theory> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/lattice-order-theory> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lattice (order theory)"@en .
+<https://curricula.live/id/formal-sciences/concept/lawful-monadic-weakest-precondition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/lawful-monadic-weakest-precondition> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> .
+<https://curricula.live/id/formal-sciences/concept/lawful-monadic-weakest-precondition> <http://www.w3.org/2004/02/skos/core#definition> "A weakest-precondition interpretation that preserves the pure operation and monadic bind."@en .
+<https://curricula.live/id/formal-sciences/concept/lawful-monadic-weakest-precondition> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/lawful-monadic-weakest-precondition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lawful monadic weakest precondition"@en .
+<https://curricula.live/id/formal-sciences/concept/lawful-monadic-weakest-precondition> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Assumption> .
 <https://curricula.live/id/formal-sciences/concept/least-fixed-point> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/least-fixed-point> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/knaster-tarski-fixed-point-theorem> .
 <https://curricula.live/id/formal-sciences/concept/least-fixed-point> <http://www.w3.org/2004/02/skos/core#definition> "A fixed point of an order-preserving map that is below every other fixed point in the underlying order."@en .
@@ -3067,6 +3139,18 @@
 <https://curricula.live/id/formal-sciences/concept/message-authentication-code> <http://www.w3.org/2004/02/skos/core#definition> "A tag computed from a message and a shared key to permit an authenticity check."@en .
 <https://curricula.live/id/formal-sciences/concept/message-authentication-code> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/message-authentication-code> <http://www.w3.org/2004/02/skos/core#prefLabel> "Message authentication code"@en .
+<https://curricula.live/id/formal-sciences/concept/metamath-disjoint-variable-restriction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/metamath-disjoint-variable-restriction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/proof-theory> .
+<https://curricula.live/id/formal-sciences/concept/metamath-disjoint-variable-restriction> <http://www.w3.org/2004/02/skos/core#definition> "A condition on substitutions for variables in a Metamath assertion that enforces designated variables to remain disjoint."@en .
+<https://curricula.live/id/formal-sciences/concept/metamath-disjoint-variable-restriction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/metamath-disjoint-variable-restriction> <http://www.w3.org/2004/02/skos/core#prefLabel> "Metamath disjoint-variable condition"@en .
+<https://curricula.live/id/formal-sciences/concept/metamath-disjoint-variable-restriction> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Formalism> .
+<https://curricula.live/id/formal-sciences/concept/metamath-implication-syllogism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/metamath-implication-syllogism> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
+<https://curricula.live/id/formal-sciences/concept/metamath-implication-syllogism> <http://www.w3.org/2004/02/skos/core#definition> "A rule composing a proof that the first proposition implies a second with a proof that the second implies a third."@en .
+<https://curricula.live/id/formal-sciences/concept/metamath-implication-syllogism> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/metamath-implication-syllogism> <http://www.w3.org/2004/02/skos/core#prefLabel> "Metamath implication syllogism"@en .
+<https://curricula.live/id/formal-sciences/concept/metamath-implication-syllogism> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/method-of-moments> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/method-of-moments> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/statistical-estimation> .
 <https://curricula.live/id/formal-sciences/concept/method-of-moments> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
@@ -3182,6 +3266,12 @@
 <https://curricula.live/id/formal-sciences/concept/moment-by-density> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
 <https://curricula.live/id/formal-sciences/concept/moment-by-density> <http://www.w3.org/2004/02/skos/core#prefLabel> "Moment with respect to a density"@en .
 <https://curricula.live/id/formal-sciences/concept/moment-by-density> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/density-moment-integral> .
+<https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/hoare-logic> .
+<https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> <http://www.w3.org/2004/02/skos/core#definition> "A specification of a monadic computation by a precondition and a postcondition expressed using its weakest-precondition interpretation."@en .
+<https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> <http://www.w3.org/2004/02/skos/core#prefLabel> "Monadic Hoare triple"@en .
+<https://curricula.live/id/formal-sciences/concept/monadic-hoare-triple> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Formalism> .
 <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c32507> .
 <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#definition> "A list implementation of merge sort that sequences comparisons in a monad, allowing comparison effects to be recorded or executed."@en .
@@ -12121,12 +12211,30 @@
 <https://curricula.live/id/formal-sciences/concept/skolemization> <http://www.w3.org/2004/02/skos/core#definition> "Eliminate existential quantifiers in a first-order formula by fresh Skolem functions of the relevant universal variables. The resulting sentence is equisatisfiable in an expanded signature."@en .
 <https://curricula.live/id/formal-sciences/concept/skolemization> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/skolemization> <http://www.w3.org/2004/02/skos/core#prefLabel> "Skolemization"@en .
+<https://curricula.live/id/formal-sciences/concept/smt-additive-strict-bound-reconstruction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/smt-additive-strict-bound-reconstruction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/satisfiability-modulo-theories> .
+<https://curricula.live/id/formal-sciences/concept/smt-additive-strict-bound-reconstruction> <http://www.w3.org/2004/02/skos/core#definition> "A reconstruction rule deriving a strict bound on a sum from strict bounds on both summands."@en .
+<https://curricula.live/id/formal-sciences/concept/smt-additive-strict-bound-reconstruction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/smt-additive-strict-bound-reconstruction> <http://www.w3.org/2004/02/skos/core#prefLabel> "Reconstruction of a strict additive bound"@en .
+<https://curricula.live/id/formal-sciences/concept/smt-additive-strict-bound-reconstruction> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/smt-bounded-model-checking> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/smt-bounded-model-checking> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/model-checking> .
 <https://curricula.live/id/formal-sciences/concept/smt-bounded-model-checking> <http://www.w3.org/2004/02/skos/core#definition> "Search for a counterexample up to a chosen bound by querying satisfiability of an unrolled transition formula in one or more background theories."@en .
 <https://curricula.live/id/formal-sciences/concept/smt-bounded-model-checking> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/smt-bounded-model-checking> <http://www.w3.org/2004/02/skos/core#prefLabel> "SMT-based bounded model checking"@en .
 <https://curricula.live/id/formal-sciences/concept/smt-bounded-model-checking> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/satisfiability-modulo-theories> .
+<https://curricula.live/id/formal-sciences/concept/smt-conditional-congruence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/smt-conditional-congruence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/smt-lean-goal-normalization> .
+<https://curricula.live/id/formal-sciences/concept/smt-conditional-congruence> <http://www.w3.org/2004/02/skos/core#definition> "Equality of conditional expressions follows from equality of their conditions and corresponding branches."@en .
+<https://curricula.live/id/formal-sciences/concept/smt-conditional-congruence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/smt-conditional-congruence> <http://www.w3.org/2004/02/skos/core#prefLabel> "Conditional expression congruence in SMT preprocessing"@en .
+<https://curricula.live/id/formal-sciences/concept/smt-conditional-congruence> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/smt-lean-goal-normalization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/smt-lean-goal-normalization> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/satisfiability-modulo-theories> .
+<https://curricula.live/id/formal-sciences/concept/smt-lean-goal-normalization> <http://www.w3.org/2004/02/skos/core#definition> "Preprocessing a Lean metavariable goal and context hints into a form used by Lean-SMT translation."@en .
+<https://curricula.live/id/formal-sciences/concept/smt-lean-goal-normalization> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/smt-lean-goal-normalization> <http://www.w3.org/2004/02/skos/core#prefLabel> "Lean goal normalization for SMT translation"@en .
+<https://curricula.live/id/formal-sciences/concept/smt-lean-goal-normalization> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Algorithm> .
 <https://curricula.live/id/formal-sciences/concept/software-engineering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/software-engineering> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/software-engineering> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -14162,6 +14270,25 @@
 <https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#prefLabel> "Homomorphism of word monoids"@en .
 <https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/word-concatenation> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-fuel-bounded-execution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-fuel-bounded-execution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/word-ram-machine> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-fuel-bounded-execution> <http://www.w3.org/2004/02/skos/core#definition> "Execution of a Word RAM program from an instruction pointer and memory with an explicit step budget."@en .
+<https://curricula.live/id/formal-sciences/concept/word-ram-fuel-bounded-execution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-fuel-bounded-execution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fuel-bounded Word RAM execution"@en .
+<https://curricula.live/id/formal-sciences/concept/word-ram-fuel-bounded-execution> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Algorithm> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-fuel-bounded-execution> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/word-ram-instruction-set> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-instruction-set> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-instruction-set> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/word-ram-machine> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-instruction-set> <http://www.w3.org/2004/02/skos/core#definition> "An instruction set for arithmetic, memory access, branching and halting in a Word RAM model."@en .
+<https://curricula.live/id/formal-sciences/concept/word-ram-instruction-set> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-instruction-set> <http://www.w3.org/2004/02/skos/core#prefLabel> "Word RAM instruction set"@en .
+<https://curricula.live/id/formal-sciences/concept/word-ram-instruction-set> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Formalism> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-machine> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-machine> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computability-theory> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-machine> <http://www.w3.org/2004/02/skos/core#definition> "A random-access machine that performs unit operations on fixed-width words in memory."@en .
+<https://curricula.live/id/formal-sciences/concept/word-ram-machine> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/word-ram-machine> <http://www.w3.org/2004/02/skos/core#prefLabel> "Word RAM machine"@en .
+<https://curricula.live/id/formal-sciences/concept/word-ram-machine> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Formalism> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/databases> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/2004/02/skos/core#definition> "A sequence of recovery records persisted before the associated data updates are made durable."@en .

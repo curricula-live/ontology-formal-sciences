@@ -699,6 +699,306 @@
       ],
       "role": "correctness",
       "state": "rejected"
+    },
+    {
+      "concept": "hash-table",
+      "rationale": "The concrete Std map implements a separate-chaining hash table for key–value associations.",
+      "ref": [
+        "lean-std",
+        "Std.HashMap"
+      ],
+      "role": "implementation",
+      "state": "reviewed"
+    },
+    {
+      "concept": "hash-table",
+      "rationale": "The dependent map uses hash-table buckets and permits a value type indexed by the key.",
+      "ref": [
+        "lean-std",
+        "Std.DHashMap"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "hash-table",
+      "rationale": "The hash-table implementation of a set stores membership keys.",
+      "ref": [
+        "lean-std",
+        "Std.HashSet"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "hash-table-key-value-map",
+      "rationale": "The membership theorem retains equivalence of Boolean equality and the lawful hashing assumption.",
+      "ref": [
+        "lean-std",
+        "Std.HashMap.contains_insert"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "binary-search",
+      "rationale": "The array implementation searches a sorted index range under the supplied comparator.",
+      "ref": [
+        "lean-core",
+        "Array.binSearch"
+      ],
+      "role": "implementation",
+      "state": "reviewed"
+    },
+    {
+      "concept": "binary-search",
+      "rationale": "The Boolean membership variant searches a comparator-sorted array interval.",
+      "ref": [
+        "lean-core",
+        "Array.binSearchContains"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "hoare-logic",
+      "rationale": "This monadic Hoare formulation uses a weakest-precondition interpretation.",
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "hoare-logic",
+      "rationale": "The composition rule concerns monadic triples under a WPMonad interpretation.",
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple.bind"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "weakest-precondition",
+      "rationale": "The class supplies laws for weakest preconditions in a monadic setting.",
+      "ref": [
+        "lean-std",
+        "Std.Do.WPMonad"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "topological-space",
+      "rationale": "Metamath defines a topology as a family of sets with the required union and finite-intersection closure.",
+      "ref": [
+        "metamath-set-mm",
+        "df-top"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "monoid",
+      "rationale": "The set.mm structure uses a semigroup operation with a two-sided identity.",
+      "ref": [
+        "metamath-set-mm",
+        "df-mnd"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "group",
+      "rationale": "The source defines groups as monoids whose carrier elements have inverses.",
+      "ref": [
+        "metamath-set-mm",
+        "df-grp"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ring",
+      "rationale": "The source uses an additive group, multiplicative monoid and distributivity in its unital-ring convention.",
+      "ref": [
+        "metamath-set-mm",
+        "df-ring"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "metric-space",
+      "rationale": "The source gives the set of metric functions on a carrier set in its set-theoretic encoding.",
+      "ref": [
+        "metamath-set-mm",
+        "df-met"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "cartesian-product",
+      "rationale": "The definition uses ordered pairs of members of two specified classes and retains bound-variable scope conditions.",
+      "ref": [
+        "metamath-set-mm",
+        "df-xp"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "set-intersection",
+      "rationale": "The class intersection contains the objects belonging to both operands.",
+      "ref": [
+        "metamath-set-mm",
+        "df-in"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "set-difference",
+      "rationale": "The relative class complement comprises members of the first class absent from the second.",
+      "ref": [
+        "metamath-set-mm",
+        "df-dif"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "set-union",
+      "rationale": "The binary class union contains members of either operand.",
+      "ref": [
+        "metamath-set-mm",
+        "df-un"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "greatest-common-divisor",
+      "rationale": "The set.mm function accepts integer operands and defines their greatest common divisor.",
+      "ref": [
+        "metamath-set-mm",
+        "df-gcd"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "factorial",
+      "rationale": "The set.mm factorial function starts at zero and uses integer multiplication along the sequence.",
+      "ref": [
+        "metamath-set-mm",
+        "df-fac"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "partial-order",
+      "rationale": "The declaration gives a strict and transitive relation on a class.",
+      "ref": [
+        "metamath-set-mm",
+        "df-po"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-biconditional",
+      "rationale": "The source defines propositional biimplication using implication and negation.",
+      "ref": [
+        "metamath-set-mm",
+        "df-bi"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "finite-automaton",
+      "rationale": "This construction represents finite-word acceptance by nondeterministic automata.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "finite-automaton",
+      "rationale": "The structure describes a deterministic automaton. Use a finite state type for its finite-state specialization.",
+      "ref": [
+        "mathlib4",
+        "DFA"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "lambda-calculus",
+      "rationale": "This is the typing relation for simply typed lambda terms represented in a locally nameless encoding.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.Typing"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "type-preservation",
+      "rationale": "Type preservation for full beta reduction is checked in the stated simply typed calculus.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.preservation"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "satisfiability-modulo-theories",
+      "rationale": "This routine implements the goal-preprocessing stage of the Lean-SMT translation.",
+      "ref": [
+        "lean-smt",
+        "Smt.Preprocess.normalize"
+      ],
+      "role": "implementation",
+      "state": "reviewed"
+    },
+    {
+      "concept": "smt-additive-strict-bound-reconstruction",
+      "rationale": "The rational arithmetic variant has the same shape and two strict rational inequality premises.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Rat.sum_ub₁"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "smt-conditional-congruence",
+      "rationale": "The reconstruction module contains a conditional equality theorem with two decidability instances and three equality premises.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Prop.congrIte"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "cartesian-product",
+      "rationale": "Lean presents the product of two types with ordered constructor fields. The witness concerns the type-theoretic representation.",
+      "ref": [
+        "lean-core",
+        "Prod"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -2292,9 +2592,289 @@
         "Language.Hom"
       ],
       "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A key–value map using a hash to select a bucket and key equality to find an entry in that bucket.",
+      "domain": "computer-science",
+      "id": "hash-table-key-value-map",
+      "label": "Hash-table map with bucket chaining",
+      "parent": "data-structures",
+      "rationale": "Std uses separate chaining, with Boolean equality and a hash function on keys.",
+      "ref": [
+        "lean-std",
+        "Std.HashMap"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A hash-table map whose stored value type can depend on its key.",
+      "domain": "computer-science",
+      "id": "dependent-hash-table-map",
+      "label": "Dependent hash-table map",
+      "parent": "data-structures",
+      "rationale": "The codomain is a type family over the keys.",
+      "ref": [
+        "lean-std",
+        "Std.DHashMap"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A finite set representation using hash-table keys to store membership.",
+      "domain": "computer-science",
+      "id": "hash-table-set-representation",
+      "label": "Hash-table set representation",
+      "parent": "data-structures",
+      "rationale": "The native representation uses separate chaining, Boolean key equality and hashing.",
+      "ref": [
+        "lean-std",
+        "Std.HashSet"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A compatibility condition requiring Boolean equality of two keys to imply equality of their hash values.",
+      "domain": "computer-science",
+      "id": "hash-congruence-for-key-comparison",
+      "label": "Hash congruence for key equality",
+      "parent": "hash-table-key-value-map",
+      "rationale": "The Lean type class states the implication for specified equality and hash implementations.",
+      "ref": [
+        "lean-core",
+        "LawfulHashable"
+      ],
+      "role": "Assumption"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "The operation that associates a value to a key, replacing the previous association for a key already present.",
+      "domain": "computer-science",
+      "id": "hash-map-insertion",
+      "label": "Insertion into a hash-table map",
+      "parent": "hash-table-key-value-map",
+      "rationale": "The native operation takes a map, a key and a value and returns a map of the same type.",
+      "ref": [
+        "lean-std",
+        "Std.HashMap.insert"
+      ],
+      "role": "Algorithm"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "After an insertion a queried key is present if it equals the inserted key or was already present.",
+      "domain": "computer-science",
+      "id": "hash-map-insert-membership-law",
+      "label": "Membership after hash-map insertion",
+      "parent": "hash-table-key-value-map",
+      "rationale": "The theorem assumes equivalence for Boolean equality and compatible hashing.",
+      "ref": [
+        "lean-std",
+        "Std.HashMap.contains_insert"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "A search in a sorted array interval that returns an equivalent stored element when one is found.",
+      "domain": "computer-science",
+      "id": "array-range-binary-search",
+      "label": "Binary search over an array index range",
+      "parent": "binary-search",
+      "rationale": "The native routine uses a supplied comparator and inclusive range bounds.",
+      "ref": [
+        "lean-core",
+        "Array.binSearch"
+      ],
+      "role": "Algorithm"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "A Boolean membership test that applies binary search over a sorted array interval.",
+      "domain": "computer-science",
+      "id": "array-binary-membership-search",
+      "label": "Binary membership test on a sorted array",
+      "parent": "binary-search",
+      "rationale": "Lean accepts a comparison and optional index bounds and returns Bool.",
+      "ref": [
+        "lean-core",
+        "Array.binSearchContains"
+      ],
+      "role": "Algorithm"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A specification of a monadic computation by a precondition and a postcondition expressed using its weakest-precondition interpretation.",
+      "domain": "logic",
+      "id": "monadic-hoare-triple",
+      "label": "Monadic Hoare triple",
+      "parent": "hoare-logic",
+      "rationale": "The computation's weakest-precondition interpretation and postcondition shape are explicit parameters.",
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple"
+      ],
+      "role": "Formalism"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A weakest-precondition interpretation that preserves the pure operation and monadic bind.",
+      "domain": "logic",
+      "id": "lawful-monadic-weakest-precondition",
+      "label": "Lawful monadic weakest precondition",
+      "parent": "monadic-hoare-triple",
+      "rationale": "The native class requires a Monad instance and describes preservation of both operations.",
+      "ref": [
+        "lean-std",
+        "Std.Do.WPMonad"
+      ],
+      "role": "Assumption"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If a precondition entails the postcondition on a returned value, the pure computation satisfies the corresponding triple.",
+      "domain": "logic",
+      "id": "hoare-pure-rule",
+      "label": "Pure rule for monadic Hoare triples",
+      "parent": "monadic-hoare-triple",
+      "rationale": "The theorem uses a lawful weakest-precondition interpretation and a Monad instance.",
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple.pure"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A rule for sequencing two computations by using the first computation's postcondition to establish the second computation's precondition.",
+      "domain": "logic",
+      "id": "hoare-bind-rule",
+      "label": "Bind rule for monadic Hoare triples",
+      "parent": "monadic-hoare-triple",
+      "rationale": "The theorem keeps the Monad and WPMonad instances and the continued specification for all results.",
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple.bind"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "related",
+      "definition": "A condition on substitutions for variables in a Metamath assertion that enforces designated variables to remain disjoint.",
+      "domain": "logic",
+      "id": "metamath-disjoint-variable-restriction",
+      "label": "Metamath disjoint-variable condition",
+      "parent": "proof-theory",
+      "rationale": "The set.mm Cartesian product definition supplies explicit variable-disjointness pairs.",
+      "ref": [
+        "metamath-set-mm",
+        "df-xp"
+      ],
+      "role": "Formalism"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "Preprocessing a Lean metavariable goal and context hints into a form used by Lean-SMT translation.",
+      "domain": "logic",
+      "id": "smt-lean-goal-normalization",
+      "label": "Lean goal normalization for SMT translation",
+      "parent": "satisfiability-modulo-theories",
+      "rationale": "The compiled routine takes a goal identifier and an array of expression hints.",
+      "ref": [
+        "lean-smt",
+        "Smt.Preprocess.normalize"
+      ],
+      "role": "Algorithm"
+    },
+    {
+      "alignment": "property",
+      "definition": "A reconstruction rule deriving a strict bound on a sum from strict bounds on both summands.",
+      "domain": "logic",
+      "id": "smt-additive-strict-bound-reconstruction",
+      "label": "Reconstruction of a strict additive bound",
+      "parent": "satisfiability-modulo-theories",
+      "rationale": "The integer theorem has two strict inequality premises.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Int.sum_ub₁"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "property",
+      "definition": "Equality of conditional expressions follows from equality of their conditions and corresponding branches.",
+      "domain": "logic",
+      "id": "smt-conditional-congruence",
+      "label": "Conditional expression congruence in SMT preprocessing",
+      "parent": "smt-lean-goal-normalization",
+      "rationale": "The theorem supplies decidability instances for the conditions and uses a common result type.",
+      "ref": [
+        "lean-smt",
+        "Smt.Preprocess.Normalize.ite_congr'"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A rule composing a proof that the first proposition implies a second with a proof that the second implies a third.",
+      "domain": "logic",
+      "id": "metamath-implication-syllogism",
+      "label": "Metamath implication syllogism",
+      "parent": "propositional-logic",
+      "rationale": "The native theorem checks the two essential hypotheses and concludes the outer implication.",
+      "ref": [
+        "metamath-set-mm",
+        "syl"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "related",
+      "definition": "A random-access machine that performs unit operations on fixed-width words in memory.",
+      "domain": "computer-science",
+      "id": "word-ram-machine",
+      "label": "Word RAM machine",
+      "parent": "computability-theory",
+      "rationale": "The TCSlib interpreter uses a word width, integer-indexed addresses, fuel and accept or reject outcomes.",
+      "ref": [
+        "tcslib",
+        "WordRAM.exec"
+      ],
+      "role": "Formalism"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An instruction set for arithmetic, memory access, branching and halting in a Word RAM model.",
+      "domain": "computer-science",
+      "id": "word-ram-instruction-set",
+      "label": "Word RAM instruction set",
+      "parent": "word-ram-machine",
+      "rationale": "The inductive constructors enumerate the available instructions in the TCSlib machine.",
+      "ref": [
+        "tcslib",
+        "WordRAM.Instr"
+      ],
+      "role": "Formalism"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "Execution of a Word RAM program from an instruction pointer and memory with an explicit step budget.",
+      "domain": "computer-science",
+      "id": "word-ram-fuel-bounded-execution",
+      "label": "Fuel-bounded Word RAM execution",
+      "parent": "word-ram-machine",
+      "rationale": "The interpreter takes a list of instructions, fuel, a starting instruction pointer and a memory of fixed-width words.",
+      "ref": [
+        "tcslib",
+        "WordRAM.exec"
+      ],
+      "role": "Algorithm"
     }
   ],
-  "milestone": "1.1.0-rc.3",
+  "milestone": "1.1.0-rc.4",
   "relationships": [
     {
       "ref": [
@@ -3218,6 +3798,90 @@
         "word-monoid-homomorphism",
         "uses",
         "word-concatenation"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.HashMap.insert"
+      ],
+      "scope": "The operation returns an updated hash map with the new association.",
+      "statement": [
+        "hash-table-key-value-map",
+        "supportsOperation",
+        "hash-map-insertion"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.HashMap.contains_insert"
+      ],
+      "scope": "The theorem states membership after insertion for lawful hashing and equivalence of Boolean equality.",
+      "statement": [
+        "hash-map-insertion",
+        "guarantees",
+        "hash-map-insert-membership-law"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.HashMap.contains_insert"
+      ],
+      "scope": "The theorem explicitly requires a LawfulHashable instance on the key type.",
+      "statement": [
+        "hash-map-insert-membership-law",
+        "requiresAssumption",
+        "hash-congruence-for-key-comparison"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple.pure"
+      ],
+      "scope": "Under the entailment premise, the pure term satisfies the triple.",
+      "statement": [
+        "hoare-pure-rule",
+        "guarantees",
+        "monadic-hoare-triple"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple.bind"
+      ],
+      "scope": "The source requires a WPMonad instance.",
+      "statement": [
+        "hoare-bind-rule",
+        "requiresPremise",
+        "lawful-monadic-weakest-precondition"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.Do.Triple.bind"
+      ],
+      "scope": "The sequential computation satisfies its proposed triple under the stated initial and continuation specifications.",
+      "statement": [
+        "hoare-bind-rule",
+        "guarantees",
+        "monadic-hoare-triple"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "WordRAM.exec"
+      ],
+      "scope": "The interpreter accepts a list of the model's instructions.",
+      "statement": [
+        "word-ram-fuel-bounded-execution",
+        "uses",
+        "word-ram-instruction-set"
       ]
     }
   ]

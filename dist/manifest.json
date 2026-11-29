@@ -1,19 +1,19 @@
 {
   "artifacts": {
-    "formal-sciences.nq": "23ab27e0946946efbcb00b9b9495edffda3be21a0cdd4c6aa7ea37661eea3db1",
-    "formal-sciences.trig": "5197e0f763dc5613afca46f9fc251dfcbad93d3134191e717adfe0c5e4e76b57",
-    "formal-sciences.ttl": "e285d855777cfd758e9d7dd25ede972307f116c5f1ba264685b84440025ba2c0",
+    "formal-sciences.nq": "77b676fca5c3d8a92fe4b8c26dcda185c959e59184885760023eca5b54267186",
+    "formal-sciences.trig": "880bcb2f56ee02c32a6eaf9be3c4ec0678e6440d70b3a0d764b015dfa89be513",
+    "formal-sciences.ttl": "2aabf72d1f775a336b245ea652ea02dca39e5e33f46ed79928a641e0e67595d9",
     "source-alignments.trig": "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34",
     "validation-report.json": "53d08d3d3ba0eb867f1671cd1ae50c0254b5122d63db5c5d209e180c92008116"
   },
-  "concepts": 3078,
+  "concepts": 3098,
   "conforms": true,
   "contract": "curricula.rdf-release/v1",
   "counts": {
     "alignments": 234,
-    "asserted": 14382,
-    "inferred": 3251,
-    "provenance": 22143
+    "asserted": 14509,
+    "inferred": 3271,
+    "provenance": 22496
   },
   "namespace": "https://curricula.live/id/formal-sciences/",
   "predicates": 45,
@@ -28,7 +28,7 @@
     },
     "computer_science_by_topic_family": {
       "algorithms": {
-        "canonical": 272,
+        "canonical": 274,
         "evidence_backed_participating": 71,
         "participating": 71
       },
@@ -43,9 +43,9 @@
         "participating": 35
       },
       "computability-theory": {
-        "canonical": 28,
-        "evidence_backed_participating": 14,
-        "participating": 14
+        "canonical": 31,
+        "evidence_backed_participating": 16,
+        "participating": 16
       },
       "computational-complexity-theory": {
         "canonical": 40,
@@ -58,9 +58,9 @@
         "participating": 8
       },
       "data-structures": {
-        "canonical": 88,
-        "evidence_backed_participating": 33,
-        "participating": 33
+        "canonical": 94,
+        "evidence_backed_participating": 37,
+        "participating": 37
       },
       "databases": {
         "canonical": 49,
@@ -209,7 +209,7 @@
       "reviewed_passages": 157
     },
     "concepts_by_owning_module": {
-      "computer-science/formal/semantic-expansion.json": 77,
+      "computer-science/formal/semantic-expansion.json": 88,
       "computer-science/modules/algorithms.ttl": 15,
       "computer-science/modules/artificial-intelligence.ttl": 8,
       "computer-science/modules/automata-theory.ttl": 8,
@@ -248,7 +248,7 @@
       "computer-science/modules/programming-languages.ttl": 6,
       "computer-science/modules/scientific-cohorts.ttl": 8,
       "computer-science/modules/software-engineering.ttl": 5,
-      "logic/formal/semantic-expansion.json": 5,
+      "logic/formal/semantic-expansion.json": 14,
       "logic/modules/automated-reasoning.ttl": 35,
       "logic/modules/batches/opencs-logic-and-foundations.ttl": 14,
       "logic/modules/boolean-satisfiability.ttl": 8,
@@ -329,8 +329,8 @@
       "statistics/modules/stochastic-processes.ttl": 8
     },
     "concepts_by_scheme": {
-      "computer-science": 1230,
-      "logic": 203,
+      "computer-science": 1241,
+      "logic": 212,
       "mathematics": 1149,
       "statistics": 496
     },
@@ -650,25 +650,28 @@
       "alignment_decisions": {
         "candidate": 2,
         "rejected": 6,
-        "reviewed": 175
+        "reviewed": 225
       },
-      "decisions_sha256": "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548",
+      "decisions_sha256": "96424c37a4c26516b00473df0baa0b6f856942fa5693ace144a84c2d4a8f5068",
       "evidence_generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
-      "evidence_sha256": "808ba9df8ba3f53c912d84a3ede3fee6fbbc0fe99e74caf9c02d7f820f52a4b4",
-      "existing_concepts_enriched": 39,
+      "evidence_sha256": "ae910a12b48855799c69273bdcd7839b86227382b386110291f9e89a3036c7ae",
+      "existing_concepts_enriched": 54,
       "new_concepts": {
-        "computer-science": 77,
-        "logic": 5,
+        "computer-science": 88,
+        "logic": 14,
         "mathematics": 31
       },
-      "relationships": 77,
+      "relationships": 84,
       "supplemental_evidence_generations": [
-        "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492"
+        "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492",
+        "80763009b356c6daf6c27abc40835df80a0b483fc793e8f5125ef57b52441a6d",
+        "84a9f0ce0da356900c049666d36da6c356baecc7a7356e7edc655cea00911cc5",
+        "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
       ]
     },
-    "inferred_triples": 3251,
+    "inferred_triples": 3271,
     "isolated_concepts": 0,
-    "largest_component": 3078,
+    "largest_component": 3098,
     "lean_kernel_probe": {
       "checked_fixture_theorems": 2,
       "mathlib_checked_declarations": 0,
@@ -685,7 +688,7 @@
     "rejected_mappings": 7,
     "relation_counts": {
       "http://purl.org/dc/terms/isReplacedBy": 1,
-      "http://www.w3.org/2004/02/skos/core#broader": 3198,
+      "http://www.w3.org/2004/02/skos/core#broader": 3218,
       "http://www.w3.org/2004/02/skos/core#related": 53,
       "https://curricula.live/id/formal-sciences/vocab/analyzes": 6,
       "https://curricula.live/id/formal-sciences/vocab/appliesToModel": 24,
@@ -694,7 +697,7 @@
       "https://curricula.live/id/formal-sciences/vocab/documentsEvaluationOutput": 1,
       "https://curricula.live/id/formal-sciences/vocab/estimates": 4,
       "https://curricula.live/id/formal-sciences/vocab/executesImplementation": 1,
-      "https://curricula.live/id/formal-sciences/vocab/guarantees": 11,
+      "https://curricula.live/id/formal-sciences/vocab/guarantees": 14,
       "https://curricula.live/id/formal-sciences/vocab/hasApproximation": 4,
       "https://curricula.live/id/formal-sciences/vocab/hasDiscretization": 11,
       "https://curricula.live/id/formal-sciences/vocab/hasEvaluationComponent": 2,
@@ -711,11 +714,11 @@
       "https://curricula.live/id/formal-sciences/vocab/recognizesExactly": 6,
       "https://curricula.live/id/formal-sciences/vocab/reportsEvaluationMeasure": 1,
       "https://curricula.live/id/formal-sciences/vocab/represents": 21,
-      "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 14,
-      "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 19,
+      "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 15,
+      "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 20,
       "https://curricula.live/id/formal-sciences/vocab/solves": 53,
-      "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 9,
-      "https://curricula.live/id/formal-sciences/vocab/uses": 290,
+      "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 10,
+      "https://curricula.live/id/formal-sciences/vocab/uses": 291,
       "https://curricula.live/id/formal-sciences/vocab/usesReferenceDistribution": 20
     },
     "relation_revisions": {
@@ -724,17 +727,17 @@
     },
     "scientific_connectivity": {
       "citation_coverage": 1.0,
-      "cited_relations": 756,
+      "cited_relations": 763,
       "component_size_histogram": {
         "10": 1,
         "12": 1,
         "13": 2,
         "15": 1,
-        "2": 73,
+        "2": 74,
         "23": 1,
         "29": 1,
         "3": 41,
-        "4": 21,
+        "4": 23,
         "40": 1,
         "5": 6,
         "57": 1,
@@ -745,18 +748,18 @@
         "8": 3,
         "9": 3
       },
-      "components_with_edges": 163,
-      "concepts_without_specific_relations": 2252,
+      "components_with_edges": 166,
+      "concepts_without_specific_relations": 2262,
       "coverage_by_scheme": {
         "computer-science": {
-          "canonical": 1230,
-          "evidence_backed_participating": 300,
-          "participating": 300
+          "canonical": 1241,
+          "evidence_backed_participating": 306,
+          "participating": 306
         },
         "logic": {
-          "canonical": 203,
-          "evidence_backed_participating": 146,
-          "participating": 146
+          "canonical": 212,
+          "evidence_backed_participating": 150,
+          "participating": 150
         },
         "mathematics": {
           "canonical": 1149,
@@ -787,11 +790,11 @@
           "12": 1,
           "13": 2,
           "15": 1,
-          "2": 73,
+          "2": 74,
           "23": 1,
           "29": 1,
           "3": 41,
-          "4": 21,
+          "4": 23,
           "40": 1,
           "5": 6,
           "57": 1,
@@ -802,7 +805,7 @@
           "8": 3,
           "9": 3
         },
-        "components_with_edges": 163,
+        "components_with_edges": 166,
         "cross_domain_by_direction": {
           "computer-science -> logic": 8,
           "computer-science -> mathematics": 47,
@@ -817,13 +820,13 @@
         "cross_domain_relations": 102,
         "largest_component": 78,
         "participating_by_scheme": {
-          "computer-science": 300,
-          "logic": 146,
+          "computer-science": 306,
+          "logic": 150,
           "mathematics": 283,
           "statistics": 97
         },
-        "participating_concepts": 826,
-        "relations": 756
+        "participating_concepts": 836,
+        "relations": 763
       },
       "evidence_backed_by_predicate": {
         "https://curricula.live/id/formal-sciences/vocab/analyzes": 6,
@@ -832,7 +835,7 @@
         "https://curricula.live/id/formal-sciences/vocab/documentsEvaluationOutput": 1,
         "https://curricula.live/id/formal-sciences/vocab/estimates": 4,
         "https://curricula.live/id/formal-sciences/vocab/executesImplementation": 1,
-        "https://curricula.live/id/formal-sciences/vocab/guarantees": 11,
+        "https://curricula.live/id/formal-sciences/vocab/guarantees": 14,
         "https://curricula.live/id/formal-sciences/vocab/hasApproximation": 4,
         "https://curricula.live/id/formal-sciences/vocab/hasDiscretization": 11,
         "https://curricula.live/id/formal-sciences/vocab/hasEvaluationComponent": 2,
@@ -849,11 +852,11 @@
         "https://curricula.live/id/formal-sciences/vocab/recognizesExactly": 6,
         "https://curricula.live/id/formal-sciences/vocab/reportsEvaluationMeasure": 1,
         "https://curricula.live/id/formal-sciences/vocab/represents": 21,
-        "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 14,
-        "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 19,
+        "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 15,
+        "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 20,
         "https://curricula.live/id/formal-sciences/vocab/solves": 53,
-        "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 9,
-        "https://curricula.live/id/formal-sciences/vocab/uses": 290,
+        "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 10,
+        "https://curricula.live/id/formal-sciences/vocab/uses": 291,
         "https://curricula.live/id/formal-sciences/vocab/usesReferenceDistribution": 20
       },
       "evidence_by_type": {
@@ -891,34 +894,35 @@
         "Lean declaration at pinned revision": {
           "by_predicate": {
             "https://curricula.live/id/formal-sciences/vocab/computes": 1,
-            "https://curricula.live/id/formal-sciences/vocab/guarantees": 6,
+            "https://curricula.live/id/formal-sciences/vocab/guarantees": 9,
             "https://curricula.live/id/formal-sciences/vocab/hasProperty": 7,
             "https://curricula.live/id/formal-sciences/vocab/recognizesExactly": 1,
-            "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 14,
+            "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 1,
+            "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 15,
             "https://curricula.live/id/formal-sciences/vocab/solves": 1,
-            "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 1,
-            "https://curricula.live/id/formal-sciences/vocab/uses": 26
+            "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 2,
+            "https://curricula.live/id/formal-sciences/vocab/uses": 27
           },
           "component_size_histogram": {
-            "2": 10,
+            "2": 11,
             "23": 1,
             "3": 4,
-            "4": 4,
+            "4": 6,
             "5": 1
           },
-          "components_with_edges": 20,
+          "components_with_edges": 23,
           "cross_domain_by_direction": {
             "computer-science -> mathematics": 2
           },
           "cross_domain_relations": 2,
           "largest_component": 23,
           "participating_by_scheme": {
-            "computer-science": 61,
-            "logic": 3,
+            "computer-science": 67,
+            "logic": 7,
             "mathematics": 12
           },
-          "participating_concepts": 76,
-          "relations": 57
+          "participating_concepts": 86,
+          "relations": 64
         },
         "OpenMath formal mathematical property": {
           "by_predicate": {
@@ -1130,12 +1134,12 @@
       },
       "largest_component": 78,
       "participating_by_scheme": {
-        "computer-science": 300,
-        "logic": 146,
+        "computer-science": 306,
+        "logic": 150,
         "mathematics": 283,
         "statistics": 97
       },
-      "participating_concepts": 826,
+      "participating_concepts": 836,
       "pinned_source_contributions": {
         "algs4": {
           "by_predicate": {
@@ -1366,25 +1370,27 @@
         },
         "lean-std": {
           "by_predicate": {
-            "https://curricula.live/id/formal-sciences/vocab/guarantees": 1,
-            "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 2,
-            "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 1,
+            "https://curricula.live/id/formal-sciences/vocab/guarantees": 4,
+            "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 1,
+            "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 3,
+            "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 2,
             "https://curricula.live/id/formal-sciences/vocab/uses": 1
           },
           "component_size_histogram": {
             "2": 1,
-            "3": 2
+            "3": 2,
+            "4": 2
           },
-          "components_with_edges": 3,
+          "components_with_edges": 5,
           "cross_domain_by_direction": {},
           "cross_domain_relations": 0,
-          "largest_component": 3,
+          "largest_component": 4,
           "participating_by_scheme": {
-            "computer-science": 5,
-            "logic": 3
+            "computer-science": 9,
+            "logic": 7
           },
-          "participating_concepts": 8,
-          "relations": 5
+          "participating_concepts": 16,
+          "relations": 11
         },
         "lean4": {
           "by_predicate": {
@@ -1787,9 +1793,26 @@
           },
           "participating_concepts": 44,
           "relations": 35
+        },
+        "tcslib": {
+          "by_predicate": {
+            "https://curricula.live/id/formal-sciences/vocab/uses": 1
+          },
+          "component_size_histogram": {
+            "2": 1
+          },
+          "components_with_edges": 1,
+          "cross_domain_by_direction": {},
+          "cross_domain_relations": 0,
+          "largest_component": 2,
+          "participating_by_scheme": {
+            "computer-science": 2
+          },
+          "participating_concepts": 2,
+          "relations": 1
         }
       },
-      "relations": 756,
+      "relations": 763,
       "relations_by_predicate": {
         "https://curricula.live/id/formal-sciences/vocab/analyzes": 6,
         "https://curricula.live/id/formal-sciences/vocab/appliesToModel": 24,
@@ -1797,7 +1820,7 @@
         "https://curricula.live/id/formal-sciences/vocab/documentsEvaluationOutput": 1,
         "https://curricula.live/id/formal-sciences/vocab/estimates": 4,
         "https://curricula.live/id/formal-sciences/vocab/executesImplementation": 1,
-        "https://curricula.live/id/formal-sciences/vocab/guarantees": 11,
+        "https://curricula.live/id/formal-sciences/vocab/guarantees": 14,
         "https://curricula.live/id/formal-sciences/vocab/hasApproximation": 4,
         "https://curricula.live/id/formal-sciences/vocab/hasDiscretization": 11,
         "https://curricula.live/id/formal-sciences/vocab/hasEvaluationComponent": 2,
@@ -1814,11 +1837,11 @@
         "https://curricula.live/id/formal-sciences/vocab/recognizesExactly": 6,
         "https://curricula.live/id/formal-sciences/vocab/reportsEvaluationMeasure": 1,
         "https://curricula.live/id/formal-sciences/vocab/represents": 21,
-        "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 14,
-        "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 19,
+        "https://curricula.live/id/formal-sciences/vocab/requiresAssumption": 15,
+        "https://curricula.live/id/formal-sciences/vocab/requiresPremise": 20,
         "https://curricula.live/id/formal-sciences/vocab/solves": 53,
-        "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 9,
-        "https://curricula.live/id/formal-sciences/vocab/uses": 290,
+        "https://curricula.live/id/formal-sciences/vocab/supportsOperation": 10,
+        "https://curricula.live/id/formal-sciences/vocab/uses": 291,
         "https://curricula.live/id/formal-sciences/vocab/usesReferenceDistribution": 20
       },
       "reviewed_passage_evidence_modes": {
@@ -1949,7 +1972,7 @@
           "unresolved": 10
         },
         "requiresPremise": {
-          "scope_supported": 15,
+          "scope_supported": 16,
           "unresolved": 4
         },
         "solves": {
@@ -2481,17 +2504,18 @@
           "subject": "https://curricula.live/id/formal-sciences/concept/two-sat-implication-graph-algorithm"
         }
       ],
-      "reviewed_subjects": 132,
+      "reviewed_subjects": 152,
       "role_counts": {
-        "Algorithm": 5,
-        "Assumption": 3,
+        "Algorithm": 10,
+        "Assumption": 5,
+        "Formalism": 4,
         "Implementation": 1,
         "Method": 11,
         "Model": 11,
         "Problem": 2,
         "Property": 36,
-        "Result": 35,
-        "Structure": 36
+        "Result": 41,
+        "Structure": 39
       },
       "unclassified_subjects": 2946,
       "unconstrained_predicates": [
@@ -2549,7 +2573,7 @@
     "staged_triples": 1113204,
     "taxonomic_connectivity": {
       "component_size_histogram": {
-        "1433": 1,
+        "1453": 1,
         "1645": 1
       },
       "components_with_edges": 2,
@@ -2560,13 +2584,13 @@
       "cross_domain_relations": 2,
       "largest_component": 1645,
       "participating_by_scheme": {
-        "computer-science": 1230,
-        "logic": 203,
+        "computer-science": 1241,
+        "logic": 212,
         "mathematics": 1149,
         "statistics": 496
       },
-      "participating_concepts": 3078,
-      "relations": 3198
+      "participating_concepts": 3098,
+      "relations": 3218
     },
     "validation_findings": 0
   },
