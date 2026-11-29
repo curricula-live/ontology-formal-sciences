@@ -1389,6 +1389,36 @@
       ],
       "role": "property",
       "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c7652",
+      "rationale": "The declaration specializes decision trees to bit-coordinate questions and Boolean leaves.",
+      "ref": [
+        "tcslib",
+        "DecisionTree"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-input-decision-tree",
+      "rationale": "Evaluates one of the two subtrees according to the selected input bit.",
+      "ref": [
+        "tcslib",
+        "DecisionTree.eval"
+      ],
+      "role": "implementation",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-input-decision-tree",
+      "rationale": "The full tree computes the given function when the supplied prefix agrees with the evaluated input.",
+      "ref": [
+        "tcslib",
+        "DecisionTree.buildFull_eval"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -3486,6 +3516,118 @@
         "ComplexityTheory.P_eq_BPP"
       ],
       "role": "Problem"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A finite binary tree that branches on selected Boolean input coordinates and returns a Boolean at each leaf.",
+      "domain": "computer-science",
+      "id": "boolean-input-decision-tree",
+      "label": "Boolean-input decision tree",
+      "parent": "opencs-c7652",
+      "rationale": "The Lean model indexes inputs by a finite size and permits repeated queries along a path.",
+      "ref": [
+        "tcslib",
+        "DecisionTree"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The smallest maximum root-to-leaf depth among Boolean-input decision trees computing a given Boolean function.",
+      "domain": "computer-science",
+      "id": "boolean-function-decision-tree-complexity",
+      "label": "Boolean decision tree complexity",
+      "parent": "boolean-input-decision-tree",
+      "rationale": "The minimization is over the pinned source model allowing repeated coordinate queries.",
+      "ref": [
+        "tcslib",
+        "dtDepth"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A function taking a fixed-length tuple of Boolean values and returning a real number.",
+      "domain": "mathematics",
+      "id": "real-valued-boolean-cube-function",
+      "label": "Real-valued function on the Boolean cube",
+      "parent": "discrete-mathematics",
+      "rationale": "The source uses functions from a finite index type to Bool for cube points.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.BooleanFunc"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The inner product of a real-valued Boolean-cube function with the Walsh character indexed by a subset of coordinates.",
+      "domain": "mathematics",
+      "id": "fourier-walsh-coefficient",
+      "label": "Fourier–Walsh coefficient",
+      "parent": "ontomath-pro-e2975",
+      "rationale": "The source inner product is the uniform average of the product over the Boolean cube.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.fourierCoeff"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A real-valued function on a finite Boolean cube equals the sum of its Fourier–Walsh coefficients times the matching Walsh characters.",
+      "domain": "mathematics",
+      "id": "fourier-walsh-expansion",
+      "label": "Fourier–Walsh expansion on the Boolean cube",
+      "parent": "ontomath-pro-e2975",
+      "rationale": "The compiled theorem states pointwise evaluation at every cube point.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.walsh_expansion"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The uniform mean square of a real-valued function on a finite Boolean cube equals the sum of the squares of its Fourier–Walsh coefficients.",
+      "domain": "mathematics",
+      "id": "fourier-walsh-parseval-identity",
+      "label": "Parseval identity for Fourier–Walsh coefficients",
+      "parent": "fourier-walsh-expansion",
+      "rationale": "The theorem compares the source inner product of the function with itself against the finite coefficient sum.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.parseval"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The uniform average of one quarter of the squared difference in function value obtained by flipping a selected input bit.",
+      "domain": "mathematics",
+      "id": "boolean-coordinate-influence",
+      "label": "Coordinate influence on the Boolean cube",
+      "parent": "real-valued-boolean-cube-function",
+      "rationale": "The formula applies to real-valued functions with the source uniform measure.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.influence"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The size of a block code is bounded by the volume of the ambient space divided by the volume of a Hamming ball of radius floor of one half of the minimum distance minus one half.",
+      "domain": "computer-science",
+      "id": "hamming-sphere-packing-bound",
+      "label": "Hamming sphere-packing bound for codes",
+      "parent": "opencs-c18626",
+      "rationale": "The compiled bound assumes positive attained minimum distance over a finite field with at least two elements.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_bound"
+      ],
+      "role": "Result"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -4616,6 +4758,78 @@
         "singleton-bound",
         "requiresPremise",
         "code-minimum-hamming-distance"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "dtDepth"
+      ],
+      "scope": "The minimized cost is the depth of a tree that computes the Boolean function.",
+      "statement": [
+        "boolean-function-decision-tree-complexity",
+        "uses",
+        "boolean-input-decision-tree"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.walsh_expansion"
+      ],
+      "scope": "Each term uses the coefficient indexed by its Walsh character.",
+      "statement": [
+        "fourier-walsh-expansion",
+        "skos:related",
+        "fourier-walsh-coefficient"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.walsh_expansion"
+      ],
+      "scope": "The expansion holds pointwise for real-valued functions on the finite Boolean cube.",
+      "statement": [
+        "fourier-walsh-expansion",
+        "skos:related",
+        "real-valued-boolean-cube-function"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.parseval"
+      ],
+      "scope": "The coefficient squares are summed over all finite subsets of coordinates.",
+      "statement": [
+        "fourier-walsh-parseval-identity",
+        "skos:related",
+        "fourier-walsh-coefficient"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_bound"
+      ],
+      "scope": "The bound assumes the code has the specified positive attained minimum distance.",
+      "statement": [
+        "hamming-sphere-packing-bound",
+        "requiresPremise",
+        "code-minimum-hamming-distance"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_bound"
+      ],
+      "scope": "The denominator is the volume of a Hamming ball at the source packing radius.",
+      "statement": [
+        "hamming-sphere-packing-bound",
+        "skos:related",
+        "codeword-hamming-ball"
       ]
     }
   ]

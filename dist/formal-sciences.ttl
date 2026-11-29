@@ -422,6 +422,12 @@
 <https://curricula.live/id/formal-sciences/concept/boolean-biconditional> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/boolean-biconditional> <http://www.w3.org/2004/02/skos/core#prefLabel> "Boolean biconditional"@en .
 <https://curricula.live/id/formal-sciences/concept/boolean-biconditional> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/material-biconditional-identity> .
+<https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> .
+<https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <http://www.w3.org/2004/02/skos/core#definition> "The uniform average of one quarter of the squared difference in function value obtained by flipping a selected input bit."@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <http://www.w3.org/2004/02/skos/core#prefLabel> "Coordinate influence on the Boolean cube"@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
 <https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law> <http://www.w3.org/2004/02/skos/core#definition> "Applying Boolean negation twice returns the original truth value."@en .
@@ -446,6 +452,19 @@
 <https://curricula.live/id/formal-sciences/concept/boolean-formula> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
 <https://curricula.live/id/formal-sciences/concept/boolean-formula> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/boolean-formula> <http://www.w3.org/2004/02/skos/core#prefLabel> "Boolean formula"@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> .
+<https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> <http://www.w3.org/2004/02/skos/core#definition> "The smallest maximum root-to-leaf depth among Boolean-input decision trees computing a given Boolean function."@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> <http://www.w3.org/2004/02/skos/core#prefLabel> "Boolean decision tree complexity"@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> .
+<https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c7652> .
+<https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> <http://www.w3.org/2004/02/skos/core#definition> "A finite binary tree that branches on selected Boolean input coordinates and returns a Boolean at each leaf."@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> <http://www.w3.org/2004/02/skos/core#prefLabel> "Boolean-input decision tree"@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
 <https://curricula.live/id/formal-sciences/concept/boolean-nand> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/boolean-nand> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
 <https://curricula.live/id/formal-sciences/concept/boolean-nand> <http://www.w3.org/2004/02/skos/core#definition> "Negation of a conjunction of Boolean inputs."@en .
@@ -1772,6 +1791,27 @@
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fourier–Motzkin elimination"@en .
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <https://curricula.live/id/formal-sciences/vocab/solves> <https://curricula.live/id/formal-sciences/concept/linear-rational-conjunction-feasibility> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2975> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/2004/02/skos/core#definition> "The inner product of a real-valued Boolean-cube function with the Walsh character indexed by a subset of coordinates."@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fourier–Walsh coefficient"@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2975> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <http://www.w3.org/2004/02/skos/core#definition> "A real-valued function on a finite Boolean cube equals the sum of its Fourier–Walsh coefficients times the matching Walsh characters."@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fourier–Walsh expansion on the Boolean cube"@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-parseval-identity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-parseval-identity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/fourier-walsh-expansion> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-parseval-identity> <http://www.w3.org/2004/02/skos/core#definition> "The uniform mean square of a real-valued function on a finite Boolean cube equals the sum of the squares of its Fourier–Walsh coefficients."@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-parseval-identity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-parseval-identity> <http://www.w3.org/2004/02/skos/core#prefLabel> "Parseval identity for Fourier–Walsh coefficients"@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-parseval-identity> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> .
+<https://curricula.live/id/formal-sciences/concept/fourier-walsh-parseval-identity> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/monoid> .
 <https://curricula.live/id/formal-sciences/concept/free-monoid> <http://www.w3.org/2004/02/skos/core#definition> "The monoid of finite words on a generating set, with concatenation as multiplication and the empty word as identity."@en .
@@ -1931,6 +1971,14 @@
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computability-theory> .
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Halting problem"@en .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#definition> "The size of a block code is bounded by the volume of the ambient space divided by the volume of a Hamming ball of radius floor of one half of the minimum distance minus one half."@en .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hamming sphere-packing bound for codes"@en .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> .
 <https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/hash-table-key-value-map> .
 <https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/2004/02/skos/core#definition> "A compatibility condition requiring Boolean equality of two keys to imply equality of their hash values."@en .
@@ -11827,6 +11875,12 @@
 <https://curricula.live/id/formal-sciences/concept/real-sine> <http://www.w3.org/2004/02/skos/core#prefLabel> "Real sine function"@en .
 <https://curricula.live/id/formal-sciences/concept/real-sine> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/real-sine-addition> .
 <https://curricula.live/id/formal-sciences/concept/real-sine> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/real-sine-oddness> .
+<https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> .
+<https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> <http://www.w3.org/2004/02/skos/core#definition> "A function taking a fixed-length tuple of Boolean values and returning a real number."@en .
+<https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> <http://www.w3.org/2004/02/skos/core#prefLabel> "Real-valued function on the Boolean cube"@en .
+<https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/recurrence-relation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/recurrence-relation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> .
 <https://curricula.live/id/formal-sciences/concept/recurrence-relation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .

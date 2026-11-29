@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "c2dbeb53c090ef018153b81305660b7c7e179b8cbc24175606b4d311319d4402",
+  "decisions_sha256": "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -2242,6 +2242,86 @@
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
+      "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
+      "kind": "abbreviation",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "name": "BooleanAnalysis.BooleanFunc",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "ℕ → Type",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Basic.lean"
+    },
+    {
+      "fingerprint": "98d255b74d9ba5a390807afe700192e4e5795419db2c9b70bea3bc29b641152d",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "name": "BooleanAnalysis.fourierCoeff",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → BooleanAnalysis.BooleanFunc n → Finset (Fin n) → ℝ",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Basic.lean"
+    },
+    {
+      "fingerprint": "ba00799829aeb67c39fabc5cf7418226f68293cf1cf665703920ac6a23b347ec",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "name": "BooleanAnalysis.influence",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → Fin n → BooleanAnalysis.BooleanFunc n → ℝ",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Basic.lean"
+    },
+    {
+      "fingerprint": "4d6460f51aa0308f40f26357b5d7710b99ba66dbd3b2def66db9310b151efeb0",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "name": "BooleanAnalysis.parseval",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n),\n  BooleanAnalysis.innerProduct f f = ∑ S, BooleanAnalysis.fourierCoeff f S ^ 2",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Basic.lean"
+    },
+    {
+      "fingerprint": "3ae6bb4476ac01b673a081156ace8658963e45ad55084e31d09ad6da050b4bb8",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "name": "BooleanAnalysis.walsh_expansion",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n) (x : BooleanAnalysis.BoolCube n),\n  f x = ∑ S, BooleanAnalysis.fourierCoeff f S * BooleanAnalysis.chiS S x",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Basic.lean"
+    },
+    {
+      "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
+      "kind": "inductive",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "name": "DecisionTree",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "ℕ → Type",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/DecisionTree.lean"
+    },
+    {
+      "fingerprint": "c7c0e2cd24f622426041d25d9f4620897528c07e4826c8e8375cfe049c38f735",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "name": "DecisionTree.buildFull_eval",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool),\n  ∀ k ≤ n,\n    ∀ (acc x : Fin n → Bool), (∀ (i : Fin n), ↑i < k → acc i = x i) → (DecisionTree.buildFull f k acc).eval x = f x",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/DecisionTree.lean"
+    },
+    {
+      "fingerprint": "f9688e96b7307fb2d61d0847916749a71180f1db6f636382b282abca4a09dc94",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "name": "DecisionTree.eval",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → DecisionTree n → (Fin n → Bool) → Bool",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/DecisionTree.lean"
+    },
+    {
       "fingerprint": "1826bb35363753e6567aa3ae3da09427261b959178817a5a8689efde367f4aa6",
       "kind": "abbreviation",
       "module": "TCSlib.ErrorCorrectingCodes.Basic",
@@ -2310,6 +2390,16 @@
       "source": "tcslib",
       "statement": "{α : Type u_1} →\n  [inst : Fintype α] →\n    [inst_1 : DecidableEq α] →\n      {n : ℕ} → ℕ → ErrorCorrectingCodes.Codeword n α → Finset (ErrorCorrectingCodes.Codeword n α)",
       "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/Basic.lean"
+    },
+    {
+      "fingerprint": "4b14e94e0561f6fc05d67b5d712a91cbd805176e0920ea6136ff78a9f6761210",
+      "kind": "theorem",
+      "module": "TCSlib.ErrorCorrectingCodes.HammingBound",
+      "name": "ErrorCorrectingCodes.Codeword.hamming_bound",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [Nonempty α] [inst_2 : DecidableEq α] [Field α] (n d : ℕ)\n  (C : ErrorCorrectingCodes.Codeword.Code n α),\n  ErrorCorrectingCodes.Codeword.distance C d →\n    Fintype.card α > 1 →\n      0 < d →\n        Finset.card C ≤\n          Fintype.card α ^ n / ∑ i ∈ Finset.range (⌊(↑d - 1) / 2⌋₊ + 1), n.choose i * (Fintype.card α - 1) ^ i",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/HammingBound.lean"
     },
     {
       "fingerprint": "610ad5789589d5bc929e7e3e04439907d92126ad5b0ddb98f381af9ad517711f",
@@ -2440,6 +2530,16 @@
       "source": "tcslib",
       "statement": "{W : Nat} → List WordRAM.Instr → Nat → Nat → (Int → BitVec W) → Option (Bool × (Int → BitVec W))",
       "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Programs/WordRAM/Basic.lean"
+    },
+    {
+      "fingerprint": "e1883550f77e3208afa12dd52679ef8061eb024c5310e48a20311d9890a02568",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "name": "dtDepth",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → ((Fin n → Bool) → Bool) → ℕ",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/DecisionTree.lean"
     }
   ],
   "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",

@@ -1,0 +1,103 @@
+{
+  "workflow_run": 46302486433,
+  "workflow_job": 141470315101,
+  "draft_receipt": {
+    "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+    "asset_id": 809634174,
+    "asset_name": "d69b2730f2e3d2427786d0ef20bcb79b017e84390b44792bb3c505fcf1977c87-tcslib-reviewed-statements.json",
+    "sha256": "d69b2730f2e3d2427786d0ef20bcb79b017e84390b44792bb3c505fcf1977c87",
+    "bytes": 4489,
+    "round_trip_verified": true
+  },
+  "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+  "declarations": [
+    {
+      "name": "BooleanAnalysis.BooleanFunc",
+      "kind": "abbreviation",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "statement": "ℕ → Type",
+      "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
+      "verification": "compiled-declaration"
+    },
+    {
+      "name": "BooleanAnalysis.fourierCoeff",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "statement": "{n : ℕ} → BooleanAnalysis.BooleanFunc n → Finset (Fin n) → ℝ",
+      "fingerprint": "98d255b74d9ba5a390807afe700192e4e5795419db2c9b70bea3bc29b641152d",
+      "verification": "compiled-declaration"
+    },
+    {
+      "name": "BooleanAnalysis.influence",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "statement": "{n : ℕ} → Fin n → BooleanAnalysis.BooleanFunc n → ℝ",
+      "fingerprint": "ba00799829aeb67c39fabc5cf7418226f68293cf1cf665703920ac6a23b347ec",
+      "verification": "compiled-declaration"
+    },
+    {
+      "name": "BooleanAnalysis.parseval",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n),\n  BooleanAnalysis.innerProduct f f = ∑ S, BooleanAnalysis.fourierCoeff f S ^ 2",
+      "fingerprint": "4d6460f51aa0308f40f26357b5d7710b99ba66dbd3b2def66db9310b151efeb0",
+      "verification": "compiled-theorem-with-body"
+    },
+    {
+      "name": "BooleanAnalysis.walsh_expansion",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Basic",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n) (x : BooleanAnalysis.BoolCube n),\n  f x = ∑ S, BooleanAnalysis.fourierCoeff f S * BooleanAnalysis.chiS S x",
+      "fingerprint": "3ae6bb4476ac01b673a081156ace8658963e45ad55084e31d09ad6da050b4bb8",
+      "verification": "compiled-theorem-with-body"
+    },
+    {
+      "name": "DecisionTree",
+      "kind": "inductive",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "statement": "ℕ → Type",
+      "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
+      "verification": "compiled-declaration"
+    },
+    {
+      "name": "DecisionTree.buildFull_eval",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "statement": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool),\n  ∀ k ≤ n,\n    ∀ (acc x : Fin n → Bool), (∀ (i : Fin n), ↑i < k → acc i = x i) → (DecisionTree.buildFull f k acc).eval x = f x",
+      "fingerprint": "c7c0e2cd24f622426041d25d9f4620897528c07e4826c8e8375cfe049c38f735",
+      "verification": "compiled-theorem-with-body"
+    },
+    {
+      "name": "DecisionTree.depth",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "statement": "{n : ℕ} → DecisionTree n → ℕ",
+      "fingerprint": "0cde112244a285e5f0329d87022ddd031c0341cd5b5082ea263eab4132ef12b9",
+      "verification": "compiled-declaration"
+    },
+    {
+      "name": "DecisionTree.eval",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "statement": "{n : ℕ} → DecisionTree n → (Fin n → Bool) → Bool",
+      "fingerprint": "f9688e96b7307fb2d61d0847916749a71180f1db6f636382b282abca4a09dc94",
+      "verification": "compiled-declaration"
+    },
+    {
+      "name": "ErrorCorrectingCodes.Codeword.hamming_bound",
+      "kind": "theorem",
+      "module": "TCSlib.ErrorCorrectingCodes.HammingBound",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [Nonempty α] [inst_2 : DecidableEq α] [Field α] (n d : ℕ)\n  (C : ErrorCorrectingCodes.Codeword.Code n α),\n  ErrorCorrectingCodes.Codeword.distance C d →\n    Fintype.card α > 1 →\n      0 < d →\n        Finset.card C ≤\n          Fintype.card α ^ n / ∑ i ∈ Finset.range (⌊(↑d - 1) / 2⌋₊ + 1), n.choose i * (Fintype.card α - 1) ^ i",
+      "fingerprint": "4b14e94e0561f6fc05d67b5d712a91cbd805176e0920ea6136ff78a9f6761210",
+      "verification": "compiled-theorem-with-body"
+    },
+    {
+      "name": "dtDepth",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "statement": "{n : ℕ} → ((Fin n → Bool) → Bool) → ℕ",
+      "fingerprint": "e1883550f77e3208afa12dd52679ef8061eb024c5310e48a20311d9890a02568",
+      "verification": "compiled-declaration"
+    }
+  ]
+}
