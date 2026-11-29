@@ -1,0 +1,93 @@
+{
+  "workflow_run": 46301883923,
+  "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+  "lean_version": "4.25.0",
+  "profiles": {
+    "codes": {
+      "job_id": 141468406753,
+      "modules": [
+        "TCSlib.ErrorCorrectingCodes.Entropy",
+        "TCSlib.ErrorCorrectingCodes.GilbertVarshamov",
+        "TCSlib.ErrorCorrectingCodes.HammingBound"
+      ],
+      "check": {
+        "rdf_statements": 17478,
+        "declarations": 98,
+        "candidate_declarations": 13
+      },
+      "verification": {
+        "compiled-theorem-with-body": 96,
+        "compiled-declaration": 2
+      },
+      "draft_receipts": [
+        {
+          "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+          "asset_id": 809619444,
+          "asset_name": "f3ee1b6892570fbbc2b8b5060caa1c7b7bb4b17428955e2bca74bf172c0c164a-tcslib-codes-compiled.tar.gz",
+          "sha256": "f3ee1b6892570fbbc2b8b5060caa1c7b7bb4b17428955e2bca74bf172c0c164a",
+          "bytes": 2730693,
+          "round_trip_verified": true
+        },
+        {
+          "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+          "asset_id": 809623703,
+          "asset_name": "9fc525c01e65b6744c3e7847b6e806dfbab2e0722a257223151abfcc1f5d5a67-tcslib-codes-native-extraction.json",
+          "sha256": "9fc525c01e65b6744c3e7847b6e806dfbab2e0722a257223151abfcc1f5d5a67",
+          "bytes": 626393,
+          "round_trip_verified": true
+        },
+        {
+          "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+          "asset_id": 809623787,
+          "asset_name": "68419cb6d094c74fc113725228a1f722ab1a4a530d4ff9b9fc77bc8bfc450ece-tcslib-codes-extraction-check.json",
+          "sha256": "68419cb6d094c74fc113725228a1f722ab1a4a530d4ff9b9fc77bc8bfc450ece",
+          "bytes": 1526,
+          "round_trip_verified": true
+        }
+      ]
+    },
+    "boolean": {
+      "job_id": 141468406991,
+      "modules": [
+        "TCSlib.BooleanAnalysis.BLR.BoolFourier",
+        "TCSlib.BooleanAnalysis.Basic",
+        "TCSlib.BooleanAnalysis.DecisionTree"
+      ],
+      "check": {
+        "rdf_statements": 22111,
+        "declarations": 262,
+        "candidate_declarations": 103
+      },
+      "verification": {
+        "compiled-declaration": 86,
+        "compiled-theorem-with-body": 176
+      },
+      "draft_receipts": [
+        {
+          "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+          "asset_id": 809619299,
+          "asset_name": "a21f75b0859df98a87cf086d18642232a7b1e618b304fbf63ba420c8622fcc3a-tcslib-boolean-compiled.tar.gz",
+          "sha256": "a21f75b0859df98a87cf086d18642232a7b1e618b304fbf63ba420c8622fcc3a",
+          "bytes": 10243425,
+          "round_trip_verified": true
+        },
+        {
+          "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+          "asset_id": 809626681,
+          "asset_name": "e6934d2ad89a3be588c30af8a9c9b03ea8724975b245ac261172825545b31cf3-tcslib-boolean-native-extraction.json",
+          "sha256": "e6934d2ad89a3be588c30af8a9c9b03ea8724975b245ac261172825545b31cf3",
+          "bytes": 627716,
+          "round_trip_verified": true
+        },
+        {
+          "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+          "asset_id": 809626726,
+          "asset_name": "284e63460af72bd398d1bf102927801bfa8b7d32441ce0af58f4fa661819954e-tcslib-boolean-extraction-check.json",
+          "sha256": "284e63460af72bd398d1bf102927801bfa8b7d32441ce0af58f4fa661819954e",
+          "bytes": 1526,
+          "round_trip_verified": true
+        }
+      ]
+    }
+  }
+}
