@@ -7,6 +7,7 @@ from pipeline.contract import DIGEST
 from pipeline.curate.relations import statement_for
 
 LEDGER = ROOT / "reviews/quality/relation-revisions.json"
+MODULE_HISTORY = ROOT / "reviews/quality/formal-module-history.json"
 
 
 def archive(provenance, triple, disposition=None):
@@ -32,6 +33,8 @@ def retain_module(provenance, path, digest, statement=None):
 
 
 def apply_revisions(graph, provenance):
+    for path, digest in read(MODULE_HISTORY)["modules"].items():
+        retain_module(provenance, path, digest)
     rows = read(LEDGER)
     seen = set()
     for row in rows:

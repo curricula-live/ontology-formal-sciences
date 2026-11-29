@@ -1,5 +1,5 @@
 from pipeline.common import ROOT, checksum, read
-from pipeline.rc_review import generate, stratify
+from pipeline.rc_review import ACTIVE_PACKET, generate, stratify
 
 
 def test_strata_use_a_total_budget_and_stable_rank():
@@ -16,7 +16,7 @@ def test_strata_use_a_total_budget_and_stable_rank():
 def test_candidate_review_packet_is_reproducible_and_unassessed(tmp_path):
     directory = ROOT / "dist"
     generate(directory, tmp_path)
-    generated = ROOT / "reviews/quality/rc2"
+    generated = ACTIVE_PACKET
     for file in (generated / name for name in ("coverage.json", "independent-review.json")):
         assert (tmp_path / file.name).read_bytes() == file.read_bytes()
     packet = read(tmp_path / "independent-review.json")

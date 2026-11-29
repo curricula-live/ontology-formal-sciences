@@ -1,7 +1,7 @@
 {
   "artifacts": {
-    "formal-sciences.nq": "9466c002476b19adeb3a7ca2db0a46c15a4c24c604a5e06e714aba1d126f8cc8",
-    "formal-sciences.trig": "013de67b8bf351970e55645f2299ac062d1443332e203cd5bc8da6c53baa178e",
+    "formal-sciences.nq": "55756bb98188ea9a031183dd745fdc0453b91e3cbeb15aaaa61a01e44356b1af",
+    "formal-sciences.trig": "84c45f646f496ec169d92db0bfc865e8ae16f19a02f4e72848b24b982e9a661a",
     "formal-sciences.ttl": "987b577931dcf5de6f3e2994d096f8d2b101f28ef632a0018316f0c4217ec635",
     "source-alignments.trig": "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34",
     "validation-report.json": "53d08d3d3ba0eb867f1671cd1ae50c0254b5122d63db5c5d209e180c92008116"
@@ -13,7 +13,7 @@
     "alignments": 234,
     "asserted": 13624,
     "inferred": 3118,
-    "provenance": 19886
+    "provenance": 19897
   },
   "namespace": "https://curricula.live/id/formal-sciences/",
   "predicates": 45,
@@ -2429,10 +2429,12 @@
       "applies_to": [
         "native:openmath",
         "native:stato",
-        "passage:opendsa"
+        "passage:opendsa",
+        "passage:openstax-conditional",
+        "passage:d2l-gradient"
       ],
       "path": "NOTICE.md",
-      "sha256": "2910c059cc5bdc5b67deb360ec02191d142f833e228ef14cd9552e5d6d7e115a"
+      "sha256": "435adcba249db0a4d14ca41f45e8a875d2c816430739b70ce2c5fee79ab5cd34"
     },
     "project": {
       "authored_rdf_and_editorial_mappings": "CC-BY-4.0",
@@ -2874,7 +2876,7 @@
           "passage-fingerprints",
           "independent-editorial-assertions"
         ],
-        "disposition": "verified",
+        "disposition": "unresolved",
         "notice_or_source": "https://github.com/d2l-ai/d2l-en/blob/23d7a5aecceee57d1292c56e90cce307f183bb0a/LICENSE",
         "reviewed_passages": 1,
         "revision": "23d7a5aecceee57d1292c56e90cce307f183bb0a",
@@ -3024,7 +3026,7 @@
           "passage-fingerprints",
           "independent-editorial-assertions"
         ],
-        "disposition": "verified",
+        "disposition": "unresolved",
         "notice_or_source": "https://github.com/openstax/osbooks-introductory-statistics-bundle/blob/24e9884724b13baba2b8879d03103cccafc7e25d/LICENSE",
         "reviewed_passages": 1,
         "revision": "24e9884724b13baba2b8879d03103cccafc7e25d",

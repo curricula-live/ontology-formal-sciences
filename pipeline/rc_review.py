@@ -13,7 +13,8 @@ from pipeline.contract import read_json
 from pipeline.curate.relations import statement_for
 from pipeline.package_check import verify
 
-PLAN = ROOT / "reviews/quality/rc2-plan.json"
+PLAN = ROOT / "reviews/quality/rc3-plan.json"
+ACTIVE_PACKET = ROOT / "reviews/quality/semantic-expansion"
 
 
 def local(iri):
@@ -244,9 +245,9 @@ def coverage(manifest, data):
 def impact(old_package, new_package, plan):
     old_digest = plan["review_predecessor"]["manifest_sha256"]
     verify(old_package / "dist", old_digest)
-    previous = read(old_package / "reviews/quality/rc-v1/independent-review.json")
+    previous = read(old_package / plan["review_predecessor"]["packet_path"])
     if previous["manifest_sha256"] != old_digest:
-        raise ValueError("Reviewed packet does not match the pinned rc.1 package")
+        raise ValueError("Reviewed packet does not match its pinned predecessor package")
     before = dataset((old_package / "dist/formal-sciences.nq").read_bytes())
     after = dataset((new_package / "formal-sciences.nq").read_bytes())
     successor_changes(before, after)
@@ -283,7 +284,7 @@ def impact(old_package, new_package, plan):
                               "disposition": disposition(row)})
     return {"predecessor_manifest_sha256": old_digest,
             "manifest_sha256": checksum(new_package / "manifest.json"),
-            "scope": "Published rc.1 packet items. External item-level verdicts were not supplied.",
+            "scope": "Pinned predecessor packet items. External item-level verdicts were not supplied.",
             "counts": dict(Counter(row["disposition"] for row in items)), "items": items}
 
 
