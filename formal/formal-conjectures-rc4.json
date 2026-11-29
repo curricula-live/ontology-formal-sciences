@@ -1,0 +1,55 @@
+{
+  "workflow_run": 46300270656,
+  "workflow_job": 141463346836,
+  "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+  "lean_version": "4.33.1",
+  "native_module": "FormalConjectures.Millennium.PvsNP",
+  "source_metadata": {
+    "modules_scanned": 1902,
+    "annotations": {
+      "API": 762,
+      "test": 2821,
+      "textbook": 259,
+      "research solved": 3172,
+      "research open": 1922
+    }
+  },
+  "axiom_inspection": {
+    "source_reported_open": [
+      "ComplexityTheory.P_ne_NP",
+      "ComplexityTheory.NP_ne_coNP",
+      "ComplexityTheory.P_eq_BPP"
+    ],
+    "textbook": [
+      "ComplexityTheory.P_subset_NP",
+      "ComplexityTheory.P_subset_coNP"
+    ],
+    "all_five_depend_on": "sorryAx"
+  },
+  "draft_receipts": [
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809576346,
+      "asset_name": "ef7da2594b00cd90f86eceb44ec024b16e7d3d938d67023861b88d3e6bcb04c7-conjectures-complexity-compiled.tar.gz",
+      "sha256": "ef7da2594b00cd90f86eceb44ec024b16e7d3d938d67023861b88d3e6bcb04c7",
+      "bytes": 19707,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809576417,
+      "asset_name": "e9712fb12c3f5957b824e3a94761bacd4463cbbd9fb3be9faebc9b8f23325fbe-conjectures-native-status.txt",
+      "sha256": "e9712fb12c3f5957b824e3a94761bacd4463cbbd9fb3be9faebc9b8f23325fbe",
+      "bytes": 1207,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809576466,
+      "asset_name": "63a686adc78a9e82cb7a48a11371c829180a5ab7f59f64a04c988d7852945c46-conjectures-source-index.json",
+      "sha256": "63a686adc78a9e82cb7a48a11371c829180a5ab7f59f64a04c988d7852945c46",
+      "bytes": 5393114,
+      "round_trip_verified": true
+    }
+  ]
+}
