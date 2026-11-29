@@ -1,0 +1,715 @@
+{
+  "additional_deduplication_and_deferral": [
+    {
+      "canonical": "monoid",
+      "decision": "reuse existing",
+      "declaration": "Monoid",
+      "rationale": "The existing concept already has a reviewed formal definition in the baseline ledger.",
+      "source": "mathlib4"
+    },
+    {
+      "canonical": "causal-consistency",
+      "decision": "reuse existing",
+      "declaration": "Cslib.DistributedConsistency.AbstractExecution.CausalConsistency",
+      "rationale": "The formal model specializes the existing consistency notion. The ledger records its scoped formalization.",
+      "source": "cslib"
+    },
+    {
+      "canonical": "binary-heap",
+      "decision": "reject defining alignment",
+      "declaration": "Array.toBinaryHeap",
+      "rationale": "This operation constructs the data structure. The carrier is Batteries.BinaryHeap.",
+      "source": "batteries"
+    },
+    {
+      "canonical": "finite-word-transducer",
+      "decision": "defer exact role",
+      "declaration": "Cslib.Automata.Transducer.Translates",
+      "rationale": "The abstract relation leaves run semantics to instances. The candidate remains visible for the next review.",
+      "source": "cslib"
+    }
+  ],
+  "basis": "AI-assisted editorial sample checked against pinned native signatures and declaration documentation. Both ranking runs used the Assignment 002 corpus and the same expanded canonical graph.",
+  "initial_metrics": {
+    "artifact_or_private": {
+      "batteries": 4944,
+      "cslib": 10083,
+      "lean-core": 116517,
+      "lean-std": 22893,
+      "mathlib4": 122382
+    },
+    "canonical_candidates": {
+      "bytes": 124039,
+      "lines": 3051,
+      "logical_bytes": 918036,
+      "logical_sha256": "424657948cad1eac6dda62fd5f7d43cf565e357bc7f11775e80db97d808cc930",
+      "path": "canonical-candidates.jsonl.gz",
+      "sha256": "f8e41c114382dbafc0b92c66b4c1203070e2d6b0ba5c5d2f3489b8d5c74cfa27"
+    },
+    "canonical_coverage": {
+      "https://curricula.live/id/formal-sciences/scheme/computer-science": {
+        "candidate": 47,
+        "no-ranked-candidate": 1163,
+        "retired": 1
+      },
+      "https://curricula.live/id/formal-sciences/scheme/logic": {
+        "candidate": 20,
+        "no-ranked-candidate": 178
+      },
+      "https://curricula.live/id/formal-sciences/scheme/mathematics": {
+        "candidate": 120,
+        "no-ranked-candidate": 1026
+      },
+      "https://curricula.live/id/formal-sciences/scheme/statistics": {
+        "candidate": 19,
+        "no-ranked-candidate": 477
+      }
+    },
+    "canonical_sha256": "4ffa93c140c35a33cd0fc994bbb42f6530ef01cf259512a25a5d5399d31e8e38",
+    "declarations_scanned": {
+      "batteries": 7106,
+      "cslib": 16891,
+      "lean-core": 161700,
+      "lean-std": 50852,
+      "mathlib4": 269541
+    },
+    "families": {
+      "existing-concept-hints": 731,
+      "possible-new-family": 6303
+    },
+    "family_candidates": {
+      "bytes": 2967380,
+      "lines": 7034,
+      "logical_bytes": 19406294,
+      "logical_sha256": "1096c52b4d438e790ae5c2b105d09c6d7ca1677d4c95b83646bf4fdb7edf687f",
+      "path": "declaration-families.jsonl.gz",
+      "sha256": "724dfe7509f9cf0850870812d844ca001800fa18652b86bb2e1ad96c1ab6fe99"
+    },
+    "formal_dependency_hints": 58538,
+    "generation": "a1cd1e1967914241e865533e8db0d2c61dc016408a493a733ad4c6d49479bdd7",
+    "per_concept": 8,
+    "public_groupable": {
+      "batteries": 2145,
+      "cslib": 6316,
+      "lean-core": 44131,
+      "lean-std": 27523,
+      "mathlib4": 146833
+    }
+  },
+  "initial_verdicts": {
+    "direct": 2,
+    "implementation-artifact": 1,
+    "scoped-support": 10,
+    "wrong-scope": 3,
+    "wrong-sense": 8
+  },
+  "limits": "Small diagnostic sample. The ranking was refined using these results. The paired sample measures a tradeoff and is not an independent precision or recall estimate for the full corpus.",
+  "refined_metrics": {
+    "artifact_or_private": {
+      "batteries": 4944,
+      "cslib": 10083,
+      "lean-core": 117225,
+      "lean-std": 22013,
+      "mathlib4": 122391
+    },
+    "canonical_candidates": {
+      "bytes": 112232,
+      "lines": 3051,
+      "logical_bytes": 877180,
+      "logical_sha256": "7393a77aa53ae04355dfad3c475241084aeed549d39fbe385eecfe7e27ea05b0",
+      "path": "canonical-candidates.jsonl.gz",
+      "sha256": "dfbddd2cbb6b605283a74148a38cb736fb82101fa38cf0a34410d3d6ea8422c9"
+    },
+    "canonical_coverage": {
+      "https://curricula.live/id/formal-sciences/scheme/computer-science": {
+        "candidate": 28,
+        "no-ranked-candidate": 1182,
+        "retired": 1
+      },
+      "https://curricula.live/id/formal-sciences/scheme/logic": {
+        "candidate": 15,
+        "no-ranked-candidate": 183
+      },
+      "https://curricula.live/id/formal-sciences/scheme/mathematics": {
+        "candidate": 116,
+        "no-ranked-candidate": 1030
+      },
+      "https://curricula.live/id/formal-sciences/scheme/statistics": {
+        "candidate": 15,
+        "no-ranked-candidate": 481
+      }
+    },
+    "canonical_sha256": "4ffa93c140c35a33cd0fc994bbb42f6530ef01cf259512a25a5d5399d31e8e38",
+    "declarations_scanned": {
+      "batteries": 7106,
+      "cslib": 16891,
+      "lean-core": 161700,
+      "lean-std": 50852,
+      "mathlib4": 269541
+    },
+    "families": {
+      "existing-concept-hints": 576,
+      "possible-new-family": 6459
+    },
+    "family_candidates": {
+      "bytes": 2959455,
+      "lines": 7035,
+      "logical_bytes": 19371192,
+      "logical_sha256": "4abfa1134b34a4ec7d157ce77d5a00629d4b0b3b16cff619925bdba8f53300ae",
+      "path": "declaration-families.jsonl.gz",
+      "sha256": "9c29d5c05ad6f32bf461484c40211c622c042d3e229d1a8018d5b2d9b4276908"
+    },
+    "formal_dependency_hints": 58392,
+    "generation": "a1cd1e1967914241e865533e8db0d2c61dc016408a493a733ad4c6d49479bdd7",
+    "per_concept": 8,
+    "public_groupable": {
+      "batteries": 2145,
+      "cslib": 6316,
+      "lean-core": 43431,
+      "lean-std": 28356,
+      "mathlib4": 146824
+    }
+  },
+  "retained_verdicts": {
+    "direct": 2,
+    "scoped-support": 8,
+    "wrong-scope": 3,
+    "wrong-sense": 2
+  },
+  "sample": [
+    {
+      "concept": "opencs-c42685",
+      "initial": {
+        "fingerprint": "0ade22e00444d3da62c501e3c4c72e2199be1b3297e6ddb941433d48d1b6f56b",
+        "kind": "theorem",
+        "module": "Mathlib.Algebra.Field.Basic",
+        "name": "DivisionRing.isDomain",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "label": "Domain (software engineering)",
+      "rationale": "The declaration concerns an algebraic integral domain.",
+      "refined": null,
+      "scheme": "computer-science",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "opencs-c29868",
+      "initial": {
+        "fingerprint": "f3f5dbee72e5c8283e808064cca7df95b115db8fbc3a45f57c84b22cf91a5164",
+        "kind": "definition",
+        "module": "Init.Omega.LinearCombo",
+        "name": "Lean.Omega.LinearCombo.isAtom",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 6,
+        "source": "lean-core"
+      },
+      "label": "Atom (programming language)",
+      "rationale": "The declaration identifies a particular mathematical linear combination in the Omega tactic.",
+      "refined": null,
+      "scheme": "computer-science",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "opencs-c20208",
+      "initial": {
+        "fingerprint": "6cb6de259036f5a6e8de0c6d86c7d2a9d4a3e377344e00e670456805bc84fd94",
+        "kind": "inductive",
+        "module": "Cslib.Crypto.Protocols.Commitment.Scheme",
+        "name": "Cslib.Crypto.Protocols.Commitment.Scheme",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 6,
+        "source": "cslib"
+      },
+      "label": "Scheme (programming language)",
+      "rationale": "The declaration specifies a cryptographic commitment scheme.",
+      "refined": null,
+      "scheme": "computer-science",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "opencs-c10219",
+      "initial": {
+        "fingerprint": "b2ef230e7f4f315a28cdcc863028da31f7110f3209feb76e76fed0f37b3d8580",
+        "kind": "definition",
+        "module": "Lean.PrettyPrinter.Formatter",
+        "name": "Lean.PrettyPrinter.OneLine.continuation",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 6,
+        "source": "lean-core"
+      },
+      "label": "Continuation",
+      "rationale": "The identifier is a pretty-printing string, with no continuation semantics.",
+      "refined": null,
+      "scheme": "computer-science",
+      "verdict": "implementation-artifact"
+    },
+    {
+      "concept": "opencs-c42615",
+      "initial": {
+        "fingerprint": "1bde85f78a6d958dde41dc0c9dcd0c2a2026c02e51ddff9832014fb38c8f578d",
+        "kind": "theorem",
+        "module": "Cslib.Algorithms.Lean.Query.Sort.LowerBound",
+        "name": "Cslib.Query.IsSort.lowerBound_infinite",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 6,
+        "source": "cslib"
+      },
+      "label": "Comparison sort",
+      "rationale": "The theorem bounds comparison-query sorting in an infinite type.",
+      "refined": {
+        "fingerprint": "1bde85f78a6d958dde41dc0c9dcd0c2a2026c02e51ddff9832014fb38c8f578d",
+        "kind": "theorem",
+        "module": "Cslib.Algorithms.Lean.Query.Sort.LowerBound",
+        "name": "Cslib.Query.IsSort.lowerBound_infinite",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 6,
+        "source": "cslib"
+      },
+      "scheme": "computer-science",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "opencs-c34810",
+      "initial": {
+        "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+        "kind": "inductive",
+        "module": "Init.Prelude",
+        "name": "Complement",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 6,
+        "source": "lean-core"
+      },
+      "label": "Complement (complexity)",
+      "rationale": "The polymorphic complement notation does not define the complement class in complexity theory.",
+      "refined": null,
+      "scheme": "computer-science",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "opencs-c43008",
+      "initial": {
+        "fingerprint": "65ca4dcf4e8e6c0c0cd3a4fe5849e95deaf8050b3e264455a54645f21ee4556a",
+        "kind": "definition",
+        "module": "Cslib.Logics.Propositional.NaturalDeduction.Lemmas",
+        "name": "Cslib.Logic.PL.NaturalDeduction.byContra",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 6,
+        "source": "cslib"
+      },
+      "label": "Proof by contradiction",
+      "rationale": "This is the classical contradiction rule as derived in natural deduction.",
+      "refined": {
+        "fingerprint": "65ca4dcf4e8e6c0c0cd3a4fe5849e95deaf8050b3e264455a54645f21ee4556a",
+        "kind": "definition",
+        "module": "Cslib.Logics.Propositional.NaturalDeduction.Lemmas",
+        "name": "Cslib.Logic.PL.NaturalDeduction.byContra",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 6,
+        "source": "cslib"
+      },
+      "scheme": "logic",
+      "verdict": "direct"
+    },
+    {
+      "concept": "rewriting-normal-form",
+      "initial": {
+        "fingerprint": "19faa629050c22cc2817ce45634f5ad93f6dc8766c5673390c7b7018ed6c8253",
+        "kind": "theorem",
+        "module": "Cslib.Languages.CombinatoryLogic.Evaluation",
+        "name": "Cslib.SKI.unique_normal_form",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 6,
+        "source": "cslib"
+      },
+      "label": "Normal form (term rewriting)",
+      "rationale": "The theorem uses redex-free SKI terms as normal forms and establishes their uniqueness under the stated reduction.",
+      "refined": null,
+      "scheme": "logic",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "loop-invariant",
+      "initial": {
+        "fingerprint": "2352629a6e3ae9dfc2caf1132d96119e51d1c3bc84fe36f72eb7d575cbb57f2f",
+        "kind": "definition",
+        "module": "Std.WP.Gadget.ForIn",
+        "name": "Std.WP.Gadget.forInLoopWithInvariant",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 9,
+        "source": "lean-std"
+      },
+      "label": "Loop invariant",
+      "rationale": "The loop constructor takes the invariant consumed by Lean’s weakest-precondition generator.",
+      "refined": {
+        "fingerprint": "2352629a6e3ae9dfc2caf1132d96119e51d1c3bc84fe36f72eb7d575cbb57f2f",
+        "kind": "definition",
+        "module": "Std.WP.Gadget.ForIn",
+        "name": "Std.WP.Gadget.forInLoopWithInvariant",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 9,
+        "source": "lean-std"
+      },
+      "scheme": "logic",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "coinduction",
+      "initial": {
+        "fingerprint": "34e7d6d223095f532586a8347132ef86fc5bdc0b542c8c381eee7a3236cc35eb",
+        "kind": "theorem",
+        "module": "Mathlib.Data.Seq.Defs",
+        "name": "Stream'.Seq.coinduction",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "label": "Coinduction",
+      "rationale": "The witness gives one bisimulation-style coinduction principle for sequences.",
+      "refined": {
+        "fingerprint": "34e7d6d223095f532586a8347132ef86fc5bdc0b542c8c381eee7a3236cc35eb",
+        "kind": "theorem",
+        "module": "Mathlib.Data.Seq.Defs",
+        "name": "Stream'.Seq.coinduction",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "scheme": "logic",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "universal-type",
+      "initial": {
+        "fingerprint": "568ba93a5d5d39a236a7ed1707c0d53f483213b9fe2410ef635f08c43a0e6aca",
+        "kind": "theorem",
+        "module": "Mathlib.Algebra.Module.LocalizedModule.Basic",
+        "name": "IsLocalizedModule.is_universal",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 7,
+        "source": "mathlib4"
+      },
+      "label": "Universal type",
+      "rationale": "The universal property is that of module localization.",
+      "refined": null,
+      "scheme": "logic",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "type-theory",
+      "initial": {
+        "fingerprint": "f864ae3b0982e7f7a235efa0cbf5e3c5749ff3eeb0c2bbf4d77b104b55d676a3",
+        "kind": "abbreviation",
+        "module": "Cslib.Logics.Modal.Semantics",
+        "name": "Cslib.Logic.Modal.theory",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 7,
+        "source": "cslib"
+      },
+      "label": "Type theory",
+      "rationale": "The theory of a modal world is its set of satisfied propositions.",
+      "refined": null,
+      "scheme": "logic",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "ontomath-pro-e1166",
+      "initial": {
+        "fingerprint": "adad6cbd50b0babf483d768d53e264bbdcff4f53af9144ff5cc6eab68413e9f9",
+        "kind": "theorem",
+        "module": "Mathlib.Topology.Bases",
+        "name": "TopologicalSpace.SecondCountableTopology.to_separableSpace",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 10,
+        "source": "mathlib4"
+      },
+      "label": "Separable space",
+      "rationale": "Second countability supplies separability. The witness concerns a sufficient condition.",
+      "refined": {
+        "fingerprint": "adad6cbd50b0babf483d768d53e264bbdcff4f53af9144ff5cc6eab68413e9f9",
+        "kind": "theorem",
+        "module": "Mathlib.Topology.Bases",
+        "name": "TopologicalSpace.SecondCountableTopology.to_separableSpace",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 10,
+        "source": "mathlib4"
+      },
+      "scheme": "mathematics",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "ontomath-pro-e1221",
+      "initial": {
+        "fingerprint": "85770a84829671989fa559ac812ce4a6dbdc2a6e840b43204aa23f2897ffcf3c",
+        "kind": "theorem",
+        "module": "Mathlib.Analysis.MeanInequalities",
+        "name": "ENNReal.young_inequality",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 9,
+        "source": "mathlib4"
+      },
+      "label": "Young inequality",
+      "rationale": "Young product inequality here takes extended nonnegative reals and conjugate real exponents.",
+      "refined": {
+        "fingerprint": "85770a84829671989fa559ac812ce4a6dbdc2a6e840b43204aa23f2897ffcf3c",
+        "kind": "theorem",
+        "module": "Mathlib.Analysis.MeanInequalities",
+        "name": "ENNReal.young_inequality",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 9,
+        "source": "mathlib4"
+      },
+      "scheme": "mathematics",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "ontomath-pro-e276",
+      "initial": {
+        "fingerprint": "8808832e8fd0a60050d790135ac76f065fcc10178e146406aee3f54d205232b2",
+        "kind": "inductive",
+        "module": "Mathlib.Combinatorics.Quiver.Covering",
+        "name": "Prefunctor.IsCovering",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "label": "Covering",
+      "rationale": "This is a covering of quivers by a prefunctor.",
+      "refined": {
+        "fingerprint": "8808832e8fd0a60050d790135ac76f065fcc10178e146406aee3f54d205232b2",
+        "kind": "inductive",
+        "module": "Mathlib.Combinatorics.Quiver.Covering",
+        "name": "Prefunctor.IsCovering",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "scheme": "mathematics",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "ontomath-pro-e1163",
+      "initial": {
+        "fingerprint": "467b585efcfca13c1a88f7253084153e14e05a9477e6fa6b2c5191906dee1ceb",
+        "kind": "theorem",
+        "module": "Mathlib.Topology.Metrizable.Basic",
+        "name": "TopologicalSpace.DiscreteTopology.metrizableSpace",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 10,
+        "source": "mathlib4"
+      },
+      "label": "Metrizable space",
+      "rationale": "Discreteness gives a metrizability instance.",
+      "refined": {
+        "fingerprint": "467b585efcfca13c1a88f7253084153e14e05a9477e6fa6b2c5191906dee1ceb",
+        "kind": "theorem",
+        "module": "Mathlib.Topology.Metrizable.Basic",
+        "name": "TopologicalSpace.DiscreteTopology.metrizableSpace",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 10,
+        "source": "mathlib4"
+      },
+      "scheme": "mathematics",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "chinese-remainder-theorem",
+      "initial": {
+        "fingerprint": "25a8e45db145012620f286b3d305f89ce626f94d7bfed8ac3967de236eaac8ef",
+        "kind": "theorem",
+        "module": "Mathlib.RingTheory.Ideal.Quotient.Operations",
+        "name": "Ideal.exists_forall_sub_mem_ideal",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "label": "Chinese remainder theorem",
+      "rationale": "The theorem supplies simultaneous congruence existence for pairwise comaximal ideals.",
+      "refined": {
+        "fingerprint": "25a8e45db145012620f286b3d305f89ce626f94d7bfed8ac3967de236eaac8ef",
+        "kind": "theorem",
+        "module": "Mathlib.RingTheory.Ideal.Quotient.Operations",
+        "name": "Ideal.exists_forall_sub_mem_ideal",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "scheme": "mathematics",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "irreducible-polynomial",
+      "initial": {
+        "fingerprint": "4782d3495e0a5d7c5750d2360e3e19a73de21732ee6f0fa1d7d0b6ddcf831728",
+        "kind": "definition",
+        "module": "Mathlib.RingTheory.AdjoinRoot",
+        "name": "AdjoinRoot.powerBasis",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "label": "Irreducible polynomial over a field",
+      "rationale": "The theorem requires a nonzero polynomial and supplies a power basis. Irreducibility is absent.",
+      "refined": {
+        "fingerprint": "4782d3495e0a5d7c5750d2360e3e19a73de21732ee6f0fa1d7d0b6ddcf831728",
+        "kind": "definition",
+        "module": "Mathlib.RingTheory.AdjoinRoot",
+        "name": "AdjoinRoot.powerBasis",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "scheme": "mathematics",
+      "verdict": "wrong-scope"
+    },
+    {
+      "concept": "stato-0000242",
+      "initial": {
+        "fingerprint": "7a1f88aa17fa6bcee4591bea2a60662ffbf11c30d3b790f1fa11a6fb95340bb4",
+        "kind": "definition",
+        "module": "Cslib.MachineLearning.PACLearning.Defs",
+        "name": "Cslib.MachineLearning.PACLearning.error",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "score": 6,
+        "source": "cslib"
+      },
+      "label": "Error (statistical models)",
+      "rationale": "The definition is the zero-one prediction error of a hypothesis in a learning model.",
+      "refined": null,
+      "scheme": "statistics",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "conditional-probability",
+      "initial": {
+        "fingerprint": "027d3ce5c242eb2494c224a03bd5f1467d47723f5842d02edd08439cbcac5ad8",
+        "kind": "definition",
+        "module": "Mathlib.Probability.ConditionalProbability",
+        "name": "ProbabilityTheory.cond",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "label": "Conditional probability",
+      "rationale": "The witness is the normalized restriction operation on a supplied measure and event.",
+      "refined": {
+        "fingerprint": "027d3ce5c242eb2494c224a03bd5f1467d47723f5842d02edd08439cbcac5ad8",
+        "kind": "definition",
+        "module": "Mathlib.Probability.ConditionalProbability",
+        "name": "ProbabilityTheory.cond",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "scheme": "statistics",
+      "verdict": "scoped-support"
+    },
+    {
+      "concept": "ontomath-pro-e2410",
+      "initial": {
+        "fingerprint": "f1c4629761b4ab037ef12c179bf70a97f7178c1c5fd9138741ad722acb4f0d0b",
+        "kind": "theorem",
+        "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+        "name": "bernstein.probability",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 7,
+        "source": "mathlib4"
+      },
+      "label": "Probability",
+      "rationale": "The theorem proves normalization of Bernstein basis values.",
+      "refined": {
+        "fingerprint": "f1c4629761b4ab037ef12c179bf70a97f7178c1c5fd9138741ad722acb4f0d0b",
+        "kind": "theorem",
+        "module": "Mathlib.Analysis.SpecialFunctions.Bernstein",
+        "name": "bernstein.probability",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 7,
+        "source": "mathlib4"
+      },
+      "scheme": "statistics",
+      "verdict": "wrong-scope"
+    },
+    {
+      "concept": "variance",
+      "initial": {
+        "fingerprint": "5bc9e687496dda64687cabc82610d419919f7d33f8725c14e61e53e30c150fab",
+        "kind": "definition",
+        "module": "Mathlib.Probability.Moments.Variance",
+        "name": "ProbabilityTheory.variance",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "label": "Variance",
+      "rationale": "The declaration defines real variance of a random variable under a measure.",
+      "refined": {
+        "fingerprint": "5bc9e687496dda64687cabc82610d419919f7d33f8725c14e61e53e30c150fab",
+        "kind": "definition",
+        "module": "Mathlib.Probability.Moments.Variance",
+        "name": "ProbabilityTheory.variance",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "score": 6,
+        "source": "mathlib4"
+      },
+      "scheme": "statistics",
+      "verdict": "direct"
+    },
+    {
+      "concept": "statistics",
+      "initial": {
+        "fingerprint": "660209bec958119fe6b058de78bc13c79474500eec0f449500ea7bbdc367eb73",
+        "kind": "opaque",
+        "module": "Lean.Cadical.Internal",
+        "name": "Lean.Cadical.Internal.Solver.statistics",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 6,
+        "source": "lean-core"
+      },
+      "label": "Statistics",
+      "rationale": "The name refers to diagnostic counters in a SAT solver.",
+      "refined": {
+        "fingerprint": "660209bec958119fe6b058de78bc13c79474500eec0f449500ea7bbdc367eb73",
+        "kind": "opaque",
+        "module": "Lean.Cadical.Internal",
+        "name": "Lean.Cadical.Internal.Solver.statistics",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 6,
+        "source": "lean-core"
+      },
+      "scheme": "statistics",
+      "verdict": "wrong-sense"
+    },
+    {
+      "concept": "stato-0000047",
+      "initial": {
+        "fingerprint": "3d1917aa425fd7059394e1413a9cf36a1304374e10ea4b88200fd2d34ce749d4",
+        "kind": "abbreviation",
+        "module": "Batteries.Data.Char.Basic",
+        "name": "Char.count",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "score": 6,
+        "source": "batteries"
+      },
+      "label": "Count",
+      "rationale": "The cardinality here is a fixed Unicode implementation value.",
+      "refined": {
+        "fingerprint": "3d1917aa425fd7059394e1413a9cf36a1304374e10ea4b88200fd2d34ce749d4",
+        "kind": "abbreviation",
+        "module": "Batteries.Data.Char.Basic",
+        "name": "Char.count",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "score": 6,
+        "source": "batteries"
+      },
+      "scheme": "statistics",
+      "verdict": "wrong-scope"
+    }
+  ],
+  "selection": "Six concepts per canonical discipline chosen by ascending SHA-256 of rc3-audit/ and concept ID from the first engine run. Only concepts with a ranked candidate were eligible. Expansion-ledger concepts and alignment targets were held out. The same 24 concepts were assessed after refinement.",
+  "suppressed_verdicts": {
+    "implementation-artifact": 1,
+    "scoped-support": 2,
+    "wrong-sense": 6
+  }
+}

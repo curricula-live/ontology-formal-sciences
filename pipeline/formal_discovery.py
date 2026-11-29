@@ -1,0 +1,211 @@
+"""Rank canonical candidates and group public Lean declarations for editorial review."""
+import argparse
+from collections import Counter, defaultdict
+from contextlib import ExitStack, closing
+import gzip
+import json
+import re
+import sqlite3
+from pathlib import Path
+from unicodedata import combining, normalize
+
+from rdflib import Dataset, Graph, OWL, RDF, SKOS, Literal
+
+from pipeline.common import C, V, checksum, read, write
+from pipeline.formal_partitions import (CANONICAL, CANONICAL_MAPPINGS, Compressed, candidate_group,
+                                       encoded, generation_path)
+
+STOP = frozenset("a an and by for in is of on or the to with that this its each be are".split())
+GENERATED = re.compile(r"^(inst[A-Z]|mk$|rec(On)?$|casesOn$|noConfusion|injEq$|match_|_aux|coe$|«)")
+ENGINEERING = {"elab", "meta", "parser", "syntax", "tactic", "widget", "linter", "server", "pretty"}
+RELATION_HINTS = {V.uses, V.requiresPremise, V.guarantees, V.hasProperty, V.implementsAlgorithm}
+
+
+def tokens(text):
+    text = re.sub(r"(?<=[A-Z])(?=[A-Z][a-z])|(?<=[a-z0-9])(?=[A-Z])", " ", text)
+    text = "".join(letter for letter in normalize("NFKD", text) if not combining(letter))
+    text = text.replace("ω", " omega ").replace("Ω", " omega ")
+    return tuple(w for w in re.findall(r"[^\W_]+", text.casefold()) if w not in STOP)
+
+
+def artifact(module, name):
+    leaf = name.rsplit(".", 1)[-1]
+    if GENERATED.search(leaf):
+        return True
+    if module.startswith(("Std.Tactic.BVDecide.LRAT.", "Std.Tactic.BVDecide.Bitblast.")):
+        return False
+    return bool(ENGINEERING.intersection(tokens(module + "." + name)))
+
+
+def label_variants(label):
+    label = str(label)
+    yield tokens(label), ()
+    bare, separator, scope = label.partition(" (")
+    if separator:
+        yield tokens(bare), tokens(scope)
+
+
+def score(alias, leaf, qualified, opening, signature, context, role, group):
+    if alias == leaf:
+        rank = 9 if len(alias) > 1 else 6
+    elif alias == qualified[-len(alias):] and len(alias) > 1:
+        rank = 6
+    elif len(alias) > 1 and " " + " ".join(alias) + " " in opening:
+        rank = 4
+    else:
+        return 0
+    rank += min(2, len(context & (set(qualified) | signature)))
+    if group == "theorem" and role & {"Structure", "Model", "Algorithm", "Implementation"}:
+        rank -= 2
+    if role & {"Result", "Property"} and group == "theorem":
+        rank += 1
+    if role & {"Model", "Structure"} and group == "structure":
+        rank += 1
+    return rank
+
+
+def connect_families(root, groups):
+    examples = {}
+    anchors = {r["name"] for family in groups.values() for r in family["anchors"]}
+    for (source, revision, _, _), family in groups.items():
+        family["links"] = []
+        for row in [*family["anchors"], *family["theorems"]]:
+            examples[source, revision, row["name"]] = family
+    for source in read(root / "manifest.json")["sources"]:
+        for partition in source["partitions"]:
+            with gzip.open(root / partition["declarations"]["path"], "rt", encoding="utf-8") as stream:
+                for line in stream:
+                    row = json.loads(line)
+                    family = examples.get((row["source"], row["revision"], row["name"]))
+                    if family is None or len(family["links"]) >= 12:
+                        continue
+                    for basis in ("structure_parents", "type_dependencies", "value_dependencies"):
+                        targets = sorted(anchors.intersection(row[basis]) - {row["name"]})
+                        for name in targets[:4]:
+                            if len(family["links"]) >= 12:
+                                break
+                            family["links"].append({"from": row["name"], "to_name": name, "basis": basis})
+
+
+def search(corpus, output, per_concept=8):
+    root = generation_path(corpus)
+    out = Path(output)
+    out.mkdir(parents=True, exist_ok=True)
+    graph = Graph().parse(CANONICAL)
+    mappings = defaultdict(set)
+    external = Dataset()
+    external.parse(CANONICAL_MAPPINGS, format="trig")
+    for subject, _, obj, _ in external.quads():
+        mappings[subject].add(str(obj))
+    concepts, label_index = {}, defaultdict(list)
+    for subject in graph.subjects(RDF.type, SKOS.Concept):
+        cid = str(subject).removeprefix(str(C))
+        labels = {variant for pred in (SKOS.prefLabel, SKOS.altLabel)
+                  for x in graph.objects(subject, pred) if x.language in {None, "en"}
+                  for variant in label_variants(x)}
+        parent_words = {t for p in graph.objects(subject, SKOS.broader)
+                        for l in graph.objects(p, SKOS.prefLabel) for t in tokens(str(l))}
+        role = {str(r).removeprefix(str(V)) for r in graph.objects(subject, V.hasScientificRole)}
+        def_words = Counter(tokens(str(graph.value(subject, SKOS.definition) or "")))
+        related = {t for p, o in graph.predicate_objects(subject) if p in RELATION_HINTS
+                   for label in graph.objects(o, SKOS.prefLabel) for t in tokens(str(label))}
+        context = parent_words | related | {t for t, _ in def_words.most_common(12)}
+        concepts[cid] = dict(label=str(graph.value(subject, SKOS.prefLabel, any=True)),
+                             scheme=str(graph.value(subject, SKOS.inScheme)), roles=sorted(role),
+                             external=sorted(mappings[subject]), context=context,
+                             retired=(subject, OWL.deprecated, Literal(True)) in graph)
+        if not concepts[cid]["retired"]:
+            for alias, qualifier in sorted(labels):
+                if alias:
+                    label_index[alias[0]].append((alias, qualifier, cid))
+
+    hits, hit_counts, groups = defaultdict(list), Counter(), {}
+    scanned, excluded, eligible = Counter(), Counter(), Counter()
+    with closing(sqlite3.connect(root.joinpath("catalog.sqlite3").as_uri() + "?mode=ro", uri=True)) as db:
+        for s, rev, name, module, kind, statement, doc, fp, private, internal, structure, cls in db.execute("""
+            SELECT source,revision,name,module,kind,statement,documentation,fingerprint,
+                   private,internal,structure,type_class FROM declarations
+            ORDER BY source,revision,module,name
+        """):
+            scanned[s] += 1
+            if private or internal or artifact(module, name):
+                excluded[s] += 1
+                continue
+            group = candidate_group(module, name, kind, statement, structure, cls)
+            if group is None:
+                continue
+            eligible[s] += 1
+            qualified, leaf = tokens(name), tokens(name.rsplit(".", 1)[-1])
+            doc_words = tokens(doc[:240]) if doc else ()
+            opening = " " + " ".join(doc_words) + " "
+            match = {}
+            signature = None
+            owner_terms = None
+            for tok in set(qualified) | set(doc_words):
+                for alias, qualifier, cid in label_index.get(tok, ()):
+                    if qualifier:
+                        if owner_terms is None:
+                            owner_terms = set(tokens(module)) | set(doc_words)
+                        if not owner_terms.intersection(qualifier):
+                            continue
+                    if signature is None:
+                        signature = set(tokens(statement[:500]))
+                    rank = score(alias, leaf, qualified, opening, signature, concepts[cid]["context"],
+                                 set(concepts[cid]["roles"]), group)
+                    if rank >= 6:
+                        match[cid] = max(rank, match.get(cid, 0))
+            identity = dict(source=s, revision=rev, name=name, module=module, fingerprint=fp, kind=kind)
+            for cid, rank in match.items():
+                hit_counts[cid] += 1
+                pool = hits[cid]
+                pool.append((-rank, s, name, identity))
+                pool.sort(key=lambda row: row[:3])
+                del pool[per_concept:]
+            owner = name.rpartition(".")[0]
+            # Group documented definitions and theorems by source module and namespace.
+            if doc or structure or cls:
+                family = groups.setdefault((s, rev, module, owner), {
+                    "counts": Counter(), "anchors": [], "theorems": [], "canonical_hints": set()})
+                family["counts"][group] += 1
+                family["canonical_hints"].update(match)
+                ranked = family["theorems" if group == "theorem" else "anchors"]
+                if len(ranked) < 8:
+                    row = dict(identity, evidence=statement)
+                    ranked.append(row)
+
+    connect_families(root, groups)
+    schemes, family_counts = defaultdict(Counter), Counter()
+    with ExitStack() as stack:
+        matches = Compressed(stack, out / "canonical-candidates.jsonl.gz")
+        families = Compressed(stack, out / "declaration-families.jsonl.gz")
+        for cid, info in sorted(concepts.items()):
+            status = "retired" if info["retired"] else "candidate" if cid in hits else "no-ranked-candidate"
+            schemes[info["scheme"]][status] += 1
+            matches.line(encoded({k: v for k, v in info.items() if k not in {"context", "retired"}} |
+                                  dict(concept=cid, state=status, matches=hit_counts[cid],
+                                       candidates=[dict(row, score=-rank) for rank, _, _, row in hits[cid]])))
+        for (source, revision, module, namespace), family in sorted(groups.items()):
+            if not family["anchors"]:
+                continue
+            matched = family["canonical_hints"]
+            state = "existing-concept-hints" if matched else "possible-new-family"
+            family_counts[state] += 1
+            families.line(encoded(dict(family, canonical_hints=sorted(matched), state=state,
+                                       source=source, revision=revision, module=module, namespace=namespace)))
+    metrics = {"generation": root.name, "canonical_sha256": checksum(CANONICAL),
+               "per_concept": per_concept, "declarations_scanned": dict(scanned),
+               "artifact_or_private": dict(excluded), "public_groupable": dict(eligible),
+               "canonical_candidates": matches.info(out), "family_candidates": families.info(out),
+               "formal_dependency_hints": sum(len(family["links"]) for family in groups.values()
+                                              if family["anchors"]),
+               "canonical_coverage": dict(schemes), "families": dict(family_counts)}
+    write(out / "discovery.json", metrics)
+    return metrics
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("corpus", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    print(encoded(search(args.corpus.absolute(), args.output)))

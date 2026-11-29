@@ -20,6 +20,7 @@ from rdflib import Dataset, Graph, Literal, RDF, RDFS, SKOS, URIRef
 from rdflib.namespace import DCTERMS, PROV
 
 from pipeline.common import C, ROOT, V, checksum, read, write
+from pipeline.curate import formal_semantics
 from pipeline.formal import (ALIGNMENT_GRAPH, ASSERTED_GRAPH, FORMAL, PROVENANCE_GRAPH,
                              SOURCES, _quad, declaration_id, digest_text, revision_id)
 from pipeline.formal_library import atomic_write
@@ -113,8 +114,11 @@ def batches(path, report):
 
 def auxiliary_signature(row):
     """Only known compiler-generated theorem forms can recur across import views."""
+    name = row["name"]
+    generated = re.search(r"\.(congr_simp|hcongr_[0-9]+|eq_[0-9]+)$", name) or (
+        row["is_generated_or_internal"] and re.search(r"\._simp_[0-9]+$", name))
     if (row["kind"] != "theorem" or row["source_range"] or row["documentation"] or
-            not row["body_available"] or not re.search(r"\.(congr_simp|eq_[0-9]+)$", row["name"])):
+            not row["body_available"] or not generated):
         return None
     return digest_text(encoded({key: value for key, value in row.items()
                                 if key not in {"module", "package_metadata"}}))
@@ -466,6 +470,7 @@ def write_navigation(output, db, sources, registry):
         for source, record in sorted(ledger["sources"].items())
         for row in record["decisions"]
     ]
+    reviews.extend(formal_semantics.formal_alignments())
     keys = {(row["source"], row["revision"]) for row in sources}
     aligned, linked, groups, matched = set(), set(), Counter(), Counter()
     coverage = Counter()
@@ -561,7 +566,8 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
         for key, (path, report) in sorted(runs.items())
     ]
     input_digest = digest_text(encoded([inputs, *[checksum(p) for p in
-        (Path(__file__), SOURCES, REVIEW, CANONICAL, CANONICAL_MAPPINGS, NOTICE, APACHE)]]))
+        (Path(__file__), SOURCES, REVIEW, CANONICAL, CANONICAL_MAPPINGS, NOTICE, APACHE,
+         formal_semantics.DECISIONS, formal_semantics.EVIDENCE)]]))
     output.mkdir(parents=True, exist_ok=True)
     started = time.monotonic()
     if not rebuild and (output / "current.json").exists():
@@ -600,7 +606,7 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
             shutil.copyfile(origin, stage / name)
             rights.append({"path": name, "sha256": checksum(stage / name)})
         manifest = {"contract": CONTRACT, "profile": PARTITION_PROFILE, "input_digest": input_digest,
-                    "development_milestone": "1.1.0-rc.2",
+                    "development_milestone": "1.1.0-rc.3",
                     "sources": sources, "navigation": navigation, "rights": rights,
                     "catalog": {"path": "catalog.sqlite3",
                                                     "sha256": checksum(stage / "catalog.sqlite3")}}

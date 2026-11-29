@@ -1,4 +1,5 @@
 import gzip
+import json
 from types import SimpleNamespace
 
 import pytest
@@ -88,14 +89,16 @@ def test_partition_generation_is_reproducible_searchable_and_atomic(tmp_path):
     assert read(output / "current.json")["generation"] == generation
 
 
-def test_duplicate_compiler_observations_require_identical_evidence(tmp_path):
+@pytest.mark.parametrize("suffix", ["congr_simp", "hcongr_3", "_simp_1"])
+def test_duplicate_compiler_observations_require_identical_evidence(tmp_path, suffix):
     from pipeline.formal_partitions import rows
 
     raw, data = materialize_gcd(tmp_path)
     report_file = data.parent / "extraction.json"
     report = read(report_file)
     inventory, row = list(rows(data))
-    row.update(name="Nat.gcd.congr_simp", kind="theorem", source_range=None, documentation=None)
+    row.update(name=f"Nat.gcd.{suffix}", kind="theorem", source_range=None, documentation=None,
+               is_generated_or_internal=suffix == "_simp_1")
     alias_module = "Init.Unavailable"
     alias_data = data.with_name("alias.jsonl")
     data.write_text(encoded(inventory) + "\n" + encoded(row) + "\n")
@@ -118,3 +121,57 @@ def test_duplicate_compiler_observations_require_identical_evidence(tmp_path):
     write(report_file, report)
     with pytest.raises(ValueError, match="Conflicting declaration identity"):
         build([raw], output)
+
+
+def test_incremental_delta_and_portable_archive(tmp_path):
+    from pipeline.formal_artifacts import pack, restore
+    from pipeline.formal_incremental import combine
+    from pipeline.formal_partitions import rows
+
+    base, raw = materialize_gcd(tmp_path)
+    extraction = read(raw.parent / "extraction.json")
+    source = extraction["source"]
+    new = "Init.Unavailable"
+    delta_root = tmp_path / "delta"
+    delta = delta_root / source / "delta.jsonl"
+    delta.parent.mkdir(parents=True)
+    inventory, row = list(rows(raw))
+    delta.write_text(encoded(inventory | {"module": new}) + "\n"
+                     + encoded(row | {"module": new, "name": "Nat.gcdExample"}) + "\n")
+    write(delta.parent / "extraction.json", extraction | {
+        "selected": [new], "missing_compiled_artifact": [],
+        "context": {source: {"revision": extraction["revision"], "modules": [new]}},
+        "batches": [{"raw": delta.name, "sha256": checksum(delta), "returncode": 0, "modules": [new]}],
+    })
+    merged = tmp_path / "merged"
+    assert combine(base, delta_root, merged) == {source: {"base": 1, "delta": 1}}
+    output = tmp_path / "corpus"
+    generation = build([merged], output, require_complete=True)["generation"]
+    assert checksum(raw) == extraction["batches"][0]["sha256"]
+    assert check(output)["declarations"] == 2
+    archive = pack(output, tmp_path / "archives")
+    assert pack(output, tmp_path / "archives") == archive
+    path = tmp_path / "archives" / f"{generation}.tar"
+    recovered = tmp_path / "restored"
+    assert restore(path, recovered, generation, archive["archive_sha256"])["declarations"] == 2
+    with pytest.raises(ValueError, match="Archive checksum differs"):
+        restore(path, recovered, generation, "0" * 64)
+    assert read(recovered / "current.json")["generation"] == generation
+
+
+def test_corpus_discovery_is_deterministic_and_keeps_candidates_out_of_asserted_rdf(tmp_path):
+    from pipeline.formal_discovery import artifact, search as discover, tokens
+
+    raw, _ = materialize_gcd(tmp_path)
+    corpus = tmp_path / "corpus"
+    build([raw], corpus)
+    out = tmp_path / "discovery"
+    first = discover(corpus, out)
+    assert discover(corpus, out) == first
+    with gzip.open(out / "canonical-candidates.jsonl.gz", "rt", encoding="utf-8") as stream:
+        rows = {entry["concept"]: entry for entry in map(json.loads, stream)}
+    assert "greatest-common-divisor" in rows
+    assert len(rows) == read(ROOT / "dist/manifest.json")["concepts"]
+    assert tokens("Büchi ωLanguage") == ("buchi", "omega", "language")
+    assert artifact("Lean.Parser.Term", "Lean.Parser.Term.app")
+    assert not artifact("Cslib.Computability.Automata", "Cslib.Automata.NA.Buchi")
