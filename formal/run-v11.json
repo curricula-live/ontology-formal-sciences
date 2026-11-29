@@ -1,0 +1,813 @@
+{
+  "corpus_bytes": 935590078,
+  "corpus_generation": "a1cd1e1967914241e865533e8db0d2c61dc016408a493a733ad4c6d49479bdd7",
+  "corpus_profile": "lean-module-partitions/v1",
+  "development_milestone": "1.1.0-rc.2",
+  "measurements": {
+    "build_peak_rss_kib": 290180,
+    "build_wall_seconds": 363.176,
+    "effective_cpu_quota": 2,
+    "index_seconds": 32.841,
+    "linux_lean_version": "4.36.0",
+    "memory_limit_bytes": 8589934592,
+    "native_run_note": "Wall time and maximum RSS include environment load. Local Lean builds and verification sometimes ran concurrently.",
+    "navigation_seconds": 8.754,
+    "rebuild_wall_seconds": 398.113,
+    "serialize_seconds": 319.122,
+    "validation_peak_rss_kib": 35644,
+    "validation_wall_seconds": 206.595
+  },
+  "semantic": {
+    "candidate_declarations": 63959,
+    "candidate_groups": {
+      "algorithm-or-implementation": 265,
+      "computational-model-or-formalism": 790,
+      "data-structure-or-operation": 9797,
+      "formal-definition": 24871,
+      "property-or-problem": 1280,
+      "structure": 3809,
+      "theorem": 23147
+    },
+    "candidate_label_hints": 465,
+    "canonical_concepts_after": 2965,
+    "canonical_concepts_before": 2943,
+    "decisions": {
+      "candidate": 2,
+      "rejected": 2,
+      "reviewed": 58
+    },
+    "new_concepts": [
+      "additive-commutative-monoid",
+      "ardens-lemma",
+      "automaton-accepted-language",
+      "comparison-query-sorting",
+      "comparison-sort-correctness",
+      "concept-class-shattering",
+      "epsilon-nondeterministic-automaton",
+      "finite-transition-system-execution",
+      "finite-vc-dimension",
+      "flp-consensus-impossibility",
+      "free-monoid",
+      "infinite-transition-system-execution",
+      "labeled-transition-system",
+      "monadic-list-merge-sort",
+      "monoid-homomorphism",
+      "myhill-nerode-regularity",
+      "nerode-minimal-dfa",
+      "nerode-right-congruence",
+      "semilinear-map",
+      "semiring-module",
+      "submonoid",
+      "thompson-construction"
+    ],
+    "new_concepts_with_reviewed_links": 22,
+    "preexisting_concepts_with_reviewed_links": 18,
+    "reviewed_concepts": 40,
+    "semantic_and_algorithmic_links_added": {
+      "computer-science": 10,
+      "mathematics": 3
+    }
+  },
+  "sources": [
+    {
+      "complete": false,
+      "declarations": {
+        "discovered": 7106,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 7106
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 214,
+        "formalDefinitionDependsOn": 44324,
+        "formalModuleImports": 473,
+        "formalProofDependsOn": 107297,
+        "formalStructureField": 107,
+        "formalStructureParent": 15,
+        "formalTypeDependsOn": 58233,
+        "formalUsesAxiom": 10115
+      },
+      "import_only_benchmark": [
+        {
+          "modules": 117,
+          "peak_rss_kib": 1662816,
+          "returncode": 0,
+          "seconds": 2.021
+        }
+      ],
+      "kinds": {
+        "abbreviation": 1568,
+        "constructor": 79,
+        "definition": 1317,
+        "inductive": 55,
+        "opaque": 71,
+        "recursor": 56,
+        "theorem": 3960
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 6916,
+        "documentation": 1134,
+        "is_generated_or_internal": 4180,
+        "is_private": 3138,
+        "is_structure": 37,
+        "is_type_class": 10,
+        "opaque": 71,
+        "source_range": 3025
+      },
+      "module_inventory": {
+        "path": "batteries/b4b25a3886a16daacaf6615c2eea7170a6e8f458/inventory.json",
+        "sha256": "66ffaa2dc794a4321f0ec648d1bd9dcc090d7e9ba2013a95ee88a23a8587c9fc"
+      },
+      "module_roles": {
+        "library": 7106
+      },
+      "module_states": {
+        "processed": 117,
+        "unavailable": 70
+      },
+      "modules_discovered": 187,
+      "native_declarations_per_second": 218,
+      "native_peak_rss_kib": 1677068,
+      "native_seconds": 32.598,
+      "output_artifacts": {
+        "declarations": {
+          "bytes": 1638088,
+          "lines": 7106,
+          "logical_bytes": 15169284
+        },
+        "rdf": {
+          "bytes": 4634842,
+          "lines": 317593,
+          "logical_bytes": 138396397
+        }
+      },
+      "partitions": 9,
+      "raw_batches": [
+        {
+          "modules": 117,
+          "peak_rss_kib": 1677068,
+          "raw": "82cbe7ce752a8d3550afb9a92aa87114274a3282e66f156c8cfadf3fc8d0ecf4.jsonl",
+          "raw_bytes": 39184012,
+          "seconds": 32.598,
+          "sha256": "899f00b151db85cf72866256a984e9ad5836386d51cc630162fa9ab06705d509"
+        }
+      ],
+      "raw_bytes": 39184012,
+      "repository": "https://github.com/leanprover-community/batteries",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source": "batteries",
+      "target_states": {
+        "imported": 220305
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 3146,
+        "compiled-theorem-with-body": 3960
+      }
+    },
+    {
+      "complete": true,
+      "declarations": {
+        "discovered": 16891,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 16891
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 1595,
+        "formalDefinitionDependsOn": 64140,
+        "formalModuleImports": 1720,
+        "formalProofDependsOn": 283250,
+        "formalStructureField": 333,
+        "formalStructureParent": 47,
+        "formalTypeDependsOn": 150562,
+        "formalUsesAxiom": 26984
+      },
+      "import_only_benchmark": [
+        {
+          "modules": 307,
+          "peak_rss_kib": 3830656,
+          "returncode": 0,
+          "seconds": 4.662
+        }
+      ],
+      "kinds": {
+        "abbreviation": 3089,
+        "constructor": 654,
+        "definition": 2153,
+        "inductive": 280,
+        "opaque": 5,
+        "recursor": 285,
+        "theorem": 10425
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 15672,
+        "documentation": 3885,
+        "is_generated_or_internal": 7846,
+        "is_private": 4658,
+        "is_structure": 149,
+        "is_type_class": 56,
+        "opaque": 5,
+        "source_range": 7979
+      },
+      "module_inventory": {
+        "path": "cslib/22b39634cb3dc80d829683ad1f65c5680b722309/inventory.json",
+        "sha256": "bfb9593b32c88149177883b1ec7de176758a8bb5364d6c5e0bc2493326a46b7d"
+      },
+      "module_roles": {
+        "library": 16891
+      },
+      "module_states": {
+        "processed": 307
+      },
+      "modules_discovered": 307,
+      "native_declarations_per_second": 289.8,
+      "native_peak_rss_kib": 3841580,
+      "native_seconds": 58.292,
+      "output_artifacts": {
+        "declarations": {
+          "bytes": 4103494,
+          "lines": 16891,
+          "logical_bytes": 40988058
+        },
+        "rdf": {
+          "bytes": 11969350,
+          "lines": 760099,
+          "logical_bytes": 344212164
+        }
+      },
+      "partitions": 11,
+      "raw_batches": [
+        {
+          "modules": 307,
+          "peak_rss_kib": 3841580,
+          "raw": "260f71320e3d05d252826284228dc60510d2154c89ca490c1051c0c500b192e5.jsonl",
+          "raw_bytes": 94032269,
+          "seconds": 58.292,
+          "sha256": "1f1f53fc38f664c7db3a3d1c82074643d5db6f953b83d017c2fcb8b271425422"
+        }
+      ],
+      "raw_bytes": 94032269,
+      "repository": "https://github.com/leanprover/cslib",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "target_states": {
+        "imported": 526908,
+        "other-pinned-source": 3
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 6466,
+        "compiled-theorem-with-body": 10425
+      }
+    },
+    {
+      "complete": true,
+      "declarations": {
+        "discovered": 161700,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 161700
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 11110,
+        "formalDefinitionDependsOn": 1486874,
+        "formalModuleImports": 8719,
+        "formalProofDependsOn": 1196364,
+        "formalStructureField": 6231,
+        "formalStructureParent": 213,
+        "formalTypeDependsOn": 986938,
+        "formalUsesAxiom": 224116
+      },
+      "import_only_benchmark": [
+        {
+          "modules": 1920,
+          "peak_rss_kib": 1601832,
+          "returncode": 0,
+          "seconds": 1.237
+        }
+      ],
+      "kinds": {
+        "abbreviation": 50571,
+        "axiom": 12,
+        "constructor": 4050,
+        "definition": 43219,
+        "inductive": 2586,
+        "opaque": 2993,
+        "quotient": 4,
+        "recursor": 2703,
+        "theorem": 55562
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 152345,
+        "documentation": 17902,
+        "is_generated_or_internal": 70333,
+        "is_private": 50809,
+        "is_structure": 2038,
+        "is_type_class": 360,
+        "opaque": 2993,
+        "source_range": 89005
+      },
+      "module_inventory": {
+        "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/inventory.json",
+        "sha256": "1cf84040d59fbef907491f03458e2b0a99a796545cad66637faa55ce3dcc3841"
+      },
+      "module_roles": {
+        "compiler": 9505,
+        "elaborator": 19724,
+        "foundation-and-runtime": 66150,
+        "infrastructure": 4665,
+        "kernel-interface": 1317,
+        "lean-infrastructure": 23969,
+        "metaprogramming": 30362,
+        "parser": 4562,
+        "presentation": 1446
+      },
+      "module_states": {
+        "processed": 1920
+      },
+      "modules_discovered": 1920,
+      "native_declarations_per_second": 386.4,
+      "native_peak_rss_kib": 1638852,
+      "native_seconds": 418.518,
+      "output_artifacts": {
+        "declarations": {
+          "bytes": 33892727,
+          "lines": 161700,
+          "logical_bytes": 333018353
+        },
+        "rdf": {
+          "bytes": 87656485,
+          "lines": 6127897,
+          "logical_bytes": 2609901768
+        }
+      },
+      "partitions": 116,
+      "raw_batches": [
+        {
+          "modules": 1920,
+          "peak_rss_kib": 1638852,
+          "raw": "21682254e71e92524c4c7e2b438f96ead3272c5ca85a14d2976dd0a5759b2c90.jsonl",
+          "raw_bytes": 244507610,
+          "seconds": 418.518,
+          "sha256": "50489ac40236d9c7e868fa8b53af3c0bd848bf8d2c231ddebf2074e62febf1a7"
+        }
+      ],
+      "raw_bytes": 244507610,
+      "repository": "https://github.com/leanprover/lean4",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "target_states": {
+        "imported": 3911846
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 106126,
+        "compiled-theorem-with-body": 55562,
+        "explicit-axiom": 12
+      }
+    },
+    {
+      "complete": true,
+      "declarations": {
+        "discovered": 50852,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 50852
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 2199,
+        "formalDefinitionDependsOn": 156714,
+        "formalModuleImports": 1804,
+        "formalProofDependsOn": 647822,
+        "formalStructureField": 964,
+        "formalStructureParent": 6,
+        "formalTypeDependsOn": 500136,
+        "formalUsesAxiom": 99471
+      },
+      "import_only_benchmark": [
+        {
+          "modules": 499,
+          "peak_rss_kib": 1591184,
+          "returncode": 0,
+          "seconds": 1.451
+        }
+      ],
+      "kinds": {
+        "abbreviation": 6830,
+        "constructor": 877,
+        "definition": 7898,
+        "inductive": 443,
+        "opaque": 169,
+        "recursor": 445,
+        "theorem": 34190
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 49087,
+        "documentation": 5883,
+        "is_generated_or_internal": 16473,
+        "is_private": 10745,
+        "is_structure": 348,
+        "is_type_class": 47,
+        "opaque": 169,
+        "source_range": 32850
+      },
+      "module_inventory": {
+        "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/inventory.json",
+        "sha256": "7333126dad73d41a9db1af98f0258f9a0b376096c6d67c0984f16ed046ea74c3"
+      },
+      "module_roles": {
+        "automated-reasoning": 3624,
+        "standard-data-structures": 32024,
+        "standard-library": 15204
+      },
+      "module_states": {
+        "processed": 499
+      },
+      "modules_discovered": 499,
+      "native_declarations_per_second": 244.7,
+      "native_peak_rss_kib": 1633596,
+      "native_seconds": 207.803,
+      "output_artifacts": {
+        "declarations": {
+          "bytes": 10426416,
+          "lines": 50852,
+          "logical_bytes": 111892558
+        },
+        "rdf": {
+          "bytes": 30129004,
+          "lines": 2109156,
+          "logical_bytes": 904521050
+        }
+      },
+      "partitions": 12,
+      "raw_batches": [
+        {
+          "modules": 499,
+          "peak_rss_kib": 1633596,
+          "raw": "a017eed29db0070c419eaf3b36ad8246238e63ff2e3469895c41e097ceef54d2.jsonl",
+          "raw_bytes": 102790323,
+          "seconds": 207.803,
+          "sha256": "8443028d3dfa862b54138c09270d15bbbe9523926416c13927d255a33aa75642"
+        }
+      ],
+      "raw_bytes": 102790323,
+      "repository": "https://github.com/leanprover/lean4",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "target_states": {
+        "imported": 1407312
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 16662,
+        "compiled-theorem-with-body": 34190
+      }
+    },
+    {
+      "complete": false,
+      "declarations": {
+        "discovered": 269547,
+        "excluded": 6,
+        "failed": 0,
+        "imported": 269541
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 5871,
+        "formalDefinitionDependsOn": 918658,
+        "formalModuleImports": 15773,
+        "formalProofDependsOn": 5115698,
+        "formalStructureField": 3501,
+        "formalStructureParent": 870,
+        "formalTypeDependsOn": 3687466,
+        "formalUsesAxiom": 547703
+      },
+      "import_only_benchmark": [
+        {
+          "modules": 1700,
+          "peak_rss_kib": 3706336,
+          "returncode": 0,
+          "seconds": 3.004
+        },
+        {
+          "modules": 1484,
+          "peak_rss_kib": 3776052,
+          "returncode": 0,
+          "seconds": 3.788
+        }
+      ],
+      "kinds": {
+        "abbreviation": 24939,
+        "constructor": 2090,
+        "definition": 28982,
+        "inductive": 1672,
+        "opaque": 504,
+        "recursor": 1675,
+        "theorem": 209679
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 264104,
+        "documentation": 40161,
+        "is_generated_or_internal": 96701,
+        "is_private": 38828,
+        "is_structure": 1488,
+        "is_type_class": 926,
+        "opaque": 504,
+        "source_range": 175545
+      },
+      "module_inventory": {
+        "path": "mathlib4/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/inventory.json",
+        "sha256": "3d6c4e4feb968366c28f9bcbad2e97d4c9604639b59372efbae53ffe15f937ab"
+      },
+      "module_roles": {
+        "library": 269541
+      },
+      "module_states": {
+        "processed": 3184,
+        "unavailable": 5529
+      },
+      "modules_discovered": 8713,
+      "native_declarations_per_second": 364.2,
+      "native_peak_rss_kib": 3843072,
+      "native_seconds": 740.085,
+      "output_artifacts": {
+        "declarations": {
+          "bytes": 68275978,
+          "lines": 269541,
+          "logical_bytes": 627152422
+        },
+        "rdf": {
+          "bytes": 201575421,
+          "lines": 14023747,
+          "logical_bytes": 5871213556
+        }
+      },
+      "partitions": 29,
+      "raw_batches": [
+        {
+          "modules": 1700,
+          "peak_rss_kib": 3737524,
+          "raw": "597e2a5539ae8e56f8c45f252051d6248caf86413163728212f85624aae44f13.jsonl",
+          "raw_bytes": 304742273,
+          "seconds": 418.85,
+          "sha256": "f9e0a3cc1767c00b961062b1fd54bce4049c368dbe983ccf8522b2c757bf2344"
+        },
+        {
+          "modules": 1484,
+          "peak_rss_kib": 3843072,
+          "raw": "e672749fb93133c434d723535007b3682def06ed9e02410b067ee93d9554d82b.jsonl",
+          "raw_bytes": 263647229,
+          "seconds": 321.235,
+          "sha256": "e79af595685683485237d3c890ed9d82a61870cea42350ebbd9daa53a97ac162"
+        }
+      ],
+      "raw_bytes": 568389502,
+      "repository": "https://github.com/leanprover-community/mathlib4",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "target_states": {
+        "environment-only": 1,
+        "imported": 10271169,
+        "other-pinned-source": 8586,
+        "outside-publication-scope": 11
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 59862,
+        "compiled-theorem-with-body": 209679
+      }
+    }
+  ],
+  "text_header_reconciliation": {
+    "counts": {
+      "ambiguous_headers": 6472,
+      "headers_in_unprocessed_modules": 115984,
+      "module_line_and_token_matches": 53980,
+      "module_unique_token_only": 51507,
+      "native_declarations": 269547,
+      "native_without_matched_header": 164060,
+      "text_headers": 229964,
+      "unfinished_header": 1,
+      "unmatched_headers": 2021,
+      "unmatched_native_generated": 95910,
+      "unmatched_native_private": 38039
+    },
+    "header_examples": {
+      "ambiguous_headers": [
+        {
+          "line": 212,
+          "module": "Mathlib.Algebra.Algebra.Equiv",
+          "possibilities": [
+            "AlgEquiv.commutes",
+            "AlgEquivClass.commutes"
+          ],
+          "token": "commutes"
+        },
+        {
+          "line": 866,
+          "module": "Mathlib.Algebra.Algebra.Equiv",
+          "possibilities": [
+            "AlgEquivClass.toAlgEquiv",
+            "MulSemiringAction.toAlgEquiv"
+          ],
+          "token": "toAlgEquiv"
+        },
+        {
+          "line": 220,
+          "module": "Mathlib.Algebra.Algebra.Hom",
+          "possibilities": [
+            "AlgHom.commutes",
+            "AlgHomClass.commutes"
+          ],
+          "token": "commutes"
+        },
+        {
+          "line": 399,
+          "module": "Mathlib.Algebra.Algebra.Hom",
+          "possibilities": [
+            "AlgHomClass.toAlgHom",
+            "IsScalarTower.toAlgHom",
+            "MulSemiringAction.toAlgHom"
+          ],
+          "token": "toAlgHom"
+        },
+        {
+          "line": 558,
+          "module": "Mathlib.Algebra.Algebra.Hom",
+          "possibilities": [
+            "AlgHomClass.toAlgHom",
+            "IsScalarTower.toAlgHom",
+            "MulSemiringAction.toAlgHom"
+          ],
+          "token": "toAlgHom"
+        },
+        {
+          "line": 135,
+          "module": "Mathlib.Algebra.Algebra.NonUnitalHom",
+          "possibilities": [
+            "AlgHom.toNonUnitalAlgHom",
+            "NonUnitalAlgHomClass.toNonUnitalAlgHom"
+          ],
+          "token": "toNonUnitalAlgHom"
+        },
+        {
+          "line": 443,
+          "module": "Mathlib.Algebra.Algebra.NonUnitalHom",
+          "possibilities": [
+            "AlgHom.toNonUnitalAlgHom",
+            "NonUnitalAlgHomClass.toNonUnitalAlgHom"
+          ],
+          "token": "toNonUnitalAlgHom"
+        },
+        {
+          "line": 95,
+          "module": "Mathlib.Algebra.Algebra.Opposite",
+          "possibilities": [
+            "AlgEquiv.toOpposite",
+            "AlgHom.toOpposite"
+          ],
+          "token": "toOpposite"
+        },
+        {
+          "line": 113,
+          "module": "Mathlib.Algebra.Algebra.Opposite",
+          "possibilities": [
+            "AlgEquiv.op",
+            "AlgHom.op"
+          ],
+          "token": "op"
+        },
+        {
+          "line": 121,
+          "module": "Mathlib.Algebra.Algebra.Opposite",
+          "possibilities": [
+            "AlgEquiv.unop",
+            "AlgHom.unop"
+          ],
+          "token": "unop"
+        },
+        {
+          "line": 128,
+          "module": "Mathlib.Algebra.Algebra.Opposite",
+          "possibilities": [
+            "AlgEquiv.opComm",
+            "AlgHom.opComm"
+          ],
+          "token": "opComm"
+        },
+        {
+          "line": 141,
+          "module": "Mathlib.Algebra.Algebra.Opposite",
+          "possibilities": [
+            "AlgEquiv.op",
+            "AlgHom.op"
+          ],
+          "token": "op"
+        }
+      ],
+      "unmatched_headers": [
+        {
+          "line": 68,
+          "module": "Mathlib.Algebra.Algebra.Basic",
+          "possibilities": [],
+          "token": "_root_.ULift.algebraMap_eq"
+        },
+        {
+          "line": 73,
+          "module": "Mathlib.Algebra.Algebra.Basic",
+          "possibilities": [],
+          "token": "_root_.ULift.down_algebraMap"
+        },
+        {
+          "line": 81,
+          "module": "Mathlib.Algebra.Algebra.Basic",
+          "possibilities": [],
+          "token": "_root_.ULift.algebra'"
+        },
+        {
+          "line": 90,
+          "module": "Mathlib.Algebra.Algebra.Basic",
+          "possibilities": [],
+          "token": "_root_.ULift.algebraMap_apply'"
+        },
+        {
+          "line": 176,
+          "module": "Mathlib.Algebra.Algebra.Basic",
+          "possibilities": [],
+          "token": "_root_.RingHom.commSemiringToCommRing"
+        },
+        {
+          "line": 320,
+          "module": "Mathlib.Algebra.Algebra.Basic",
+          "possibilities": [],
+          "token": "_root_.NeZero.of_faithfulSMul"
+        },
+        {
+          "line": 85,
+          "module": "Mathlib.Algebra.Algebra.Bilinear",
+          "possibilities": [],
+          "token": "_root_.NonUnitalAlgHom.lmul"
+        },
+        {
+          "line": 91,
+          "module": "Mathlib.Algebra.Algebra.Bilinear",
+          "possibilities": [],
+          "token": "_root_.NonUnitalAlgHom.coe_lmul_eq_mul"
+        },
+        {
+          "line": 146,
+          "module": "Mathlib.Algebra.Algebra.Bilinear",
+          "possibilities": [],
+          "token": "_root_.Algebra.lmul"
+        },
+        {
+          "line": 154,
+          "module": "Mathlib.Algebra.Algebra.Bilinear",
+          "possibilities": [],
+          "token": "_root_.Algebra.coe_lmul_eq_mul"
+        },
+        {
+          "line": 157,
+          "module": "Mathlib.Algebra.Algebra.Bilinear",
+          "possibilities": [],
+          "token": "_root_.Algebra.lmul_injective"
+        },
+        {
+          "line": 160,
+          "module": "Mathlib.Algebra.Algebra.Bilinear",
+          "possibilities": [],
+          "token": "_root_.Algebra.lmul_isUnit_iff"
+        }
+      ]
+    },
+    "historical_text_inventory": {
+      "modules": 8728,
+      "records": 230400,
+      "revision": "35f494609c32653bae53eb33f0cf2d899808909a"
+    },
+    "modules_processed": 3184,
+    "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  },
+  "validation": {
+    "byte_identical_generation_rebuild": true,
+    "candidate_declarations": 63959,
+    "declarations": 506090,
+    "independent_export_declaration_samples": 12,
+    "pilot_reference_reconciliation": {
+      "original": 656,
+      "replaced_short_field_labels": 8,
+      "resolved_by_core_and_std": 648
+    },
+    "proof_bodies_independently_rechecked": 0,
+    "rdf_statements": 23339104,
+    "tests_with_pinned_robot_jar": {
+      "passed": 118,
+      "skipped": 0
+    }
+  }
+}

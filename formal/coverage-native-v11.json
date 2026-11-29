@@ -1,0 +1,1092 @@
+{
+  "areas": {
+    "algebra": {
+      "added_scientific_links": [
+        [
+          "monoid-homomorphism",
+          "uses",
+          "monoid"
+        ],
+        [
+          "semilinear-map",
+          "uses",
+          "semiring-module"
+        ],
+        [
+          "semiring-module",
+          "uses",
+          "additive-commutative-monoid"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "additive-commutative-monoid",
+        "free-monoid",
+        "monoid",
+        "monoid-homomorphism",
+        "semilinear-map",
+        "semiring-module",
+        "submonoid"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Algebra",
+        "Mathlib.GroupTheory",
+        "Mathlib.LinearAlgebra",
+        "Mathlib.RingTheory"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 96234,
+          "module_examples": [
+            "Mathlib.Algebra.AddConstMap.Basic",
+            "Mathlib.Algebra.AddConstMap.Equiv",
+            "Mathlib.Algebra.AddTorsor.Basic",
+            "Mathlib.Algebra.AddTorsor.Defs"
+          ],
+          "module_states": {
+            "processed": 1101,
+            "unavailable": 1598
+          }
+        }
+      }
+    },
+    "algorithms": {
+      "added_scientific_links": [
+        [
+          "comparison-query-sorting",
+          "hasFormulationComponent",
+          "comparison-sort-correctness"
+        ],
+        [
+          "monadic-list-merge-sort",
+          "implementsAlgorithm",
+          "opencs-c32507"
+        ],
+        [
+          "opencs-c32507",
+          "solves",
+          "sorting-problem"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "comparison-query-sorting",
+        "comparison-sort-correctness",
+        "comparison-sorting-lower-bound",
+        "monadic-list-merge-sort",
+        "opencs-c32507",
+        "opencs-c35199"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Init.Data.List.Sort",
+        "Cslib.Algorithms",
+        "Mathlib.Combinatorics.SimpleGraph"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 579,
+          "module_examples": [
+            "Cslib.Algorithms.CCS.VendingMachine",
+            "Cslib.Algorithms.Lean.MergeSort.MergeSort",
+            "Cslib.Algorithms.Lean.Query.Arith.Defs",
+            "Cslib.Algorithms.Lean.Query.Arith.Lemmas"
+          ],
+          "module_states": {
+            "processed": 18
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 289,
+          "module_examples": [
+            "Init.Data.List.Sort",
+            "Init.Data.List.Sort.Basic",
+            "Init.Data.List.Sort.Impl",
+            "Init.Data.List.Sort.Lemmas"
+          ],
+          "module_states": {
+            "processed": 4
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 1,
+          "module_examples": [
+            "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+            "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+            "Mathlib.Combinatorics.SimpleGraph.Basic",
+            "Mathlib.Combinatorics.SimpleGraph.Bipartite"
+          ],
+          "module_states": {
+            "processed": 1,
+            "unavailable": 77
+          }
+        }
+      }
+    },
+    "analysis": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Analysis",
+        "Mathlib.MeasureTheory"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 39102,
+          "module_examples": [
+            "Mathlib.Analysis.AbsoluteValue.Equivalence",
+            "Mathlib.Analysis.Analytic.Basic",
+            "Mathlib.Analysis.Analytic.Binomial",
+            "Mathlib.Analysis.Analytic.CPolynomial"
+          ],
+          "module_states": {
+            "processed": 386,
+            "unavailable": 773
+          }
+        }
+      }
+    },
+    "automata and formal languages": {
+      "added_scientific_links": [
+        [
+          "myhill-nerode-regularity",
+          "uses",
+          "nerode-right-congruence"
+        ],
+        [
+          "nerode-minimal-dfa",
+          "uses",
+          "nerode-right-congruence"
+        ],
+        [
+          "thompson-construction",
+          "uses",
+          "basic-string-regular-expression"
+        ],
+        [
+          "thompson-construction",
+          "uses",
+          "epsilon-nondeterministic-automaton"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "ardens-lemma",
+        "automaton-accepted-language",
+        "basic-string-regular-expression",
+        "epsilon-nondeterministic-automaton",
+        "myhill-nerode-regularity",
+        "nerode-minimal-dfa",
+        "nerode-right-congruence",
+        "nfa-dfa-language-preservation",
+        "nfa-subset-construction",
+        "regular-language",
+        "thompson-construction"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Automata",
+        "Cslib.Computability.Languages",
+        "Mathlib.Computability.DFA",
+        "Mathlib.Computability.NFA",
+        "Mathlib.Computability.Language",
+        "Mathlib.Computability.RegularExpressions"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1756,
+          "module_examples": [
+            "Cslib.Computability.Automata.Acceptors.Acceptor",
+            "Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
+            "Cslib.Computability.Automata.DA.Basic",
+            "Cslib.Computability.Automata.DA.Buchi"
+          ],
+          "module_states": {
+            "processed": 46
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 448,
+          "module_examples": [
+            "Mathlib.Computability.DFA",
+            "Mathlib.Computability.Language",
+            "Mathlib.Computability.NFA",
+            "Mathlib.Computability.RegularExpressions"
+          ],
+          "module_states": {
+            "processed": 3,
+            "unavailable": 1
+          }
+        }
+      }
+    },
+    "automated reasoning, SAT, and SMT": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "full-adder-circuit",
+        "lrat-certificate-checking",
+        "unit-propagation"
+      ],
+      "coverage_gap": "The native Std evidence covers SAT certificates and bit-blasting. SMT solver coverage needs separate evidence.",
+      "module_prefixes": [
+        "Std.Tactic.BVDecide",
+        "Std.Sat",
+        "Lean.Meta.Tactic.Grind"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 10307,
+          "module_examples": [
+            "Lean.Meta.Tactic.Grind",
+            "Lean.Meta.Tactic.Grind.AC",
+            "Lean.Meta.Tactic.Grind.AC.Action",
+            "Lean.Meta.Tactic.Grind.AC.DenoteExpr"
+          ],
+          "module_states": {
+            "processed": 161
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 5445,
+          "module_examples": [
+            "Std.Sat",
+            "Std.Sat.AIG",
+            "Std.Sat.AIG.Basic",
+            "Std.Sat.AIG.CNF"
+          ],
+          "module_states": {
+            "processed": 116
+          }
+        }
+      }
+    },
+    "category theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.CategoryTheory",
+        "Mathlib.Algebra.Category"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 1751,
+          "module_examples": [
+            "Mathlib.Algebra.Category.AlgCat.Basic",
+            "Mathlib.Algebra.Category.AlgCat.FilteredColimits",
+            "Mathlib.Algebra.Category.AlgCat.Limits",
+            "Mathlib.Algebra.Category.AlgCat.Monoidal"
+          ],
+          "module_states": {
+            "processed": 21,
+            "unavailable": 1273
+          }
+        }
+      }
+    },
+    "combinatorics": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Combinatorics"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 1337,
+          "module_examples": [
+            "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+            "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+            "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+            "Mathlib.Combinatorics.Additive.CauchyDavenport"
+          ],
+          "module_states": {
+            "processed": 24,
+            "unavailable": 168
+          }
+        }
+      }
+    },
+    "compilers": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "Lean compiler internals and semantics proxies. A verified compiler development needs a separate admission.",
+      "module_prefixes": [
+        "Lean.Compiler",
+        "Cslib.Languages"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 4360,
+          "module_examples": [
+            "Cslib.Languages.CCS.Basic",
+            "Cslib.Languages.CCS.BehaviouralTheory",
+            "Cslib.Languages.CCS.Semantics",
+            "Cslib.Languages.CombinatoryLogic.Basic"
+          ],
+          "module_states": {
+            "processed": 45
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 9505,
+          "module_examples": [
+            "Lean.Compiler",
+            "Lean.Compiler.BorrowedAnnotation",
+            "Lean.Compiler.CSimpAttr",
+            "Lean.Compiler.ClosedTermCache"
+          ],
+          "module_states": {
+            "processed": 119
+          }
+        }
+      }
+    },
+    "complexity theory": {
+      "added_scientific_links": [
+        [
+          "comparison-query-sorting",
+          "hasFormulationComponent",
+          "comparison-sort-correctness"
+        ],
+        [
+          "monadic-list-merge-sort",
+          "implementsAlgorithm",
+          "opencs-c32507"
+        ],
+        [
+          "opencs-c32507",
+          "solves",
+          "sorting-problem"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "comparison-query-sorting",
+        "comparison-sort-correctness",
+        "comparison-sorting-lower-bound",
+        "opencs-c32507",
+        "opencs-c35199"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Complexity",
+        "Cslib.Computability.Circuit",
+        "Cslib.Algorithms.Lean.Query"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1065,
+          "module_examples": [
+            "Cslib.Algorithms.Lean.Query.Arith.Defs",
+            "Cslib.Algorithms.Lean.Query.Arith.Lemmas",
+            "Cslib.Algorithms.Lean.Query.Bounds",
+            "Cslib.Algorithms.Lean.Query.FreeM"
+          ],
+          "module_states": {
+            "processed": 35
+          }
+        }
+      }
+    },
+    "computability and decidability": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "ardens-lemma"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Computability",
+        "Cslib.Computability.Machines"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1296,
+          "module_examples": [
+            "Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant",
+            "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Concatenate",
+            "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Id",
+            "Cslib.Computability.Machines.Turing.MultiTape.ConfigBound"
+          ],
+          "module_states": {
+            "processed": 24
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 1566,
+          "module_examples": [
+            "Mathlib.Computability.Ackermann",
+            "Mathlib.Computability.AkraBazzi.AkraBazzi",
+            "Mathlib.Computability.AkraBazzi.GrowsPolynomially",
+            "Mathlib.Computability.AkraBazzi.SumTransform"
+          ],
+          "module_states": {
+            "processed": 9,
+            "unavailable": 20
+          }
+        }
+      }
+    },
+    "computer architecture": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "full-adder-circuit"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Std.Tactic.BVDecide.Bitblast",
+        "Cslib.Computability.Circuit"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 850,
+          "module_examples": [
+            "Cslib.Computability.Circuit.Basic",
+            "Cslib.Computability.Circuit.Boolean.Basic",
+            "Cslib.Computability.Circuit.Boolean.Complexity",
+            "Cslib.Computability.Circuit.Boolean.Counting"
+          ],
+          "module_states": {
+            "processed": 23
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 2476,
+          "module_examples": [
+            "Std.Tactic.BVDecide.Bitblast",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr.Basic",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit"
+          ],
+          "module_states": {
+            "processed": 63
+          }
+        }
+      }
+    },
+    "computer security": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "Cryptographic foundations and protocols are represented. System security lacks direct native coverage here.",
+      "module_prefixes": [
+        "Cslib.Crypto"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 301,
+          "module_examples": [
+            "Cslib.Crypto.Negligible",
+            "Cslib.Crypto.Primitives.PRG.Asymptotic",
+            "Cslib.Crypto.Primitives.PRG.Basic",
+            "Cslib.Crypto.Primitives.PRG.Defs"
+          ],
+          "module_states": {
+            "processed": 15
+          }
+        }
+      }
+    },
+    "concurrent and distributed systems": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "distributed-consensus",
+        "flp-consensus-impossibility"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Distributed",
+        "Cslib.Languages.CCS",
+        "Cslib.Algorithms.StatefulProcesses"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1257,
+          "module_examples": [
+            "Cslib.Algorithms.StatefulProcesses.DiffieHellman.Basic",
+            "Cslib.Computability.Distributed.Consistency.Hierarchy",
+            "Cslib.Computability.Distributed.Consistency.Specification",
+            "Cslib.Computability.Distributed.FLP.Algorithm"
+          ],
+          "module_states": {
+            "processed": 14
+          }
+        }
+      }
+    },
+    "cryptography": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Crypto",
+        "Cslib.Algorithms.StatefulProcesses.DiffieHellman"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 401,
+          "module_examples": [
+            "Cslib.Algorithms.StatefulProcesses.DiffieHellman.Basic",
+            "Cslib.Crypto.Negligible",
+            "Cslib.Crypto.Primitives.PRG.Asymptotic",
+            "Cslib.Crypto.Primitives.PRG.Basic"
+          ],
+          "module_states": {
+            "processed": 16
+          }
+        }
+      }
+    },
+    "data structures": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "ordered-map-data-structure"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Std.Data",
+        "Mathlib.Data.Finset",
+        "Cslib.Foundations.Data"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1099,
+          "module_examples": [
+            "Cslib.Foundations.Data.BiTape",
+            "Cslib.Foundations.Data.BitString",
+            "Cslib.Foundations.Data.DecidableEqZero",
+            "Cslib.Foundations.Data.Fin.Tuple"
+          ],
+          "module_states": {
+            "processed": 26
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 32024,
+          "module_examples": [
+            "Std.Data",
+            "Std.Data.ByteSlice",
+            "Std.Data.DHashMap",
+            "Std.Data.DHashMap.AdditionalOperations"
+          ],
+          "module_states": {
+            "processed": 187
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 3640,
+          "module_examples": [
+            "Mathlib.Data.Finset.Attach",
+            "Mathlib.Data.Finset.Attr",
+            "Mathlib.Data.Finset.Basic",
+            "Mathlib.Data.Finset.BooleanAlgebra"
+          ],
+          "module_states": {
+            "processed": 41,
+            "unavailable": 15
+          }
+        }
+      }
+    },
+    "databases": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "No direct database-theory module family selected.",
+      "module_prefixes": [],
+      "native_sources": {}
+    },
+    "foundations": {
+      "added_scientific_links": [
+        [
+          "finite-transition-system-execution",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "infinite-transition-system-execution",
+          "uses",
+          "labeled-transition-system"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "finite-transition-system-execution",
+        "infinite-transition-system-execution",
+        "labeled-transition-system"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Init.Prelude",
+        "Mathlib.Logic",
+        "Cslib.Foundations",
+        "Cslib.Logics"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 6495,
+          "module_examples": [
+            "Cslib.Foundations.Combinatorics.InfiniteGraphRamsey",
+            "Cslib.Foundations.Control.Monad.Free",
+            "Cslib.Foundations.Control.Monad.Free.Effects",
+            "Cslib.Foundations.Control.Monad.Free.Fold"
+          ],
+          "module_states": {
+            "processed": 108
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 2352,
+          "module_examples": [
+            "Init.Prelude"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 3824,
+          "module_examples": [
+            "Mathlib.Logic.Embedding.Basic",
+            "Mathlib.Logic.Embedding.Set",
+            "Mathlib.Logic.Encodable.Basic",
+            "Mathlib.Logic.Encodable.Lattice"
+          ],
+          "module_states": {
+            "processed": 44,
+            "unavailable": 3
+          }
+        }
+      }
+    },
+    "geometry and topology": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "ontomath-pro-e1166"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Geometry",
+        "Mathlib.Topology"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 31652,
+          "module_examples": [
+            "Mathlib.Geometry.Convex.AffineMap.Defs",
+            "Mathlib.Geometry.Convex.AffineMap.Module",
+            "Mathlib.Geometry.Convex.Cone.Basic",
+            "Mathlib.Geometry.Convex.Cone.Dual"
+          ],
+          "module_states": {
+            "processed": 325,
+            "unavailable": 550
+          }
+        }
+      }
+    },
+    "graph algorithms and graph theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Combinatorics.SimpleGraph"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 1,
+          "module_examples": [
+            "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+            "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+            "Mathlib.Combinatorics.SimpleGraph.Basic",
+            "Mathlib.Combinatorics.SimpleGraph.Bipartite"
+          ],
+          "module_states": {
+            "processed": 1,
+            "unavailable": 77
+          }
+        }
+      }
+    },
+    "information and coding theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.InformationTheory",
+        "Mathlib.Combinatorics.Coding"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 15,
+          "module_examples": [
+            "Mathlib.InformationTheory.Coding.Kraft",
+            "Mathlib.InformationTheory.Coding.KraftMcMillan",
+            "Mathlib.InformationTheory.Coding.PrefixFree",
+            "Mathlib.InformationTheory.Coding.UniquelyDecodable"
+          ],
+          "module_states": {
+            "processed": 2,
+            "unavailable": 7
+          }
+        }
+      }
+    },
+    "machine learning theory": {
+      "added_scientific_links": [
+        [
+          "finite-vc-dimension",
+          "uses",
+          "concept-class-shattering"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "concept-class-shattering",
+        "finite-vc-dimension"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.MachineLearning",
+        "Mathlib.Analysis.Convex"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 100,
+          "module_examples": [
+            "Cslib.MachineLearning.PACLearning.Defs",
+            "Cslib.MachineLearning.PACLearning.VCDimension",
+            "Cslib.MachineLearning.PACLearning.VersionSpace",
+            "Cslib.MachineLearning.PACLearning.VersionSpaceLattice"
+          ],
+          "module_states": {
+            "processed": 4
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 1175,
+          "module_examples": [
+            "Mathlib.Analysis.Convex.AmpleSet",
+            "Mathlib.Analysis.Convex.Approximation",
+            "Mathlib.Analysis.Convex.Basic",
+            "Mathlib.Analysis.Convex.Between"
+          ],
+          "module_states": {
+            "processed": 17,
+            "unavailable": 50
+          }
+        }
+      }
+    },
+    "networks": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "distributed-consensus",
+        "flp-consensus-impossibility"
+      ],
+      "coverage_gap": "Distributed protocol models provide neighboring material. Dedicated networking semantics need another source.",
+      "module_prefixes": [
+        "Cslib.Computability.Distributed"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 638,
+          "module_examples": [
+            "Cslib.Computability.Distributed.Consistency.Hierarchy",
+            "Cslib.Computability.Distributed.Consistency.Specification",
+            "Cslib.Computability.Distributed.FLP.Algorithm",
+            "Cslib.Computability.Distributed.FLP.CanReachVia"
+          ],
+          "module_states": {
+            "processed": 10
+          }
+        }
+      }
+    },
+    "number theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "greatest-common-divisor"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.NumberTheory",
+        "Mathlib.Data.Nat.Prime",
+        "Init.Data.Nat.Gcd"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 135,
+          "module_examples": [
+            "Init.Data.Nat.Gcd"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 479,
+          "module_examples": [
+            "Mathlib.Data.Nat.Prime.Basic",
+            "Mathlib.Data.Nat.Prime.Defs",
+            "Mathlib.Data.Nat.Prime.Factorial",
+            "Mathlib.Data.Nat.Prime.Infinite"
+          ],
+          "module_states": {
+            "processed": 8,
+            "unavailable": 253
+          }
+        }
+      }
+    },
+    "numerical and scientific computation": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Numerics",
+        "Mathlib.Analysis.Normed",
+        "Mathlib.LinearAlgebra.Matrix"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 12670,
+          "module_examples": [
+            "Mathlib.Analysis.Normed.Affine.AddTorsor",
+            "Mathlib.Analysis.Normed.Affine.AddTorsorBases",
+            "Mathlib.Analysis.Normed.Affine.AsymptoticCone",
+            "Mathlib.Analysis.Normed.Affine.Ceva"
+          ],
+          "module_states": {
+            "processed": 117,
+            "unavailable": 141
+          }
+        }
+      }
+    },
+    "operating systems": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "No direct operating-systems module family selected.",
+      "module_prefixes": [],
+      "native_sources": {}
+    },
+    "probability": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Probability",
+        "Cslib.Probability"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 56,
+          "module_examples": [
+            "Cslib.Probability.PMF",
+            "Cslib.Probability.StatisticalDistance"
+          ],
+          "module_states": {
+            "processed": 2
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 1854,
+          "module_examples": [
+            "Mathlib.Probability.BorelCantelli",
+            "Mathlib.Probability.BrownianMotion.Basic",
+            "Mathlib.Probability.BrownianMotion.GaussianProjectiveFamily",
+            "Mathlib.Probability.CDF"
+          ],
+          "module_states": {
+            "processed": 29,
+            "unavailable": 112
+          }
+        }
+      }
+    },
+    "program verification": {
+      "added_scientific_links": [
+        [
+          "finite-transition-system-execution",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "infinite-transition-system-execution",
+          "uses",
+          "labeled-transition-system"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "finite-transition-system-execution",
+        "infinite-transition-system-execution",
+        "labeled-transition-system"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Foundations.Semantics",
+        "Std.Do",
+        "Cslib.Languages"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 5398,
+          "module_examples": [
+            "Cslib.Foundations.Semantics.FLTS.Basic",
+            "Cslib.Foundations.Semantics.FLTS.FLTSToLTS",
+            "Cslib.Foundations.Semantics.FLTS.LTSToFLTS",
+            "Cslib.Foundations.Semantics.FLTS.Prod"
+          ],
+          "module_states": {
+            "processed": 70
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 1411,
+          "module_examples": [
+            "Std.Do",
+            "Std.Do.Internal",
+            "Std.Do.Internal.Ensures",
+            "Std.Do.Internal.Ensures.Def"
+          ],
+          "module_states": {
+            "processed": 22
+          }
+        }
+      }
+    },
+    "programming languages and semantics": {
+      "added_scientific_links": [
+        [
+          "finite-transition-system-execution",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "infinite-transition-system-execution",
+          "uses",
+          "labeled-transition-system"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "finite-transition-system-execution",
+        "infinite-transition-system-execution",
+        "labeled-transition-system"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Languages",
+        "Cslib.Foundations.Semantics"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 5398,
+          "module_examples": [
+            "Cslib.Foundations.Semantics.FLTS.Basic",
+            "Cslib.Foundations.Semantics.FLTS.FLTSToLTS",
+            "Cslib.Foundations.Semantics.FLTS.LTSToFLTS",
+            "Cslib.Foundations.Semantics.FLTS.Prod"
+          ],
+          "module_states": {
+            "processed": 70
+          }
+        }
+      }
+    },
+    "set theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "complete-lattice",
+        "partial-order"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.SetTheory",
+        "Mathlib.Data.Set",
+        "Mathlib.Order"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 37743,
+          "module_examples": [
+            "Mathlib.Data.Set.Accumulate",
+            "Mathlib.Data.Set.Basic",
+            "Mathlib.Data.Set.BoolIndicator",
+            "Mathlib.Data.Set.BooleanAlgebra"
+          ],
+          "module_states": {
+            "processed": 318,
+            "unavailable": 133
+          }
+        }
+      }
+    },
+    "term rewriting": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Logic.Relation",
+        "Cslib.Foundations.Relation",
+        "Cslib.Languages.LambdaCalculus"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 3151,
+          "module_examples": [
+            "Cslib.Foundations.Relation.Attr",
+            "Cslib.Foundations.Relation.Basic",
+            "Cslib.Foundations.Relation.Confluence",
+            "Cslib.Foundations.Relation.Defs"
+          ],
+          "module_states": {
+            "processed": 40
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 296,
+          "module_examples": [
+            "Mathlib.Logic.Relation"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        }
+      }
+    },
+    "type systems": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Languages.LambdaCalculus",
+        "Cslib.Languages.SystemF",
+        "Lean.Meta"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 2725,
+          "module_examples": [
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Context",
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Basic",
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Opening",
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Reduction"
+          ],
+          "module_states": {
+            "processed": 30
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 30362,
+          "module_examples": [
+            "Lean.Meta",
+            "Lean.Meta.ACLt",
+            "Lean.Meta.AbstractMVars",
+            "Lean.Meta.AbstractNestedProofs"
+          ],
+          "module_states": {
+            "processed": 494
+          }
+        }
+      }
+    }
+  },
+  "corpus_manifest_sha256": "a1cd1e1967914241e865533e8db0d2c61dc016408a493a733ad4c6d49479bdd7",
+  "method": "Module-prefix proxies overlap. Counts measure compiled observations and editorial links.",
+  "profile": "lean-disciplinary-observations/v1"
+}

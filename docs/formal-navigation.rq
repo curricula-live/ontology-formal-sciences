@@ -1,0 +1,23 @@
+PREFIX c: <https://curricula.live/id/formal-sciences/concept/>
+PREFIX v: <https://curricula.live/id/formal-sciences/vocab/>
+PREFIX g: <https://curricula.live/id/formal-sciences/graph/>
+PREFIX dct: <http://purl.org/dc/terms/>
+
+SELECT ?concept ?role ?name ?statement ?predicate ?related
+WHERE {
+  VALUES ?concept { c:thompson-construction }
+  VALUES ?role {
+    v:hasFormalization v:hasFormalImplementation v:hasFormalPropertyWitness
+    v:hasFormalCorrectnessResult v:hasAlternativeFormalization v:hasRelatedFormalDeclaration
+  }
+  GRAPH g:formal-alignments { ?concept ?role ?revision }
+  GRAPH g:formal-asserted {
+    ?declaration v:hasFormalRevision ?revision ; dct:identifier ?name .
+    ?revision v:formalStatementText ?statement .
+  }
+  OPTIONAL {
+    VALUES ?predicate { v:uses v:solves v:implementsAlgorithm v:hasFormulationComponent }
+    GRAPH g:asserted { ?concept ?predicate ?related }
+  }
+}
+ORDER BY ?name ?predicate ?related

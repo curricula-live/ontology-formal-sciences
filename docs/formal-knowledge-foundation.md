@@ -4,6 +4,9 @@ This document records the repository audit, source assessment, extraction
 experiment, data model, and measured limits for Assignment 001. The work is an
 initial vertical slice, not a comprehensive formal-library ingestion.
 
+The [Assignment 002 report](formal-library-integration.md) records subsequent
+library-wide runs and the updated terminology for compiled theorem observations.
+
 ## Repository audit and preserved contract
 
 The implementation was made on branch `feat/formal-sciences` from commit
