@@ -65,12 +65,37 @@ jobs:
           lake exe cache get
           (cd "$raw" && sha256sum -c SHA256SUMS)
           tar -xzf "$raw/tcslib-compiled.tar.gz" -C . .lake/build/lib/lean
+      - name: Restore the validated compilation of this profile
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import subprocess
+          from pipeline.common import read
+          from pipeline.formal_offsite import DraftStore
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          profile = os.environ["PROFILE"]
+          archive = work / f"tcslib-{profile}-compiled.tar.gz"
+          receipt = read(Path("formal/tcslib-rc4-hosted-checkpoints.json"))["profiles"][profile]["compiled"]
+          DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"]).get(
+              receipt["sha256"], archive.name, archive)
+          subprocess.run(["tar", "-xzf", archive, "-C", work / "tcslib", ".lake/build/lib/lean"],
+                         check=True, env={k: v for k, v in os.environ.items() if k != "GH_TOKEN"})
+          archive.unlink()
+          PY
       - name: Build the additional TCSlib modules
         run: |
           cd "$RUNNER_TEMP/tcslib"
           read -ra modules <<< "$MODULES"
           targets=()
-          for module in "${modules[@]}"; do targets+=("$module:olean"); done
+          for module in "${modules[@]}"; do
+            path="${module//./\/}"
+            if [[ ! -s ".lake/build/lib/lean/$path.olean" ]]; then targets+=("$module:olean"); fi
+          done
+          if (( ${#targets[@]} == 0 )); then exit 0; fi
           if ! lake --no-cache build "${targets[@]}"; then
             printf '%s\n' 'Extraction will account for any modules lacking compiled artifacts.'
           fi

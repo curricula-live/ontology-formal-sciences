@@ -26,7 +26,7 @@ LIBRARIES = {
     "tcslib": ("TCSlib",),
 }
 EXTRACTOR = ROOT / "pipeline/lean/FormalExtract.lean"
-MODULE_COMPONENT = re.compile(r"[A-Za-z_][A-Za-z_0-9]*")
+MODULE_COMPONENT = re.compile(r"[A-Za-z_][A-Za-z_0-9']*")
 QUOTED_COMPONENT = re.compile(r"[A-Za-z_0-9][A-Za-z_0-9.]*")
 
 
