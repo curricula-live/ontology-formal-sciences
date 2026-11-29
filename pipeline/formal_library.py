@@ -114,6 +114,19 @@ def compatible_extractor(scratch, version):
     return driver
 
 
+def batch_groups(args, revision, selected, ready):
+    if args.plan is None:
+        size = args.batch_size or max(len(ready), 1)
+        return [ready[i:i + size] for i in range(0, len(ready), size)]
+    profile = read(args.plan)["sources"][args.source]
+    groups = [entry["modules"] for entry in profile["batches"] if entry["returncode"] == 0]
+    listed = [module for group in groups for module in group]
+    if (profile["revision"] != revision or set(profile["eligible_modules"]) != set(selected)
+            or len(listed) != len(set(listed)) or set(listed) != set(ready) or set(ready) != set(selected)):
+        raise ValueError(f"Compiled inventory differs from the extraction plan for {args.source}")
+    return groups
+
+
 def extract(args) -> dict:
     registry = read(SOURCES)["sources"]
     pin = registry[args.source]
@@ -122,7 +135,8 @@ def extract(args) -> dict:
         raise ValueError(f"Revision is not registered for {args.source}: {revision}")
     lean = args.lean.resolve(strict=True)
     env = {**os.environ, "PATH": str(lean.parent) + os.pathsep + os.environ["PATH"]}
-    env.pop("LEAN_PATH", None)
+    for name in ("LEAN_PATH", "GH_TOKEN", "GITHUB_TOKEN"):
+        env.pop(name, None)
     lean_pin = pin.get("toolchain_commit", registry["lean-core"]["revision"])
     lean_version = pin.get("toolchain_version", "4.36.0")
     version = subprocess.check_output([lean, "--version"], env=env, text=True).strip()
@@ -171,13 +185,18 @@ def extract(args) -> dict:
                          "Use --available to publish an explicitly incomplete inventory.")
     dest = args.output.resolve() / args.source
     dest.mkdir(parents=True, exist_ok=True)
-    batch_size = args.batch_size or max(len(ready), 1)
-    groups = [ready[i:i + batch_size] for i in range(0, len(ready), batch_size)]
+    groups = batch_groups(args, revision, selected, ready)
     report = {"source": args.source, "revision": revision, "toolchain": version,
               "modules": modules, "eligible": sorted(modules), "selected": selected,
               "missing_compiled_artifact": absent, "context": context, "batches": []}
     with (dest / ".extract.lock").open("w") as lock, tempfile.TemporaryDirectory(prefix="formal-lean-") as scratch:
         fcntl.flock(lock, fcntl.LOCK_EX)
+        snapshots = None
+        if args.checkpoint_repository:
+            from pipeline.formal_raw_checkpoint import RawSnapshots
+            from pipeline.formal_offsite import DraftStore
+
+            snapshots = RawSnapshots(DraftStore(args.checkpoint_repository, args.checkpoint_commit), dest, args.source)
         scratch = Path(scratch)
         env["LEAN_PATH"] = os.pathsep.join(map(str, [scratch, *search]))
         extractor = compatible_extractor(scratch, lean_version)
@@ -189,8 +208,15 @@ def extract(args) -> dict:
             key = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
             raw = dest / (key + ".jsonl")
             mark = dest / (key + ".json")
-            if mark.exists() and raw.exists() and read(mark)["sha256"] == checksum(raw):
-                report["batches"].append(read(mark))
+            restored = False
+            if snapshots and not (mark.is_file() and raw.is_file()):
+                restored = snapshots.restore(key)
+            previous = read(mark) if mark.is_file() else {}
+            if raw.is_file() and previous.get("modules") == group and previous.get("sha256") == checksum(raw):
+                report["batches"].append(previous)
+                atomic_write(dest / "extraction.json", report)
+                if snapshots and not restored:
+                    snapshots.save(key)
                 continue
             inventory = scratch / "modules.txt"
             inventory.write_text("\n".join(group) + "\n", encoding="utf-8")
@@ -212,6 +238,9 @@ def extract(args) -> dict:
             else:
                 staged.unlink(missing_ok=True)
             report["batches"].append(batch)
+            atomic_write(dest / "extraction.json", report)
+            if snapshots and stats["returncode"] == 0:
+                snapshots.save(key)
         atomic_write(dest / "extraction.json", report)
     return {key: report[key] for key in ("source", "revision", "toolchain")} | {
         "modules_discovered": len(modules), "modules_selected": len(selected),
@@ -234,6 +263,9 @@ def main():
     native.add_argument("--output", type=Path, required=True)
     native.add_argument("--module", action="append")
     native.add_argument("--batch-size", type=int, default=0)
+    native.add_argument("--plan", type=Path, help="Replay the batch boundaries of a complete native input inventory")
+    native.add_argument("--checkpoint-repository")
+    native.add_argument("--checkpoint-commit")
     native.add_argument("--available", action="store_true")
     build_parser = commands.add_parser("build")
     build_parser.add_argument("--raw", type=Path, action="append", required=True)
@@ -254,6 +286,10 @@ def main():
     if args.command == "extract":
         if args.batch_size < 0:
             parser.error("batch size must be nonnegative")
+        if args.plan and (args.module or args.batch_size or args.available):
+            parser.error("--plan requires a complete inventory and supplies its own batch boundaries")
+        if bool(args.checkpoint_repository) != bool(args.checkpoint_commit):
+            parser.error("Supply both checkpoint repository and commit")
         result = extract(args)
     else:
         from pipeline import formal_partitions

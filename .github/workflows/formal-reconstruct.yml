@@ -1,0 +1,101 @@
+name: Reconstruct complete pinned Lean inventory
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-reconstruct.yml'
+
+permissions:
+  contents: write
+concurrency:
+  group: formal-corpus-draft
+  cancel-in-progress: false
+jobs:
+  primary-inventory:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    env:
+      LEAN_NUM_THREADS: '2'
+      MATHLIB_CACHE_DIR: ${{ runner.temp }}/formal-mathlib-cache
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Verify draft storage before computation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" dist/manifest.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Fetch the pinned official Lean Linux distribution
+        run: |
+          tarball="$RUNNER_TEMP/lean-4.36.0-linux.tar.zst"
+          curl -fL --retry 3 https://github.com/leanprover/lean4/releases/download/v4.36.0/lean-4.36.0-linux.tar.zst -o "$tarball"
+          printf '%s  %s\n' 2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb "$tarball" | sha256sum -c
+          tar -I zstd -xf "$tarball" -C "$RUNNER_TEMP"
+          rm "$tarball"
+          printf '%s\n' "$RUNNER_TEMP/lean-4.36.0-linux/bin" >> "$GITHUB_PATH"
+      - name: Extract and checkpoint the bundled libraries
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for source in lean-core lean-std; do
+            python -m pipeline.formal_library extract --source "$source" --lean "$(command -v lean)" \
+              --plan formal/native-inputs-v12.json --output "$RUNNER_TEMP/formal-primary-raw" \
+              --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA"
+          done
+      - name: Build the complete pinned CSLib, Mathlib and Batteries workspace
+        run: |
+          checkout="$RUNNER_TEMP/formal-cslib"
+          mkdir -p "$checkout" "$MATHLIB_CACHE_DIR"
+          git -C "$checkout" init -q
+          git -C "$checkout" fetch --depth=1 https://github.com/leanprover/cslib.git 22b39634cb3dc80d829683ad1f65c5680b722309
+          git -C "$checkout" checkout --quiet --detach FETCH_HEAD
+          python -m pipeline.formal_lake_lock "$checkout"
+          cd "$checkout"
+          if ! lake exe cache get; then
+            printf '%s\n' "Official cache unavailable. Resuming from locally built Lean dependency modules."
+          fi
+          lake --no-cache --fail-fast build Mathlib:elabArts Cslib:elabArts Batteries:elabArts
+      - name: Replay the exact library batch boundaries and checkpoint each batch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/formal-cslib"
+          for library in cslib batteries mathlib4; do
+            case "$library" in
+              cslib) package="$checkout" ;;
+              batteries) package="$checkout/.lake/packages/batteries" ;;
+              mathlib4) package="$checkout/.lake/packages/mathlib" ;;
+            esac
+            python -m pipeline.formal_library extract --source "$library" --lean "$(command -v lean)" \
+              --checkout "$package" --lake-workspace "$checkout" \
+              --plan formal/native-inputs-v12.json --output "$RUNNER_TEMP/formal-primary-raw" \
+              --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA"
+          done
+      - name: Retain extraction manifests independently of corpus qualification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for manifest in "$RUNNER_TEMP"/formal-primary-raw/*/extraction.json; do
+            source="$(basename "$(dirname "$manifest")")"
+            cp "$manifest" "$RUNNER_TEMP/$source-extraction.json"
+            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+              "$RUNNER_TEMP/$source-extraction.json" >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Reconcile the complete native primary corpus and verify the archived round trip
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          corpus="$RUNNER_TEMP/formal-primary-corpus"
+          python -m pipeline.formal_library build --raw "$RUNNER_TEMP/formal-primary-raw" \
+            --output "$corpus" --require-complete
+          python -m pipeline.formal_library check "$corpus" | tee "$RUNNER_TEMP/primary-corpus-check.json"
+          python -m pipeline.formal_artifacts pack "$corpus" "$RUNNER_TEMP/formal-archives" | tee "$RUNNER_TEMP/primary-archive.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP"/formal-archives/*.tar "$RUNNER_TEMP/primary-corpus-check.json" "$RUNNER_TEMP/primary-archive.json" \
+            >> "$GITHUB_STEP_SUMMARY"
