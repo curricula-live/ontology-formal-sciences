@@ -1169,6 +1169,66 @@
       ],
       "role": "related",
       "state": "rejected"
+    },
+    {
+      "concept": "kruskal-s-algorithm",
+      "rationale": "The implemented algorithm converts a list of finite natural-weight edges into a list using a finite vertex count.",
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal"
+      ],
+      "role": "implementation",
+      "state": "reviewed"
+    },
+    {
+      "concept": "kruskal-s-algorithm",
+      "rationale": "The theorem preserves the reachability relation of the input edge list.",
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_spans"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "kruskal-s-algorithm",
+      "rationale": "The theorem gives a weight bound under the subset and connectivity conditions on competing lists.",
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_optimal"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "kruskal-s-algorithm",
+      "rationale": "Every edge in the returned list occurs in the input.",
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_subset"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "minimum-spanning-tree-problem",
+      "rationale": "The theorem compares weight among lists of input edges with matching reachability, a spanning formulation on a connected input.",
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_optimal"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "disjoint-set-data-structure",
+      "rationale": "This union-find representation indexes finite vertices by their representatives.",
+      "ref": [
+        "tcslib",
+        "Kruskal.UF"
+      ],
+      "role": "related",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -3084,6 +3144,62 @@
         "Smt.Reconstruct.UF.smtCongrUF"
       ],
       "role": "Algorithm"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An edge between two vertices in a finite indexed set with a natural-number weight.",
+      "domain": "computer-science",
+      "id": "kruskal-natural-weight-edge",
+      "label": "Natural-weighted edge for Kruskal’s algorithm",
+      "parent": "kruskal-s-algorithm",
+      "rationale": "The TCSlib edge structure carries finite vertex indices and a natural-number weight.",
+      "ref": [
+        "tcslib",
+        "Kruskal.WEdge"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "Two weighted edge lists have matching connectivity when they connect the same pairs of vertices.",
+      "domain": "computer-science",
+      "id": "kruskal-spanning-edge-list-condition",
+      "label": "Matching connectivity of weighted edge lists",
+      "parent": "kruskal-s-algorithm",
+      "rationale": "The native predicate compares reachability pointwise for finite vertex indices.",
+      "ref": [
+        "tcslib",
+        "Kruskal.SpansLike"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The edge list returned by Kruskal’s algorithm connects exactly the same vertices as the input.",
+      "domain": "computer-science",
+      "id": "kruskal-connectivity-preservation",
+      "label": "Connectivity preservation by Kruskal’s algorithm",
+      "parent": "kruskal-s-algorithm",
+      "rationale": "The SpansLike theorem holds for every finite input list in the formalization.",
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_spans"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The returned edge list has weight at most the weight of a competing list using input edges and preserving connectivity.",
+      "domain": "computer-science",
+      "id": "kruskal-spanning-subset-weight-optimality",
+      "label": "Kruskal weight optimality among connectivity-preserving edge subsets",
+      "parent": "kruskal-s-algorithm",
+      "rationale": "The competitor must use input edges and satisfy SpansLike. Edge weights are natural numbers.",
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_optimal"
+      ],
+      "role": "Result"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -4106,6 +4222,54 @@
         "smt-integer-polynomial-normalization",
         "guarantees",
         "smt-integer-polynomial-evaluation-preservation"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal"
+      ],
+      "scope": "The executable function takes and returns lists of finite natural-weight edges.",
+      "statement": [
+        "kruskal-s-algorithm",
+        "uses",
+        "kruskal-natural-weight-edge"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_spans"
+      ],
+      "scope": "The returned and input lists have the same reachability for every pair of finite vertices.",
+      "statement": [
+        "kruskal-s-algorithm",
+        "guarantees",
+        "kruskal-connectivity-preservation"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_optimal"
+      ],
+      "scope": "The bound compares weights only against lists of input edges preserving reachability.",
+      "statement": [
+        "kruskal-s-algorithm",
+        "guarantees",
+        "kruskal-spanning-subset-weight-optimality"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "Kruskal.kruskal_optimal"
+      ],
+      "scope": "The competing set of edges must match input connectivity in addition to the explicit source edge-membership premise.",
+      "statement": [
+        "kruskal-spanning-subset-weight-optimality",
+        "requiresPremise",
+        "kruskal-spanning-edge-list-condition"
       ]
     }
   ]

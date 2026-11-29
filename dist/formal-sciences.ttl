@@ -2242,14 +2242,42 @@
 <https://curricula.live/id/formal-sciences/concept/kripke-model> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/kripke-model> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kripke model"@en .
 <https://curricula.live/id/formal-sciences/concept/kripke-model> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/kripke-frame> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-connectivity-preservation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-connectivity-preservation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-connectivity-preservation> <http://www.w3.org/2004/02/skos/core#definition> "The edge list returned by Kruskal’s algorithm connects exactly the same vertices as the input."@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-connectivity-preservation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-connectivity-preservation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Connectivity preservation by Kruskal’s algorithm"@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-connectivity-preservation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-natural-weight-edge> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-natural-weight-edge> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-natural-weight-edge> <http://www.w3.org/2004/02/skos/core#definition> "An edge between two vertices in a finite indexed set with a natural-number weight."@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-natural-weight-edge> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-natural-weight-edge> <http://www.w3.org/2004/02/skos/core#prefLabel> "Natural-weighted edge for Kruskal’s algorithm"@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-natural-weight-edge> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-algorithm> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kruskal's algorithm"@en .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/disjoint-set-data-structure> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <https://curricula.live/id/formal-sciences/vocab/guarantees> <https://curricula.live/id/formal-sciences/concept/kruskal-connectivity-preservation> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <https://curricula.live/id/formal-sciences/vocab/guarantees> <https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <https://curricula.live/id/formal-sciences/vocab/solves> <https://curricula.live/id/formal-sciences/concept/minimum-spanning-tree-problem> .
 <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/disjoint-set-data-structure> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/kruskal-natural-weight-edge> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-edge-list-condition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-edge-list-condition> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-edge-list-condition> <http://www.w3.org/2004/02/skos/core#definition> "Two weighted edge lists have matching connectivity when they connect the same pairs of vertices."@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-edge-list-condition> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-edge-list-condition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Matching connectivity of weighted edge lists"@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-edge-list-condition> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/kruskal-s-algorithm> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> <http://www.w3.org/2004/02/skos/core#definition> "The returned edge list has weight at most the weight of a competing list using input edges and preserving connectivity."@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kruskal weight optimality among connectivity-preserving edge subsets"@en .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/kruskal-spanning-subset-weight-optimality> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/kruskal-spanning-edge-list-condition> .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/2004/02/skos/core#altLabel> "Relative entropy"@en .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/information-theory> .

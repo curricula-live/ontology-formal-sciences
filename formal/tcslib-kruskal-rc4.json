@@ -1,0 +1,108 @@
+{
+  "build": {
+    "generation": "6512e8a346f91f7793cfb797471dd9ec344820bbfc492a829cd6079e4dd67406",
+    "index_seconds": 2.298,
+    "navigation_seconds": 2.829,
+    "rdf_and_jsonl_seconds": 3.199,
+    "sources": [
+      {
+        "complete": false,
+        "declarations": {
+          "discovered": 193,
+          "excluded": 0,
+          "failed": 0,
+          "imported": 193
+        },
+        "dependencies": {
+          "formalAssociatedDeclaration": 22,
+          "formalDefinitionDependsOn": 766,
+          "formalModuleImports": 16,
+          "formalProofDependsOn": 2831,
+          "formalStructureField": 3,
+          "formalTypeDependsOn": 1438,
+          "formalUsesAxiom": 115
+        },
+        "kinds": {
+          "abbreviation": 48,
+          "constructor": 10,
+          "definition": 27,
+          "inductive": 2,
+          "recursor": 2,
+          "theorem": 104
+        },
+        "license": "Apache-2.0",
+        "metadata": {
+          "body_available": 179,
+          "documentation": 3,
+          "is_generated_or_internal": 59,
+          "is_private": 9,
+          "is_structure": 1,
+          "is_type_class": 0,
+          "opaque": 0,
+          "source_range": 92
+        },
+        "module_inventory": {
+          "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/inventory.json",
+          "sha256": "49d36abde11894f3a1c2215c7985eb85c0591d1d4bd1f57ad545f64d39db2de3"
+        },
+        "module_roles": {
+          "library": 193
+        },
+        "module_states": {
+          "outside-selection": 1008,
+          "processed": 6
+        },
+        "modules_discovered": 1014,
+        "repository": "https://github.com/Shilun-Allan-Li/tcslib",
+        "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+        "source": "tcslib",
+        "target_states": {
+          "imported": 1366,
+          "other-pinned-source": 3809
+        },
+        "toolchain": "Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)",
+        "verification": {
+          "compiled-declaration": 89,
+          "compiled-theorem-with-body": 104
+        }
+      }
+    ],
+    "total_seconds": 8.387
+  },
+  "check": {
+    "candidate_declarations": 4,
+    "declarations": 193,
+    "rdf_statements": 10120
+  },
+  "incremental": {
+    "tcslib": {
+      "base": 1,
+      "delta": 5
+    }
+  },
+  "reviewed": {
+    "alignments": 10,
+    "concepts": 4,
+    "relationships": 4
+  },
+  "source_inventory": {
+    "batches": [
+      {
+        "log": "6a08e3bc55d05dd29d5d5b95f15a8cb9bffbeb99cd8afa4b001f0418fef0f9ba.log",
+        "module_count": 5,
+        "peak_rss_kib": 1697024,
+        "raw": "6a08e3bc55d05dd29d5d5b95f15a8cb9bffbeb99cd8afa4b001f0418fef0f9ba.jsonl",
+        "raw_bytes": 26287659,
+        "returncode": 0,
+        "seconds": 63.472,
+        "sha256": "504884dbe81da5fbe904776a590f8b3e1fd782ae2242696da5b7356e7725b615"
+      }
+    ],
+    "modules_discovered": 1014,
+    "modules_missing_compiled_artifact": 0,
+    "modules_selected": 5,
+    "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+    "source": "tcslib",
+    "toolchain": "Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)"
+  }
+}

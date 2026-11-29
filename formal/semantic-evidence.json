@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "14d2a4ddfd94c1ffd91956f655451809668986d0e70c0529eb9950749b6f3cee",
+  "decisions_sha256": "5295f96b7b73e8abbd52340ba8359906207fd309dd79a4ed5899a7d5e539bcfd",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -2102,6 +2102,76 @@
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
+      "fingerprint": "ed5d98d4f44183c5fb7c722b480c226c0a691950e04c1224d6534f2911662b02",
+      "kind": "definition",
+      "module": "TCSlib.GraphTheory.Kruskal.Reach",
+      "name": "Kruskal.SpansLike",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → List (Kruskal.WEdge n) → List (Kruskal.WEdge n) → Prop",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/GraphTheory/Kruskal/Reach.lean"
+    },
+    {
+      "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
+      "kind": "definition",
+      "module": "TCSlib.GraphTheory.Kruskal.Basic",
+      "name": "Kruskal.UF",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "ℕ → Type",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/GraphTheory/Kruskal/Basic.lean"
+    },
+    {
+      "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
+      "kind": "inductive",
+      "module": "TCSlib.GraphTheory.Kruskal.Basic",
+      "name": "Kruskal.WEdge",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "ℕ → Type",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/GraphTheory/Kruskal/Basic.lean"
+    },
+    {
+      "fingerprint": "74982ddc6e51c8ed347725d8ebecfd5ae9dd8cb56040d6efdf9a2ab161355d14",
+      "kind": "definition",
+      "module": "TCSlib.GraphTheory.Kruskal.Basic",
+      "name": "Kruskal.kruskal",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "(n : ℕ) → List (Kruskal.WEdge n) → List (Kruskal.WEdge n)",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/GraphTheory/Kruskal/Basic.lean"
+    },
+    {
+      "fingerprint": "2587a5b2b87af3516238b6ebe80cfc5aecb9cb8b7699a0707776ed88b9d0e1a1",
+      "kind": "theorem",
+      "module": "TCSlib.GraphTheory.Kruskal.Optimality",
+      "name": "Kruskal.kruskal_optimal",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (E S : List (Kruskal.WEdge n)),\n  (∀ e ∈ S, e ∈ E) → Kruskal.SpansLike S E → Kruskal.totalWeight (Kruskal.kruskal n E) ≤ Kruskal.totalWeight S",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/GraphTheory/Kruskal/Optimality.lean"
+    },
+    {
+      "fingerprint": "6f4dafc8af81174efd51fdf15a05960e40b53cabff98afdf3c4ab59d8cb32b0c",
+      "kind": "theorem",
+      "module": "TCSlib.GraphTheory.Kruskal.Optimality",
+      "name": "Kruskal.kruskal_spans",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (E : List (Kruskal.WEdge n)), Kruskal.SpansLike (Kruskal.kruskal n E) E",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/GraphTheory/Kruskal/Optimality.lean"
+    },
+    {
+      "fingerprint": "172845928aeb9eef5060ab2a647846ce1a0a3b5c4defd76f9a7b364244d3ab30",
+      "kind": "theorem",
+      "module": "TCSlib.GraphTheory.Kruskal.Basic",
+      "name": "Kruskal.kruskal_subset",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (edges : List (Kruskal.WEdge n)), ∀ e ∈ Kruskal.kruskal n edges, e ∈ edges",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/GraphTheory/Kruskal/Basic.lean"
+    },
+    {
       "fingerprint": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
       "kind": "inductive",
       "module": "TCSlib.Programs.WordRAM.Basic",
@@ -2125,6 +2195,7 @@
   "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
   "supplemental_generations": [
     "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492",
+    "6512e8a346f91f7793cfb797471dd9ec344820bbfc492a829cd6079e4dd67406",
     "84a9f0ce0da356900c049666d36da6c356baecc7a7356e7edc655cea00911cc5",
     "bc98b2d191b1d7a47fd2341a9f0c896116211fd5f8de6915e00ff01f20327511",
     "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
