@@ -1,0 +1,903 @@
+{
+  "canonical_binding": {
+    "asserted_sha256": "2aabf72d1f775a336b245ea652ea02dca39e5e33f46ed79928a641e0e67595d9",
+    "formal_review_sha256": "96424c37a4c26516b00473df0baa0b6f856942fa5693ace144a84c2d4a8f5068",
+    "source_alignments_sha256": "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34"
+  },
+  "catalog": {
+    "path": "catalog.sqlite3",
+    "sha256": "86a699ac5bd2aa2b59675047edce94a79ed4dbec1ccbf5d69d20d958a0f8f09a"
+  },
+  "contract": "curricula.formal-corpus/v1",
+  "development_milestone": "1.1.0-rc.4",
+  "input_digest": "301f8ad833c204a4807ddcc8e6764f5ef52c73c02fd101ff4f14ea5ce8628cf7",
+  "navigation": {
+    "candidates": {
+      "bytes": 8217184,
+      "lines": 52505,
+      "logical_bytes": 53921791,
+      "logical_sha256": "877e94951db7995b11b4b18018d35743d5f6d10e208125d2db43194c824853f5",
+      "path": "semantic-candidates.jsonl.gz",
+      "sha256": "849828f9d96c4d1acdc9a3a55080094b92626b7f1f79148240fa9d8aaa83972d"
+    },
+    "decisions": {
+      "candidate": 1,
+      "rejected": 2,
+      "review_sources_unavailable": 232,
+      "reviewed": 60
+    },
+    "groups": {
+      "algorithm-or-implementation": 10,
+      "computational-model-or-formalism": 33,
+      "data-structure-or-operation": 377,
+      "formal-definition": 3419,
+      "property-or-problem": 21,
+      "structure": 124,
+      "theorem": 48521
+    },
+    "label_hints": 5,
+    "rdf": {
+      "bytes": 14192,
+      "lines": 633,
+      "logical_bytes": 204615,
+      "logical_sha256": "aeffaf965c7c03cebd6e3da74dfba56dcb08dce293cb8bb80a1545193ab01078",
+      "path": "navigation.nq.gz",
+      "sha256": "742b7203f141eecb4daf14a8c7a388017747d9278e67f2ea46fb1825c59b4080"
+    },
+    "reviewed_concepts": 49
+  },
+  "profile": "lean-module-partitions/v1",
+  "rights": [
+    {
+      "path": "NOTICE.md",
+      "sha256": "fd67ab3d334f0c4ec79a6dbce6260ff5fc7c9fe5ebad1617a56a2676ffa24ecf"
+    },
+    {
+      "path": "Apache-2.0.txt",
+      "sha256": "6dc0e068dcf3a5bc8e054205b85b7720e1d49265bbc64bf515d2cf79197df69a"
+    },
+    {
+      "path": "CC0-1.0.txt",
+      "sha256": "8a5f6a2b110cdecd3543c2b18c4d17fa2f08d16ca61c1fe0a1e41b1343464b5c"
+    }
+  ],
+  "sources": [
+    {
+      "complete": false,
+      "declarations": {
+        "discovered": 2527,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 2527
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 444,
+        "formalDefinitionDependsOn": 10950,
+        "formalModuleImports": 10,
+        "formalProofDependsOn": 5838,
+        "formalStructureField": 145,
+        "formalStructureParent": 8,
+        "formalTypeDependsOn": 9584,
+        "formalUsesAxiom": 285
+      },
+      "kinds": {
+        "abbreviation": 1196,
+        "axiom": 11,
+        "constructor": 157,
+        "definition": 581,
+        "inductive": 128,
+        "opaque": 15,
+        "quotient": 4,
+        "recursor": 130,
+        "theorem": 305
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 2097,
+        "documentation": 681,
+        "is_generated_or_internal": 596,
+        "is_private": 263,
+        "is_structure": 103,
+        "is_type_class": 76,
+        "opaque": 15,
+        "source_range": 1692
+      },
+      "module_inventory": {
+        "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/inventory.json",
+        "sha256": "4363a790a16e8befac6c696e46be1fac75feeec44289fbaef9f3970d80a109d9"
+      },
+      "module_roles": {
+        "foundation-and-runtime": 2527
+      },
+      "module_states": {
+        "outside-selection": 1916,
+        "processed": 4
+      },
+      "modules_discovered": 1920,
+      "partitions": [
+        {
+          "declarations": {
+            "bytes": 38973,
+            "lines": 175,
+            "logical_bytes": 418250,
+            "logical_sha256": "3a3a38849a6071650dbcf96cc66d983792aca2f6dd479fa43f4a4ca78ae38084",
+            "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0000-Init.Data.jsonl.gz",
+            "sha256": "e439cb69373b73ad3a182d65b60e128cca054822c60230c130ad2ca8b6f3a162"
+          },
+          "rdf": {
+            "bytes": 147024,
+            "lines": 10752,
+            "logical_bytes": 4705796,
+            "logical_sha256": "58de625bdda59ae0bce942a37a5a67a54a9d2aab43eec60e0998992942dc869d",
+            "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0000-Init.Data.nq.gz",
+            "sha256": "fa262114fe605810a0e134115bb38df332cfa9bb86d0dad473c6afe18cbae665"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 414685,
+            "lines": 2352,
+            "logical_bytes": 3759765,
+            "logical_sha256": "8a2d23c5b7fc4964d27781fd3a7d055c3a986e4aa76e838544707a95497c3815",
+            "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0001-Init.Prelude.jsonl.gz",
+            "sha256": "bff7b2d668d12bb8c7ac61c72d9dcc33c3f92f98b28a4b2546708c85dee2755d"
+          },
+          "rdf": {
+            "bytes": 805555,
+            "lines": 51850,
+            "logical_bytes": 19017880,
+            "logical_sha256": "e25f1f213ce799266d8ea29d42c4a7b912c2c97e669b79b5b3ed1b1c5f92ea8f",
+            "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0001-Init.Prelude.nq.gz",
+            "sha256": "b3c857441b6dde8c7cc66d202b683c4d491697598ee22b7fdfe614bae0b418e0"
+          }
+        }
+      ],
+      "repository": "https://github.com/leanprover/lean4",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "target_states": {
+        "imported": 25395,
+        "outside-publication-scope": 1859
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 2211,
+        "compiled-theorem-with-body": 305,
+        "explicit-axiom": 11
+      }
+    },
+    {
+      "complete": false,
+      "declarations": {
+        "discovered": 3222,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 3222
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 121,
+        "formalDefinitionDependsOn": 30100,
+        "formalModuleImports": 375,
+        "formalProofDependsOn": 46091,
+        "formalStructureField": 25,
+        "formalTypeDependsOn": 21616,
+        "formalUsesAxiom": 4657
+      },
+      "kinds": {
+        "abbreviation": 919,
+        "constructor": 51,
+        "definition": 695,
+        "inductive": 18,
+        "opaque": 38,
+        "recursor": 19,
+        "theorem": 1482
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 3134,
+        "documentation": 151,
+        "is_generated_or_internal": 1592,
+        "is_private": 1096,
+        "is_structure": 8,
+        "is_type_class": 2,
+        "opaque": 38,
+        "source_range": 1594
+      },
+      "module_inventory": {
+        "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/inventory.json",
+        "sha256": "7701726d2920429824a8cfac70f657c116ce55e94c7763741f627bb8b480f764"
+      },
+      "module_roles": {
+        "library": 3222
+      },
+      "module_states": {
+        "outside-selection": 88,
+        "processed": 71
+      },
+      "modules_discovered": 159,
+      "partitions": [
+        {
+          "declarations": {
+            "bytes": 3999,
+            "lines": 14,
+            "logical_bytes": 27182,
+            "logical_sha256": "c0c317fa44f59547203b080a7a86f5ef6d0f9e5a8dbde333cb7591f27431143b",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0000-Smt.Attribute.jsonl.gz",
+            "sha256": "cf79e4779a6b6b2c36ec1883cec1be1e6cbe23b0a5854216e26c46ac80463632"
+          },
+          "rdf": {
+            "bytes": 13389,
+            "lines": 895,
+            "logical_bytes": 335899,
+            "logical_sha256": "20bd496e9f9720881e0cbedb95d17174c26b11cb03d0797f1917b12761d33e07",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0000-Smt.Attribute.nq.gz",
+            "sha256": "f13648db713430ad3184db59f33f4e2f94a914645d95281a56f000aed6cbc833"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 18440,
+            "lines": 103,
+            "logical_bytes": 166849,
+            "logical_sha256": "335bd96a1f998a08a1cebc2ac5b66bd257545aeedf63e336a86746e3e30c8fcd",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0001-Smt.Data.jsonl.gz",
+            "sha256": "444378f7b506f37dc7c920001eecd44ae8c1c260b6b16f84957af92ce3929035"
+          },
+          "rdf": {
+            "bytes": 50107,
+            "lines": 3473,
+            "logical_bytes": 1281083,
+            "logical_sha256": "c8b5e8d048f7d2dccf427cc2c142ec03668b004c519e6061093d64e1dc2299da",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0001-Smt.Data.nq.gz",
+            "sha256": "8cd5229497129449301bf1ceed9e28244ac419882264b2767fd93d3e52c37e17"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 840,
+            "lines": 1,
+            "logical_bytes": 1784,
+            "logical_sha256": "d6c269f033763cae2369c2517a0f58ae4fd4ca3ee50bd5db33c493deaf7f1993",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0002-Smt.Options.jsonl.gz",
+            "sha256": "cafa2ca3c54e55526699e7221af4f89d305001c95b7c02f738889ef35f3fe6cf"
+          },
+          "rdf": {
+            "bytes": 1568,
+            "lines": 64,
+            "logical_bytes": 24694,
+            "logical_sha256": "0237c68d4103e62dc610b4f521ce96dbd41a14b0c2908e1b65f7bfcc6cd66154",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0002-Smt.Options.nq.gz",
+            "sha256": "a5e1a2ebac089499892028ff0018918d792709234cbdfae1c95e00d2ad4f838c"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 9009,
+            "lines": 45,
+            "logical_bytes": 84386,
+            "logical_sha256": "0cafed2dcb69867bbb212b83831f9c61e3a8f09cb33aeeb036a85bd0b7b951c6",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0003-Smt.Preprocess.jsonl.gz",
+            "sha256": "6697fd345ef2cf69d05563c77a8d175651b504661ba91a561753f360c576038c"
+          },
+          "rdf": {
+            "bytes": 29603,
+            "lines": 1974,
+            "logical_bytes": 776803,
+            "logical_sha256": "8a53f02c91fe9e7dd33df58d8d4d71e859ff9309718641ce49983eb960f66fb3",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0003-Smt.Preprocess.nq.gz",
+            "sha256": "91216049d90a85c18c3c249b3b7cfc8744fa98e051599b1d83ca2f728f13dd23"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 5050,
+            "lines": 30,
+            "logical_bytes": 54551,
+            "logical_sha256": "3227f63489b38c12293be175bec2b229923a82d1582df6f89b2f1ed83315013b",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0004-Smt.Recognizers.jsonl.gz",
+            "sha256": "4659c60f4134db4ee96aaa6172c9f56b79dc73696d4e1658f4fa921182faa6e3"
+          },
+          "rdf": {
+            "bytes": 17842,
+            "lines": 1458,
+            "logical_bytes": 554704,
+            "logical_sha256": "f6fd6e79ca8ba9ce83d2934af3b457e87a78453e3a0a3c12e38557492b3c99d5",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0004-Smt.Recognizers.nq.gz",
+            "sha256": "20e6be0cb39e9e2e3463b9c002585470c34a94b631d1a6010f11a26055d98417"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 65996,
+            "lines": 359,
+            "logical_bytes": 640323,
+            "logical_sha256": "597fd9dab4c150ea7dad462e3d4c5f692f956a2c4270e217048b4d6cfb4f3e02",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0005-Smt.Reconstruct.jsonl.gz",
+            "sha256": "25144423ff1cad49c44e6dfdb80d0e3f3e8848cbbd7232e7d951da9ef14640dd"
+          },
+          "rdf": {
+            "bytes": 189200,
+            "lines": 13173,
+            "logical_bytes": 5180539,
+            "logical_sha256": "22099f9872b81bb24b6dfbae9e968c3222a3a9c8beac28941832a46273f4827c",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0005-Smt.Reconstruct.nq.gz",
+            "sha256": "9209d0fae4340c57bdcde69d4d70eb4ca8c827fcd187e14c5f15422f85e16a90"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 5540,
+            "lines": 33,
+            "logical_bytes": 52445,
+            "logical_sha256": "a82c47ca42769f8026ee03d43beec8bde1bcd30a810acbc40f4279aea2610dba",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0006-Smt.Tactic.jsonl.gz",
+            "sha256": "b9fd33bb3c0e26a3c0b138426fbc77a84a398b39e9d68da874d52e3fe23230bb"
+          },
+          "rdf": {
+            "bytes": 14030,
+            "lines": 892,
+            "logical_bytes": 327670,
+            "logical_sha256": "3e7a6aa814e4b3ca6a26264ee04418b8027c228c6aac0248a651ce064b365d91",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0006-Smt.Tactic.nq.gz",
+            "sha256": "4d41e4e0bd1c057dda3ae9634ed304a2b669fd0eb533180a764ed5a96cfaba35"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 5850,
+            "lines": 25,
+            "logical_bytes": 47828,
+            "logical_sha256": "e8571ec2256b6f0a4c8614442e2dcf8f0986c573e8503e9db88a1589ec455305",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0007-Smt.Util.jsonl.gz",
+            "sha256": "9aa6ac02a39ab32bcf7d9ad07e5d2442e3e653c7eded64032007f9f1b4f1ad30"
+          },
+          "rdf": {
+            "bytes": 18255,
+            "lines": 1180,
+            "logical_bytes": 458170,
+            "logical_sha256": "e02fe3694695a80db7f786bc271bf8d485300a38e0bf17155838b3c1ec09da37",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0007-Smt.Util.nq.gz",
+            "sha256": "e68d104b2c4c513b8db7adf0b5b251d777448eab9fb7cb22b9b0d07da3211c1e"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 6410,
+            "lines": 39,
+            "logical_bytes": 74123,
+            "logical_sha256": "36a2c7c7d4525b36ddd08ea1115914d3b14bbc66050b7e5af7b68876f106873e",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0008-Smt.Dsl.jsonl.gz",
+            "sha256": "fe93ee872285804dfc23858a489477208d253bcf5992058e515bfc34830d8782"
+          },
+          "rdf": {
+            "bytes": 25064,
+            "lines": 1843,
+            "logical_bytes": 737565,
+            "logical_sha256": "50e2a3643971382d4925e8a3d333f9749729032c73c2ff23e2a47946d92d6dd2",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0008-Smt.Dsl.nq.gz",
+            "sha256": "26f21d1e43a9e42bef53e8fb21ac0c06a6e1a46caccbd030bf84d7102024190b"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 46738,
+            "lines": 223,
+            "logical_bytes": 420308,
+            "logical_sha256": "975ba38ce34a503693f9ad894578899fab0afcec4af09422b17006ac04200dfc",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0009-Smt.Preprocess.jsonl.gz",
+            "sha256": "990940ea4122967bdca8639d707622042b6c7e07a00722ca419854b2263c9822"
+          },
+          "rdf": {
+            "bytes": 132175,
+            "lines": 9206,
+            "logical_bytes": 3714924,
+            "logical_sha256": "f72c849c58cd8c4f73d872ed2249554628bee1490534e11e5e7e00860b43ae3f",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0009-Smt.Preprocess.nq.gz",
+            "sha256": "bee2242ef5c00f405d8bd0696f2a7b8aa0b7cd58c079339d2f6887280153da16"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 131522,
+            "lines": 693,
+            "logical_bytes": 1248665,
+            "logical_sha256": "593d80068d3aa56c3a7990168c48a554fbd027dfb7b30c692a54f7cb2864841c",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0010-Smt.Reconstruct.jsonl.gz",
+            "sha256": "b229f057e06a4b75d229ce91832235eac10e3f012a20fd366c83d2339402bc16"
+          },
+          "rdf": {
+            "bytes": 403371,
+            "lines": 28085,
+            "logical_bytes": 11209352,
+            "logical_sha256": "218f0ab85b80ba2325ec3a1ecaebea04aeec18eb2d4ccb390d329b49450da8e5",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0010-Smt.Reconstruct.nq.gz",
+            "sha256": "e7de42dfa710a7f855f8da76cfd45a7864bab541598ef5471d7b0dab7bd2bd05"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 47974,
+            "lines": 185,
+            "logical_bytes": 399292,
+            "logical_sha256": "18a977aebd327852495efd8f9f8fbc8132849acc60f41ea8a9c1a27ae39f71f4",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0011-Smt.Tactic.jsonl.gz",
+            "sha256": "4e40a4f11219655e035b5305764ddaad1ee3ad2a385ce23066ca12a1178770dc"
+          },
+          "rdf": {
+            "bytes": 150671,
+            "lines": 9512,
+            "logical_bytes": 3891042,
+            "logical_sha256": "7fab0265c750fcd09709ce2ce55c882d697d84302e03f32ae01cbba97b1d80b5",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0011-Smt.Tactic.nq.gz",
+            "sha256": "b5b4c5d5bf04762c478ad27a5302f8ab166c654f2bfa75febde74751dcbfd9ef"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 20,
+            "lines": 0,
+            "logical_bytes": 0,
+            "logical_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0012-Smt.Bool.jsonl.gz",
+            "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+          },
+          "rdf": {
+            "bytes": 442,
+            "lines": 8,
+            "logical_bytes": 2836,
+            "logical_sha256": "9393eb7ecad01c8ee11f7c1e9f4cf0069699d168e2e2a6d0e3628befeec4ff27",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0012-Smt.Bool.nq.gz",
+            "sha256": "8d6247d8cf945f2cd2996a2abdacfb6402069e6fa24f5bbe9296bc0d7a5aeff3"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 171333,
+            "lines": 717,
+            "logical_bytes": 1952284,
+            "logical_sha256": "bdcf5ef81e8426fe7b549dd29d4d8bf8c8d57ff2a457038e3deda7cb32a141ae",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0013-Smt.Reconstruct.jsonl.gz",
+            "sha256": "5f4f7d06e51c3d9b8f872bbfa93febbc01f90300712e63d8df7c6d5ba3cfcaa2"
+          },
+          "rdf": {
+            "bytes": 910055,
+            "lines": 58763,
+            "logical_bytes": 27059326,
+            "logical_sha256": "53acda98cd7a0a25e46e13c6b6304d91baced7d28135d014b47f72aa30b792ff",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0013-Smt.Reconstruct.nq.gz",
+            "sha256": "0c65b20b1da361b3f254831eec80976ae83c61a7ea79d8463dff4ff5644e13bf"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 3064,
+            "lines": 9,
+            "logical_bytes": 18663,
+            "logical_sha256": "391b55d45d269c833f2541a919d313b353cf77123127ddbb9f3d95d606c03816",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0014-Smt.Tactic.jsonl.gz",
+            "sha256": "fcaa458d40b266cd7b829194aeabed335307de7b498000ce9927c57ce75944b6"
+          },
+          "rdf": {
+            "bytes": 9600,
+            "lines": 585,
+            "logical_bytes": 225118,
+            "logical_sha256": "a22301f4baf75bad7df71e50098be83b556f63d654d260558282dbf1805276a0",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0014-Smt.Tactic.nq.gz",
+            "sha256": "28a25f072e2e75c98564ae7350fa304f8b1147adde6d0bbc66db259157f82a26"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 13736,
+            "lines": 79,
+            "logical_bytes": 127201,
+            "logical_sha256": "d83f133c43e21fac39e29e4e3657ec58a6115aa271e0d184aa9abd094fda4307",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0015-Smt.Translate.jsonl.gz",
+            "sha256": "e0b396d0d765beeecdb0123ea1f176d1c732971571c6b7ffe7ba017d9243155c"
+          },
+          "rdf": {
+            "bytes": 33933,
+            "lines": 2264,
+            "logical_bytes": 844645,
+            "logical_sha256": "a35f987788e1057f26630def3991b2ed12cf5aa3698b971f77da254683e46e89",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0015-Smt.Translate.nq.gz",
+            "sha256": "a337a08ea588d2a221f6b14d443f3e794217686cb28ff60128f524b932501f71"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 13618,
+            "lines": 59,
+            "logical_bytes": 120463,
+            "logical_sha256": "a4ced48e3537d5c033aaa9bd8e8333310c03474ba9f1c2b066603d9e5c081df2",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0016-Smt.Reconstruct.jsonl.gz",
+            "sha256": "4496f43cfb15f5554e399434fa8a88016285765b4971ebaea7824cd471c35db6"
+          },
+          "rdf": {
+            "bytes": 54234,
+            "lines": 3638,
+            "logical_bytes": 1443395,
+            "logical_sha256": "68a2e5006f9a8c9acdcd4a79138bdcac4508593c9389392fa99ae612418bda8f",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0016-Smt.Reconstruct.nq.gz",
+            "sha256": "3490c519478e1167b4535317134927fb0fcd108c762b08e1fe3d123bccbdefb2"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 7994,
+            "lines": 24,
+            "logical_bytes": 55666,
+            "logical_sha256": "5073869fa51d91925fed998233fb33d006037078ede8e389a8ba2cd0968855f9",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0017-Smt.Tactic.jsonl.gz",
+            "sha256": "3fc8733cac6d68ce231a15b21ab716fa42ccdc5cf0ab8b6d7c5ec245d324728f"
+          },
+          "rdf": {
+            "bytes": 28405,
+            "lines": 1814,
+            "logical_bytes": 697055,
+            "logical_sha256": "d2c7d00b355b40ececceca4276556f33f6e8c231868bd8eb037345405b8cf610",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0017-Smt.Tactic.nq.gz",
+            "sha256": "8410dce4fc9e33f2db1d8de9d341b0d1fb3152b79b65a97ab9c9584200421c6d"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 32779,
+            "lines": 150,
+            "logical_bytes": 292043,
+            "logical_sha256": "2c56a951cea5c2dcf1a9ba6cd8229ef441a8c43c930e6fd7e7ec625c06b9254b",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0018-Smt.Translate.jsonl.gz",
+            "sha256": "72a8d1abe401e7a4dfc17ecb5b28a819f5ffd8bc03cafed2a91ede80e814501b"
+          },
+          "rdf": {
+            "bytes": 89406,
+            "lines": 5926,
+            "logical_bytes": 2369040,
+            "logical_sha256": "27e0b7da3f5375fe7cf436cf14e720d49b85ebe5848653ca9381715404dd9b33",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0018-Smt.Translate.nq.gz",
+            "sha256": "0d8760eba3590a4db8c1edc063aa44bced32d2632ce7c7bb0bc1df9546129719"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 18403,
+            "lines": 75,
+            "logical_bytes": 159080,
+            "logical_sha256": "1bc2685d015d7fd772c49d87348f48505474ea8ea49cd0fac131be31633b4cad",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0019-Smt.Reconstruct.jsonl.gz",
+            "sha256": "57c73c0f0b3b770ad410ab1fe8032243bb1d5eb7e24ef3a05cc4f5eb08a13917"
+          },
+          "rdf": {
+            "bytes": 58718,
+            "lines": 3886,
+            "logical_bytes": 1603918,
+            "logical_sha256": "8d6c43e3dd10738dabfd88642275e6eba28c2e1150ab354739577b7c9e598f6f",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0019-Smt.Reconstruct.nq.gz",
+            "sha256": "5dc52e97eddfd1464b4908eb75f1321569c88c4e94fa3b859b678750561a31d1"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 74831,
+            "lines": 359,
+            "logical_bytes": 724257,
+            "logical_sha256": "79c1d3497c5b83f75c1644c2981a866d8c48b9a1f16d01e8cb8e6d617c1f8324",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0020-Smt.Translate.jsonl.gz",
+            "sha256": "e509cfe506862b08ec8710b4e5a7625f10432562f41048d0ef823842265bf573"
+          },
+          "rdf": {
+            "bytes": 215979,
+            "lines": 14193,
+            "logical_bytes": 5942124,
+            "logical_sha256": "058b6fe716f1d03e35b9537d197e3c770fae673ab88c5f76fa9d4d759131a1ed",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0020-Smt.Translate.nq.gz",
+            "sha256": "f730f3b1ba350a7eba503f4be9bbbd75abf638bc1ee1fed87b7627aec931534c"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 20,
+            "lines": 0,
+            "logical_bytes": 0,
+            "logical_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0021-Smt.Nat.jsonl.gz",
+            "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+          },
+          "rdf": {
+            "bytes": 484,
+            "lines": 12,
+            "logical_bytes": 4438,
+            "logical_sha256": "fd2226fead12ebf20bd5655ce360aa5a5964005134518ddedb3da5bb26e27cdc",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0021-Smt.Nat.nq.gz",
+            "sha256": "3648a46171001ba84e453a1052f70065a34dd1eb3f9c7f2fbff23d3c1fa1c404"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 20,
+            "lines": 0,
+            "logical_bytes": 0,
+            "logical_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0022-Smt.String.jsonl.gz",
+            "sha256": "ac73670af3abed54ac6fb4695131f4099be9fbe39d6076c5d0264a6bbdae9d83"
+          },
+          "rdf": {
+            "bytes": 432,
+            "lines": 8,
+            "logical_bytes": 2838,
+            "logical_sha256": "c7743f8257cacdd30615f79c6d583c8dfc9cd0b5b3d36c5a5f390860a8932d9b",
+            "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0022-Smt.String.nq.gz",
+            "sha256": "d41f2a3ff5b07d503054c676d4bfe908bdb69c3afc7a6bd53936b90f056a50eb"
+          }
+        }
+      ],
+      "repository": "https://github.com/ufmg-smite/lean-smt",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "target_states": {
+        "imported": 62790,
+        "outside-publication-scope": 39820
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 1740,
+        "compiled-theorem-with-body": 1476,
+        "direct-admitted-dependency": 5,
+        "transitive-admitted-dependency": 1
+      }
+    },
+    {
+      "complete": false,
+      "declarations": {
+        "discovered": 1385,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 1385
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 36,
+        "formalDefinitionDependsOn": 4696,
+        "formalModuleImports": 16,
+        "formalProofDependsOn": 8704,
+        "formalStructureField": 16,
+        "formalStructureParent": 2,
+        "formalTypeDependsOn": 13435,
+        "formalUsesAxiom": 3853
+      },
+      "kinds": {
+        "abbreviation": 100,
+        "constructor": 12,
+        "definition": 420,
+        "inductive": 12,
+        "recursor": 12,
+        "theorem": 829
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 1349,
+        "documentation": 349,
+        "is_generated_or_internal": 168,
+        "is_private": 57,
+        "is_structure": 12,
+        "is_type_class": 2,
+        "opaque": 0,
+        "source_range": 1197
+      },
+      "module_inventory": {
+        "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/inventory.json",
+        "sha256": "61d8ca3073c0f67b5c6859b4a472dee509ef494c4c91f60ffa17f1e4d5be7742"
+      },
+      "module_roles": {
+        "standard-data-structures": 1265,
+        "standard-library": 120
+      },
+      "module_states": {
+        "outside-selection": 490,
+        "processed": 9
+      },
+      "modules_discovered": 499,
+      "partitions": [
+        {
+          "declarations": {
+            "bytes": 254911,
+            "lines": 1265,
+            "logical_bytes": 2436894,
+            "logical_sha256": "0b6ba96b110717c632ed68b7422e7ad0d4dd395af3433dd25b4de6d519dd359b",
+            "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0000-Std.Data.jsonl.gz",
+            "sha256": "f27f2787d6089a41e427d6eb57a01175605a48deaf5df09dcdf41c514a864714"
+          },
+          "rdf": {
+            "bytes": 706980,
+            "lines": 49729,
+            "logical_bytes": 19549199,
+            "logical_sha256": "16e214710604e46df2e2114fcc8d8daf45fc65cef2e856ebbae7067dcc6f418b",
+            "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0000-Std.Data.nq.gz",
+            "sha256": "67c0d488efd43762b5082b0d1404583f4d32d5e00c1669d738cef528b3a6b472"
+          }
+        },
+        {
+          "declarations": {
+            "bytes": 28575,
+            "lines": 120,
+            "logical_bytes": 241398,
+            "logical_sha256": "d393d069e0704989f4c8afcd45f76b0209da36dce7b80dcb458e91e73715a414",
+            "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0001-Std.Do.jsonl.gz",
+            "sha256": "b359c3389e96ab171d8223fc1c667b5f9c593ab7873618119d85aa188f241b8f"
+          },
+          "rdf": {
+            "bytes": 76992,
+            "lines": 4884,
+            "logical_bytes": 1919955,
+            "logical_sha256": "12e8876ef20d5154b5f159b2b18fa55fa801a59fe1ea644544ae6b7f7ef8bbe3",
+            "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0001-Std.Do.nq.gz",
+            "sha256": "c978efada8b9081a057561a809e0060cf4141d8525f31bf7ac06f0db8694ad7d"
+          }
+        }
+      ],
+      "repository": "https://github.com/leanprover/lean4",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "target_states": {
+        "imported": 23413,
+        "outside-publication-scope": 7329
+      },
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 556,
+        "compiled-theorem-with-body": 829
+      }
+    },
+    {
+      "complete": true,
+      "declarations": {
+        "discovered": 51546,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 51546
+      },
+      "dependencies": {
+        "formalProofDependsOn": 1531617,
+        "formalUsesAxiom": 1357274
+      },
+      "kinds": {
+        "axiom": 126,
+        "definition": 1477,
+        "syntax": 1485,
+        "theorem": 48458
+      },
+      "license": "CC0-1.0",
+      "metadata": {
+        "body_available": 48458,
+        "documentation": 51546,
+        "is_generated_or_internal": 0,
+        "is_private": 0,
+        "is_structure": 0,
+        "is_type_class": 0,
+        "opaque": 0,
+        "source_range": 51546
+      },
+      "module_inventory": {
+        "path": "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/inventory.json",
+        "sha256": "6efe29172ed48f3dc0a94a6cc39a79b947f926eb40174e839acee4d03673b203"
+      },
+      "module_roles": {
+        "library": 51546
+      },
+      "module_states": {
+        "processed": 1
+      },
+      "modules_discovered": 1,
+      "partitions": [
+        {
+          "declarations": {
+            "bytes": 18930734,
+            "lines": 51546,
+            "logical_bytes": 139192886,
+            "logical_sha256": "f4fce8d7e16366ba8a5cd01e3461262a5dd5f9e204557ae9724acceb53c5b29c",
+            "path": "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/0000-Metamath.Set.jsonl.gz",
+            "sha256": "d046869817edefc505888ba5cd314cc1cb47b5ac7c06ea27d6808f023b98e30c"
+          },
+          "rdf": {
+            "bytes": 48755045,
+            "lines": 3710543,
+            "logical_bytes": 1468630084,
+            "logical_sha256": "38ff87fe4e2622a7fcbc0b56e15f70d734f99694a13733a2aa2b0fd38c126a0e",
+            "path": "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/0000-Metamath.Set.nq.gz",
+            "sha256": "d6985530c6444f257d982d1706e383ad32ab5fb9011d88400e453cb7877a13e4"
+          }
+        }
+      ],
+      "repository": "https://github.com/metamath/set.mm",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "target_states": {
+        "imported": 2888891
+      },
+      "toolchain": "Metamath 0.200.pre at 580b4bd5ae6f2a0d746398b0033cddccba1b418b",
+      "verification": {
+        "metamath-axiomatic-entry": 3088,
+        "metamath-proof-verified": 48458
+      }
+    },
+    {
+      "complete": false,
+      "declarations": {
+        "discovered": 65,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 65
+      },
+      "dependencies": {
+        "formalAssociatedDeclaration": 19,
+        "formalDefinitionDependsOn": 384,
+        "formalModuleImports": 1,
+        "formalProofDependsOn": 230,
+        "formalTypeDependsOn": 376,
+        "formalUsesAxiom": 8
+      },
+      "kinds": {
+        "abbreviation": 27,
+        "constructor": 9,
+        "definition": 4,
+        "inductive": 1,
+        "recursor": 1,
+        "theorem": 23
+      },
+      "license": "Apache-2.0",
+      "metadata": {
+        "body_available": 54,
+        "documentation": 3,
+        "is_generated_or_internal": 6,
+        "is_private": 0,
+        "is_structure": 0,
+        "is_type_class": 0,
+        "opaque": 0,
+        "source_range": 26
+      },
+      "module_inventory": {
+        "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/inventory.json",
+        "sha256": "ae9bd4877532a81e19cc22ff6a65d2a471d2a131f82254231d53edeb7056c497"
+      },
+      "module_roles": {
+        "library": 65
+      },
+      "module_states": {
+        "outside-selection": 1013,
+        "processed": 1
+      },
+      "modules_discovered": 1014,
+      "partitions": [
+        {
+          "declarations": {
+            "bytes": 11318,
+            "lines": 65,
+            "logical_bytes": 106289,
+            "logical_sha256": "ffc4ea20f3d52caf3fe2c9d2a84362ed7dd3da8908a61a63b10b27f72a17147f",
+            "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.jsonl.gz",
+            "sha256": "97f346382f05678576aae0b9bf6449c5026fe74a606eeb7fdb934a84a820d0ba"
+          },
+          "rdf": {
+            "bytes": 30523,
+            "lines": 2153,
+            "logical_bytes": 789161,
+            "logical_sha256": "1f8af870e9ed5011ee50d95fd29f4b5e4b3d21ede363d5e350c63224ba385ba1",
+            "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.nq.gz",
+            "sha256": "069c7d6b5c31b219322c7d5624fe34c3952a510111ffc173c70babc3e60fb1af"
+          }
+        }
+      ],
+      "repository": "https://github.com/Shilun-Allan-Li/tcslib",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "target_states": {
+        "imported": 367,
+        "other-pinned-source": 650
+      },
+      "toolchain": "Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)",
+      "verification": {
+        "compiled-declaration": 42,
+        "compiled-theorem-with-body": 23
+      }
+    }
+  ]
+}

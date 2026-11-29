@@ -1,0 +1,193 @@
+{
+  "archive": {
+    "archive_sha256": "803b33854f0cc9c84bc4e655d94d14d281b5380ad33b2d429928e9602532833e",
+    "bytes": 157409280,
+    "files": 70,
+    "generation": "72ee9225c6d265c9fae13bda5a5d699a6172ee88c015365233ce5a123864402c"
+  },
+  "benchmark": "fuseki-rc4-recovery.json",
+  "canonical_successor": {
+    "alignments": {
+      "added": 0,
+      "removed": 0
+    },
+    "asserted": {
+      "added": 127,
+      "removed": 0
+    },
+    "inferred": {
+      "added": 20,
+      "removed": 0
+    },
+    "provenance": {
+      "added": 356,
+      "removed": 3
+    }
+  },
+  "corpus_check": {
+    "candidate_declarations": 52505,
+    "declarations": 58745,
+    "rdf_statements": 3993396
+  },
+  "coverage": "coverage-native-rc4-recovery.json",
+  "lean_smt_before_after": {
+    "newly-observed": 2852,
+    "unchanged": 370
+  },
+  "manifest": "corpus-manifest-rc4-recovery.json",
+  "mirror": {
+    "bytes": 51777597,
+    "checksums_match": true,
+    "concepts": {
+      "cartesian-product": 2,
+      "hash-table-key-value-map": 2,
+      "smt-additive-strict-bound-reconstruction": 2,
+      "smt-lean-goal-normalization": 1,
+      "word-ram-fuel-bounded-execution": 1
+    },
+    "fetch_seconds": 0.614,
+    "generation": "72ee9225c6d265c9fae13bda5a5d699a6172ee88c015365233ce5a123864402c",
+    "mode": "localhost HTTP from a fresh restoration",
+    "retrieved": [
+      "Apache-2.0.txt",
+      "CC0-1.0.txt",
+      "NOTICE.md",
+      "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0001-Init.Prelude.nq.gz",
+      "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0009-Smt.Preprocess.nq.gz",
+      "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0010-Smt.Reconstruct.nq.gz",
+      "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0013-Smt.Reconstruct.nq.gz",
+      "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0000-Std.Data.nq.gz",
+      "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/0000-Metamath.Set.nq.gz",
+      "navigation.nq.gz",
+      "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.nq.gz"
+    ],
+    "reverse_lookup": "df-xp"
+  },
+  "native_metamath": {
+    "batches": [
+      {
+        "modules": [
+          "Metamath.Set"
+        ],
+        "raw": "set-mm.jsonl",
+        "returncode": 0,
+        "sha256": "d8ea28949d758b114d1a45f80bff12ea40d2ccf699a82a22c05d5028750dfe75"
+      }
+    ],
+    "context": {
+      "metamath-set-mm": {
+        "modules": [
+          "Metamath.Set"
+        ],
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534"
+      }
+    },
+    "counts": {
+      "axiom": 126,
+      "definition": 1477,
+      "syntax": 1485,
+      "theorem": 48458
+    },
+    "eligible": [
+      "Metamath.Set"
+    ],
+    "input_sha256": "6fe2ae61cb7ef74da2be30b3fbfc64f144c4e09bf502ff7570d6975d28290293",
+    "missing_compiled_artifact": [],
+    "modules": {
+      "Metamath.Set": "set.mm"
+    },
+    "native_log_sha256": "487badad17632beada5ee71963afbfa87b5da9943d7f81f00d24c5ee7f493f16",
+    "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+    "selected": [
+      "Metamath.Set"
+    ],
+    "source": "metamath-set-mm",
+    "toolchain": "Metamath 0.200.pre at 580b4bd5ae6f2a0d746398b0033cddccba1b418b",
+    "verifier_sha256": "3932950432b5bad8b6ae5ca6ef380f3d7495394e22cd36c840e7372014a9de34"
+  },
+  "regression": "133 full suite tests passed, then four focused cross-system tests passed",
+  "restore": {
+    "candidate_declarations": 52505,
+    "declarations": 58745,
+    "generation": "72ee9225c6d265c9fae13bda5a5d699a6172ee88c015365233ce5a123864402c",
+    "rdf_statements": 3993396
+  },
+  "source_conjectures": {
+    "annotation_total": 8936,
+    "annotations": {
+      "API": 762,
+      "research open": 1922,
+      "research solved": 3172,
+      "test": 2821,
+      "textbook": 259
+    },
+    "modules_scanned": 1902,
+    "proof_reference_rows": 1221,
+    "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+    "sample": [
+      {
+        "ams": [
+          "11"
+        ],
+        "file": "FormalConjectures/Millennium/RiemannHypothesis.lean",
+        "file_sha256": "7699274d57b7af381004e7574c0de93478e84bcf8d2ae87f649fb3cbba832152",
+        "kind": "theorem",
+        "line": 87,
+        "name": "generalized_riemann_hypothesis",
+        "source_category": "research solved",
+        "source_proof_references": [
+          {
+            "conditional": false,
+            "location": "https://github.com/leanprover-community/riemann-hypothesis/blob/d27f71347abceb76cd37dc8a5fccbe556ec2be90/src/Main.lean#L54",
+            "system": "lean4"
+          }
+        ],
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/RiemannHypothesis.lean#L87",
+        "verification_status": "source-metadata-only"
+      },
+      {
+        "ams": [
+          "11"
+        ],
+        "file": "FormalConjectures/Wikipedia/GoldbachConjecture.lean",
+        "file_sha256": "f2819b1f12acbd165840b1069d094ed89b2a106578be7cc2a4839162dcceb562",
+        "kind": "theorem",
+        "line": 36,
+        "name": "goldbach",
+        "source_category": "research open",
+        "source_proof_references": [],
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/GoldbachConjecture.lean#L36",
+        "verification_status": "source-metadata-only"
+      },
+      {
+        "ams": [
+          "11"
+        ],
+        "file": "FormalConjectures/Wikipedia/GoldbachConjecture.lean",
+        "file_sha256": "f2819b1f12acbd165840b1069d094ed89b2a106578be7cc2a4839162dcceb562",
+        "kind": "theorem",
+        "line": 52,
+        "name": "ternaryGoldbach",
+        "source_category": "research solved",
+        "source_proof_references": [],
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/GoldbachConjecture.lean#L52",
+        "verification_status": "source-metadata-only"
+      },
+      {
+        "ams": [
+          "11"
+        ],
+        "file": "FormalConjectures/Wikipedia/TwinPrimes.lean",
+        "file_sha256": "5bdea1fc7c8167f3f45b0cb529947bd8e79679768a1ac225048cb147740387e1",
+        "kind": "theorem",
+        "line": 37,
+        "name": "twin_primes",
+        "source_category": "research open",
+        "source_proof_references": [],
+        "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/TwinPrimes.lean#L37",
+        "verification_status": "source-metadata-only"
+      }
+    ],
+    "toolchain": "leanprover/lean4:v4.33.1"
+  }
+}

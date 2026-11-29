@@ -1,0 +1,89 @@
+{
+  "canonical_manifest_sha256": "62ad2335063a7434fe1b2ef10af5431e6bbfedd41c11788d9936d82a62d6d8e2",
+  "count_seconds": 8.153,
+  "engine_jar_sha256": "d28c1eaf703122ee628895a460c20fa4aa60a892f435d403ea8c036f241da1f8",
+  "generation": "72ee9225c6d265c9fae13bda5a5d699a6172ee88c015365233ce5a123864402c",
+  "loads": [
+    {
+      "bytes": 10772867,
+      "path": "formal-sciences.nq",
+      "seconds": 9.305
+    },
+    {
+      "bytes": 19017880,
+      "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0001-Init.Prelude.nq.gz",
+      "seconds": 4.97
+    },
+    {
+      "bytes": 3714924,
+      "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0009-Smt.Preprocess.nq.gz",
+      "seconds": 0.947
+    },
+    {
+      "bytes": 11209352,
+      "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0010-Smt.Reconstruct.nq.gz",
+      "seconds": 0.907
+    },
+    {
+      "bytes": 27059326,
+      "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0013-Smt.Reconstruct.nq.gz",
+      "seconds": 2.943
+    },
+    {
+      "bytes": 19549199,
+      "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0000-Std.Data.nq.gz",
+      "seconds": 1.919
+    },
+    {
+      "bytes": 204615,
+      "path": "navigation.nq.gz",
+      "seconds": 0.139
+    },
+    {
+      "bytes": 789161,
+      "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.nq.gz",
+      "seconds": 0.184
+    },
+    {
+      "bytes": 1468630084,
+      "path": "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/0000-Metamath.Set.nq.gz",
+      "seconds": 266.999
+    }
+  ],
+  "named_graph_counts": {
+    "https://curricula.live/id/formal-sciences/graph/alignments": 234,
+    "https://curricula.live/id/formal-sciences/graph/asserted": 14509,
+    "https://curricula.live/id/formal-sciences/graph/formal-alignments": 61,
+    "https://curricula.live/id/formal-sciences/graph/formal-asserted": 3793682,
+    "https://curricula.live/id/formal-sciences/graph/formal-provenance": 114847,
+    "https://curricula.live/id/formal-sciences/graph/inferred": 3271,
+    "https://curricula.live/id/formal-sciences/graph/provenance": 22496
+  },
+  "peak_java_rss_kib": 2180056,
+  "queries": {
+    "cross_foundation_product": {
+      "before_rows": 1,
+      "rows": 2,
+      "seconds": 0.204,
+      "systems": [
+        "Lean 4",
+        "Metamath"
+      ]
+    },
+    "hash_map_operation_and_property": {
+      "rows": 1,
+      "seconds": 0.099
+    },
+    "metamath_proof_scope": {
+      "rows": 3,
+      "seconds": 0.153
+    },
+    "smt_preprocessing_and_arithmetic": {
+      "rows": 1,
+      "seconds": 0.114
+    }
+  },
+  "restart_seconds": 13.722,
+  "tdb2_bytes": 1747656334,
+  "tdb2_reopened": true
+}

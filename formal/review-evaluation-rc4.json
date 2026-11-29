@@ -1,0 +1,402 @@
+{
+  "counts": {
+    "direct": 4,
+    "scoped": 11,
+    "unsuitable": 3
+  },
+  "limit": "One editorial review of candidate usefulness. The selected sources skew toward set.mm and offer only one unreviewed computer-science first-ranked candidate in this sample.",
+  "method": "Take up to six top-ranked previously unreviewed combinations per scheme ordered by SHA-256 of rc4-recovery-holdout|concept_id. Review the native statement before deciding whether to publish the alignment.",
+  "sample": [
+    {
+      "concept": "opencs-c6128",
+      "decision": "reviewed",
+      "evidence_scope": "Specifies the Euclidean integer division outcome under a nonzero divisor.",
+      "label": "Division algorithm",
+      "scheme": "computer-science",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "4e561dd4513e857a45cd89270f5ae96f7bed1a70fac3fac523ff1d79874c99e8",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "divalg",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "product-type",
+      "decision": "reviewed",
+      "evidence_scope": "The two types are required to inhabit the same universe.",
+      "label": "Product type",
+      "scheme": "logic",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "0a561b9d998d6d59a8965cfaab42bc62c49df8f9ab0cd4b1dd1178323075b8a9",
+        "kind": "inductive",
+        "module": "Init.Prelude",
+        "name": "MProd",
+        "review_state": "unreviewed",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 8,
+        "source": "lean-core"
+      }
+    },
+    {
+      "concept": "normal-modal-logic",
+      "decision": "rejected",
+      "evidence_scope": "An analogy translated into first-order logic.",
+      "label": "Normal modal logic",
+      "scheme": "logic",
+      "verdict": "unsuitable",
+      "witness": {
+        "fingerprint": "655d1a899b918262591fe5ce62aab30ce3fef5db7f29f46102c81753e2a2a5cd",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "bj-gl4",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "first-order-logic",
+      "decision": "rejected",
+      "evidence_scope": "One quantified implication gives no witness for the formalism as a whole.",
+      "label": "First-order logic",
+      "scheme": "logic",
+      "verdict": "unsuitable",
+      "witness": {
+        "fingerprint": "8db192fd361ca9c2387fcaabae3d5ba0ff18a11c8919dddc371be08d04f96de8",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "bj-modal4",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "universal-quantification",
+      "decision": "reviewed",
+      "evidence_scope": "The quantifier duality theorem explicitly involves negation.",
+      "label": "Universal quantification",
+      "scheme": "logic",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "5b842e566d86b1052741a0ebc3c6af46435661f1092daba8c622e248817f81f3",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "alnex",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "weakest-precondition",
+      "decision": "reviewed",
+      "evidence_scope": "The predicate-transformer definition concerns monadic specifications.",
+      "label": "Weakest precondition",
+      "scheme": "logic",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "32f089d4269194e374c0dae470ca88b8314a6c2890e6d4e0345691fe2143e2f7",
+        "kind": "inductive",
+        "module": "Std.Do.WP.Basic",
+        "name": "Std.Do.WP",
+        "review_state": "unreviewed",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "score": 7,
+        "source": "lean-std"
+      }
+    },
+    {
+      "concept": "natural-deduction",
+      "decision": "rejected",
+      "evidence_scope": "The statement is about compositional functions. The term deduction appears in its description.",
+      "label": "Natural deduction",
+      "scheme": "logic",
+      "verdict": "unsuitable",
+      "witness": {
+        "fingerprint": "116edc649ea45da53398d8330c717dc42fa01f85f7b0e360bd22fe511ee54e12",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "fco2d",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "free-monoid",
+      "decision": "reviewed",
+      "evidence_scope": "The native construction consists of finite words with concatenation.",
+      "label": "Free monoid",
+      "scheme": "mathematics",
+      "verdict": "direct",
+      "witness": {
+        "fingerprint": "460290fe175c6b9c3d80076e4664bc296a6f6d0def36c2db8dbb2d3ccb886e86",
+        "kind": "definition",
+        "module": "Metamath.Set",
+        "name": "df-frmd",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 8,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "ontomath-pro-e68",
+      "decision": "reviewed",
+      "evidence_scope": "The formula assumes two distinct points on a complex line.",
+      "label": "Barycentric coordinates",
+      "scheme": "mathematics",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "f417adfb4c196631a167e709ffa44c55f72cd29c85a9db8a0279187cd9cd4093",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "bj-bary1",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "ontomath-pro-e1578",
+      "decision": "reviewed",
+      "evidence_scope": "The function preserves the two specified orders.",
+      "label": "Monotone function",
+      "scheme": "mathematics",
+      "verdict": "direct",
+      "witness": {
+        "fingerprint": "fd18906c95bd9960b95bccf133857cf8d437c8867f5d878fd362a8930a5f9827",
+        "kind": "definition",
+        "module": "Metamath.Set",
+        "name": "df-mnt",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "greatest-common-divisor",
+      "decision": "retained-as-example",
+      "evidence_scope": "The theorem is a valid arithmetic example for 6 and 4. The generic operation already has a reviewed witness.",
+      "label": "Greatest common divisor",
+      "scheme": "mathematics",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "26968d4427ef4a844fe913be7e1fd55fbfeadd10aa3945d5e71006f7094799e4",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "6gcd4e2",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "ontomath-pro-e2227",
+      "decision": "reviewed",
+      "evidence_scope": "The trivial carrier theorem is for the empty generator set.",
+      "label": "Free group",
+      "scheme": "mathematics",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "e43f5d4977af03b0d3f13035371cbd4e52165be6c9ca2294486ebc08dac73b3b",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "0frgp",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "ontomath-pro-e2303",
+      "decision": "reviewed",
+      "evidence_scope": "The native local-ring predicate uses the invertible-element criterion.",
+      "label": "Local ring",
+      "scheme": "mathematics",
+      "verdict": "direct",
+      "witness": {
+        "fingerprint": "1b4d5e342dde0b8c66adbfca5d4e6b9c52dad90f3a614529e67eeaee045bb8a1",
+        "kind": "definition",
+        "module": "Metamath.Set",
+        "name": "df-lring",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 8,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "random-variable",
+      "decision": "reviewed",
+      "evidence_scope": "Closure under multiplication by a real scalar is stated for real random variables.",
+      "label": "Random variable",
+      "scheme": "statistics",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "b3575bac13d7601ef1b2670aaa0712a22f3a954c4e2f1c4c31d3ba649ecc4597",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "rrvmulc",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "conditional-probability",
+      "decision": "reviewed",
+      "evidence_scope": "The range theorem assumes a nonzero conditioning event.",
+      "label": "Conditional probability",
+      "scheme": "statistics",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "66db1b543d2acdf2133901774ebb19b42f3e81a2b6ab51927f0af1757752e714",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "cndprob01",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "bayes-theorem",
+      "decision": "reviewed",
+      "evidence_scope": "The formula identifies the reversal and retains both nonzero event probabilities.",
+      "label": "Bayes' theorem",
+      "scheme": "statistics",
+      "verdict": "direct",
+      "witness": {
+        "fingerprint": "b4d8207c61c58c953c943d987a0310a37168c1a1e218df00fb85b80b3efea994",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "bayesth",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 8,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "probability-measure",
+      "decision": "reviewed",
+      "evidence_scope": "The measure structure is checked only over the given domain.",
+      "label": "Probability measure",
+      "scheme": "statistics",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "7aef579faa4e05e437bf47a17031f55cda912225880e8d4d039464fb7d193896",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "domprobmeas",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    },
+    {
+      "concept": "cumulative-distribution-function",
+      "decision": "reviewed",
+      "evidence_scope": "Monotonicity holds under the real random variable and distribution-function hypotheses.",
+      "label": "Cumulative distribution function",
+      "scheme": "statistics",
+      "verdict": "scoped",
+      "witness": {
+        "fingerprint": "3ccf1689e80591d86b557922694e494518f848cfe61abebd6f2903ec8ef7ba12",
+        "kind": "theorem",
+        "module": "Metamath.Set",
+        "name": "dstfrvinc",
+        "review_state": "unreviewed",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "score": 7,
+        "source": "metamath-set-mm"
+      }
+    }
+  ],
+  "source": {
+    "artifact_or_private": {
+      "lean-core": 1679,
+      "lean-smt": 1941,
+      "lean-std": 343,
+      "metamath-set-mm": 2,
+      "tcslib": 25
+    },
+    "canonical_candidates": {
+      "bytes": 98856,
+      "lines": 3098,
+      "logical_bytes": 936091,
+      "logical_sha256": "e24c34ebc11edc5af66ffe0c7c75f21dc4e503adafaea70f58fa7b82df70af22",
+      "path": "canonical-candidates.jsonl.gz",
+      "sha256": "b8151cb806dad7f8a7f251851b1e3b5b7c6e1b77bb68456b7bbfaffd0d8fd07f"
+    },
+    "canonical_coverage": {
+      "https://curricula.live/id/formal-sciences/scheme/computer-science": {
+        "candidate": 4,
+        "no-ranked-candidate": 1236,
+        "retired": 1
+      },
+      "https://curricula.live/id/formal-sciences/scheme/logic": {
+        "candidate": 13,
+        "no-ranked-candidate": 199
+      },
+      "https://curricula.live/id/formal-sciences/scheme/mathematics": {
+        "candidate": 113,
+        "no-ranked-candidate": 1036
+      },
+      "https://curricula.live/id/formal-sciences/scheme/statistics": {
+        "candidate": 5,
+        "no-ranked-candidate": 491
+      }
+    },
+    "canonical_sha256": "2aabf72d1f775a336b245ea652ea02dca39e5e33f46ed79928a641e0e67595d9",
+    "contextual_candidates": 0,
+    "declarations_scanned": {
+      "lean-core": 2527,
+      "lean-smt": 3222,
+      "lean-std": 1385,
+      "metamath-set-mm": 51546,
+      "tcslib": 65
+    },
+    "families": {
+      "existing-concept-hints": 12,
+      "possible-new-family": 164
+    },
+    "family_candidates": {
+      "bytes": 41341,
+      "lines": 176,
+      "logical_bytes": 247540,
+      "logical_sha256": "c5d17d9dda4816f990684df7f428c981a9702789e1b8865210201b248d5a1601",
+      "path": "declaration-families.jsonl.gz",
+      "sha256": "65a8f848946cafdbf16d9aebf27914fbd75c388d429e591d3be3e1fb0a4b2b3d"
+    },
+    "formal_dependency_hints": 610,
+    "generation": "72ee9225c6d265c9fae13bda5a5d699a6172ee88c015365233ce5a123864402c",
+    "per_concept": 8,
+    "public_groupable": {
+      "lean-core": 791,
+      "lean-smt": 1241,
+      "lean-std": 1042,
+      "metamath-set-mm": 51418,
+      "tcslib": 31
+    }
+  }
+}

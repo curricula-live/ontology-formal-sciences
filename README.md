@@ -56,6 +56,7 @@ Re-extraction requires the exact Lean toolchain pin documented in
 For library-wide extraction, corpus generation, and concept navigation, use
 `python -m pipeline.formal_library --help`. The commands, measurements, and
 source coverage are documented in [the comprehensive corpus report](docs/formal-library-integration.md).
+The [Assignment 004 report](docs/semantic-integration-rc4.md) describes cross-system integration and recovery measurements.
 
 The daily revision-proposal workflow rotates through fifteen ontology sources and accepts a source ID via manual dispatch. For a local proposal, use a disposable checkout and run `python -m pipeline.refresh SOURCE`. It verifies that the new snapshot parses, generates candidates and opens a draft PR on GitHub when the source bytes change. Sources with reviewed mapping decisions require explicit revision of the affected evidence before rebuilding. GitHub's workflow permission to create pull requests is required for automatic proposals. The read-only weekly audit covers all available sources.
 
