@@ -30,9 +30,9 @@ def basis_for(graph, subject, row, provenance):
     return list(provenance.objects(subject, PROV.wasDerivedFrom))
 
 
-def apply_roles(graph, provenance):
+def apply_roles(graph, provenance, additional=()):
     found = set()
-    for row in read(ROLES):
+    for row in [*read(ROLES), *additional]:
         subject = C[row["subject"]]
         if (subject, RDF.type, SKOS.Concept) not in graph or not row["rationale"].strip():
             raise ValueError(f"Invalid role subject or rationale: {subject}")

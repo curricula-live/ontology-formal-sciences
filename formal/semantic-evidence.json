@@ -1,0 +1,1206 @@
+{
+  "decisions_sha256": "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a",
+  "declarations": [
+    {
+      "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
+      "kind": "definition",
+      "module": "Batteries.Data.BinaryHeap.Basic",
+      "name": "Array.heapSort",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source": "batteries",
+      "statement": "{α : Type u_1} → [instOrd : Ord α] → Array α → Array α",
+      "url": "https://github.com/leanprover-community/batteries/blob/b4b25a3886a16daacaf6615c2eea7170a6e8f458/Batteries/Data/BinaryHeap/Basic.lean"
+    },
+    {
+      "fingerprint": "b1a8fbde256914b33eed04726940131549ea667329e673e539412a85eb365892",
+      "kind": "theorem",
+      "module": "Batteries.Data.BinaryHeap.Lemmas",
+      "name": "Array.heapSort_perm",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source": "batteries",
+      "statement": "∀ {α : Type u_1} [instOrd : Ord α] {a : Array α}, a.heapSort.Perm a",
+      "url": "https://github.com/leanprover-community/batteries/blob/b4b25a3886a16daacaf6615c2eea7170a6e8f458/Batteries/Data/BinaryHeap/Lemmas.lean"
+    },
+    {
+      "fingerprint": "67f13b1a6fa2f4623c1dfe00b89f4b112b4bca54ceb427c732224308897e1f39",
+      "kind": "theorem",
+      "module": "Batteries.Data.BinaryHeap.Lemmas",
+      "name": "Array.heapSort_sorted",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source": "batteries",
+      "statement": "∀ {α : Type u_1} [instOrd : Ord α] [Std.TransOrd α] {a : Array α},\n  List.Pairwise (fun x1 x2 => (compare x1 x2).isLE = true) a.heapSort.toList",
+      "url": "https://github.com/leanprover-community/batteries/blob/b4b25a3886a16daacaf6615c2eea7170a6e8f458/Batteries/Data/BinaryHeap/Lemmas.lean"
+    },
+    {
+      "fingerprint": "ac276278f1f7d90e5ef2d082f0561f3434b983fbfc78aef93278d8941562fa60",
+      "kind": "definition",
+      "module": "Batteries.Data.BinaryHeap.Basic",
+      "name": "Array.toBinaryHeap",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source": "batteries",
+      "statement": "{α : Type u_1} → [inst : Ord α] → Array α → Batteries.BinaryHeap α",
+      "url": "https://github.com/leanprover-community/batteries/blob/b4b25a3886a16daacaf6615c2eea7170a6e8f458/Batteries/Data/BinaryHeap/Basic.lean"
+    },
+    {
+      "fingerprint": "c84940ac2595d3e02c72ead30eb141cf255e81c9dfaa165f89e65db5b7c5a97b",
+      "kind": "inductive",
+      "module": "Batteries.Data.BinaryHeap.Basic",
+      "name": "Batteries.BinaryHeap",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source": "batteries",
+      "statement": "(α : Type w) → [Ord α] → Type w",
+      "url": "https://github.com/leanprover-community/batteries/blob/b4b25a3886a16daacaf6615c2eea7170a6e8f458/Batteries/Data/BinaryHeap/Basic.lean"
+    },
+    {
+      "fingerprint": "1428bd66ec398b3d6ec88f1083f37353f3d94d3a118a18563c5a5cfebd4bff09",
+      "kind": "definition",
+      "module": "Batteries.Data.BinaryHeap.WF",
+      "name": "Batteries.BinaryHeap.WF",
+      "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+      "source": "batteries",
+      "statement": "{α : Type u_1} → [inst : Ord α] → Batteries.BinaryHeap α → Prop",
+      "url": "https://github.com/leanprover-community/batteries/blob/b4b25a3886a16daacaf6615c2eea7170a6e8f458/Batteries/Data/BinaryHeap/WF.lean"
+    },
+    {
+      "fingerprint": "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Automata.NA.Basic",
+      "name": "Cslib.Automata.NA.Buchi",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_3 → Type u_4 → Type (max u_3 u_4)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/Basic.lean"
+    },
+    {
+      "fingerprint": "8377eb8d41257fae9fbe74a4202391a5ff96e5c0d78f5ceb0260c4a8f4178165",
+      "kind": "definition",
+      "module": "Cslib.Computability.Automata.NA.BuchiInter",
+      "name": "Cslib.Automata.NA.Buchi.interNA",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Symbol : Type u_1} →\n  {State : Bool → Type u_2} →\n    ((i : Bool) → Cslib.Automata.NA (State i) Symbol) →\n      ((i : Bool) → Set (State i)) → Cslib.Automata.NA (((i : Bool) → State i) × Bool) Symbol",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/BuchiInter.lean"
+    },
+    {
+      "fingerprint": "88b454802aa5ede6793ab82f50f0fb1673fbc15b70538f23ee73fec77cff938c",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Automata.NA.BuchiInter",
+      "name": "Cslib.Automata.NA.Buchi.inter_language_eq",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Symbol : Type u_1} {State : Bool → Type u_2} {na : (i : Bool) → Cslib.Automata.NA (State i) Symbol}\n  {acc : (i : Bool) → Set (State i)},\n  Cslib.Automata.ωAcceptor.language\n      { toNA := Cslib.Automata.NA.Buchi.interNA na acc, accept := Cslib.Automata.NA.Buchi.interAccept acc } =\n    ⨅ i, Cslib.Automata.ωAcceptor.language { toNA := na i, accept := acc i }",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/BuchiInter.lean"
+    },
+    {
+      "fingerprint": "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Automata.NA.Basic",
+      "name": "Cslib.Automata.NA.FinAcc",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_3 → Type u_4 → Type (max u_3 u_4)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/Basic.lean"
+    },
+    {
+      "fingerprint": "c4e0ca66cc926b3eb1dc6b4334ef6e3a18202bfe458d37b45200c2af9d59b08a",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Automata.Transducers.Transducer",
+      "name": "Cslib.Automata.Transducer",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u → outParam (Type v) → outParam (Type v) → Type (max u v)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/Transducers/Transducer.lean"
+    },
+    {
+      "fingerprint": "4dcf460a95976f752ecb0a4f8da383cad878947bae924a53e811225cc781d698",
+      "kind": "abbreviation",
+      "module": "Cslib.Computability.Automata.Transducers.Transducer",
+      "name": "Cslib.Automata.Transducer.Translates",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{A : Type u} →\n  {InSymbol OutSymbol : outParam (Type v)} →\n    [self : Cslib.Automata.Transducer A InSymbol OutSymbol] → A → List InSymbol → List OutSymbol → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/Transducers/Transducer.lean"
+    },
+    {
+      "fingerprint": "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Automata.TwoWayNA.Basic",
+      "name": "Cslib.Automata.TwoWayNA",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_3 → Type u_4 → Type (max u_3 u_4)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/TwoWayNA/Basic.lean"
+    },
+    {
+      "fingerprint": "06dfdd8495346b4a03d9f327548a2324467afad61953a578622118e98fb93c72",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Automata.TwoWayNA.ComplToNA",
+      "name": "Cslib.Automata.TwoWayNA.IsRejectionCert",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{State : Type u_1} →\n  {Symbol : Type u_2} → Cslib.Automata.TwoWayNA State Symbol → List Symbol → Cslib.ωSequence (Set State) → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/TwoWayNA/ComplToNA.lean"
+    },
+    {
+      "fingerprint": "ed2929f5b2c62996bc0debed18199c358ce6a64a03c6ed619e242a70fe4902d7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Automata.TwoWayNA.ComplToNA",
+      "name": "Cslib.Automata.TwoWayNA.complToNA",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{State : Type u_1} →\n  {Symbol : Type u_2} → Cslib.Automata.TwoWayNA State Symbol → Cslib.Automata.NA.FinAcc (Set State × Set State) Symbol",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/TwoWayNA/ComplToNA.lean"
+    },
+    {
+      "fingerprint": "e02104d6d3020820cc97e0943885f3a483484c1df18530321f5d8d58f279488d",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Automata.TwoWayNA.ComplToNA",
+      "name": "Cslib.Automata.TwoWayNA.language_complToNA",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {State : Type u_1} {Symbol : Type u_2} (a : Cslib.Automata.TwoWayNA State Symbol),\n  Cslib.Automata.Acceptor.language a.complToNA = (Cslib.Automata.Acceptor.language a)ᶜ",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/TwoWayNA/ComplToNA.lean"
+    },
+    {
+      "fingerprint": "805e7ea2e7eaf83ed3d01b889956fa81977eeef03d6145096e79a13069866b87",
+      "kind": "definition",
+      "module": "Cslib.Computability.Automata.TwoWayNA.Basic",
+      "name": "Cslib.Automata.TwoWayNA.toCfgNA",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{State : Type u_3} →\n  {Symbol : Type u_4} →\n    Cslib.Automata.TwoWayNA State Symbol →\n      List Symbol → Cslib.Automata.NA.FinAcc (Cslib.Automata.TwoWayNACfg State Symbol) (Symbol × SignType)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/TwoWayNA/Basic.lean"
+    },
+    {
+      "fingerprint": "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Automata.TwoWayNA.Basic",
+      "name": "Cslib.Automata.TwoWayNACfg",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_3 → Type u_4 → Type (max u_3 u_4)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/TwoWayNA/Basic.lean"
+    },
+    {
+      "fingerprint": "812b7737ee58e6ad056c1929c54de7ef9dc4737a88e9a1a5d0768d410f180eae",
+      "kind": "theorem",
+      "module": "Cslib.Languages.CCS.BehaviouralTheory",
+      "name": "Cslib.CCS.bisimilarity_is_congruence",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Name : Type u} {Constant : Type v} {defs : Constant → Option (Cslib.CCS.Process Name Constant)}\n  (p q : Cslib.CCS.Process Name Constant) (c : Cslib.CCS.Context Name Constant),\n  Cslib.CCS.lts.HomBisimilarity p q → Cslib.CCS.lts.HomBisimilarity (c.fill p) (c.fill q)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Languages/CCS/BehaviouralTheory.lean"
+    },
+    {
+      "fingerprint": "ec55a86de357b5df0d054af78913a0fe5a1c3f3a0de2f313f15e312da90c7001",
+      "kind": "theorem",
+      "module": "Cslib.Languages.CCS.BehaviouralTheory",
+      "name": "Cslib.CCS.bisimilarity_par_comm",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Name : Type u} {Constant : Type v} {defs : Constant → Option (Cslib.CCS.Process Name Constant)}\n  {p q : Cslib.CCS.Process Name Constant}, Cslib.CCS.lts.HomBisimilarity (p.par q) (q.par p)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Languages/CCS/BehaviouralTheory.lean"
+    },
+    {
+      "fingerprint": "cfae88060617d00a4ba9fa363bfb851cf68b25fd273dd010ae89be17b7d58666",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Circuit.Boolean.Lupanov",
+      "name": "Cslib.Circuits.Boolean.Lupanov.complexity_le",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ (ε : ℝ),\n  0 < ε →\n    ∃ m,\n      ∀ n ≥ m,\n        ∀ (f : Cslib.BooleanFunction n),\n          ↑(Cslib.Circuits.complexity Cslib.Circuits.Boolean.interpretation (Cslib.Circuits.single f)) ≤\n            (1 + ε) * 2 ^ n / ↑n",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Circuit/Boolean/Lupanov.lean"
+    },
+    {
+      "fingerprint": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Circuit.Boolean.Basic",
+      "name": "Cslib.Circuits.Boolean.Op",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Circuit/Boolean/Basic.lean"
+    },
+    {
+      "fingerprint": "ff9bb028c380e20c2481565601f9874d47ef23e0fd9a7bfa1e2b27ef73d002c0",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Circuit.Boolean.Shannon",
+      "name": "Cslib.Circuits.Boolean.Shannon.exists_hard_function",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∃ N,\n  ∀ n ≥ N,\n    ∃ f,\n      ∀ (c : Cslib.Circuits.Circuit Cslib.Circuits.Boolean.signature n 1),\n        c.Computes Cslib.Circuits.Boolean.interpretation (Cslib.Circuits.single f) → 2 ^ n / ↑n < ↑c.size",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Circuit/Boolean/Shannon.lean"
+    },
+    {
+      "fingerprint": "172966df0eb29016e9b78eb71097b6caa13a6b720d9b86b070ccd58c2edc2152",
+      "kind": "definition",
+      "module": "Cslib.Computability.Circuit.Basic",
+      "name": "Cslib.Circuits.Circuit.depth",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{σ : Cslib.Circuits.Signature} → {inputCount outputCount : ℕ} → Cslib.Circuits.Circuit σ inputCount outputCount → ℕ",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Circuit/Basic.lean"
+    },
+    {
+      "fingerprint": "1924f779df7239ff45e3bb47fceb4938c9fb609dd78d8cf9ee31b739949919f6",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Circuit.Depth",
+      "name": "Cslib.Circuits.Circuit.depth_le_size",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {σ : Cslib.Circuits.Signature} {n m : ℕ} (c : Cslib.Circuits.Circuit σ n m), c.depth ≤ c.size",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Circuit/Depth.lean"
+    },
+    {
+      "fingerprint": "344ae1df5e38cb3263637e0309f0d69fdea709ef24fbf3b0963c5ee85db31790",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Circuit.Boolean.Basic",
+      "name": "Cslib.Circuits.Circuit.fanInAtMost_two",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {n o : ℕ} (c : Cslib.Circuits.Circuit Cslib.Circuits.Boolean.signature n o), c.FanInAtMost 2",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Circuit/Boolean/Basic.lean"
+    },
+    {
+      "fingerprint": "19e43e41a286df8b40571efd9c3eeb6b315eb637da4bf0ff04918013960ed19b",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Circuit.Depth",
+      "name": "Cslib.Circuits.Program.depth_le_gateCount",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {σ : Cslib.Circuits.Signature} {n g : ℕ} (p : Cslib.Circuits.Program σ n g), p.depth ≤ g",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Circuit/Depth.lean"
+    },
+    {
+      "fingerprint": "a98e9946ab24a43ca47415fd73902ca5382cc2d189e7c058d3a477732a0f0727",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_5 → Type u_6 → Type u_7 → Type u_8 → Type (max (max (max u_5 u_6) u_7) u_8)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} →\n        Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session →\n          Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.CausalArbitration",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.CausalConsistency",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} →\n        Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session →\n          Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.CausalVisibility",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.ConsistentPrefix",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.EventualVisibility",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.Linearizability",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} →\n        Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session →\n          Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.MonotonicReads",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.NoCircularCausality",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.RVal",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} →\n        Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session →\n          Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.ReadMyWrites",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.RealTime",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.SequentialConsistency",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} →\n        Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session →\n          Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.SingleOrder",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "a98e9946ab24a43ca47415fd73902ca5382cc2d189e7c058d3a477732a0f0727",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.History",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_5 → Type u_6 → Type u_7 → Type u_8 → Type (max (max (max u_5 u_6) u_7) u_8)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "1da42aee995241c93ff8ee28398a7a29ad2257e425407eeaefda8db289ac6005",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.OperationContext",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_5 → Type u_6 → Type (max u_5 u_6)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "2a577c154741158e4f607f89afbd03b3208bc18a0cfc481bd6949f05740d9704",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.ReplicatedDataType",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_5 → Type u_6 → Type u_7 → Type (max (max u_5 u_6) u_7)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "463a03fdb844795873c9c06f95f67bebac8305f06a10b842b9b114bfa44396d9",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Distributed.Consistency.Hierarchy",
+      "name": "Cslib.DistributedConsistency.causalVisibility_imp_monotonicReads",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Event : Type u_1} {Operation : Type u_2} {Value : Type u_3} {Session : Type u_4}\n  {a : Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session},\n  a.CausalVisibility → a.MonotonicReads",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Hierarchy.lean"
+    },
+    {
+      "fingerprint": "5fdcdc76c54a866cdca983e3994685dddf117d9f2b8176b0c50cdd8fe6223e0d",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Distributed.Consistency.Hierarchy",
+      "name": "Cslib.DistributedConsistency.causalVisibility_imp_readMyWrites",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Event : Type u_1} {Operation : Type u_2} {Value : Type u_3} {Session : Type u_4}\n  {a : Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session},\n  a.CausalVisibility → a.ReadMyWrites",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Hierarchy.lean"
+    },
+    {
+      "fingerprint": "671eef047013e37259fffacf0c970ba81070df3b4b62c410f85fa02c977e5630",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Distributed.Consistency.Hierarchy",
+      "name": "Cslib.DistributedConsistency.linearizability_imp_sequentialConsistency",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Event : Type u_1} {Operation : Type u_2} {Value : Type u_3} {Session : Type u_4}\n  {d : Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value}\n  {a : Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session},\n  a.Linearizability d → a.SequentialConsistency d",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Hierarchy.lean"
+    },
+    {
+      "fingerprint": "8b771f3be09e1d91668e4dd4d3de635d46b501dc5cf40d195c3e35768ef330ef",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Distributed.Consistency.Hierarchy",
+      "name": "Cslib.DistributedConsistency.sequentialConsistency_imp_causalConsistency",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Event : Type u_1} {Operation : Type u_2} {Value : Type u_3} {Session : Type u_4}\n  {d : Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value}\n  {a : Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session},\n  a.SequentialConsistency d → a.CausalConsistency d",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Hierarchy.lean"
+    },
+    {
+      "fingerprint": "906e58acf9d09a42f31d900a17a3fa3397292aa9153b2bd7fc871e858d6f2107",
+      "kind": "theorem",
+      "module": "Cslib.Languages.LambdaCalculus.LocallyNameless.Stlc.Safety",
+      "name": "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.preservation",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Var : Type u} {Base : Type v} [Cslib.HasFresh Var] [DecidableEq Var],\n  Cslib.LambdaCalculus.LocallyNameless.Stlc.PreservesTyping (fun x1 x2 => x1.FullBeta x2) Base",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/Safety.lean"
+    },
+    {
+      "fingerprint": "2809956d972fc86adf3c1b1ffcdf36de665e3194ce3bbe548a8cc543334dcad1",
+      "kind": "theorem",
+      "module": "Cslib.Languages.LambdaCalculus.LocallyNameless.Stlc.Safety",
+      "name": "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.progress",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Var : Type u} {Base : Type v} {t : Cslib.LambdaCalculus.LocallyNameless.Untyped.Term Var}\n  {τ : Cslib.LambdaCalculus.LocallyNameless.Stlc.Ty Base},\n  Cslib.LambdaCalculus.LocallyNameless.Stlc.Typing [] t τ → t.Value ∨ ∃ t', t.FullBeta t'",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/Safety.lean"
+    },
+    {
+      "fingerprint": "2a161d779d3fa2f530abc4aeb0e05da728ca987bcb641609495e478c122da3da",
+      "kind": "inductive",
+      "module": "Cslib.Languages.LambdaCalculus.LocallyNameless.Stlc.StrongNorm",
+      "name": "Cslib.LambdaCalculus.LocallyNameless.Stlc.Saturated",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Var : Type u} → Set (Cslib.LambdaCalculus.LocallyNameless.Untyped.Term Var) → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/StrongNorm.lean"
+    },
+    {
+      "fingerprint": "8d437a3894b4697a4ba2253e0f74d28353c8c1479d3cfebd1f0bec3ae5976fe1",
+      "kind": "inductive",
+      "module": "Cslib.Languages.LambdaCalculus.LocallyNameless.Stlc.Basic",
+      "name": "Cslib.LambdaCalculus.LocallyNameless.Stlc.Typing",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Var : Type u} →\n  {Base : Type v} →\n    Cslib.LambdaCalculus.LocallyNameless.Context Var (Cslib.LambdaCalculus.LocallyNameless.Stlc.Ty Base) →\n      Cslib.LambdaCalculus.LocallyNameless.Untyped.Term Var → Cslib.LambdaCalculus.LocallyNameless.Stlc.Ty Base → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/Basic.lean"
+    },
+    {
+      "fingerprint": "8b9f049fb9010ddf5ac4b1f34b6c7f958b3fe4e80ccb1832fd30c628000f43b1",
+      "kind": "theorem",
+      "module": "Cslib.Languages.LambdaCalculus.LocallyNameless.Stlc.StrongNorm",
+      "name": "Cslib.LambdaCalculus.LocallyNameless.Stlc.strong_norm",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Var : Type u} {Base : Type v} [DecidableEq Var] [Cslib.HasFresh Var]\n  {Γ : Cslib.LambdaCalculus.LocallyNameless.Context Var (Cslib.LambdaCalculus.LocallyNameless.Stlc.Ty Base)}\n  {t : Cslib.LambdaCalculus.LocallyNameless.Untyped.Term Var} {τ : Cslib.LambdaCalculus.LocallyNameless.Stlc.Ty Base},\n  Cslib.LambdaCalculus.LocallyNameless.Stlc.Typing Γ t τ →\n    Relation.SN Cslib.LambdaCalculus.LocallyNameless.Untyped.Term.FullBeta t",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Languages/LambdaCalculus/LocallyNameless/Stlc/StrongNorm.lean"
+    },
+    {
+      "fingerprint": "7d2ae850324d5efe874ef514e29ce166c54363ce592e1d92acaae926dc01883d",
+      "kind": "definition",
+      "module": "Cslib.Computability.Languages.OmegaRegularLanguage",
+      "name": "Cslib.ωLanguage.IsRegular",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Symbol : Type u_1} → Cslib.ωLanguage Symbol → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+    },
+    {
+      "fingerprint": "bc2cbadf23931c5fa9b65c3d42e4c4204113fd3d20a6fb0313e2de8bab282eed",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.OmegaRegularLanguage",
+      "name": "Cslib.ωLanguage.IsRegular.compl",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Symbol : Type} [Inhabited Symbol] {p : Cslib.ωLanguage Symbol}, p.IsRegular → pᶜ.IsRegular",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+    },
+    {
+      "fingerprint": "1654cd46e640bbd93e1b568f05200a3cbb187896001fc2eac3cc36e34d1fc323",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.OmegaRegularLanguage",
+      "name": "Cslib.ωLanguage.IsRegular.eq_fin_iSup_hmul_omegaPow",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Symbol : Type u_1} [inst : Inhabited Symbol] (p : Cslib.ωLanguage Symbol),\n  p.IsRegular ↔ ∃ n l m, (∀ (i : Fin n), (l i).IsRegular ∧ (m i).IsRegular) ∧ p = ⨆ i, l i * (m i)^ω",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+    },
+    {
+      "fingerprint": "85fe2f0bcff9d2bb411e3b50c3f2dd1a3262a83622689f637c0cc9a1944a91c1",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.OmegaRegularLanguage",
+      "name": "Cslib.ωLanguage.IsRegular.inf",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Symbol : Type u_1} {p1 p2 : Cslib.ωLanguage Symbol}, p1.IsRegular → p2.IsRegular → (p1 ⊓ p2).IsRegular",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+    },
+    {
+      "fingerprint": "9245ef859b919187b797754f8ba349f77c4b500d291363d8d571be3c5350b042",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.OmegaRegularLanguage",
+      "name": "Cslib.ωLanguage.IsRegular.not_da_buchi",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∃ Symbol p, p.IsRegular ∧ ¬∃ State da, Cslib.Automata.ωAcceptor.language da = p",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+    },
+    {
+      "fingerprint": "3624efb34c326bfd737005c65b99797e517fcfd98101bf021dfba3a565c208dc",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.OmegaRegularLanguage",
+      "name": "Cslib.ωLanguage.IsRegular.sup",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Symbol : Type u_1} {p1 p2 : Cslib.ωLanguage Symbol}, p1.IsRegular → p2.IsRegular → (p1 ⊔ p2).IsRegular",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+    },
+    {
+      "fingerprint": "3508bfbe2fa85b13f123894d94b6c85bfc346c16a5fedeff1499d67568645384",
+      "kind": "definition",
+      "module": "Cslib.Computability.Languages.SyntacticMonoid",
+      "name": "Language.Congruence.toCon",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{α : Type} → [c : Language.Congruence α] → Con (FreeMonoid α)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/SyntacticMonoid.lean"
+    },
+    {
+      "fingerprint": "4fc593bfe147753373ca9da393606a92ab546f505f7547a47f804eb1fc7d9d62",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.SyntacticMonoid",
+      "name": "Language.IsRegular.iff_finite_monoid",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {α : Type} {l : Language α}, l.IsRegular ↔ ∃ M x, ∃ (_ : Finite M), ∃ f s, ⇑f ∘ FreeMonoid.ofList ⁻¹' s = l",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/SyntacticMonoid.lean"
+    },
+    {
+      "fingerprint": "57aeeffec740c74607a30bb01f8d057daae8355a01fa4aac095c897123fc95a6",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.SyntacticMonoid",
+      "name": "Language.IsRegular.iff_finite_syntacticMonoid",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {α : Type} (l : Language α), l.IsRegular ↔ Finite l.SyntacticMonoid",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/SyntacticMonoid.lean"
+    },
+    {
+      "fingerprint": "c48820b0d1991b2ea337442db9633833b75d7ae92e463564bcb2bb4792a74fe8",
+      "kind": "abbreviation",
+      "module": "Cslib.Computability.Languages.SyntacticMonoid",
+      "name": "Language.SyntacticMonoid",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{α : Type} → Language α → Type",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/SyntacticMonoid.lean"
+    },
+    {
+      "fingerprint": "16f4e44a4d4d36a4f27168601582cbabefecd9e4dd4860c549e8250c912ccab2",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.SyntacticMonoid",
+      "name": "Language.homSyntacticMonoid_iff_myhillCongruence",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {α : Type} {l : Language α} {x y : List α},\n  l.homSyntacticMonoid { toList := x } = l.homSyntacticMonoid { toList := y } ↔ l.MyhillCongruence.eq x y",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/SyntacticMonoid.lean"
+    },
+    {
+      "fingerprint": "d6a27c8104f9b3640cdb892b69c42e23534f60abe7282ebcb54b2024fe911c4b",
+      "kind": "inductive",
+      "module": "Init.WF",
+      "name": "Acc",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "{α : Sort u} → (α → α → Prop) → α → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/WF.lean"
+    },
+    {
+      "fingerprint": "58fcc3755bac83d149718e93871321025aa6501aadc723d6c97588cc29eb8f4e",
+      "kind": "inductive",
+      "module": "Init.Prelude",
+      "name": "Monad",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "(Type u → Type v) → Type (max (u + 1) v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Prelude.lean"
+    },
+    {
+      "fingerprint": "0851a53b0e0a006dd0c53e0a3cdb42a3ffff160045f46c3682309e8df3327b25",
+      "kind": "abbreviation",
+      "module": "Init.Data.Order.Ord",
+      "name": "Std.TransOrd",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "(α : Type u) → [Ord α] → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/Order/Ord.lean"
+    },
+    {
+      "fingerprint": "2db662e9eda736e532c95a8cf13379f77b2ec211403290460b11341abbc897ce",
+      "kind": "inductive",
+      "module": "Init.WF",
+      "name": "WellFounded",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "{α : Sort u} → (α → α → Prop) → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/WF.lean"
+    },
+    {
+      "fingerprint": "2ba6bcc2149726f515e50af2ba4922a9e48c91712a221f66e431e57f59ee3db4",
+      "kind": "inductive",
+      "module": "Std.Data.DTreeMap.Basic",
+      "name": "Std.DTreeMap",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "(α : Type u) → (α → Type v) → autoParam (α → α → Ordering) Std.DTreeMap._auto_1 → Type (max u v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/DTreeMap/Basic.lean"
+    },
+    {
+      "fingerprint": "7998d87cc85c19b4ef7f084d082c040ecb1f268d99474d7773c4b98282889ef6",
+      "kind": "inductive",
+      "module": "Std.Data.TreeMap.Basic",
+      "name": "Std.TreeMap",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "(α : Type u) → Type v → autoParam (α → α → Ordering) Std.TreeMap._auto_1 → Type (max u v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Basic.lean"
+    },
+    {
+      "fingerprint": "d59d640da78b15b83e6cd97823bdc6906ddb136c9eda3cd5f84668a85baad5ea",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Algebra.Defs",
+      "name": "Algebra",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(R : Type u) → (A : Type v) → [CommSemiring R] → [Semiring A] → Type (max u v)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Algebra/Defs.lean"
+    },
+    {
+      "fingerprint": "0a5f2e983cce02f1ab41874977a67d07c74d6b22209eb594ae1d5ecb1de47d69",
+      "kind": "inductive",
+      "module": "Mathlib.CategoryTheory.Category.Basic",
+      "name": "CategoryTheory.Category",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type (max u (v + 1))",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/CategoryTheory/Category/Basic.lean"
+    },
+    {
+      "fingerprint": "089c51c252bbeda819d105c19d680b01a6ba29bba93fbad480f10ba7dc21c41b",
+      "kind": "inductive",
+      "module": "Mathlib.CategoryTheory.Functor.Basic",
+      "name": "CategoryTheory.Functor",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(C : Type u₁) →\n  [CategoryTheory.Category.{v₁, u₁} C] → (D : Type u₂) → [CategoryTheory.Category.{v₂, u₂} D] → Type (max v₁ v₂ u₁ u₂)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/CategoryTheory/Functor/Basic.lean"
+    },
+    {
+      "fingerprint": "7add7366474ad98a4993de0fe3558ce6cb7fef1c2d9780e129595b9591b6c10b",
+      "kind": "inductive",
+      "module": "Mathlib.CategoryTheory.NatTrans",
+      "name": "CategoryTheory.NatTrans",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{C : Type u₁} →\n  [inst : CategoryTheory.Category.{v₁, u₁} C] →\n    {D : Type u₂} →\n      [inst_1 : CategoryTheory.Category.{v₂, u₂} D] →\n        CategoryTheory.Functor C D → CategoryTheory.Functor C D → Type (max u₁ v₂)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/CategoryTheory/NatTrans.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "name": "CommRing",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Ring/Defs.lean"
+    },
+    {
+      "fingerprint": "21527aaca99a5096348b3a9736eb9dbd45c713d4f062e60d028110f3f3061182",
+      "kind": "inductive",
+      "module": "Mathlib.Topology.Defs.Filter",
+      "name": "CompactSpace",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(X : Type u_1) → [TopologicalSpace X] → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Topology/Defs/Filter.lean"
+    },
+    {
+      "fingerprint": "abe056305d138fa3e89b0c297b3b888ce8d4ae7d40ba5cf93066a315a6a0f5b3",
+      "kind": "inductive",
+      "module": "Mathlib.Computability.DFA",
+      "name": "DFA",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type v → Type (max u v)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/DFA.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "name": "Field",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Field/Defs.lean"
+    },
+    {
+      "fingerprint": "8adb5dd42072d05b26b5e49bb0f05765df6f722edc8d68df79caf6b8fd7d2230",
+      "kind": "definition",
+      "module": "Mathlib.Order.Filter.Defs",
+      "name": "Filter.Tendsto",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{α : Type u_1} → {β : Type u_2} → (α → β) → Filter α → Filter β → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Order/Filter/Defs.lean"
+    },
+    {
+      "fingerprint": "55f07e07f808491860738b62d20238072533429a3180ecc66ee7ac1cb5c12825",
+      "kind": "abbreviation",
+      "module": "Mathlib.LinearAlgebra.FiniteDimensional.Defs",
+      "name": "FiniteDimensional",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(K : Type u_1) → (V : Type u_2) → [inst : DivisionRing K] → [inst_1 : AddCommGroup V] → [Module K V] → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/LinearAlgebra/FiniteDimensional/Defs.lean"
+    },
+    {
+      "fingerprint": "c9af5fdc0a56b3900d966745c58e29426838bce8d6c63a780bffd8ae59d3c5cb",
+      "kind": "inductive",
+      "module": "Mathlib.Data.Finset.Defs",
+      "name": "Finset",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u_3 → Type u_3",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Data/Finset/Defs.lean"
+    },
+    {
+      "fingerprint": "c9af5fdc0a56b3900d966745c58e29426838bce8d6c63a780bffd8ae59d3c5cb",
+      "kind": "inductive",
+      "module": "Mathlib.Data.Fintype.Defs",
+      "name": "Fintype",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u_3 → Type u_3",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Data/Fintype/Defs.lean"
+    },
+    {
+      "fingerprint": "6c7eaedeeb4074862d9c6fc1c33e66ec7b60e9029462092b68e93c38ca077035",
+      "kind": "definition",
+      "module": "Mathlib.Order.GaloisConnection.Defs",
+      "name": "GaloisConnection",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{α : Type u} → {β : Type v} → [Preorder α] → [Preorder β] → (α → β) → (β → α) → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Order/GaloisConnection/Defs.lean"
+    },
+    {
+      "fingerprint": "722fc93c8b66874d34ab021bf1532aa24eca87c9bb32a742da9b7fdb72ec734d",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Group.Defs",
+      "name": "Group",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u_2 → Type u_2",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Defs.lean"
+    },
+    {
+      "fingerprint": "b81290a2b5f34c59c23dec7a70463f93a620786003c2aab0098764f495e28202",
+      "kind": "abbreviation",
+      "module": "Mathlib.RingTheory.Ideal.Defs",
+      "name": "Ideal",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(R : Type u) → [Semiring R] → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Ideal/Defs.lean"
+    },
+    {
+      "fingerprint": "e5dceae26ce22122e6ffad7f4145ed46a869f4620094722ff4b80bb6ab3a5662",
+      "kind": "definition",
+      "module": "Mathlib.FieldTheory.IntermediateField.Basic",
+      "name": "IntermediateField.algebra'",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{R' : Type u_4} →\n  {K : Type u_5} →\n    {L : Type u_6} →\n      [inst : Field K] →\n        [inst_1 : Field L] →\n          [inst_2 : Algebra K L] →\n            (S : IntermediateField K L) →\n              [inst_3 : CommSemiring R'] →\n                [inst_4 : SMul R' K] → [inst_5 : Algebra R' L] → [IsScalarTower R' K L] → Algebra R' ↥S",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/FieldTheory/IntermediateField/Basic.lean"
+    },
+    {
+      "fingerprint": "5a7b9ee44461fcbdc472c0947339223b97eb5335293754e805a150d9ce0f22be",
+      "kind": "definition",
+      "module": "Mathlib.Topology.Defs.Filter",
+      "name": "IsCompact",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{X : Type u_1} → [TopologicalSpace X] → Set X → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Topology/Defs/Filter.lean"
+    },
+    {
+      "fingerprint": "6d02bef86048f7c2b65714e646c400b15b530d2575cddac590bf0889ac2d7d2d",
+      "kind": "definition",
+      "module": "Mathlib.RingTheory.Coprime.Basic",
+      "name": "IsCoprime",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{R : Type u} → [CommSemiring R] → R → R → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Coprime/Basic.lean"
+    },
+    {
+      "fingerprint": "3ccdd3835f57759ac8611136efeae43c7dfdb36cdff1e5604217fddbdeb193a1",
+      "kind": "abbreviation",
+      "module": "Mathlib.RingTheory.Localization.Defs",
+      "name": "IsLocalization",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{R : Type u_4} →\n  [inst : CommSemiring R] → Submonoid R → (S : Type u_5) → [inst_1 : CommSemiring S] → [Algebra R S] → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Localization/Defs.lean"
+    },
+    {
+      "fingerprint": "27b2c70b73edde6e4c12363db5e50aad0b2659d7cf9e1c3efa46ca86ce8091ed",
+      "kind": "inductive",
+      "module": "Mathlib.RingTheory.Noetherian.Defs",
+      "name": "IsNoetherian",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(R : Type u_1) → (M : Type u_2) → [inst : Semiring R] → [inst_1 : AddCommMonoid M] → [Module R M] → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Noetherian/Defs.lean"
+    },
+    {
+      "fingerprint": "2d57bf2219cfeb78bbda12724acae909c59dcb7856e2f8d3e577b9922332721c",
+      "kind": "inductive",
+      "module": "Mathlib.RingTheory.Ideal.Span",
+      "name": "IsPrincipalIdealRing",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(R : Type u) → [Semiring R] → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/Ideal/Span.lean"
+    },
+    {
+      "fingerprint": "c5f418e5a3efd465dd08309af87a5217cf11fd9cf02ce71e553025f3c090fcb0",
+      "kind": "inductive",
+      "module": "Mathlib.Order.RelClasses",
+      "name": "IsWellOrder",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(α : Type u) → (α → α → Prop) → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Order/RelClasses.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Order.Defs.Lattice",
+      "name": "Lattice",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Order/Defs/Lattice.lean"
+    },
+    {
+      "fingerprint": "4c67d1a9afc19104b85502375794e21da0c0c92bf7248239f5096ed2d9f8cefa",
+      "kind": "definition",
+      "module": "Mathlib.LinearAlgebra.LinearIndependent.Defs",
+      "name": "LinearIndependent",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{ι : Type u'} →\n  (R : Type u_2) → {M : Type u_4} → (ι → M) → [inst : Semiring R] → [inst_1 : AddCommMonoid M] → [Module R M] → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean"
+    },
+    {
+      "fingerprint": "557319b5d495066cff0098a7b84660c21705afeaa3ec13f14049773ff7192a6a",
+      "kind": "inductive",
+      "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
+      "name": "MeasurableSpace",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u_6 → Type u_6",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/MeasureTheory/MeasurableSpace/Defs.lean"
+    },
+    {
+      "fingerprint": "6913f8b0a10309e9e30d45a0b9fd0e6ef7b7acc85dc1b36ed0631b8f515da7d9",
+      "kind": "inductive",
+      "module": "Mathlib.MeasureTheory.Measure.Typeclasses.Probability",
+      "name": "MeasureTheory.IsProbabilityMeasure",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{α : Type u_1} → {m0 : MeasurableSpace α} → MeasureTheory.Measure α → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/MeasureTheory/Measure/Typeclasses/Probability.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Topology.MetricSpace.Defs",
+      "name": "MetricSpace",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Topology/MetricSpace/Defs.lean"
+    },
+    {
+      "fingerprint": "9db237de41aa15883454075df9dc960c38d4f3f1293c680e7d2d8c89bcc38d0b",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Group.Hom.Defs",
+      "name": "MonoidHom",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(M : Type u_10) → (N : Type u_11) → [MulOne M] → [MulOne N] → Type (max u_10 u_11)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Hom/Defs.lean"
+    },
+    {
+      "fingerprint": "f015f78d421ef65635918d8762c30e93ceba94f18d720979c8505bba19e568f0",
+      "kind": "definition",
+      "module": "Mathlib.Algebra.Group.Subgroup.Ker",
+      "name": "MonoidHom.ker",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{G : Type u_1} → [inst : Group G] → {M : Type u_6} → [inst_1 : MulOneClass M] → (G →* M) → Subgroup G",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Subgroup/Ker.lean"
+    },
+    {
+      "fingerprint": "376d970e8647b188360c532006fe27095859436c3063230bbb31988802e63da4",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Group.Action.Defs",
+      "name": "MulAction",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(α : Type u_9) → Type u_10 → [Monoid α] → Type (max u_10 u_9)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Action/Defs.lean"
+    },
+    {
+      "fingerprint": "8be5bb20cbf488ef5f7aa5ed9afced70efca66fe6d0cde1c793dbb6ab6eec359",
+      "kind": "abbreviation",
+      "module": "Mathlib.Algebra.MvPolynomial.Basic",
+      "name": "MvPolynomial",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u_1 → (R : Type u_2) → [CommSemiring R] → Type (max u_2 u_1)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/MvPolynomial/Basic.lean"
+    },
+    {
+      "fingerprint": "09395ae4f596696f1edb7c36cdf0ed8389a2307bc09788e98629bdd2ad81b23e",
+      "kind": "definition",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "name": "Nat.Prime",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "ℕ → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Data/Nat/Prime/Defs.lean"
+    },
+    {
+      "fingerprint": "3ae94173e1e8bcad0b85f60b87c76de72a8925065e9867eecde02e1797253d61",
+      "kind": "definition",
+      "module": "Mathlib.Data.Nat.Factorial.Basic",
+      "name": "Nat.factorial",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "ℕ → ℕ",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Data/Nat/Factorial/Basic.lean"
+    },
+    {
+      "fingerprint": "3b3fe7a7d54170bfebb696e0e7439ae45aad2ff4e5007f2b1644ffe0c9db36d0",
+      "kind": "abbreviation",
+      "module": "Mathlib.Order.Hom.Basic",
+      "name": "OrderEmbedding",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(α : Type u_6) → (β : Type u_7) → [LE α] → [LE β] → Type (max u_6 u_7)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Order/Hom/Basic.lean"
+    },
+    {
+      "fingerprint": "3b3fe7a7d54170bfebb696e0e7439ae45aad2ff4e5007f2b1644ffe0c9db36d0",
+      "kind": "abbreviation",
+      "module": "Mathlib.Order.Hom.Basic",
+      "name": "OrderIso",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(α : Type u_6) → (β : Type u_7) → [LE α] → [LE β] → Type (max u_6 u_7)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Order/Hom/Basic.lean"
+    },
+    {
+      "fingerprint": "7d260b85d3a602a4ba25b0c02f382861ca0f3e4c08e3949e2735c166c026978c",
+      "kind": "abbreviation",
+      "module": "Mathlib.Algebra.Polynomial.Basic",
+      "name": "Polynomial",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(R : Type u_1) → [Semiring R] → Type u_1",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Polynomial/Basic.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Topology.MetricSpace.Pseudo.Defs",
+      "name": "PseudoMetricSpace",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Topology/MetricSpace/Pseudo/Defs.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "name": "Ring",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Ring/Defs.lean"
+    },
+    {
+      "fingerprint": "03f15dc91aaa9da67f3b6b6336b87501904918fe23042c773940b6a161c1715a",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs",
+      "name": "RingHom",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(α : Type u_5) → (β : Type u_6) → [NonAssocSemiring α] → [NonAssocSemiring β] → Type (max u_5 u_6)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Ring/Hom/Defs.lean"
+    },
+    {
+      "fingerprint": "722fc93c8b66874d34ab021bf1532aa24eca87c9bb32a742da9b7fdb72ec734d",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Group.Semigroup",
+      "name": "Semigroup",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u_2 → Type u_2",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Semigroup.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "name": "Semiring",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Ring/Defs.lean"
+    },
+    {
+      "fingerprint": "ddeaca45d75a1c7bdd135078cd888114d12572ba381973c88d476694968d0c4f",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Algebra.Subalgebra.Basic",
+      "name": "Subalgebra",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(R : Type u) → (A : Type v) → [inst : CommSemiring R] → [inst_1 : Semiring A] → [Algebra R A] → Type v",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Algebra/Subalgebra/Basic.lean"
+    },
+    {
+      "fingerprint": "1a30ef214c62453033ec67fa7749d5cdd64339a7edfd66dfe69ee4375deba065",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Group.Subgroup.Defs",
+      "name": "Subgroup",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(G : Type u_3) → [Group G] → Type u_3",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Group/Subgroup/Defs.lean"
+    },
+    {
+      "fingerprint": "6ec02dce91d90ccad186ff2512ed3c0e8ec526931b6cb80ed56554cc9fe3544c",
+      "kind": "inductive",
+      "module": "Mathlib.Algebra.Module.Submodule.Defs",
+      "name": "Submodule",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(R : Type u) → (M : Type v) → [inst : Semiring R] → [inst_1 : AddCommMonoid M] → [Module R M] → Type v",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Module/Submodule/Defs.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Topology.Defs.Basic",
+      "name": "TopologicalSpace",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Topology/Defs/Basic.lean"
+    },
+    {
+      "fingerprint": "b3bc38870f30019b29ea1e93d229f6b22f3eb3a9cd2bac3d11ef430444096863",
+      "kind": "definition",
+      "module": "Mathlib.Computability.TuringMachine.Tape",
+      "name": "Turing.ListBlank",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(Γ : Type u_1) → [Inhabited Γ] → Type u_1",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/Tape.lean"
+    },
+    {
+      "fingerprint": "b3bc38870f30019b29ea1e93d229f6b22f3eb3a9cd2bac3d11ef430444096863",
+      "kind": "inductive",
+      "module": "Mathlib.Computability.TuringMachine.Tape",
+      "name": "Turing.Tape",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(Γ : Type u_1) → [Inhabited Γ] → Type u_1",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/Tape.lean"
+    },
+    {
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "kind": "inductive",
+      "module": "Mathlib.Topology.UniformSpace.Defs",
+      "name": "UniformSpace",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "Type u → Type u",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Topology/UniformSpace/Defs.lean"
+    },
+    {
+      "fingerprint": "2ccc24d3a43b196a9c01c8ade09a88d75164a2e030fb917f2690db6623c18e2c",
+      "kind": "inductive",
+      "module": "Mathlib.RingTheory.UniqueFactorizationDomain.Defs",
+      "name": "UniqueFactorizationMonoid",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(α : Type u_2) → [CommMonoidWithZero α] → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean"
+    }
+  ],
+  "generation": "a1cd1e1967914241e865533e8db0d2c61dc016408a493a733ad4c6d49479bdd7"
+}

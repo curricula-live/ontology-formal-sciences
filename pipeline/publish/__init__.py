@@ -12,7 +12,7 @@ from pipeline.curate.openmath import apply_formal_properties
 from pipeline.curate.mathlib_evidence import apply_declarations
 from pipeline.curate.cs_evidence import apply_reviewed_claims
 from pipeline.curate.revisions import apply_revisions
-from pipeline.curate import rc2, rc3
+from pipeline.curate import formal_semantics, rc2, rc3
 from pipeline.curate.identities import apply_migrations
 from pipeline.curate.roles import apply_roles, role_profile
 from pipeline.rights import inventory as rights_inventory
@@ -45,7 +45,8 @@ def build(dest=None):
     revisions = apply_revisions(graph, prov)
     migrations = apply_migrations(graph, prov)
     kernel_probe = apply_kernel_probe(graph, prov)
-    apply_roles(graph, prov)
+    expansion_roles, expansion = formal_semantics.apply(graph, prov)
+    apply_roles(graph, prov, expansion_roles)
     rc2.apply(graph, prov)
     rc3.apply(graph, prov)
     roles, role_errors = role_profile(graph, prov)
@@ -118,6 +119,7 @@ def build(dest=None):
         manifest["quality"]["relation_revisions"] = revisions
         manifest["quality"]["canonical_identity_migrations"] = migrations
         manifest["quality"]["lean_kernel_probe"] = kernel_probe
+        manifest["quality"]["formal_semantic_expansion"] = expansion
         audit = release_audit(config["version"], graph, sources, prov)
         if audit:
             manifest["quality"]["semantic_audit"] = audit

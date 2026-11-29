@@ -1,0 +1,2216 @@
+{
+  "alignments": [
+    {
+      "concept": "galois-connection",
+      "rationale": "The order-theoretic adjunction is characterized by the equivalence between applying the lower adjoint on the left and the upper adjoint on the right.",
+      "ref": [
+        "mathlib4",
+        "GaloisConnection"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "topological-space",
+      "rationale": "The structure records open subsets, including closure under union and finite intersection.",
+      "ref": [
+        "mathlib4",
+        "TopologicalSpace"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "compactness-topology",
+      "rationale": "This is the compact-subset condition for a topological space.",
+      "ref": [
+        "mathlib4",
+        "IsCompact"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "metric-space",
+      "rationale": "The class adds separation to pseudometric data.",
+      "ref": [
+        "mathlib4",
+        "MetricSpace"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e2361",
+      "rationale": "Its carrier is closed under addition and scalar action and contains zero.",
+      "ref": [
+        "mathlib4",
+        "Submodule"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e2288",
+      "rationale": "The class states that every ideal is principal.",
+      "ref": [
+        "mathlib4",
+        "IsPrincipalIdealRing"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "lattice-order-theory",
+      "rationale": "The class provides least upper and greatest lower bounds for each pair.",
+      "ref": [
+        "mathlib4",
+        "Lattice"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c7825",
+      "rationale": "Lean's computational type class specifies sequencing and return operations. Monad laws are separate in LawfulMonad.",
+      "ref": [
+        "lean-core",
+        "Monad"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "group-homomorphism",
+      "rationale": "Instantiating the monoid-homomorphism structure on group carriers gives homomorphisms preserving the group operations.",
+      "ref": [
+        "mathlib4",
+        "MonoidHom"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "group",
+      "rationale": "The multiplicative class records inverses and the group laws.",
+      "ref": [
+        "mathlib4",
+        "Group"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "field-algebra",
+      "rationale": "The class records the field structure with multiplicative inverses for nonzero elements.",
+      "ref": [
+        "mathlib4",
+        "Field"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ring",
+      "rationale": "The class adds an additive group to the semiring structure.",
+      "ref": [
+        "mathlib4",
+        "Ring"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e2299",
+      "rationale": "The class combines the ring axioms with commutativity of multiplication.",
+      "ref": [
+        "mathlib4",
+        "CommRing"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e2351",
+      "rationale": "The subgroup structure carries a set closed under the identity, multiplication and inversion.",
+      "ref": [
+        "mathlib4",
+        "Subgroup"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e2243",
+      "rationale": "The declaration covers left ideals over a semiring. Over a commutative ring this specializes to the usual ring ideal.",
+      "ref": [
+        "mathlib4",
+        "Ideal"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "polynomial-ring",
+      "rationale": "With a commutative ring coefficient type, the univariate polynomial carrier has its standard polynomial ring operations.",
+      "ref": [
+        "mathlib4",
+        "Polynomial"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e1088",
+      "rationale": "The class expresses finiteness of a vector space as a module over a division ring.",
+      "ref": [
+        "mathlib4",
+        "FiniteDimensional"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "prime-number",
+      "rationale": "The natural-number predicate expresses primality.",
+      "ref": [
+        "mathlib4",
+        "Nat.Prime"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "factorial",
+      "rationale": "The executable recursive function computes the factorial of a natural number.",
+      "ref": [
+        "mathlib4",
+        "Nat.factorial"
+      ],
+      "role": "implementation",
+      "state": "reviewed"
+    },
+    {
+      "concept": "buchi-automaton",
+      "rationale": "The declaration represents the nondeterministic Büchi variant of the canonical acceptance model.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.Buchi"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "regular-language",
+      "rationale": "The theorem gives the finite syntactic-monoid characterization over finite words.",
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_syntacticMonoid"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "nerode-right-congruence",
+      "rationale": "The witness concerns a two-sided language congruence and helps distinguish it from the one-sided Nerode congruence.",
+      "ref": [
+        "cslib",
+        "Language.homSyntacticMonoid_iff_myhillCongruence"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "causal-consistency",
+      "rationale": "The declaration specifies a causal consistency predicate within the abstract-execution model.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.CausalConsistency"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "type-progress",
+      "rationale": "The source proves progress in a closed typing context for the full-beta reduction relation.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.progress"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "strong-normalization",
+      "rationale": "The theorem supplies a scoped example of strong normalization for typed lambda terms.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.strong_norm"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "simply-typed-lambda-calculus",
+      "rationale": "The pinned inductive typing judgment records the locally nameless presentation.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.Typing"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "two-way-nondeterministic-automaton",
+      "rationale": "The conversion provides a configuration-based nondeterministic presentation of the same two-way machine.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.toCfgNA"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "buchi-intersection-construction",
+      "rationale": "The accepted language of the constructed product is the intersection of the inputs under the theorem's stated hypotheses.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.Buchi.inter_language_eq"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "two-way-automaton-complement-construction",
+      "rationale": "The source theorem identifies exactly the accepted language of the constructed rejection-certificate automaton.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.language_complToNA"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "regular-language",
+      "rationale": "Finite-word regularity and omega-regularity have different carriers and acceptance conditions.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "nerode-right-congruence",
+      "rationale": "Two-sided context invariance adds prefix contexts absent from Nerode right equivalence.",
+      "ref": [
+        "cslib",
+        "Language.Congruence.toCon"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "buchi-automaton",
+      "rationale": "This theorem refutes representation of a particular omega-regular language by a deterministic Büchi automaton. A canonical deterministic Büchi concept should own the counterexample neighborhood.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.not_da_buchi"
+      ],
+      "role": "correctness",
+      "state": "candidate"
+    },
+    {
+      "concept": "finite-word-transducer",
+      "rationale": "Review input and output alphabets and accepted-run semantics before projecting the translation relation as a reviewed property.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.Transducer.Translates"
+      ],
+      "role": "property",
+      "state": "candidate"
+    },
+    {
+      "concept": "binary-heap",
+      "rationale": "The implementation uses an array-backed max-heap. Its well-formedness predicate is separate.",
+      "ref": [
+        "batteries",
+        "Batteries.BinaryHeap"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ordered-map-data-structure",
+      "rationale": "The ordered map is realized as a tree and uses a comparator on keys. Other ordered-map representations are possible.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c21398",
+      "rationale": "The carrier gives deterministic transitions and acceptance data. The canonical finite-state reading specializes the state type to a finite type.",
+      "ref": [
+        "mathlib4",
+        "DFA"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c30272",
+      "rationale": "The structure supports nondeterministic finite-word runs. A finite state type gives the finite automaton of the canonical entry.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "turing-machine",
+      "rationale": "This is the tape component of a Turing machine representation. It carries the cursor and both half-tapes.",
+      "ref": [
+        "mathlib4",
+        "Turing.Tape"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "probability-measure",
+      "rationale": "The class states that the measure takes value one on the full carrier.",
+      "ref": [
+        "mathlib4",
+        "MeasureTheory.IsProbabilityMeasure"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "binary-heap",
+      "rationale": "The declaration constructs a heap from an array. It has the wrong scientific role for a defining alignment.",
+      "ref": [
+        "batteries",
+        "Array.toBinaryHeap"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "field-algebra",
+      "rationale": "The witness installs an algebra instance for intermediate fields. It does not specify the field axioms.",
+      "ref": [
+        "mathlib4",
+        "IntermediateField.algebra'"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "heap-sort",
+      "rationale": "The theorem establishes permutation of the input for an arbitrary supplied ordering operation.",
+      "ref": [
+        "batteries",
+        "Array.heapSort_perm"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "heap-sort",
+      "rationale": "The theorem establishes the pairwise output order under the transitivity assumption.",
+      "ref": [
+        "batteries",
+        "Array.heapSort_sorted"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    }
+  ],
+  "concepts": [
+    {
+      "aliases": [
+        "ω-regular language"
+      ],
+      "alignment": "property",
+      "definition": "An infinite-word language accepted by a nondeterministic Büchi automaton with a finite state set.",
+      "domain": "computer-science",
+      "id": "omega-regular-language",
+      "label": "Omega-regular language",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "A family of state sets indexed by head position, containing the initial states, closed under transitions, and excluding accepting states at the position just past the word.",
+      "domain": "computer-science",
+      "id": "two-way-automaton-rejection-certificate",
+      "label": "Two-way automaton rejection certificate",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.IsRejectionCert"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The quotient of the word monoid by the relation that identifies words indistinguishable by membership under every pair of surrounding contexts.",
+      "domain": "computer-science",
+      "id": "syntactic-monoid",
+      "label": "Syntactic monoid",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Language.SyntacticMonoid"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The two-sided word congruence that relates two words exactly when inserting either between any fixed prefix and suffix gives the same language-membership decision.",
+      "domain": "computer-science",
+      "id": "syntactic-language-congruence",
+      "label": "Syntactic congruence of a language",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Language.Congruence.toCon"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An automaton equipped with a relation expressing whether one finite input word can be translated to a finite output word.",
+      "domain": "computer-science",
+      "id": "finite-word-transducer",
+      "label": "Finite-word transducer",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.Transducer"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A nondeterministic word automaton whose head can move in either direction and whose acceptance is defined from board configurations on the input word.",
+      "domain": "computer-science",
+      "id": "two-way-nondeterministic-automaton",
+      "label": "Two-way nondeterministic automaton",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A run state of a two-way nondeterministic automaton that includes the original word, the machine state, and the head position, which may be just past the word.",
+      "domain": "computer-science",
+      "id": "two-way-automaton-configuration",
+      "label": "Configuration of a two-way automaton",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNACfg"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A finite-word language is regular exactly when its syntactic monoid is finite.",
+      "domain": "computer-science",
+      "id": "finite-syntactic-monoid-characterization",
+      "label": "Finite syntactic monoid characterization of regularity",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_syntacticMonoid"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A finite-word language is regular exactly when it is the inverse image of a subset under a homomorphism into a finite monoid.",
+      "domain": "computer-science",
+      "id": "finite-monoid-recognition-theorem",
+      "label": "Finite monoid recognition theorem for regular languages",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_monoid"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The intersection of two omega-regular languages is omega-regular.",
+      "domain": "computer-science",
+      "id": "omega-regular-intersection-closure",
+      "label": "Intersection closure of omega-regular languages",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.inf"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The union of two omega-regular languages is omega-regular.",
+      "domain": "computer-science",
+      "id": "omega-regular-union-closure",
+      "label": "Union closure of omega-regular languages",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.sup"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The complement of an omega-regular language is omega-regular with respect to the full set of infinite words over the alphabet.",
+      "domain": "computer-science",
+      "id": "omega-regular-complement-closure",
+      "label": "Complement closure of omega-regular languages",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.compl"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Over an inhabited alphabet, an omega-regular language is exactly one that can be written as a finite union of finite-word regular prefixes followed by infinite iteration of finite-word regular languages.",
+      "domain": "computer-science",
+      "id": "omega-regular-finite-union-normal-form",
+      "label": "Finite union normal form for omega-regular languages",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.eq_fin_iSup_hmul_omegaPow"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The rejection-certificate automaton constructed from a two-way nondeterministic automaton recognizes the complement of its accepted language under the state and certificate representation of the construction.",
+      "domain": "computer-science",
+      "id": "two-way-automaton-complement-correctness",
+      "label": "Correctness of two-way automaton complementation",
+      "parent": "automata-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.language_complToNA"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The product construction with auxiliary acceptance bookkeeping that synchronizes two nondeterministic Büchi automata for intersection.",
+      "domain": "computer-science",
+      "id": "buchi-intersection-construction",
+      "label": "Nondeterministic Büchi intersection construction",
+      "parent": "automata-theory",
+      "rationale": "This declaration specifies the automaton construction over abstract state sets.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.Buchi.interNA"
+      ],
+      "role": "Method"
+    },
+    {
+      "alignment": "definition",
+      "definition": "Construction of a one-way nondeterministic automaton for checking rejection certificates of a two-way nondeterministic automaton.",
+      "domain": "computer-science",
+      "id": "two-way-automaton-complement-construction",
+      "label": "Rejection-certificate complementation for two-way automata",
+      "parent": "automata-theory",
+      "rationale": "This declaration specifies the automaton construction over abstract state sets.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.complToNA"
+      ],
+      "role": "Method"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The Boolean gate vocabulary consisting of conjunction, disjunction, negation, and constants for the circuit model.",
+      "domain": "computer-science",
+      "id": "de-morgan-circuit-gate-basis",
+      "label": "De Morgan circuit gate basis",
+      "parent": "computational-complexity-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Boolean.Op"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "The maximum number of successive gate levels encountered in computing an output in a circuit.",
+      "domain": "computer-science",
+      "id": "circuit-depth",
+      "label": "Circuit depth",
+      "parent": "computational-complexity-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Circuit.depth"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For the formal circuit model, depth is at most the number of gates counted by circuit size.",
+      "domain": "computer-science",
+      "id": "circuit-depth-size-bound",
+      "label": "Circuit depth upper bound by size",
+      "parent": "computational-complexity-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Circuit.depth_le_size"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For an acyclic straight-line circuit program, the maximum gate depth is bounded by its gate count.",
+      "domain": "computer-science",
+      "id": "program-depth-gate-count-bound",
+      "label": "Straight-line program depth bound by gate count",
+      "parent": "computational-complexity-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Program.depth_le_gateCount"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Circuits over the specified Boolean basis have fan-in at most two for every gate.",
+      "domain": "computer-science",
+      "id": "de-morgan-circuit-fan-in-bound",
+      "label": "Fan-in bound for the De Morgan gate basis",
+      "parent": "computational-complexity-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Circuit.fanInAtMost_two"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Counting the circuits that fit within a given size yields Boolean functions that require asymptotically large circuits over the given Boolean basis.",
+      "domain": "computer-science",
+      "id": "shannon-circuit-counting-bound",
+      "label": "Shannon circuit counting lower bound",
+      "parent": "computational-complexity-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Boolean.Shannon.exists_hard_function"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The constructive upper bound on the size needed to realize Boolean functions over the De Morgan basis as the input arity grows.",
+      "domain": "computer-science",
+      "id": "lupanov-circuit-size-upper-bound",
+      "label": "Lupanov circuit size upper bound",
+      "parent": "computational-complexity-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Boolean.Lupanov.complexity_le"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A history of operations equipped with a visibility relation and an arbitration order, used to state consistency conditions for replicated data.",
+      "domain": "computer-science",
+      "id": "abstract-execution-replicated-storage",
+      "label": "Abstract execution of a replicated system",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A specification of the responses of replicated objects in terms of operations and their execution contexts.",
+      "domain": "computer-science",
+      "id": "replicated-data-type-specification",
+      "label": "Replicated data type specification",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.ReplicatedDataType"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The view of operations and their ordering available to an operation in the abstract-execution model.",
+      "domain": "computer-science",
+      "id": "replicated-operation-context",
+      "label": "Replicated operation context",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.OperationContext"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A recorded collection of replicated-system events with operation and return information and execution-order data.",
+      "domain": "computer-science",
+      "id": "replicated-operation-history",
+      "label": "Replicated operation history",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.History"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "property",
+      "definition": "An abstract-execution condition requiring the arbitration order to respect the happens-before relation.",
+      "domain": "computer-science",
+      "id": "causal-arbitration",
+      "label": "Causal arbitration",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.CausalArbitration"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "An abstract-execution condition requiring happens-before predecessors to be visible to the operation.",
+      "domain": "computer-science",
+      "id": "causal-visibility",
+      "label": "Causal visibility",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.CausalVisibility"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "A consistency condition requiring the visible view of an event to include the arbitration predecessors of each visible event in a different session.",
+      "domain": "computer-science",
+      "id": "consistent-prefix",
+      "label": "Consistent-prefix visibility",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.ConsistentPrefix"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The condition that for every event and session, only finitely many events in that session return later without seeing the event.",
+      "domain": "computer-science",
+      "id": "eventual-visibility",
+      "label": "Eventual visibility",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.EventualVisibility"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The requirement that visibility of an event is retained by the session-order successors of an observer.",
+      "domain": "computer-science",
+      "id": "monotonic-reads",
+      "label": "Monotonic reads",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.MonotonicReads"
+      ],
+      "role": "Property"
+    },
+    {
+      "aliases": [
+        "Read your writes"
+      ],
+      "alignment": "property",
+      "definition": "The requirement that an event can see all its session-order predecessors, which includes a client's own earlier writes.",
+      "domain": "computer-science",
+      "id": "read-my-writes",
+      "label": "Read-my-writes session guarantee",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.ReadMyWrites"
+      ],
+      "role": "Property"
+    },
+    {
+      "aliases": [
+        "No circular causality"
+      ],
+      "alignment": "property",
+      "definition": "The condition that the happens-before relation of an abstract execution has no self-cycle.",
+      "domain": "computer-science",
+      "id": "no-circular-causality",
+      "label": "Absence of circular causality",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.NoCircularCausality"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The abstract-execution condition connecting arbitration order to visibility, with an allowance for operations that have no return value and remain invisible.",
+      "domain": "computer-science",
+      "id": "replica-single-order",
+      "label": "Single-order consistency condition",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.SingleOrder"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The condition that arbitration orders operations in accordance with the model's returns-before relation.",
+      "domain": "computer-science",
+      "id": "replica-real-time-order",
+      "label": "Real-time consistency condition",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.RealTime"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The condition that recorded return values agree with the replicated data type evaluated in the operation's observed context.",
+      "domain": "computer-science",
+      "id": "replica-return-value-consistency",
+      "label": "Return-value consistency in an abstract execution",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.RVal"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "A replicated-data consistency model combining eventual visibility, absence of circular causality, and the specified return-value condition.",
+      "domain": "computer-science",
+      "id": "basic-eventual-consistency",
+      "label": "Basic eventual consistency",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "In the locally nameless simply typed lambda calculus, full beta reduction preserves the type of a well-typed term.",
+      "domain": "computer-science",
+      "id": "stlc-full-beta-preservation",
+      "label": "Preservation under full beta reduction for STLC",
+      "parent": "lambda-calculus",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.preservation"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "In the formal simply typed lambda calculus under full beta reduction, a closed well-typed term is a value or takes a full beta step.",
+      "domain": "computer-science",
+      "id": "stlc-full-beta-progress",
+      "label": "Progress under full beta reduction for STLC",
+      "parent": "lambda-calculus",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.progress"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "property",
+      "definition": "A set of lambda terms satisfying the closure and normalization conditions used in the reducibility proof of strong normalization.",
+      "domain": "computer-science",
+      "id": "stlc-saturated-term-set",
+      "label": "Saturated term set for strong normalization",
+      "parent": "lambda-calculus",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.Saturated"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A set with a nonnegative symmetric distance satisfying the triangle inequality and allowing distinct points at distance zero.",
+      "domain": "mathematics",
+      "id": "pseudometric-space",
+      "label": "Pseudometric space",
+      "parent": "topology",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "PseudoMetricSpace"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A set equipped with a system of entourages expressing uniform closeness, from which a topology is induced.",
+      "domain": "mathematics",
+      "id": "uniform-space",
+      "label": "Uniform space",
+      "parent": "topology",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "UniformSpace"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "The property of a topological space whose entire carrier, viewed as a subset of itself, is compact.",
+      "domain": "mathematics",
+      "id": "compact-topological-space",
+      "label": "Compact topological space",
+      "parent": "topology",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "CompactSpace"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The condition that the image of a filter under a function refines a specified target filter.",
+      "domain": "mathematics",
+      "id": "filter-convergence",
+      "label": "Convergence of a mapped filter",
+      "parent": "topology",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "Filter.Tendsto"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An injective map that preserves and reflects the order relation between its source and target.",
+      "domain": "mathematics",
+      "id": "order-embedding",
+      "label": "Order embedding",
+      "parent": "set-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "OrderEmbedding"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A bijection between ordered structures that preserves and reflects order.",
+      "domain": "mathematics",
+      "id": "order-isomorphism",
+      "label": "Order isomorphism",
+      "parent": "set-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "OrderIso"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A type given with a finite enumeration of its inhabitants.",
+      "domain": "mathematics",
+      "id": "finite-type",
+      "label": "Finite type",
+      "parent": "set-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "Fintype"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A finite collection of elements represented without multiplicities and supplied with a finite enumeration.",
+      "domain": "mathematics",
+      "id": "finite-set-container",
+      "label": "Finite set with an explicit enumeration",
+      "parent": "set-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "Finset"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "A relation for which every element is accessible under predecessor descent, allowing induction over that relation.",
+      "domain": "mathematics",
+      "id": "well-founded-relation",
+      "label": "Well-founded relation",
+      "parent": "set-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "lean-core",
+        "WellFounded"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "An element for which accessibility holds inductively for every strict predecessor in the specified relation.",
+      "domain": "mathematics",
+      "id": "accessible-element-of-relation",
+      "label": "Accessible element of a relation",
+      "parent": "set-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "lean-core",
+        "Acc"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "A well-founded relation that orders all distinct elements by comparison and satisfies the strict ordering laws.",
+      "domain": "mathematics",
+      "id": "well-ordering-of-relation",
+      "label": "Well-ordering of a relation",
+      "parent": "set-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "IsWellOrder"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A finite linear combination of monomials over an indexed family of commuting indeterminates.",
+      "domain": "mathematics",
+      "id": "multivariate-polynomial",
+      "label": "Multivariate polynomial",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "MvPolynomial"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An action of a monoid on a carrier that sends the identity to the identity operation and respects multiplication by composition.",
+      "domain": "mathematics",
+      "id": "multiplicative-monoid-action",
+      "label": "Multiplicative monoid action",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "MulAction"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A semiring map making each element of a specified submonoid invertible and satisfying the corresponding localization presentation.",
+      "domain": "mathematics",
+      "id": "semiring-localization",
+      "label": "Semiring localization",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "IsLocalization"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A cancellative commutative monoid with zero satisfying well-founded divisibility and the coincidence of prime and irreducible elements.",
+      "domain": "mathematics",
+      "id": "unique-factorization-monoid",
+      "label": "Unique factorization monoid",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "UniqueFactorizationMonoid"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A subset of an algebra closed under the semiring operations and containing the image of the base semiring.",
+      "domain": "mathematics",
+      "id": "semiring-subalgebra",
+      "label": "Subalgebra over a commutative semiring",
+      "parent": "linear-algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "Subalgebra"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A semiring equipped with a base-semiring homomorphism whose image is central and whose multiplication induces scalar multiplication.",
+      "domain": "mathematics",
+      "id": "base-semiring-algebra",
+      "label": "Algebra over a commutative semiring",
+      "parent": "linear-algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "Algebra"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "A module in which every submodule is finitely generated.",
+      "domain": "mathematics",
+      "id": "noetherian-module",
+      "label": "Noetherian module",
+      "parent": "linear-algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "IsNoetherian"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The property of two elements of a commutative semiring that a linear combination of the elements equals one.",
+      "domain": "mathematics",
+      "id": "bezout-coprimality",
+      "label": "Bezout coprimality",
+      "parent": "number-theory",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "IsCoprime"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A carrier equipped with a sigma-algebra of its subsets, closed under complement and countable union.",
+      "domain": "mathematics",
+      "id": "sigma-algebra-of-subsets",
+      "label": "Measurable space",
+      "parent": "topology",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "MeasurableSpace"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "The abstract-execution condition combining single order, real-time order, and return-value consistency for a replicated data type.",
+      "domain": "computer-science",
+      "id": "replica-linearizability",
+      "label": "Linearizability of a replicated abstract execution",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.Linearizability"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The abstract-execution condition combining single order, session-order visibility, and return-value consistency for a replicated data type.",
+      "domain": "computer-science",
+      "id": "replica-sequential-consistency",
+      "label": "Sequential consistency of a replicated abstract execution",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.SequentialConsistency"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Every linearizable abstract execution is sequentially consistent for the same replicated data type.",
+      "domain": "computer-science",
+      "id": "replica-linearizability-implies-sequential-consistency",
+      "label": "Linearizability implies sequential consistency in the abstract-execution model",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.linearizability_imp_sequentialConsistency"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Every sequentially consistent abstract execution is causally consistent for the same replicated data type.",
+      "domain": "computer-science",
+      "id": "replica-sequential-consistency-implies-causal-consistency",
+      "label": "Sequential consistency implies causal consistency in the abstract-execution model",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.sequentialConsistency_imp_causalConsistency"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "An abstract execution in which all happens-before predecessors are visible retains observed visibility along each session order.",
+      "domain": "computer-science",
+      "id": "causal-visibility-implies-monotonic-reads",
+      "label": "Causal visibility implies monotonic reads",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalVisibility_imp_monotonicReads"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "An abstract execution in which all happens-before predecessors are visible also makes every session-order predecessor visible.",
+      "domain": "computer-science",
+      "id": "causal-visibility-implies-read-my-writes",
+      "label": "Causal visibility implies read-my-writes",
+      "parent": "distributed-computing",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalVisibility_imp_readMyWrites"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Strong bisimilarity of CCS processes is preserved by the operators covered by the formal congruence theorem.",
+      "domain": "computer-science",
+      "id": "ccs-bisimilarity-congruence",
+      "label": "Congruence of CCS bisimilarity",
+      "parent": "operational-semantics",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.CCS.bisimilarity_is_congruence"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Exchanging the operands of binary CCS parallel composition gives a strongly bisimilar process.",
+      "domain": "computer-science",
+      "id": "ccs-parallel-commutation",
+      "label": "Commutation of CCS parallel composition up to bisimilarity",
+      "parent": "operational-semantics",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "cslib",
+        "Cslib.CCS.bisimilarity_par_comm"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The subgroup of a group consisting of elements the given group homomorphism sends to the identity.",
+      "domain": "mathematics",
+      "id": "monoid-homomorphism-kernel",
+      "label": "Kernel of a group homomorphism",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "MonoidHom.ker"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A map between semirings preserving addition, multiplication, zero, and one.",
+      "domain": "mathematics",
+      "id": "semiring-two-sided-homomorphism",
+      "label": "Semiring homomorphism",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "RingHom"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "related",
+      "definition": "A Büchi automaton with a finite state set, accepting an infinite word when a run visits designated accepting states infinitely often.",
+      "domain": "computer-science",
+      "id": "finite-state-nondeterministic-buchi-automaton",
+      "label": "Finite-state nondeterministic Büchi automaton",
+      "parent": "buchi-automaton",
+      "rationale": "This definition quantifies over nondeterministic Büchi automata with the explicit finite-state condition.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A structure with addition and multiplication, additive zero and multiplicative identity, and distributivity of multiplication over addition.",
+      "domain": "mathematics",
+      "id": "semiring",
+      "label": "Semiring",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "Semiring"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A set or type with an associative binary operation.",
+      "domain": "mathematics",
+      "id": "semigroup",
+      "label": "Semigroup",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "Semigroup"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "A family of vectors for which each finite linear combination equal to zero has only zero coefficients.",
+      "domain": "mathematics",
+      "id": "linearly-independent-family",
+      "label": "Linearly independent family of vectors",
+      "parent": "linear-algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "LinearIndependent"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A collection of objects with typed morphisms, identity morphisms, and associative composition satisfying identity laws.",
+      "domain": "mathematics",
+      "id": "category-with-morphisms",
+      "label": "Category with typed morphisms",
+      "parent": "algebra",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "CategoryTheory.Category"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A family of arrows between the object images of two functors satisfying naturality for every arrow of the source category.",
+      "domain": "mathematics",
+      "id": "category-natural-transformation",
+      "label": "Natural transformation",
+      "parent": "category-with-morphisms",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "CategoryTheory.NatTrans"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An assignment of objects and morphisms between categories that preserves identities and composition.",
+      "domain": "mathematics",
+      "id": "category-functor",
+      "label": "Functor between categories",
+      "parent": "category-with-morphisms",
+      "rationale": "The witness records the formal scope of this definition or result and its parameters.",
+      "ref": [
+        "mathlib4",
+        "CategoryTheory.Functor"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An ordered map whose value type depends on its key, represented by a search tree with a comparison function.",
+      "domain": "computer-science",
+      "id": "dependent-tree-map",
+      "label": "Dependent tree map",
+      "parent": "ordered-map-data-structure",
+      "rationale": "The Std carrier has dependent value type and an explicit key comparator.",
+      "ref": [
+        "lean-std",
+        "Std.DTreeMap"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A map storing key-value associations in a search tree ordered by a comparison function.",
+      "domain": "computer-science",
+      "id": "tree-based-ordered-map",
+      "label": "Tree-based ordered map",
+      "parent": "ordered-map-data-structure",
+      "rationale": "The Std carrier packages a search tree and comparator with a common value type for all keys.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "The invariant that every occupied child position in the array representation carries a key no greater than the key at its parent.",
+      "domain": "computer-science",
+      "id": "binary-heap-well-formedness",
+      "label": "Well-formedness of an array binary max-heap",
+      "parent": "binary-heap",
+      "rationale": "The witness is the order invariant on the array-backed max-heap representation.",
+      "ref": [
+        "batteries",
+        "Batteries.BinaryHeap.WF"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "A sorting algorithm that organizes the data in a heap and repeatedly removes its largest element to determine the next output position.",
+      "domain": "computer-science",
+      "id": "heap-sort",
+      "label": "Heapsort",
+      "parent": "opencs-c42615",
+      "rationale": "The Batteries function builds a heap using the dual comparison and extracts the elements in sorted order.",
+      "ref": [
+        "batteries",
+        "Array.heapSort"
+      ],
+      "role": "Algorithm"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A tape represented at a distinguished current cell by that cell’s symbol and sequences extending to its left and right.",
+      "domain": "computer-science",
+      "id": "turing-machine-tape",
+      "label": "Turing machine tape",
+      "parent": "turing-machine",
+      "rationale": "This carrier splits the tape at the head into the current symbol and two half-tapes.",
+      "ref": [
+        "mathlib4",
+        "Turing.Tape"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A finite half-tape representation identifying symbol lists that differ only by the addition or deletion of trailing blank symbols.",
+      "domain": "computer-science",
+      "id": "turing-half-tape-blank-quotient",
+      "label": "Half-tape representation modulo trailing blanks",
+      "parent": "turing-machine-tape",
+      "rationale": "The definition quotients lists by the equivalence generated by trailing blank padding.",
+      "ref": [
+        "mathlib4",
+        "Turing.ListBlank"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "property",
+      "definition": "A condition on the comparator that supports chained comparisons through the ordering it defines.",
+      "domain": "computer-science",
+      "id": "sorting-comparator-transitivity",
+      "label": "Transitivity condition for a sorting comparator",
+      "parent": "heap-sort",
+      "rationale": "The signature records the exact comparator assumptions of the library.",
+      "ref": [
+        "lean-core",
+        "Std.TransOrd"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Batteries heapsort returns pairwise ordered elements when run with a comparator satisfying the specified transitivity condition.",
+      "domain": "computer-science",
+      "id": "heap-sort-output-order",
+      "label": "Sorted output of Batteries heapsort",
+      "parent": "heap-sort",
+      "rationale": "The signature records the exact comparator assumptions of the library.",
+      "ref": [
+        "batteries",
+        "Array.heapSort_sorted"
+      ],
+      "role": "Result"
+    }
+  ],
+  "milestone": "1.1.0-rc.3",
+  "relationships": [
+    {
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular"
+      ],
+      "scope": "The definition quantifies over nondeterministic Büchi automata with a finite state set.",
+      "statement": [
+        "finite-state-nondeterministic-buchi-automaton",
+        "recognizesExactly",
+        "omega-regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.Buchi.interNA"
+      ],
+      "scope": "The construction synchronizes two input Büchi automata and returns a Büchi automaton.",
+      "statement": [
+        "buchi-intersection-construction",
+        "uses",
+        "buchi-automaton"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.complToNA"
+      ],
+      "scope": "The state space and transitions encode the rejection certificate.",
+      "statement": [
+        "two-way-automaton-complement-construction",
+        "uses",
+        "two-way-automaton-rejection-certificate"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.complToNA"
+      ],
+      "scope": "The construction takes a two-way nondeterministic automaton as input.",
+      "statement": [
+        "two-way-automaton-complement-construction",
+        "uses",
+        "two-way-nondeterministic-automaton"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.language_complToNA"
+      ],
+      "scope": "The conclusion describes the language of this particular construction.",
+      "statement": [
+        "two-way-automaton-complement-correctness",
+        "skos:related",
+        "two-way-automaton-complement-construction"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.TwoWayNA.toCfgNA"
+      ],
+      "scope": "Configurations serve as run states in the finite-input presentation.",
+      "statement": [
+        "two-way-nondeterministic-automaton",
+        "uses",
+        "two-way-automaton-configuration"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Language.SyntacticMonoid"
+      ],
+      "scope": "The monoid is constructed as the quotient by the two-sided congruence.",
+      "statement": [
+        "syntactic-monoid",
+        "uses",
+        "syntactic-language-congruence"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_syntacticMonoid"
+      ],
+      "scope": "The theorem states an equivalence with finiteness of this quotient monoid.",
+      "statement": [
+        "finite-syntactic-monoid-characterization",
+        "skos:related",
+        "syntactic-monoid"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_syntacticMonoid"
+      ],
+      "scope": "The equivalence is about regular languages of finite words.",
+      "statement": [
+        "finite-syntactic-monoid-characterization",
+        "skos:related",
+        "regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_monoid"
+      ],
+      "scope": "The recognizing homomorphism targets an arbitrary finite monoid in the stated equivalence.",
+      "statement": [
+        "finite-monoid-recognition-theorem",
+        "skos:related",
+        "monoid"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_monoid"
+      ],
+      "scope": "The result characterizes finite-word regularity.",
+      "statement": [
+        "finite-monoid-recognition-theorem",
+        "skos:related",
+        "regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.inf"
+      ],
+      "scope": "Both input languages must satisfy omega-regularity for the intersection guarantee.",
+      "statement": [
+        "omega-regular-intersection-closure",
+        "requiresPremise",
+        "omega-regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.sup"
+      ],
+      "scope": "Both input languages must satisfy omega-regularity for the union guarantee.",
+      "statement": [
+        "omega-regular-union-closure",
+        "requiresPremise",
+        "omega-regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.compl"
+      ],
+      "scope": "The input language must satisfy omega-regularity for the complement guarantee.",
+      "statement": [
+        "omega-regular-complement-closure",
+        "requiresPremise",
+        "omega-regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.eq_fin_iSup_hmul_omegaPow"
+      ],
+      "scope": "Each indexed prefix and iteration component is a regular language over finite words.",
+      "statement": [
+        "omega-regular-finite-union-normal-form",
+        "skos:related",
+        "regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Circuit.depth_le_size"
+      ],
+      "scope": "The statement compares the defined circuit depth against its size.",
+      "statement": [
+        "circuit-depth-size-bound",
+        "skos:related",
+        "circuit-depth"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Circuit.fanInAtMost_two"
+      ],
+      "scope": "The circuit's signature is the pinned Boolean gate vocabulary.",
+      "statement": [
+        "de-morgan-circuit-fan-in-bound",
+        "requiresPremise",
+        "de-morgan-circuit-gate-basis"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Boolean.Shannon.exists_hard_function"
+      ],
+      "scope": "The complexity lower bound uses the finite De Morgan gate basis.",
+      "statement": [
+        "shannon-circuit-counting-bound",
+        "requiresPremise",
+        "de-morgan-circuit-gate-basis"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Circuits.Boolean.Lupanov.complexity_le"
+      ],
+      "scope": "The size bound is stated for Boolean circuit complexity over that basis.",
+      "statement": [
+        "lupanov-circuit-size-upper-bound",
+        "requiresPremise",
+        "de-morgan-circuit-gate-basis"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution"
+      ],
+      "scope": "A history supplies the events and operation data extended by visibility and arbitration.",
+      "statement": [
+        "abstract-execution-replicated-storage",
+        "uses",
+        "replicated-operation-history"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.RVal"
+      ],
+      "scope": "Each result is evaluated in the context of the event's visibility predecessors.",
+      "statement": [
+        "replica-return-value-consistency",
+        "uses",
+        "replicated-operation-context"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.RVal"
+      ],
+      "scope": "The recorded return value is checked against the data type's response function.",
+      "statement": [
+        "replica-return-value-consistency",
+        "uses",
+        "replicated-data-type-specification"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.Linearizability"
+      ],
+      "scope": "Single order is an explicit conjunct of this scoped predicate.",
+      "statement": [
+        "replica-linearizability",
+        "hasProperty",
+        "replica-single-order"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.Linearizability"
+      ],
+      "scope": "Real-time ordering is an explicit conjunct of this scoped predicate.",
+      "statement": [
+        "replica-linearizability",
+        "hasProperty",
+        "replica-real-time-order"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.Linearizability"
+      ],
+      "scope": "Return-value consistency is an explicit conjunct.",
+      "statement": [
+        "replica-linearizability",
+        "hasProperty",
+        "replica-return-value-consistency"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.SequentialConsistency"
+      ],
+      "scope": "Session-order visibility is an explicit conjunct under the replicated execution model.",
+      "statement": [
+        "replica-sequential-consistency",
+        "hasProperty",
+        "read-my-writes"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.SequentialConsistency"
+      ],
+      "scope": "Single order is an explicit conjunct under the replicated execution model.",
+      "statement": [
+        "replica-sequential-consistency",
+        "hasProperty",
+        "replica-single-order"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency"
+      ],
+      "scope": "The compound predicate includes eventual visibility in each session.",
+      "statement": [
+        "basic-eventual-consistency",
+        "hasProperty",
+        "eventual-visibility"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency"
+      ],
+      "scope": "The compound predicate includes acyclicity in its happens-before relation.",
+      "statement": [
+        "basic-eventual-consistency",
+        "hasProperty",
+        "no-circular-causality"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.linearizability_imp_sequentialConsistency"
+      ],
+      "scope": "Linearizability of the same execution and data type is the premise.",
+      "statement": [
+        "replica-linearizability-implies-sequential-consistency",
+        "requiresPremise",
+        "replica-linearizability"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.linearizability_imp_sequentialConsistency"
+      ],
+      "scope": "The conclusion is sequential consistency of the same execution and data type.",
+      "statement": [
+        "replica-linearizability-implies-sequential-consistency",
+        "guarantees",
+        "replica-sequential-consistency"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.sequentialConsistency_imp_causalConsistency"
+      ],
+      "scope": "The hypothesis is sequential consistency for the specified replicated data type.",
+      "statement": [
+        "replica-sequential-consistency-implies-causal-consistency",
+        "requiresPremise",
+        "replica-sequential-consistency"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.sequentialConsistency_imp_causalConsistency"
+      ],
+      "scope": "The conclusion is causal consistency in this same model.",
+      "statement": [
+        "replica-sequential-consistency-implies-causal-consistency",
+        "guarantees",
+        "causal-consistency"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalVisibility_imp_monotonicReads"
+      ],
+      "scope": "The result assumes causal visibility of the same abstract execution.",
+      "statement": [
+        "causal-visibility-implies-monotonic-reads",
+        "requiresPremise",
+        "causal-visibility"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalVisibility_imp_monotonicReads"
+      ],
+      "scope": "The result supplies the same abstract execution's monotonic-reads property.",
+      "statement": [
+        "causal-visibility-implies-monotonic-reads",
+        "guarantees",
+        "monotonic-reads"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalVisibility_imp_readMyWrites"
+      ],
+      "scope": "The result assumes causal visibility of the same abstract execution.",
+      "statement": [
+        "causal-visibility-implies-read-my-writes",
+        "requiresPremise",
+        "causal-visibility"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalVisibility_imp_readMyWrites"
+      ],
+      "scope": "The result gives visibility of prior same-session operations.",
+      "statement": [
+        "causal-visibility-implies-read-my-writes",
+        "guarantees",
+        "read-my-writes"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.preservation"
+      ],
+      "scope": "The theorem is about typing preservation for the locally nameless STLC.",
+      "statement": [
+        "stlc-full-beta-preservation",
+        "skos:related",
+        "simply-typed-lambda-calculus"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.progress"
+      ],
+      "scope": "The result requires the STLC typing judgment in the empty context.",
+      "statement": [
+        "stlc-full-beta-progress",
+        "skos:related",
+        "simply-typed-lambda-calculus"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "IsNoetherian"
+      ],
+      "scope": "The defining condition ranges over the module's submodules.",
+      "statement": [
+        "noetherian-module",
+        "uses",
+        "ontomath-pro-e2361"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "CompactSpace"
+      ],
+      "scope": "The property is defined relative to a supplied topology on the carrier.",
+      "statement": [
+        "compact-topological-space",
+        "uses",
+        "topological-space"
+      ]
+    },
+    {
+      "ref": [
+        "lean-core",
+        "WellFounded"
+      ],
+      "scope": "Well-foundedness requires accessibility for every element in the carrier.",
+      "statement": [
+        "well-founded-relation",
+        "uses",
+        "accessible-element-of-relation"
+      ]
+    },
+    {
+      "ref": [
+        "batteries",
+        "Array.heapSort"
+      ],
+      "scope": "The Batteries implementation sorts the array by building a binary heap and extracting maxima.",
+      "statement": [
+        "heap-sort",
+        "uses",
+        "binary-heap"
+      ]
+    },
+    {
+      "ref": [
+        "batteries",
+        "Batteries.BinaryHeap.WF"
+      ],
+      "scope": "The defining predicate inspects the indexed array representation and comparison of keys.",
+      "statement": [
+        "binary-heap-well-formedness",
+        "uses",
+        "binary-heap"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "Turing.Tape"
+      ],
+      "scope": "The two half-tapes use the finite-list construction modulo blank padding.",
+      "statement": [
+        "turing-machine-tape",
+        "uses",
+        "turing-half-tape-blank-quotient"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "CategoryTheory.NatTrans"
+      ],
+      "scope": "The components and naturality condition compare two functors between fixed categories.",
+      "statement": [
+        "category-natural-transformation",
+        "uses",
+        "category-functor"
+      ]
+    },
+    {
+      "ref": [
+        "batteries",
+        "Array.heapSort_sorted"
+      ],
+      "scope": "The output ordering theorem assumes Std.TransOrd for the same Ord comparator.",
+      "statement": [
+        "heap-sort-output-order",
+        "requiresPremise",
+        "sorting-comparator-transitivity"
+      ]
+    }
+  ]
+}
