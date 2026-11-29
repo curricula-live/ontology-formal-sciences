@@ -399,6 +399,12 @@
 <https://curricula.live/id/formal-sciences/concept/bisimulation-modal-logic> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/bisimulation-modal-logic> <http://www.w3.org/2004/02/skos/core#prefLabel> "Bisimulation of Kripke models"@en .
 <https://curricula.live/id/formal-sciences/concept/bisimulation-modal-logic> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/kripke-model> .
+<https://curricula.live/id/formal-sciences/concept/block-code-rate> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/block-code-rate> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/block-code-rate> <http://www.w3.org/2004/02/skos/core#definition> "The base-alphabet-size logarithm of the code cardinality divided by the block length."@en .
+<https://curricula.live/id/formal-sciences/concept/block-code-rate> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/block-code-rate> <http://www.w3.org/2004/02/skos/core#prefLabel> "Block code rate"@en .
+<https://curricula.live/id/formal-sciences/concept/block-code-rate> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/boolean-algebra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/boolean-algebra> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> .
 <https://curricula.live/id/formal-sciences/concept/boolean-algebra> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -664,6 +670,27 @@
 <https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Unsatisfiability of a conjunctive-normal-form formula"@en .
 <https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/conjunctive-normal-form> .
+<https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> <http://www.w3.org/2004/02/skos/core#definition> "The least Hamming distance between two distinct words of a code with at least two codewords."@en .
+<https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> <http://www.w3.org/2004/02/skos/core#prefLabel> "Minimum Hamming distance of a code"@en .
+<https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e1562> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> <http://www.w3.org/2004/02/skos/core#definition> "The set of words of a fixed length whose Hamming distance from a fixed word is at most the radius."@en .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hamming ball of codewords"@en .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e1562> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-weight> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-weight> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-weight> <http://www.w3.org/2004/02/skos/core#definition> "The Hamming distance from a word to the all-zero word."@en .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-weight> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-weight> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hamming weight of a codeword"@en .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-weight> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/codeword-hamming-weight> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e1562> .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/proof-theory> .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/2004/02/skos/core#definition> "Prove membership in a greatest fixed point of a monotone operation by exhibiting a post-fixed set containing the element."@en .
@@ -1417,6 +1444,12 @@
 <https://curricula.live/id/formal-sciences/concept/equisatisfiability> <http://www.w3.org/2004/02/skos/core#definition> "Two formulas are equisatisfiable when one has a satisfying assignment exactly when the other does. Their assignments and free variables can differ."@en .
 <https://curricula.live/id/formal-sciences/concept/equisatisfiability> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/equisatisfiability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Equisatisfiability"@en .
+<https://curricula.live/id/formal-sciences/concept/error-correcting-codeword> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/error-correcting-codeword> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/error-correcting-codeword> <http://www.w3.org/2004/02/skos/core#definition> "A sequence of symbols that belongs to a code. In a fixed-length block code it has the prescribed block length."@en .
+<https://curricula.live/id/formal-sciences/concept/error-correcting-codeword> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/error-correcting-codeword> <http://www.w3.org/2004/02/skos/core#prefLabel> "Codeword"@en .
+<https://curricula.live/id/formal-sciences/concept/error-correcting-codeword> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/estimator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/estimator> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/statistical-estimation> .
 <https://curricula.live/id/formal-sciences/concept/estimator> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
@@ -7746,6 +7779,7 @@
 <https://curricula.live/id/formal-sciences/concept/opencs-c18626> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/information-theory> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c18626> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c18626> <http://www.w3.org/2004/02/skos/core#prefLabel> "Block code"@en .
+<https://curricula.live/id/formal-sciences/concept/opencs-c18626> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/error-correcting-codeword> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c18730> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c18730> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/machine-learning> .
 <https://curricula.live/id/formal-sciences/concept/opencs-c18730> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -12230,6 +12264,13 @@
 <https://curricula.live/id/formal-sciences/concept/simply-typed-lambda-calculus> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/strong-normalization> .
 <https://curricula.live/id/formal-sciences/concept/simply-typed-lambda-calculus> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/beta-reduction> .
 <https://curricula.live/id/formal-sciences/concept/simply-typed-lambda-calculus> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/typing-context> .
+<https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/2004/02/skos/core#definition> "The cardinality of a block code of length n, minimum distance d, and alphabet size q is at most q raised to n minus d plus one."@en .
+<https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Singleton bound"@en .
+<https://curricula.live/id/formal-sciences/concept/singleton-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/singleton-bound> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> .
 <https://curricula.live/id/formal-sciences/concept/singular-value-decomposition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/singular-value-decomposition> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/linear-algebra> .
 <https://curricula.live/id/formal-sciences/concept/singular-value-decomposition> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .

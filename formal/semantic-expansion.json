@@ -1229,6 +1229,56 @@
       ],
       "role": "related",
       "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c18626",
+      "rationale": "The source represents a fixed block length and a finite set of words of that length.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.Code"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c35138",
+      "rationale": "The source defines the linear-code condition by equality with the image of an explicitly supplied finite-field generator matrix.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.Linear_Code"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c35138",
+      "rationale": "The existential form characterizes a linear code with a generator matrix of the stated dimensions.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.Linear_Code'"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e1562",
+      "rationale": "The number of differing positions specializes Hamming distance to finite words of a fixed length.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_distance"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "code-minimum-hamming-distance",
+      "rationale": "Where a pair of distinct codewords attains the minimum distance, that distance is at most the common block length.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.dist_le_length"
+      ],
+      "role": "property",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -3200,6 +3250,90 @@
         "Kruskal.kruskal_optimal"
       ],
       "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A sequence of symbols that belongs to a code. In a fixed-length block code it has the prescribed block length.",
+      "domain": "computer-science",
+      "id": "error-correcting-codeword",
+      "label": "Codeword",
+      "parent": "opencs-c18626",
+      "rationale": "This type represents all words of the specified length over the finite alphabet. Membership in a particular code is a separate condition.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The least Hamming distance between two distinct words of a code with at least two codewords.",
+      "domain": "computer-science",
+      "id": "code-minimum-hamming-distance",
+      "label": "Minimum Hamming distance of a code",
+      "parent": "opencs-c18626",
+      "rationale": "The predicate requires both a pair witnessing the distance and a lower bound for every distinct pair.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.distance"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The base-alphabet-size logarithm of the code cardinality divided by the block length.",
+      "domain": "computer-science",
+      "id": "block-code-rate",
+      "label": "Block code rate",
+      "parent": "opencs-c18626",
+      "rationale": "The implementation uses a quotient of natural logarithms. The usual coding-theoretic interpretation assumes positive length, a nonempty code and an alphabet with at least two symbols.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.rate"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The set of words of a fixed length whose Hamming distance from a fixed word is at most the radius.",
+      "domain": "computer-science",
+      "id": "codeword-hamming-ball",
+      "label": "Hamming ball of codewords",
+      "parent": "opencs-c18626",
+      "rationale": "The function filters the finite universe of fixed-length words with the radius inequality.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The Hamming distance from a word to the all-zero word.",
+      "domain": "computer-science",
+      "id": "codeword-hamming-weight",
+      "label": "Hamming weight of a codeword",
+      "parent": "opencs-c18626",
+      "rationale": "The formalization uses a finite field alphabet with its distinguished zero.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.weight"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The cardinality of a block code of length n, minimum distance d, and alphabet size q is at most q raised to n minus d plus one.",
+      "domain": "computer-science",
+      "id": "singleton-bound",
+      "label": "Singleton bound",
+      "parent": "opencs-c18626",
+      "rationale": "The compiled theorem assumes a finite nontrivial field alphabet and a witnessed minimum Hamming distance.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.singleton_bound"
+      ],
+      "role": "Result"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -4270,6 +4404,66 @@
         "kruskal-spanning-subset-weight-optimality",
         "requiresPremise",
         "kruskal-spanning-edge-list-condition"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.Code"
+      ],
+      "scope": "A block code is represented as a finite set of fixed-length words.",
+      "statement": [
+        "opencs-c18626",
+        "uses",
+        "error-correcting-codeword"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.distance"
+      ],
+      "scope": "The definition compares the Hamming distances of distinct words in the code.",
+      "statement": [
+        "code-minimum-hamming-distance",
+        "uses",
+        "ontomath-pro-e1562"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball"
+      ],
+      "scope": "Membership is decided by the distance to the given center.",
+      "statement": [
+        "codeword-hamming-ball",
+        "uses",
+        "ontomath-pro-e1562"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.weight"
+      ],
+      "scope": "The weight is computed as the distance to the all-zero word.",
+      "statement": [
+        "codeword-hamming-weight",
+        "uses",
+        "ontomath-pro-e1562"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.singleton_bound"
+      ],
+      "scope": "The theorem requires the asserted minimum distance and the nontrivial field alphabet assumptions.",
+      "statement": [
+        "singleton-bound",
+        "requiresPremise",
+        "code-minimum-hamming-distance"
       ]
     }
   ]
