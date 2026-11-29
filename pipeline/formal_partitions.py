@@ -111,11 +111,21 @@ def batches(path, report):
         yield raw, set(batch["modules"])
 
 
+def auxiliary_signature(row):
+    """Only known compiler-generated theorem forms can recur across import views."""
+    if (row["kind"] != "theorem" or row["source_range"] or row["documentation"] or
+            not row["body_available"] or not re.search(r"\.(congr_simp|eq_[0-9]+)$", row["name"])):
+        return None
+    return digest_text(encoded({key: value for key, value in row.items()
+                                if key not in {"module", "package_metadata"}}))
+
+
 def index_run(db, path, report):
     source, rev = report["source"], report["revision"]
     selected = set(report["selected"])
     inventory = {mod: {"status": "unavailable", "discovered": None} for mod in selected}
     seen = set()
+    generated = {}
     if len(selected) != len(report["selected"]) or not selected <= set(report["eligible"]):
         raise ValueError(f"Invalid selection for {source}")
     for raw, planned in batches(path, report):
@@ -150,10 +160,25 @@ def index_run(db, path, report):
             if kind != "formal_declaration" or (row["source"], row["revision"]) != (source, rev):
                 raise ValueError(f"Unexpected record in {module}")
             fingerprint = digest_text(row["elaborated_type"])
-            cursor = db.execute("INSERT INTO declarations VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
-                                (source, rev, row["name"], module, row["kind"], row["elaborated_type"],
-                                 fingerprint, row["documentation"], row["is_private"],
-                                 row["is_generated_or_internal"], row["is_structure"], row["is_type_class"]))
+            name = row["name"]
+            auxiliary = auxiliary_signature(row)
+            previous = generated.get(name)
+            if previous is not None and auxiliary == previous[0] and previous[1] not in planned:
+                entry["excluded"] += 1
+                entry.setdefault("duplicate_observations", []).append({
+                    "name": name, "retained_module": previous[1], "record_sha256": auxiliary,
+                    "reason": "identical generated theorem observed in separate import batches",
+                })
+                continue
+            try:
+                cursor = db.execute("INSERT INTO declarations VALUES (?,?,?,?,?,?,?,?,?,?,?,?)",
+                                    (source, rev, name, module, row["kind"], row["elaborated_type"],
+                                     fingerprint, row["documentation"], row["is_private"],
+                                     row["is_generated_or_internal"], row["is_structure"], row["is_type_class"]))
+            except sqlite3.IntegrityError as error:
+                raise ValueError(f"Conflicting declaration identity: {source}@{rev} {name} in {module}") from error
+            if auxiliary is not None:
+                generated[name] = auxiliary, module
             db.execute("INSERT INTO terms(rowid,name,module,documentation) VALUES (?,?,?,?)",
                        (cursor.lastrowid, row["name"], module, row["documentation"]))
             entry["imported"] += 1
@@ -305,12 +330,12 @@ def module_owners(context):
     return result
 
 
-def resolver(run_key, context, env_names, planned, local_names, published):
+def resolver(run_key, context, env_names, planned, local_names, published, aliases=frozenset()):
     @cache
     def resolve(name):
         module = env_names.get(name)
         owner = context.get(module)
-        if module is None and local_names.get(name) in planned:
+        if module is None and (local_names.get(name) in planned or name in aliases):
             module = local_names[name]
             owner = run_key
         if owner is not None and name in published.get(owner, ()):
@@ -341,7 +366,8 @@ def write_run(output, path, report, inventory, published, registry):
         env_names = {}
         shard = None
         with ExitStack() as stack:
-            resolve = resolver(key, context, env_names, planned, local_names, published)
+            aliases = {row["name"] for mod in planned for row in inventory[mod].get("duplicate_observations", ())}
+            resolve = resolver(key, context, env_names, planned, local_names, published, aliases)
             for row in rows(raw):
                 kind = row["record_type"]
                 if kind == "environment_owner":
@@ -375,7 +401,11 @@ def write_run(output, path, report, inventory, published, registry):
                         emit(rdf, module, V.formalModuleImports, target)
                         stats["dependencies"]["formalModuleImports"] += 1
                 elif kind == "formal_declaration":
-                    write_declaration(row, rdf, text, module, resolve, external, stats)
+                    if local_names[row["name"]] == row["module"]:
+                        write_declaration(row, rdf, text, module, resolve, external, stats)
+                    else:
+                        version = URIRef(revision_id(*key, row["name"]))
+                        emit(rdf, version, V.formalAlsoObservedIn, module, PROVENANCE_GRAPH)
         if shard is not None:
             partitions.append({"declarations": text.info(output), "rdf": rdf.info(output)})
     counts = Counter(entry["status"] for entry in inventory.values())
@@ -456,6 +486,7 @@ def write_navigation(output, db, sources, registry):
         properties = {*ALIGNMENT_ROLES.values(), *RELATIONS.values(), V.candidateFormalization,
                       V.formalModuleImports, V.formalTypeDependsOn, V.formalDefinitionDependsOn,
                       V.formalProofDependsOn, V.formalSourceLocation, V.formalReferenceStatus,
+                      V.formalAlsoObservedIn,
                       V.hasFormalRevision, V.formalDeclaredIn, V.formalDeclarationKind,
                       V.formalStatementText, V.formalStatementFingerprint, V.formalBodyFingerprint,
                       V.formalVerificationStatus, V.formalMathematicalStatus}
@@ -555,12 +586,15 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
             published = defaultdict(dict)
             for source, revision, name, module in db.execute("SELECT source,revision,name,module FROM declarations"):
                 published[(source, revision)][name] = module
+            serialize_started = time.monotonic()
             sources = [write_run(stage, *runs[key], inventories[key], published, registry)
                        for key in sorted(runs)]
+            serialized = time.monotonic()
             if require_complete and any(not row["complete"] for row in sources):
                 raise ValueError("At least one source inventory is incomplete")
             navigation = write_navigation(stage, db, sources, registry)
             db.commit()
+            navigated = time.monotonic()
         rights = []
         for name, origin in (("NOTICE.md", NOTICE), ("Apache-2.0.txt", APACHE)):
             shutil.copyfile(origin, stage / name)
@@ -584,6 +618,8 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
                 check(target, parse_rdf=False)
         atomic_write(output / "current.json", {"generation": generation})
     return {"generation": generation, "index_seconds": round(indexed - started, 3),
+            "rdf_and_jsonl_seconds": round(serialized - serialize_started, 3),
+            "navigation_seconds": round(navigated - serialized, 3),
             "total_seconds": round(time.monotonic() - started, 3),
             "sources": [{k: v for k, v in row.items() if k != "partitions"} for row in sources]}
 

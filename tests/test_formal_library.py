@@ -86,3 +86,35 @@ def test_partition_generation_is_reproducible_searchable_and_atomic(tmp_path):
     with pytest.raises(ValueError, match="Changed raw extraction"):
         build([raw], output)
     assert read(output / "current.json")["generation"] == generation
+
+
+def test_duplicate_compiler_observations_require_identical_evidence(tmp_path):
+    from pipeline.formal_partitions import rows
+
+    raw, data = materialize_gcd(tmp_path)
+    report_file = data.parent / "extraction.json"
+    report = read(report_file)
+    inventory, row = list(rows(data))
+    row.update(name="Nat.gcd.congr_simp", kind="theorem", source_range=None, documentation=None)
+    alias_module = "Init.Unavailable"
+    alias_data = data.with_name("alias.jsonl")
+    data.write_text(encoded(inventory) + "\n" + encoded(row) + "\n")
+    alias_data.write_text(encoded(inventory | {"module": alias_module}) + "\n"
+                          + encoded(row | {"module": alias_module}) + "\n")
+    report["batches"][0]["sha256"] = checksum(data)
+    report["batches"].append({"raw": alias_data.name, "sha256": checksum(alias_data),
+                              "returncode": 0, "modules": [alias_module]})
+    report["missing_compiled_artifact"] = []
+    write(report_file, report)
+    output = tmp_path / "corpus"
+    build([raw], output, require_complete=True)
+    result = read(output / read(output / "current.json")["generation"] / "manifest.json")
+    assert result["sources"][0]["declarations"] == {
+        "discovered": 2, "imported": 1, "excluded": 1, "failed": 0,
+    }
+    alias_data.write_text(encoded(inventory | {"module": alias_module}) + "\n"
+                          + encoded(row | {"module": alias_module, "body_hash64": "42"}) + "\n")
+    report["batches"][1]["sha256"] = checksum(alias_data)
+    write(report_file, report)
+    with pytest.raises(ValueError, match="Conflicting declaration identity"):
+        build([raw], output)
