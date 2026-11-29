@@ -68,10 +68,13 @@ jobs:
         if: matrix.source == 'lean-smt'
         run: |
           sudo apt-get update
-          sudo apt-get install -y clang libc++-dev libc++abi-dev
+          sudo apt-get install -y clang-21 libclang-common-21-dev libc++-21-dev libc++abi-21-dev
+          export PATH="/usr/lib/llvm-21/bin:$PATH"
+          printf '%s\n' /usr/lib/llvm-21/bin >> "$GITHUB_PATH"
           cd "$RUNNER_TEMP/$PACKAGE"
-          clang --version
-          lake --no-cache --fail-fast build cvc5:shared Smt:elabArts
+          lake env clang --version
+          lake --no-cache build cvc5:shared +Qq:olean
+          lake --no-cache build Smt:elabArts
           plugin="$PWD/.lake/packages/cvc5/.lake/build/lib/libcvc5_cvc5.so"
           lake env lean --plugin="$plugin" "$GITHUB_WORKSPACE/pipeline/lean/SMTProofSmoke.lean" \
             | tee "$RUNNER_TEMP/lean-smt-reconstruction.txt"
@@ -86,7 +89,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tar -czf "$RUNNER_TEMP/lean-smt-compiled.tar.gz" -C "$RUNNER_TEMP/$PACKAGE" \
-            .lake/build .lake/packages/cvc5/.lake/build lake-manifest.json lean-toolchain LICENSE
+            .lake/build .lake/packages/cvc5/.lake/build .lake/packages/cvc5/LICENSE \
+            .lake/packages/cvc5/cvc5-Linux-x86_64-static/COPYING \
+            .lake/packages/cvc5/cvc5-Linux-x86_64-static/licenses lake-manifest.json lean-toolchain LICENSE
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
             "$RUNNER_TEMP/lean-smt-compiled.tar.gz" "$RUNNER_TEMP/lean-smt-reconstruction.txt" \
             | tee -a "$GITHUB_STEP_SUMMARY"
@@ -110,7 +115,7 @@ jobs:
         if: matrix.source == 'formal-conjectures'
         run: |
           cd "$RUNNER_TEMP/$PACKAGE"
-          lake --no-cache --fail-fast build FormalConjectures.Millennium.PvsNP:olean
+          lake --no-cache build FormalConjectures.Millennium.PvsNP:olean
           cat > "$RUNNER_TEMP/ConjectureProofStatus.lean" <<'EOF'
           import FormalConjectures.Millennium.PvsNP
 
