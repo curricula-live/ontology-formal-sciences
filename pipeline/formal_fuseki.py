@@ -21,6 +21,7 @@ PREFIX g: <{BASE}graph/>
 PREFIX v: <{BASE}vocab/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX prov: <http://www.w3.org/ns/prov#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 """
 QUESTIONS = {
     "concept_to_formalization": """
@@ -84,7 +85,7 @@ QUESTIONS = {
           }
         } ORDER BY ?predicate ?dependency LIMIT 20""",
 }
-MINIMUM_ROWS = {"declaration_to_concept": 2, "relevant_theorems": 3}
+MINIMUM_ROWS = {"declaration_to_concept": 2, "relevant_theorems": 3, "fourier_walsh_expansion_and_parseval": 2}
 PILOT_QUESTIONS = {
     "proof_reconstruction_witness": """
         SELECT ?theorem ?statement WHERE {
@@ -199,6 +200,16 @@ OPEN_COMPLEXITY_STATEMENT = """
       }
       FILTER(?verification = "direct-admitted-dependency")
     }"""
+BOOLEAN_FOURIER_WALSH = """
+    SELECT ?result ?statement WHERE {
+      VALUES ?result { c:fourier-walsh-expansion c:fourier-walsh-parseval-identity }
+      GRAPH g:asserted { ?result skos:related c:fourier-walsh-coefficient }
+      GRAPH g:formal-alignments { ?result v:hasFormalCorrectnessResult ?theorem }
+      GRAPH g:formal-asserted {
+        ?theorem v:formalVerificationStatus "compiled-theorem-with-body" ; v:formalStatementText ?statement
+      }
+      FILTER(CONTAINS(?statement, "BooleanAnalysis.fourierCoeff"))
+    }"""
 
 
 def load_file(server, path):
@@ -242,6 +253,8 @@ def rehearse(jar, corpus, package, concepts=()):
             questions = questions | {"singleton_bound_with_distance_premise": SINGLETON_PROOF}
         if "p-versus-np-separation-conjecture" in concepts:
             questions = questions | {"complexity_conjecture_and_admission": OPEN_COMPLEXITY_STATEMENT}
+        if {"fourier-walsh-expansion", "fourier-walsh-parseval-identity"} <= set(concepts):
+            questions = questions | {"fourier_walsh_expansion_and_parseval": BOOLEAN_FOURIER_WALSH}
         # Load Metamath after measuring the prepared Lean answers.
         paths.sort(key=lambda item: ("metamath-set-mm/" in item["path"], item["path"]))
     with tempfile.TemporaryDirectory(prefix="formal-tdb2-") as temp:
