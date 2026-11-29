@@ -21,15 +21,29 @@ LIBRARIES = {
     "mathlib4": ("Mathlib",),
     "cslib": ("Cslib",),
     "batteries": ("Batteries",),
+    "formal-conjectures": ("FormalConjectures", "FormalConjecturesForMathlib", "FormalConjecturesUtil"),
     "lean-smt": ("Smt",),
     "tcslib": ("TCSlib",),
 }
 EXTRACTOR = ROOT / "pipeline/lean/FormalExtract.lean"
-MODULE_NAME = re.compile(r"[A-Za-z_][A-Za-z_0-9]*(?:\.[A-Za-z_][A-Za-z_0-9]*)*")
+MODULE_COMPONENT = re.compile(r"[A-Za-z_][A-Za-z_0-9]*")
+QUOTED_COMPONENT = re.compile(r"[A-Za-z_0-9][A-Za-z_0-9.]*")
 
 
 def git(directory: Path, *args: str) -> str:
     return subprocess.check_output(["git", "-C", directory, *args], text=True).strip()
+
+
+def module_name(path: Path) -> str:
+    components = []
+    for part in path.with_suffix("").parts:
+        if MODULE_COMPONENT.fullmatch(part):
+            components.append(part)
+        elif QUOTED_COMPONENT.fullmatch(part):
+            components.append(f"«{part}»")
+        else:
+            raise ValueError(f"Unsupported Lean module path: {path}")
+    return ".".join(components)
 
 
 def discover(directory: Path, roots: tuple[str, ...], *, tracked: bool) -> dict[str, str]:
@@ -44,9 +58,7 @@ def discover(directory: Path, roots: tuple[str, ...], *, tracked: bool) -> dict[
     for path in sorted(set(paths)):
         if not path.endswith(".lean"):
             continue
-        module = path[:-5].replace("/", ".")
-        if not MODULE_NAME.fullmatch(module):
-            raise ValueError(f"Unsupported Lean module path: {path}")
+        module = module_name(Path(path))
         modules[module] = path
     if not modules:
         raise ValueError(f"No module sources in {directory} for {roots}")
@@ -71,13 +83,13 @@ def package_context(lake_dir: Path, env: dict) -> tuple[list[Path], dict[str, di
         packages[package["name"]] = directory, actual
     revisions = {}
     registered = {"mathlib": "mathlib4", "cslib": "cslib", "batteries": "batteries", "smt": "lean-smt",
-                  "tcslib": "tcslib"}
+                  "tcslib": "tcslib", "formal_conjectures": "formal-conjectures"}
     for name, (directory, revision) in packages.items():
         if git(directory, "status", "--porcelain", "--untracked-files=no"):
             raise ValueError(f"Dirty Lake package: {name}")
         source = registered.get(name.strip("«»").lower(), "lake-" + name.lower())
         artifact_dir = directory / ".lake/build/lib/lean"
-        modules = sorted(str(file.relative_to(artifact_dir))[:-6].replace("/", ".")
+        modules = sorted(module_name(file.relative_to(artifact_dir))
                          for file in artifact_dir.rglob("*.olean"))
         revisions[source] = {"revision": revision, "modules": modules}
     return search, revisions
@@ -176,7 +188,7 @@ def extract(args) -> dict:
     selected = sorted(set(args.module or modules))
     absent, ready = [], []
     for module in selected:
-        relative = Path(*module.split(".")).with_suffix(".olean")
+        relative = Path(modules[module]).with_suffix(".olean")
         artifact = next((p / relative for p in [*search, sysroot / "lib/lean"]
                          if (p / relative).is_file()), None)
         if artifact is None:

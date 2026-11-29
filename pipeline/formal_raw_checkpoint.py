@@ -71,7 +71,7 @@ class RawSnapshots:
             durable = {field: marker[field] for field in ("modules", "raw", "returncode", "sha256", "raw_bytes")}
             payload = (json.dumps(durable, ensure_ascii=False, sort_keys=True) + "\n").encode()
             with archive.open("wb") as file, gzip.GzipFile(
-                    filename="", fileobj=file, mtime=0, compresslevel=3) as stream, \
+                    filename="", mode="wb", fileobj=file, mtime=0, compresslevel=3) as stream, \
                     tarfile.open(fileobj=stream, mode="w") as tar:
                 raw = tarfile.TarInfo(key + ".jsonl")
                 raw.size = durable["raw_bytes"]

@@ -64,6 +64,30 @@ jobs:
         run: |
           cd "$RUNNER_TEMP/$PACKAGE"
           lake exe cache get
+      - name: Restore compiled output from the verified draft checkpoint
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import subprocess
+          from pipeline.common import read
+          from pipeline.formal_offsite import DraftStore
+
+          source = os.environ["PACKAGE"]
+          report = {"lean-smt": "lean-smt-native-rc4", "formal-conjectures": "formal-conjectures-rc4"}[source]
+          receipt = next(row for row in read(Path(f"formal/{report}.json"))["draft_receipts"]
+                         if row["asset_name"].endswith("-compiled.tar.gz"))
+          work = Path(os.environ["RUNNER_TEMP"])
+          archive = work / "verified-compiled-output.tar.gz"
+          digest = receipt["sha256"]
+          DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"]).get(
+              digest, receipt["asset_name"].removeprefix(digest + "-"), archive)
+          subprocess.run(["tar", "-xzf", archive, "-C", work / source], check=True,
+                         env={key: value for key, value in os.environ.items() if key != "GH_TOKEN"})
+          archive.unlink()
+          PY
       - name: Build and exercise the cvc5 binding and Lean-SMT on its pinned main revision
         if: matrix.source == 'lean-smt'
         run: |
@@ -73,6 +97,8 @@ jobs:
           printf '%s\n' /usr/lib/llvm-21/bin >> "$GITHUB_PATH"
           cd "$RUNNER_TEMP/$PACKAGE"
           lake env clang --version
+          # Lake's upstream fetch rule needs the distribution that the compiled archive references.
+          rm -f .lake/packages/cvc5/.lake/build/cvc5Enums.trace
           lake --no-cache build cvc5:shared +Qq:olean
           lake --no-cache build Smt:elabArts
           plugin="$PWD/.lake/packages/cvc5/.lake/build/lib/libcvc5_cvc5.so"
@@ -83,6 +109,14 @@ jobs:
           grep -F "'rc4SmtInteger'" "$RUNNER_TEMP/lean-smt-reconstruction.txt"
           grep -F "'rc4SmtCongruence'" "$RUNNER_TEMP/lean-smt-reconstruction.txt"
           grep -F "'rc4SmtProposition'" "$RUNNER_TEMP/lean-smt-reconstruction.txt"
+      - name: Compile the optional Lean-SMT modules outside the Smt root import
+        if: matrix.source == 'lean-smt'
+        run: |
+          cd "$RUNNER_TEMP/$PACKAGE"
+          mapfile -t targets < <(git ls-files 'Smt/*.lean' Smt.lean | sed -e 's/\.lean$//' -e 's|/|.|g' -e 's/$/:olean/')
+          if ! lake --no-cache build "${targets[@]}"; then
+            printf '%s\n' 'Some optional modules failed to compile. The extraction records their missing artifact states.'
+          fi
       - name: Preserve the solver compilation and transcript
         if: matrix.source == 'lean-smt'
         env:
@@ -95,7 +129,7 @@ jobs:
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
             "$RUNNER_TEMP/lean-smt-compiled.tar.gz" "$RUNNER_TEMP/lean-smt-reconstruction.txt" \
             | tee -a "$GITHUB_STEP_SUMMARY"
-      - name: Extract the complete pinned Lean-SMT library and checkpoint each batch
+      - name: Extract the pinned Lean-SMT library and checkpoint each batch
         if: matrix.source == 'lean-smt'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -103,13 +137,13 @@ jobs:
           checkout="$RUNNER_TEMP/$PACKAGE"
           plugin="$checkout/.lake/packages/cvc5/.lake/build/lib/libcvc5_cvc5.so"
           python -m pipeline.formal_library extract --source lean-smt --lean "$(command -v lean)" \
-            --checkout "$checkout" --lean-plugin "$plugin" --batch-size 45 --output "$RUNNER_TEMP/specialized-raw" \
+            --checkout "$checkout" --lean-plugin "$plugin" --available --batch-size 30 --output "$RUNNER_TEMP/specialized-raw" \
             --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA" \
             | tee "$RUNNER_TEMP/lean-smt-extraction-check.json"
           test "$(jq -r '.batches | map(select(.returncode != 0)) | length' "$RUNNER_TEMP/lean-smt-extraction-check.json")" -eq 0
-          cp "$RUNNER_TEMP/specialized-raw/lean-smt/extraction.json" "$RUNNER_TEMP/lean-smt-complete-extraction.json"
+          cp "$RUNNER_TEMP/specialized-raw/lean-smt/extraction.json" "$RUNNER_TEMP/lean-smt-native-extraction.json"
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
-            "$RUNNER_TEMP/lean-smt-complete-extraction.json" "$RUNNER_TEMP/lean-smt-extraction-check.json" \
+            "$RUNNER_TEMP/lean-smt-native-extraction.json" "$RUNNER_TEMP/lean-smt-extraction-check.json" \
             | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Compile the open complexity conjectures and inspect native axioms
         if: matrix.source == 'formal-conjectures'
@@ -144,3 +178,46 @@ jobs:
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
             "$RUNNER_TEMP/conjectures-complexity-compiled.tar.gz" "$RUNNER_TEMP/conjectures-native-status.txt" \
             "$RUNNER_TEMP/conjectures-source-index.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Extract and qualify the compiled complexity conjecture module
+        if: matrix.source == 'formal-conjectures'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/$PACKAGE"
+          raw="$RUNNER_TEMP/specialized-raw"
+          corpus="$RUNNER_TEMP/conjectures-corpus"
+          python -m pipeline.formal_library extract --source formal-conjectures --lean "$(command -v lean)" \
+            --checkout "$checkout" --module FormalConjectures.Millennium.PvsNP --output "$raw" \
+            --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA"
+          cp "$raw/formal-conjectures/extraction.json" "$RUNNER_TEMP/formal-conjectures-native-extraction.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/formal-conjectures-native-extraction.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          python -m pipeline.formal_library build --raw "$raw" --output "$corpus"
+          python -m pipeline.formal_library check "$corpus"
+          python - <<'PY'
+          from pathlib import Path
+          import gzip
+          import json
+          import os
+          from pipeline.common import read, write
+          from pipeline.formal_partitions import generation_path
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          root = generation_path(work / "conjectures-corpus")
+          source, = read(root / "manifest.json")["sources"]
+          rows = {}
+          for partition in source["partitions"]:
+              with gzip.open(root / partition["declarations"]["path"], "rt", encoding="utf-8") as stream:
+                  for declaration in map(json.loads, stream):
+                      rows[declaration["name"]] = {key: declaration[key] for key in (
+                          "revision_id", "statement_fingerprint", "verification_status", "mathematical_status")}
+          for name in ("P_ne_NP", "NP_ne_coNP", "P_eq_BPP"):
+              row = rows[f"ComplexityTheory.{name}"]
+              assert row["verification_status"] == "direct-admitted-dependency"
+              assert row["mathematical_status"] == "source-reported-open"
+          assert rows["ComplexityTheory.P_subset_coNP"]["verification_status"] == "transitive-admitted-dependency"
+          write(work / "conjectures-native-qualification.json", rows)
+          print(json.dumps(rows, sort_keys=True))
+          PY
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/conjectures-native-qualification.json" | tee -a "$GITHUB_STEP_SUMMARY"

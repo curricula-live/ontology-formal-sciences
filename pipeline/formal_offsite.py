@@ -46,6 +46,15 @@ class DraftStore:
         pages = self.api("--paginate", "--slurp", f"{self.base}/{self.release['id']}/assets")
         return {asset["name"]: asset for page in pages for asset in page}
 
+    def get(self, digest, filename, destination):
+        if not re.fullmatch(r"[a-f0-9]{64}", digest) or not FILENAME.fullmatch(filename):
+            raise ValueError("Supply an exact draft checkpoint digest and filename")
+        name = f"{digest}-{filename}"
+        asset = self.assets().get(name)
+        if asset is None:
+            raise ValueError(f"Draft checkpoint is unavailable: {name}")
+        self.retrieve(asset, digest, destination)
+
     def put(self, path):
         if not FILENAME.fullmatch(path.name):
             raise ValueError(f"Unsupported asset name: {path.name}")

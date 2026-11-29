@@ -286,7 +286,7 @@ def module_role(source, module):
     return "library"
 
 
-def write_declaration(row, rdf, text, module, resolve, external, stats):
+def write_declaration(row, rdf, text, module, resolve, external, stats, *, mathematical_status="unknown"):
     source, rev, name = row["source"], row["revision"], row["name"]
     stable = URIRef(declaration_id(source, name))
     version = URIRef(revision_id(source, rev, name))
@@ -296,7 +296,7 @@ def write_declaration(row, rdf, text, module, resolve, external, stats):
     row["statement_fingerprint"] = digest_text(row["elaborated_type"])
     row["verification_status"] = verify_status(row)
     row["independently_rechecked"] = row.get("native_proof_verified", False)
-    row["mathematical_status"] = "unknown"
+    row["mathematical_status"] = mathematical_status
     if row.get("formal_system") == "Metamath":
         proof = row["native_proof_sha256"]
         row["body_fingerprint"] = "metamath-proof-sha256:" + proof if proof else None
@@ -314,7 +314,7 @@ def write_declaration(row, rdf, text, module, resolve, external, stats):
         (version, V.formalStatementText, Literal(row["elaborated_type"])),
         (version, V.formalStatementFingerprint, Literal(row["statement_fingerprint"])),
         (version, V.formalVerificationStatus, Literal(row["verification_status"])),
-        (version, V.formalMathematicalStatus, Literal("unknown")),
+        (version, V.formalMathematicalStatus, Literal(row["mathematical_status"])),
     ]:
         emit(rdf, s, p, o)
     emit(rdf, version, PROV.wasDerivedFrom, module, PROVENANCE_GRAPH)
@@ -400,6 +400,8 @@ def write_run(output, path, report, inventory, published, registry, excluded):
     source, rev = key
     context = module_owners(report["context"])
     local_names = published[key]
+    source_reported_open = (set(registry[source].get("source_reported_open", ()))
+                            if rev == registry[source]["revision"] else set())
     partitions = []
     stats = {field: Counter() for field in ("dependencies", "target_states", "kinds",
                                           "verification", "metadata", "module_roles")}
@@ -456,7 +458,8 @@ def write_run(output, path, report, inventory, published, registry, excluded):
                             external.add(alt)
                         emit(rdf, alt, DCTERMS.identifier, Literal(digest_text(encoded(row))), PROVENANCE_GRAPH)
                     elif local_names[name] == row["module"]:
-                        write_declaration(row, rdf, text, module, resolve, external, stats)
+                        status = "source-reported-open" if name in source_reported_open else "unknown"
+                        write_declaration(row, rdf, text, module, resolve, external, stats, mathematical_status=status)
                     else:
                         version = URIRef(revision_id(*key, row["name"]))
                         emit(rdf, version, V.formalAlsoObservedIn, module, PROVENANCE_GRAPH)

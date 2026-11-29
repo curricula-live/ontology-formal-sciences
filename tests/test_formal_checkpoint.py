@@ -4,7 +4,7 @@ from types import SimpleNamespace
 import pytest
 
 from pipeline.common import ROOT, checksum, read, write
-from pipeline.formal_library import batch_groups
+from pipeline.formal_library import batch_groups, module_name
 from pipeline.formal_raw_checkpoint import RawSnapshots
 
 
@@ -24,6 +24,11 @@ class FileStore:
         source = self.root / asset["name"]
         assert checksum(source) == digest
         shutil.copyfile(source, destination)
+
+
+def test_formal_conjecture_module_name_matches_lean_quoted_import_components():
+    path = ROOT / "FormalConjectures/Arxiv/2507.17780/1.lean"
+    assert module_name(path.relative_to(ROOT)) == "FormalConjectures.Arxiv.«2507.17780».«1»"
 
 
 def test_native_checkpoint_replays_identical_bytes_without_timing_dependencies(tmp_path):
