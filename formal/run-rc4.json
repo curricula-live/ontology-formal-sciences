@@ -1,0 +1,552 @@
+{
+  "active_navigation": {
+    "candidate": 1,
+    "rejected": 5,
+    "review_sources_unavailable": 232,
+    "reviewed": 77
+  },
+  "active_reviewed_concepts": 65,
+  "added_smt_modules": {
+    "Smt.Reconstruct.Builtin.Tactic": 0,
+    "Smt.Reconstruct.Int.Polynorm": 0,
+    "Smt.Reconstruct.Rat.Polynorm": 0,
+    "Smt.Reconstruct.UF.Congruence": 0
+  },
+  "archive": {
+    "archive_sha256": "2036704138f336deee5f2bf3d082b3971450c164c86ca962ea19f4c47fe46d40",
+    "bytes": 158310400,
+    "files": 72,
+    "generation": "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60"
+  },
+  "canonical_hash": "b1c44fd6e773d02197d12e9a966dbe35e5f929c76639001121a8fc6d3ff3bafc",
+  "canonical_successor": {
+    "alignments": {
+      "added": 0,
+      "removed": 0
+    },
+    "asserted": {
+      "added": 146,
+      "removed": 0
+    },
+    "inferred": {
+      "added": 23,
+      "removed": 0
+    },
+    "provenance": {
+      "added": 408,
+      "removed": 3
+    }
+  },
+  "corpus_check": {
+    "candidate_declarations": 52508,
+    "declarations": 59327,
+    "rdf_statements": 4013766
+  },
+  "earlier_native_records": "run-rc4-recovery.json",
+  "expanded_smt_scope": {
+    "newly-observed": 582,
+    "unchanged": 3222
+  },
+  "formal_review": "review-evaluation-rc4.json",
+  "independent_canonical_rebuild_identical_files": 6,
+  "last_semantic_commit": "7996c5459f4915a8aeff2e5ebeef08efb03fb776",
+  "mirror": {
+    "bytes": 52077653,
+    "checksums_match": true,
+    "concepts": {
+      "cartesian-product": 2,
+      "hash-table-key-value-map": 2,
+      "smt-additive-strict-bound-reconstruction": 2,
+      "smt-integer-polynomial-evaluation-preservation": 1,
+      "smt-lean-goal-normalization": 1,
+      "word-ram-fuel-bounded-execution": 1
+    },
+    "fetch_seconds": 0.459,
+    "generation": "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
+    "mode": "localhost HTTP from a fresh restoration",
+    "retrieved": [
+      "Apache-2.0.txt",
+      "CC0-1.0.txt",
+      "NOTICE.md",
+      "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0001-Init.Prelude.nq.gz",
+      "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0009-Smt.Preprocess.nq.gz",
+      "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0010-Smt.Reconstruct.nq.gz",
+      "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0013-Smt.Reconstruct.nq.gz",
+      "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0023-Smt.Reconstruct.nq.gz",
+      "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0000-Std.Data.nq.gz",
+      "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/0000-Metamath.Set.nq.gz",
+      "navigation.nq.gz",
+      "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.nq.gz"
+    ],
+    "reverse_lookup": "df-xp"
+  },
+  "pinned_native_inputs": {
+    "lean-core": {
+      "environment": {
+        "lean-core": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "lean-std": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+      },
+      "raw_batches": [
+        {
+          "log": "5fd2f6a23433628ad4233e8be4483a2d115ffa313ce7f75ac0b00fcfbf417324.log",
+          "modules": [
+            "Init.Data.Array.BinSearch",
+            "Init.Data.LawfulHashable",
+            "Init.Data.List.Sort.Basic",
+            "Init.Prelude"
+          ],
+          "peak_rss_kib": 850152,
+          "raw": "5fd2f6a23433628ad4233e8be4483a2d115ffa313ce7f75ac0b00fcfbf417324.jsonl",
+          "raw_bytes": 30769788,
+          "returncode": 0,
+          "seconds": 11.142,
+          "sha256": "0b08af4bda9c974ab54efd3316ac9ae840003ddb3fc445d900c417e609e2dac3"
+        }
+      ],
+      "selection": [
+        "Init.Data.Array.BinSearch",
+        "Init.Data.LawfulHashable",
+        "Init.Data.List.Sort.Basic",
+        "Init.Prelude"
+      ]
+    },
+    "lean-smt": {
+      "environment": {
+        "lake-qq": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+        "lean-core": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "lean-smt": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+        "lean-std": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+      },
+      "raw_batches": [
+        {
+          "modules": [
+            "Smt.Attribute",
+            "Smt.Bool",
+            "Smt.Data.Graph",
+            "Smt.Data.Sexp",
+            "Smt.Dsl.Sexp",
+            "Smt.Nat",
+            "Smt.Options",
+            "Smt.Preprocess.Basic",
+            "Smt.Preprocess.Embedding",
+            "Smt.Preprocess.Embedding.Attribute",
+            "Smt.Preprocess.Embedding.Bool",
+            "Smt.Preprocess.Embedding.Nat",
+            "Smt.Preprocess.Intros",
+            "Smt.Preprocess.NegateGoal",
+            "Smt.Preprocess.Normalize",
+            "Smt.Preprocess.Normalize.Attribute",
+            "Smt.Preprocess.Normalize.Int",
+            "Smt.Preprocess.Normalize.Nat",
+            "Smt.Preprocess.Normalize.Prop",
+            "Smt.Preprocess.Normalize.Rat",
+            "Smt.Preprocess.PushHintsToCtx",
+            "Smt.Recognizers",
+            "Smt.Reconstruct.BitVec.Bitblast",
+            "Smt.Reconstruct.BitVec.Core",
+            "Smt.Reconstruct.BitVec.Rewrites",
+            "Smt.Reconstruct.BitVec.RewritesElimination",
+            "Smt.Reconstruct.BitVec.RewritesSimplification",
+            "Smt.Reconstruct.Bool.Lemmas",
+            "Smt.Reconstruct.Bool.Tactic",
+            "Smt.Reconstruct.Builtin.AC",
+            "Smt.Reconstruct.Builtin.Absorb",
+            "Smt.Reconstruct.Builtin.Lemmas",
+            "Smt.Reconstruct.Builtin.Rewrites",
+            "Smt.Reconstruct.Builtin.Tactic",
+            "Smt.Reconstruct.Certified.Utils",
+            "Smt.Reconstruct.Int.Core",
+            "Smt.Reconstruct.Int.Lemmas",
+            "Smt.Reconstruct.Int.Polynorm",
+            "Smt.Reconstruct.Int.Rewrites",
+            "Smt.Reconstruct.Prop.Core",
+            "Smt.Reconstruct.Prop.Factor",
+            "Smt.Reconstruct.Prop.Lemmas",
+            "Smt.Reconstruct.Prop.LiftOrNToImp",
+            "Smt.Reconstruct.Prop.LiftOrNToNeg",
+            "Smt.Reconstruct.Prop.PermutateOr",
+            "Smt.Reconstruct.Prop.Pull",
+            "Smt.Reconstruct.Prop.Resolution",
+            "Smt.Reconstruct.Prop.Rewrites",
+            "Smt.Reconstruct.Quant.Lemmas",
+            "Smt.Reconstruct.Rat.Core",
+            "Smt.Reconstruct.Rat.Lemmas",
+            "Smt.Reconstruct.Rat.Polynorm",
+            "Smt.Reconstruct.Rat.Rewrites",
+            "Smt.Reconstruct.Rewrite",
+            "Smt.Reconstruct.UF.Congruence",
+            "Smt.Reconstruct.UF.Rewrites",
+            "Smt.Reconstruct.Util",
+            "Smt.String",
+            "Smt.Tactic.EqnDef",
+            "Smt.Tactic.WHNFConfigurable",
+            "Smt.Tactic.WHNFConfigurableRef",
+            "Smt.Tactic.WHNFSmt",
+            "Smt.Translate",
+            "Smt.Translate.BitVec",
+            "Smt.Translate.Bool",
+            "Smt.Translate.Commands",
+            "Smt.Translate.Datatype",
+            "Smt.Translate.Int",
+            "Smt.Translate.Nat",
+            "Smt.Translate.Prop",
+            "Smt.Translate.Query",
+            "Smt.Translate.Solver",
+            "Smt.Translate.String",
+            "Smt.Translate.Term",
+            "Smt.Util"
+          ],
+          "peak_rss_kib": 916944,
+          "raw": "propositional-reconstruction.jsonl",
+          "raw_bytes": 33860272,
+          "returncode": 0,
+          "seconds": 39.174,
+          "sha256": "6b16218bdb57dc6b47702fcfb5aecf88e3d0296ab9b91549da601016480c3de4"
+        }
+      ],
+      "selection": [
+        "Smt.Attribute",
+        "Smt.Bool",
+        "Smt.Data.Graph",
+        "Smt.Data.Sexp",
+        "Smt.Dsl.Sexp",
+        "Smt.Nat",
+        "Smt.Options",
+        "Smt.Preprocess.Basic",
+        "Smt.Preprocess.Embedding",
+        "Smt.Preprocess.Embedding.Attribute",
+        "Smt.Preprocess.Embedding.Bool",
+        "Smt.Preprocess.Embedding.Nat",
+        "Smt.Preprocess.Intros",
+        "Smt.Preprocess.NegateGoal",
+        "Smt.Preprocess.Normalize",
+        "Smt.Preprocess.Normalize.Attribute",
+        "Smt.Preprocess.Normalize.Int",
+        "Smt.Preprocess.Normalize.Nat",
+        "Smt.Preprocess.Normalize.Prop",
+        "Smt.Preprocess.Normalize.Rat",
+        "Smt.Preprocess.PushHintsToCtx",
+        "Smt.Recognizers",
+        "Smt.Reconstruct.BitVec.Bitblast",
+        "Smt.Reconstruct.BitVec.Core",
+        "Smt.Reconstruct.BitVec.Rewrites",
+        "Smt.Reconstruct.BitVec.RewritesElimination",
+        "Smt.Reconstruct.BitVec.RewritesSimplification",
+        "Smt.Reconstruct.Bool.Lemmas",
+        "Smt.Reconstruct.Bool.Tactic",
+        "Smt.Reconstruct.Builtin.AC",
+        "Smt.Reconstruct.Builtin.Absorb",
+        "Smt.Reconstruct.Builtin.Lemmas",
+        "Smt.Reconstruct.Builtin.Rewrites",
+        "Smt.Reconstruct.Builtin.Tactic",
+        "Smt.Reconstruct.Certified.Utils",
+        "Smt.Reconstruct.Int.Core",
+        "Smt.Reconstruct.Int.Lemmas",
+        "Smt.Reconstruct.Int.Polynorm",
+        "Smt.Reconstruct.Int.Rewrites",
+        "Smt.Reconstruct.Prop.Core",
+        "Smt.Reconstruct.Prop.Factor",
+        "Smt.Reconstruct.Prop.Lemmas",
+        "Smt.Reconstruct.Prop.LiftOrNToImp",
+        "Smt.Reconstruct.Prop.LiftOrNToNeg",
+        "Smt.Reconstruct.Prop.PermutateOr",
+        "Smt.Reconstruct.Prop.Pull",
+        "Smt.Reconstruct.Prop.Resolution",
+        "Smt.Reconstruct.Prop.Rewrites",
+        "Smt.Reconstruct.Quant.Lemmas",
+        "Smt.Reconstruct.Rat.Core",
+        "Smt.Reconstruct.Rat.Lemmas",
+        "Smt.Reconstruct.Rat.Polynorm",
+        "Smt.Reconstruct.Rat.Rewrites",
+        "Smt.Reconstruct.Rewrite",
+        "Smt.Reconstruct.UF.Congruence",
+        "Smt.Reconstruct.UF.Rewrites",
+        "Smt.Reconstruct.Util",
+        "Smt.String",
+        "Smt.Tactic.EqnDef",
+        "Smt.Tactic.WHNFConfigurable",
+        "Smt.Tactic.WHNFConfigurableRef",
+        "Smt.Tactic.WHNFSmt",
+        "Smt.Translate",
+        "Smt.Translate.BitVec",
+        "Smt.Translate.Bool",
+        "Smt.Translate.Commands",
+        "Smt.Translate.Datatype",
+        "Smt.Translate.Int",
+        "Smt.Translate.Nat",
+        "Smt.Translate.Prop",
+        "Smt.Translate.Query",
+        "Smt.Translate.Solver",
+        "Smt.Translate.String",
+        "Smt.Translate.Term",
+        "Smt.Util"
+      ]
+    },
+    "lean-std": {
+      "environment": {
+        "lean-core": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "lean-std": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9"
+      },
+      "raw_batches": [
+        {
+          "log": "228481236359d5459176b606d2dd469edac286a6b6a13ea5b1ad74054301070a.log",
+          "modules": [
+            "Std.Data.DHashMap.Basic",
+            "Std.Data.HashMap.Basic",
+            "Std.Data.HashMap.Lemmas",
+            "Std.Data.HashSet.Basic",
+            "Std.Data.TreeMap.Basic",
+            "Std.Data.TreeSet.Basic",
+            "Std.Do.Triple.Basic",
+            "Std.Do.WP.Basic",
+            "Std.Do.WP.Monad"
+          ],
+          "peak_rss_kib": 849844,
+          "raw": "228481236359d5459176b606d2dd469edac286a6b6a13ea5b1ad74054301070a.jsonl",
+          "raw_bytes": 29936689,
+          "returncode": 0,
+          "seconds": 8.716,
+          "sha256": "26f106fb69abff8a625385c5242943a78afe2831a9643ca750449ea87e53f80c"
+        }
+      ],
+      "selection": [
+        "Std.Data.DHashMap.Basic",
+        "Std.Data.HashMap.Basic",
+        "Std.Data.HashMap.Lemmas",
+        "Std.Data.HashSet.Basic",
+        "Std.Data.TreeMap.Basic",
+        "Std.Data.TreeSet.Basic",
+        "Std.Do.Triple.Basic",
+        "Std.Do.WP.Basic",
+        "Std.Do.WP.Monad"
+      ]
+    },
+    "metamath-set-mm": {
+      "environment": {
+        "metamath-set-mm": "4ff0bac046478ecb1a9996939c08efcd7d272534"
+      },
+      "raw_batches": [
+        {
+          "modules": [
+            "Metamath.Set"
+          ],
+          "raw": "set-mm.jsonl",
+          "returncode": 0,
+          "sha256": "d8ea28949d758b114d1a45f80bff12ea40d2ccf699a82a22c05d5028750dfe75"
+        }
+      ],
+      "selection": [
+        "Metamath.Set"
+      ]
+    },
+    "tcslib": {
+      "environment": {
+        "batteries": "39260e31b7b3f7f05643da95242463b462dc05f1",
+        "lake-aesop": "26e4c7c0e63eb3e6cce3cf7faba27b8526ea8349",
+        "lake-cli": "1dae8b12f8ba27576ffe5ddee78bebf6458157b0",
+        "lake-importgraph": "009064c21bad4d7f421f2901c5e817c8bf3468cb",
+        "lake-leanapap": "5bbd91f52aa2e2d413a19afc10d30362e4872527",
+        "lake-leansearchclient": "2ed4ba69b6127de8f5c2af83cccacd3c988b06bf",
+        "lake-pfr": "e1095d58b7c6f10734988816f7764f2103b9bf29",
+        "lake-plausible": "2503bfb5e2d4d8202165f5bd2cc39e44a3be31c3",
+        "lake-proofwidgets": "fb8ed0a85a96e3176f6e94b20d413ea72d92576d",
+        "lake-qq": "2781d8ad404303b2fe03710ac7db946ddfe3539f",
+        "lean-core": "cdd38ac5115bdeec5f609e9126cce00f51ae88b3",
+        "lean-std": "cdd38ac5115bdeec5f609e9126cce00f51ae88b3",
+        "mathlib4": "029db123ddaa7f8fd0d18cea3b1b33bf84dacd1e",
+        "tcslib": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b"
+      },
+      "raw_batches": [
+        {
+          "log": "430d370d5b3acebdefae7ceb76d26e8fd89ce779bd5744f4fbd7b88695693f73.log",
+          "modules": [
+            "TCSlib.Programs.WordRAM.Basic"
+          ],
+          "peak_rss_kib": 1240288,
+          "raw": "430d370d5b3acebdefae7ceb76d26e8fd89ce779bd5744f4fbd7b88695693f73.jsonl",
+          "raw_bytes": 19425262,
+          "returncode": 0,
+          "seconds": 13.029,
+          "sha256": "686c3538347c3d1f367abb27645c35c3a06f36406d9cd8f19b1dc9b7c86902ff"
+        }
+      ],
+      "selection": [
+        "TCSlib.Programs.WordRAM.Basic"
+      ]
+    }
+  },
+  "previous_smt_scope": {
+    "newly-observed": 2852,
+    "unchanged": 370
+  },
+  "qq_revision": "ff055a2fcc835935e0ae607339b455a5f5896b4b",
+  "recovery_discovery": {
+    "artifact_or_private": {
+      "lean-core": 1679,
+      "lean-smt": 2270,
+      "lean-std": 343,
+      "metamath-set-mm": 2,
+      "tcslib": 25
+    },
+    "canonical_candidates": {
+      "bytes": 99308,
+      "lines": 3101,
+      "logical_bytes": 937090,
+      "logical_sha256": "ad11dcd34f5f9f65a4e3ef38f4a08f0665e2028037757651d4ba047039b19edb",
+      "path": "canonical-candidates.jsonl.gz",
+      "sha256": "457b243dc155d113aaef405bcfb1a19f3a92ab0b78993a9ef55bf5a33c6f343c"
+    },
+    "canonical_coverage": {
+      "https://curricula.live/id/formal-sciences/scheme/computer-science": {
+        "candidate": 4,
+        "no-ranked-candidate": 1236,
+        "retired": 1
+      },
+      "https://curricula.live/id/formal-sciences/scheme/logic": {
+        "candidate": 12,
+        "no-ranked-candidate": 203
+      },
+      "https://curricula.live/id/formal-sciences/scheme/mathematics": {
+        "candidate": 114,
+        "no-ranked-candidate": 1035
+      },
+      "https://curricula.live/id/formal-sciences/scheme/statistics": {
+        "candidate": 5,
+        "no-ranked-candidate": 491
+      }
+    },
+    "canonical_sha256": "733118cffe669954ab4bf0b83bd46d9163bc22e905230f77cf833d78a1c86093",
+    "contextual_candidates": 0,
+    "declarations_scanned": {
+      "lean-core": 2527,
+      "lean-smt": 3804,
+      "lean-std": 1385,
+      "metamath-set-mm": 51546,
+      "tcslib": 65
+    },
+    "families": {
+      "existing-concept-hints": 14,
+      "possible-new-family": 164
+    },
+    "family_candidates": {
+      "bytes": 41490,
+      "lines": 178,
+      "logical_bytes": 248968,
+      "logical_sha256": "8f4996e2ee2b635b30b74b85229f763aca7fe1d2a0da3df9f600cfe0d48aaafe",
+      "path": "declaration-families.jsonl.gz",
+      "sha256": "3351b4bbcbd2ef8be2055eff0c7dc94a1e04c5944668e005b32ffac161e5aa4f"
+    },
+    "formal_dependency_hints": 610,
+    "generation": "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
+    "per_concept": 8,
+    "public_groupable": {
+      "lean-core": 791,
+      "lean-smt": 1474,
+      "lean-std": 1042,
+      "metamath-set-mm": 51418,
+      "tcslib": 31
+    }
+  },
+  "regression_output": "135 passed, 611 warnings in 161.09s (0:02:41)",
+  "replayed_sample_rejections": 3,
+  "restore": {
+    "candidate_declarations": 52508,
+    "declarations": 59327,
+    "generation": "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
+    "rdf_statements": 4013766
+  },
+  "selected_native_sources": {
+    "lean-core": {
+      "declarations": {
+        "discovered": 2527,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 2527
+      },
+      "module_states": {
+        "outside-selection": 1916,
+        "processed": 4
+      },
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 2211,
+        "compiled-theorem-with-body": 305,
+        "explicit-axiom": 11
+      }
+    },
+    "lean-smt": {
+      "declarations": {
+        "discovered": 3804,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 3804
+      },
+      "module_states": {
+        "outside-selection": 84,
+        "processed": 75
+      },
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 2124,
+        "compiled-theorem-with-body": 1674,
+        "direct-admitted-dependency": 5,
+        "transitive-admitted-dependency": 1
+      }
+    },
+    "lean-std": {
+      "declarations": {
+        "discovered": 1385,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 1385
+      },
+      "module_states": {
+        "outside-selection": 490,
+        "processed": 9
+      },
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+      "verification": {
+        "compiled-declaration": 556,
+        "compiled-theorem-with-body": 829
+      }
+    },
+    "metamath-set-mm": {
+      "declarations": {
+        "discovered": 51546,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 51546
+      },
+      "module_states": {
+        "processed": 1
+      },
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "toolchain": "Metamath 0.200.pre at 580b4bd5ae6f2a0d746398b0033cddccba1b418b",
+      "verification": {
+        "metamath-axiomatic-entry": 3088,
+        "metamath-proof-verified": 48458
+      }
+    },
+    "tcslib": {
+      "declarations": {
+        "discovered": 65,
+        "excluded": 0,
+        "failed": 0,
+        "imported": 65
+      },
+      "module_states": {
+        "outside-selection": 1013,
+        "processed": 1
+      },
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "toolchain": "Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)",
+      "verification": {
+        "compiled-declaration": 42,
+        "compiled-theorem-with-body": 23
+      }
+    }
+  }
+}

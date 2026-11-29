@@ -1,0 +1,688 @@
+{
+  "areas": {
+    "algebra": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Algebra",
+        "Mathlib.GroupTheory",
+        "Mathlib.LinearAlgebra",
+        "Mathlib.RingTheory"
+      ],
+      "native_sources": {}
+    },
+    "algorithms": {
+      "added_scientific_links": [
+        [
+          "monadic-list-merge-sort",
+          "implementsAlgorithm",
+          "opencs-c32507"
+        ],
+        [
+          "opencs-c32507",
+          "solves",
+          "sorting-problem"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "opencs-c32507"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Init.Data.List.Sort",
+        "Cslib.Algorithms",
+        "Mathlib.Combinatorics.SimpleGraph"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 50,
+          "module_examples": [
+            "Init.Data.List.Sort",
+            "Init.Data.List.Sort.Basic",
+            "Init.Data.List.Sort.Impl",
+            "Init.Data.List.Sort.Lemmas"
+          ],
+          "module_states": {
+            "outside-selection": 3,
+            "processed": 1
+          }
+        }
+      }
+    },
+    "analysis": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Analysis",
+        "Mathlib.MeasureTheory"
+      ],
+      "native_sources": {}
+    },
+    "automata and formal languages": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Automata",
+        "Cslib.Computability.Languages",
+        "Mathlib.Computability.DFA",
+        "Mathlib.Computability.NFA",
+        "Mathlib.Computability.Language",
+        "Mathlib.Computability.RegularExpressions"
+      ],
+      "native_sources": {}
+    },
+    "automated reasoning, SAT, and SMT": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "boolean-exclusive-or",
+        "conjunctive-normal-form",
+        "list-clause-disjunction",
+        "list-clause-resolution-soundness",
+        "propositional-resolution-soundness",
+        "resolution-logic",
+        "satisfiability-modulo-theories",
+        "smt-additive-strict-bound-reconstruction",
+        "smt-conditional-congruence",
+        "smt-integer-polynomial-evaluation-preservation",
+        "smt-integer-polynomial-normalization",
+        "smt-lean-goal-normalization",
+        "smt-uninterpreted-function-congruence-reconstruction"
+      ],
+      "coverage_gap": "The selected Lean-SMT profile covers native reconstruction and translation. Solver runs require separate evidence.",
+      "module_prefixes": [
+        "Std.Tactic.BVDecide",
+        "Std.Sat",
+        "Lean.Meta.Tactic.Grind",
+        "Smt.Reconstruct",
+        "Smt.Preprocess",
+        "Smt.Translate"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "Lean.Meta.Tactic.Grind",
+            "Lean.Meta.Tactic.Grind.AC",
+            "Lean.Meta.Tactic.Grind.AC.Action",
+            "Lean.Meta.Tactic.Grind.AC.DenoteExpr"
+          ],
+          "module_states": {
+            "outside-selection": 161
+          }
+        },
+        "lean-smt": {
+          "imported_declarations": 3341,
+          "module_examples": [
+            "Smt.Preprocess",
+            "Smt.Preprocess.Basic",
+            "Smt.Preprocess.Embedding",
+            "Smt.Preprocess.Embedding.Attribute"
+          ],
+          "module_states": {
+            "outside-selection": 70,
+            "processed": 61
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "Std.Sat",
+            "Std.Sat.AIG",
+            "Std.Sat.AIG.Basic",
+            "Std.Sat.AIG.CNF"
+          ],
+          "module_states": {
+            "outside-selection": 116
+          }
+        }
+      }
+    },
+    "category theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.CategoryTheory",
+        "Mathlib.Algebra.Category"
+      ],
+      "native_sources": {}
+    },
+    "combinatorics": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Combinatorics"
+      ],
+      "native_sources": {}
+    },
+    "compilers": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "Lean compiler internals and semantics proxies. A verified compiler development needs a separate admission.",
+      "module_prefixes": [
+        "Lean.Compiler",
+        "Cslib.Languages"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "Lean.Compiler",
+            "Lean.Compiler.BorrowedAnnotation",
+            "Lean.Compiler.CSimpAttr",
+            "Lean.Compiler.ClosedTermCache"
+          ],
+          "module_states": {
+            "outside-selection": 119
+          }
+        }
+      }
+    },
+    "complexity theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Complexity",
+        "Cslib.Computability.Circuit",
+        "Cslib.Algorithms.Lean.Query"
+      ],
+      "native_sources": {}
+    },
+    "computability and decidability": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "word-ram-fuel-bounded-execution",
+        "word-ram-instruction-set",
+        "word-ram-machine"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Computability",
+        "Cslib.Computability.Machines",
+        "TCSlib.Programs.WordRAM"
+      ],
+      "native_sources": {
+        "tcslib": {
+          "imported_declarations": 65,
+          "module_examples": [
+            "TCSlib.Programs.WordRAM",
+            "TCSlib.Programs.WordRAM.Basic",
+            "TCSlib.Programs.WordRAM.Extended",
+            "TCSlib.Programs.WordRAM.Steps"
+          ],
+          "module_states": {
+            "outside-selection": 3,
+            "processed": 1
+          }
+        }
+      }
+    },
+    "computer architecture": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Std.Tactic.BVDecide.Bitblast",
+        "Cslib.Computability.Circuit"
+      ],
+      "native_sources": {
+        "lean-std": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "Std.Tactic.BVDecide.Bitblast",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr.Basic",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit"
+          ],
+          "module_states": {
+            "outside-selection": 63
+          }
+        }
+      }
+    },
+    "computer security": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "Cryptographic foundations and protocols are represented. System security lacks direct native coverage here.",
+      "module_prefixes": [
+        "Cslib.Crypto"
+      ],
+      "native_sources": {}
+    },
+    "concurrent and distributed systems": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Distributed",
+        "Cslib.Languages.CCS",
+        "Cslib.Algorithms.StatefulProcesses"
+      ],
+      "native_sources": {}
+    },
+    "cryptography": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Crypto",
+        "Cslib.Algorithms.StatefulProcesses.DiffieHellman"
+      ],
+      "native_sources": {}
+    },
+    "data structures": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "dependent-hash-table-map",
+        "hash-map-insert-membership-law",
+        "hash-map-insertion",
+        "hash-table",
+        "hash-table-key-value-map",
+        "hash-table-set-representation",
+        "ordered-map-data-structure",
+        "ordered-map-successor-key",
+        "tree-based-ordered-map"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Std.Data",
+        "Mathlib.Data.Finset",
+        "Cslib.Foundations.Data"
+      ],
+      "native_sources": {
+        "lean-std": {
+          "imported_declarations": 1265,
+          "module_examples": [
+            "Std.Data",
+            "Std.Data.ByteSlice",
+            "Std.Data.DHashMap",
+            "Std.Data.DHashMap.AdditionalOperations"
+          ],
+          "module_states": {
+            "outside-selection": 181,
+            "processed": 6
+          }
+        }
+      }
+    },
+    "databases": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "No direct database-theory module family selected.",
+      "module_prefixes": [],
+      "native_sources": {}
+    },
+    "foundations": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "cartesian-product",
+        "opencs-c7825",
+        "product-type"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Init.Prelude",
+        "Mathlib.Logic",
+        "Cslib.Foundations",
+        "Cslib.Logics"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 2352,
+          "module_examples": [
+            "Init.Prelude"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        }
+      }
+    },
+    "geometry and topology": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Geometry",
+        "Mathlib.Topology"
+      ],
+      "native_sources": {}
+    },
+    "graph algorithms and graph theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Combinatorics.SimpleGraph",
+        "TCSlib.GraphTheory.Kruskal"
+      ],
+      "native_sources": {
+        "tcslib": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "TCSlib.GraphTheory.Kruskal",
+            "TCSlib.GraphTheory.Kruskal.Basic",
+            "TCSlib.GraphTheory.Kruskal.Exchange",
+            "TCSlib.GraphTheory.Kruskal.Optimality"
+          ],
+          "module_states": {
+            "outside-selection": 6
+          }
+        }
+      }
+    },
+    "information and coding theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.InformationTheory",
+        "Mathlib.Combinatorics.Coding",
+        "TCSlib.ErrorCorrectingCodes",
+        "TCSlib.InformationTheory"
+      ],
+      "native_sources": {
+        "tcslib": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "TCSlib.ErrorCorrectingCodes.Basic",
+            "TCSlib.ErrorCorrectingCodes.Elias_Bassalygo_bound",
+            "TCSlib.ErrorCorrectingCodes.Entropy",
+            "TCSlib.ErrorCorrectingCodes.GilbertVarshamov"
+          ],
+          "module_states": {
+            "outside-selection": 20
+          }
+        }
+      }
+    },
+    "machine learning theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.MachineLearning",
+        "Mathlib.Analysis.Convex"
+      ],
+      "native_sources": {}
+    },
+    "networks": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "Distributed protocol models provide neighboring material. Dedicated networking semantics need another source.",
+      "module_prefixes": [
+        "Cslib.Computability.Distributed"
+      ],
+      "native_sources": {}
+    },
+    "number theory": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.NumberTheory",
+        "Mathlib.Data.Nat.Prime",
+        "Init.Data.Nat.Gcd"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "Init.Data.Nat.Gcd"
+          ],
+          "module_states": {
+            "outside-selection": 1
+          }
+        }
+      }
+    },
+    "numerical and scientific computation": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Numerics",
+        "Mathlib.Analysis.Normed",
+        "Mathlib.LinearAlgebra.Matrix"
+      ],
+      "native_sources": {}
+    },
+    "operating systems": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "No direct operating-systems module family selected.",
+      "module_prefixes": [],
+      "native_sources": {}
+    },
+    "probability": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Probability",
+        "Cslib.Probability"
+      ],
+      "native_sources": {}
+    },
+    "program verification": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [
+        "hoare-bind-rule",
+        "hoare-logic",
+        "hoare-pure-rule",
+        "lawful-monadic-weakest-precondition",
+        "monadic-hoare-triple",
+        "weakest-precondition"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Foundations.Semantics",
+        "Std.Do",
+        "Cslib.Languages"
+      ],
+      "native_sources": {
+        "lean-std": {
+          "imported_declarations": 120,
+          "module_examples": [
+            "Std.Do",
+            "Std.Do.Internal",
+            "Std.Do.Internal.Ensures",
+            "Std.Do.Internal.Ensures.Def"
+          ],
+          "module_states": {
+            "outside-selection": 19,
+            "processed": 3
+          }
+        }
+      }
+    },
+    "programming languages and semantics": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Languages",
+        "Cslib.Foundations.Semantics"
+      ],
+      "native_sources": {}
+    },
+    "proof theory": {
+      "added_scientific_links": [
+        [
+          "monoid-homomorphism",
+          "uses",
+          "monoid"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "bayes-theorem",
+        "boolean-biconditional",
+        "boolean-exclusive-or",
+        "cartesian-product",
+        "conditional-probability",
+        "conjunctive-normal-form",
+        "cumulative-distribution-function",
+        "factorial",
+        "free-monoid",
+        "greatest-common-divisor",
+        "group",
+        "list-clause-disjunction",
+        "list-clause-resolution-soundness",
+        "metamath-disjoint-variable-restriction",
+        "metamath-implication-syllogism",
+        "metric-space",
+        "monoid",
+        "ontomath-pro-e1578",
+        "ontomath-pro-e2227",
+        "ontomath-pro-e2303",
+        "ontomath-pro-e68",
+        "opencs-c6128",
+        "partial-order",
+        "probability-measure",
+        "propositional-resolution-soundness",
+        "random-variable",
+        "resolution-logic",
+        "ring",
+        "satisfiability-modulo-theories",
+        "set-difference",
+        "set-intersection",
+        "set-union",
+        "smt-additive-strict-bound-reconstruction",
+        "smt-conditional-congruence",
+        "smt-integer-polynomial-evaluation-preservation",
+        "smt-integer-polynomial-normalization",
+        "smt-uninterpreted-function-congruence-reconstruction",
+        "topological-space",
+        "universal-quantification"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Metamath.Set",
+        "Smt.Reconstruct"
+      ],
+      "native_sources": {
+        "lean-smt": {
+          "imported_declarations": 2485,
+          "module_examples": [
+            "Smt.Reconstruct",
+            "Smt.Reconstruct.Arith",
+            "Smt.Reconstruct.Arith.ArithMulSign",
+            "Smt.Reconstruct.Arith.ArithMulSign.Lemmas"
+          ],
+          "module_states": {
+            "outside-selection": 64,
+            "processed": 35
+          }
+        },
+        "metamath-set-mm": {
+          "imported_declarations": 51546,
+          "module_examples": [
+            "Metamath.Set"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        }
+      }
+    },
+    "set theory": {
+      "added_scientific_links": [
+        [
+          "monoid-homomorphism",
+          "uses",
+          "monoid"
+        ]
+      ],
+      "canonically_aligned_concepts": [
+        "bayes-theorem",
+        "boolean-biconditional",
+        "cartesian-product",
+        "conditional-probability",
+        "cumulative-distribution-function",
+        "factorial",
+        "free-monoid",
+        "greatest-common-divisor",
+        "group",
+        "metamath-disjoint-variable-restriction",
+        "metamath-implication-syllogism",
+        "metric-space",
+        "monoid",
+        "ontomath-pro-e1578",
+        "ontomath-pro-e2227",
+        "ontomath-pro-e2303",
+        "ontomath-pro-e68",
+        "opencs-c6128",
+        "partial-order",
+        "probability-measure",
+        "random-variable",
+        "ring",
+        "set-difference",
+        "set-intersection",
+        "set-union",
+        "topological-space",
+        "universal-quantification"
+      ],
+      "coverage_gap": "The Metamath.Set module spans mathematics and logic, and therefore overlaps multiple rows.",
+      "module_prefixes": [
+        "Mathlib.SetTheory",
+        "Mathlib.Data.Set",
+        "Mathlib.Order",
+        "Metamath.Set"
+      ],
+      "native_sources": {
+        "metamath-set-mm": {
+          "imported_declarations": 51546,
+          "module_examples": [
+            "Metamath.Set"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        }
+      }
+    },
+    "term rewriting": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Logic.Relation",
+        "Cslib.Foundations.Relation",
+        "Cslib.Languages.LambdaCalculus"
+      ],
+      "native_sources": {}
+    },
+    "type systems": {
+      "added_scientific_links": [],
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Languages.LambdaCalculus",
+        "Cslib.Languages.SystemF",
+        "Lean.Meta"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 0,
+          "module_examples": [
+            "Lean.Meta",
+            "Lean.Meta.ACLt",
+            "Lean.Meta.AbstractMVars",
+            "Lean.Meta.AbstractNestedProofs"
+          ],
+          "module_states": {
+            "outside-selection": 494
+          }
+        }
+      }
+    }
+  },
+  "corpus_manifest_sha256": "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
+  "method": "Module-prefix proxies overlap. Counts measure compiled observations and editorial links.",
+  "profile": "lean-disciplinary-observations/v1"
+}
