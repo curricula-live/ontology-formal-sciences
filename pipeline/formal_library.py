@@ -21,6 +21,7 @@ LIBRARIES = {
     "mathlib4": ("Mathlib",),
     "cslib": ("Cslib",),
     "batteries": ("Batteries",),
+    "tcslib": ("TCSlib",),
 }
 EXTRACTOR = ROOT / "pipeline/lean/FormalExtract.lean"
 MODULE_NAME = re.compile(r"[A-Za-z_][A-Za-z_0-9]*(?:\.[A-Za-z_][A-Za-z_0-9]*)*")
@@ -57,24 +58,27 @@ def package_context(lake_dir: Path, env: dict) -> tuple[list[Path], dict[str, di
     path = subprocess.check_output(["lake", "env", "printenv", "LEAN_PATH"],
                                    cwd=lake_dir, env=env, text=True).strip()
     package_root = lake_dir / manifest["packagesDir"]
+    search = [Path(p).resolve() for p in path.split(os.pathsep) if p]
     packages = {manifest["name"]: (lake_dir, git(lake_dir, "rev-parse", "HEAD"))}
     for package in manifest["packages"]:
-        directory = package_root / package["name"]
+        directory = package_root / package["name"].strip("«»")
+        if not directory.is_dir() and (directory / ".lake/build/lib/lean").resolve() not in search:
+            continue
         actual = git(directory, "rev-parse", "HEAD")
         if actual != package["rev"]:
             raise ValueError(f"Lake dependency {package['name']} does not match its lock")
         packages[package["name"]] = directory, actual
     revisions = {}
-    registered = {"mathlib": "mathlib4", "cslib": "cslib", "batteries": "batteries"}
+    registered = {"mathlib": "mathlib4", "cslib": "cslib", "batteries": "batteries", "tcslib": "tcslib"}
     for name, (directory, revision) in packages.items():
         if git(directory, "status", "--porcelain", "--untracked-files=no"):
             raise ValueError(f"Dirty Lake package: {name}")
-        source = registered.get(name, "lake-" + name.lower())
+        source = registered.get(name.strip("«»").lower(), "lake-" + name.lower())
         artifact_dir = directory / ".lake/build/lib/lean"
         modules = sorted(str(file.relative_to(artifact_dir))[:-6].replace("/", ".")
                          for file in artifact_dir.rglob("*.olean"))
         revisions[source] = {"revision": revision, "modules": modules}
-    return [Path(p).resolve() for p in path.split(os.pathsep) if p], revisions
+    return search, revisions
 
 
 def atomic_write(path: Path, payload: dict) -> None:
@@ -97,6 +101,19 @@ def run_native(command: list, env: dict, log: Path, *, cwd=None) -> dict:
             "peak_rss_kib": usage.ru_maxrss, "returncode": child.returncode}
 
 
+def compatible_extractor(scratch, version):
+    if version != "4.25.0":
+        return EXTRACTOR
+    text = EXTRACTOR.read_text(encoding="utf-8")
+    package = "let package? := env.getModulePackageByIdx? moduleIdx"
+    if package not in text:
+        raise ValueError("Lean 4.25 extractor package compatibility no longer applies")
+    driver = scratch / "FormalExtract.lean"
+    driver.write_text(text.replace("import Lean.Compiler.ModPkgExt\n", "").replace(
+        package, "let package? : Option String := none"), encoding="utf-8")
+    return driver
+
+
 def extract(args) -> dict:
     registry = read(SOURCES)["sources"]
     pin = registry[args.source]
@@ -106,7 +123,8 @@ def extract(args) -> dict:
     lean = args.lean.resolve(strict=True)
     env = {**os.environ, "PATH": str(lean.parent) + os.pathsep + os.environ["PATH"]}
     env.pop("LEAN_PATH", None)
-    lean_pin = registry["lean-core"]["revision"]
+    lean_pin = pin.get("toolchain_commit", registry["lean-core"]["revision"])
+    lean_version = pin.get("toolchain_version", "4.36.0")
     version = subprocess.check_output([lean, "--version"], env=env, text=True).strip()
     if f"commit {lean_pin}," not in version:
         raise ValueError(f"Lean executable does not match profile: {version}")
@@ -122,14 +140,14 @@ def extract(args) -> dict:
         directory = args.checkout.resolve(strict=True)
         if git(directory, "rev-parse", "HEAD") != revision:
             raise ValueError(f"Checkout does not match revision for {args.source}")
-        if (directory / "lean-toolchain").read_text().strip() != "leanprover/lean4:v4.36.0":
+        if (directory / "lean-toolchain").read_text().strip() != f"leanprover/lean4:v{lean_version}":
             raise ValueError("Library lean-toolchain does not match the profile")
         search, context = package_context((args.lake_workspace or directory).resolve(), env)
         own_artifacts = directory / ".lake/build/lib/lean"
         if own_artifacts not in search:
             raise ValueError("Lake workspace does not select the requested checkout")
     for source in ("lean-core", "lean-std"):
-        context[source] = {"revision": registry[source]["revision"],
+        context[source] = {"revision": lean_pin,
                            "modules": sorted(discover(sysroot / "src/lean", LIBRARIES[source], tracked=False))}
     modules = discover(directory, LIBRARIES[args.source], tracked=not bundled)
     if args.module:
@@ -162,10 +180,12 @@ def extract(args) -> dict:
         fcntl.flock(lock, fcntl.LOCK_EX)
         scratch = Path(scratch)
         env["LEAN_PATH"] = os.pathsep.join(map(str, [scratch, *search]))
+        extractor = compatible_extractor(scratch, lean_version)
         subprocess.run([lean, "-DwarningAsError=true", "-o", scratch / "FormalExtract.olean",
-                        EXTRACTOR], env=env, check=True, timeout=180)
+                        extractor], env=env, cwd=scratch if extractor != EXTRACTOR else None,
+                       check=True, timeout=180)
         for group in groups:
-            plan = [args.source, revision, version, checksum(EXTRACTOR), group, context]
+            plan = [args.source, revision, version, checksum(extractor), group, context]
             key = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
             raw = dest / (key + ".jsonl")
             mark = dest / (key + ".json")

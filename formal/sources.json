@@ -3,23 +3,28 @@
   "profile": "lean-formal-source-registry-v1",
   "sources": {
     "batteries": {
+      "foundation": "Lean dependent type theory",
       "license": "Apache-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "redistribution": "permitted-with-attribution",
       "repository": "https://github.com/leanprover-community/batteries",
       "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
-      "status": "dependency"
+      "status": "dependency",
+      "system": "Lean 4"
     },
     "cslib": {
+      "foundation": "Lean dependent type theory",
       "license": "Apache-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "redistribution": "permitted-with-attribution",
       "release": "v4.36.0",
       "repository": "https://github.com/leanprover/cslib",
       "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
-      "status": "native-profile"
+      "status": "native-profile",
+      "system": "Lean 4"
     },
     "lean-core": {
+      "foundation": "Lean dependent type theory",
       "license": "Apache-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "redistribution": "permitted-with-attribution",
@@ -27,19 +32,23 @@
       "repository": "https://github.com/leanprover/lean4",
       "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
       "status": "native-profile",
+      "system": "Lean 4",
       "toolchain_version": "4.36.0"
     },
     "lean-smt": {
       "coverage_scope": "Four compiled Lean-only modules for propositional and Boolean proof reconstruction. The full solver, cvc5 bindings and arithmetic reconstruction are outside the selected profile.",
+      "foundation": "Lean dependent type theory",
       "license": "Apache-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "redistribution": "permitted-with-attribution",
       "repository": "https://github.com/ufmg-smite/lean-smt",
       "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
       "status": "native-propositional-reconstruction-pilot",
+      "system": "Lean 4",
       "toolchain_version": "4.36.0"
     },
     "lean-std": {
+      "foundation": "Lean dependent type theory",
       "license": "Apache-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "redistribution": "permitted-with-attribution",
@@ -47,9 +56,11 @@
       "repository": "https://github.com/leanprover/lean4",
       "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
       "status": "native-profile",
+      "system": "Lean 4",
       "toolchain_version": "4.36.0"
     },
     "mathlib4": {
+      "foundation": "Lean dependent type theory",
       "historical_evidence_revision": "35f494609c32653bae53eb33f0cf2d899808909a",
       "license": "Apache-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
@@ -57,7 +68,32 @@
       "release": "v4.36.0",
       "repository": "https://github.com/leanprover-community/mathlib4",
       "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
-      "status": "selected-native-profile"
+      "status": "selected-native-profile",
+      "system": "Lean 4"
+    },
+    "metamath-set-mm": {
+      "checker": "Metamath 0.200.pre at 580b4bd5ae6f2a0d746398b0033cddccba1b418b",
+      "foundation": "Metamath set.mm classical logic and ZFC",
+      "license": "CC0-1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "redistribution": "permitted",
+      "repository": "https://github.com/metamath/set.mm",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source_file": "set.mm",
+      "status": "native-verified-set-mm",
+      "system": "Metamath"
+    },
+    "tcslib": {
+      "foundation": "Lean dependent type theory",
+      "license": "Apache-2.0",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "redistribution": "permitted-with-attribution",
+      "repository": "https://github.com/Shilun-Allan-Li/tcslib",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "status": "selected-native-profile",
+      "system": "Lean 4",
+      "toolchain_commit": "cdd38ac5115bdeec5f609e9126cce00f51ae88b3",
+      "toolchain_version": "4.25.0"
     }
   }
 }

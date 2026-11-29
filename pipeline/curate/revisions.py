@@ -33,8 +33,9 @@ def retain_module(provenance, path, digest, statement=None):
 
 
 def apply_revisions(graph, provenance):
-    for path, digest in read(MODULE_HISTORY)["modules"].items():
-        retain_module(provenance, path, digest)
+    for path, digests in read(MODULE_HISTORY)["modules"].items():
+        for digest in [digests] if isinstance(digests, str) else digests:
+            retain_module(provenance, path, digest)
     rows = read(LEDGER)
     seen = set()
     for row in rows:

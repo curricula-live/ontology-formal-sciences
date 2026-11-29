@@ -1,4 +1,4 @@
-"""Extract Lean-SMT's propositional reconstruction slice with Lean 4.36.0."""
+"""Extract a dependency-ordered Lean-SMT profile with Lean 4.36.0."""
 import argparse
 import json
 import os
@@ -15,7 +15,7 @@ MODULES = ("Smt.Reconstruct.Prop.Core", "Smt.Reconstruct.Util",
            "Smt.Reconstruct.Prop.Lemmas", "Smt.Reconstruct.Bool.Lemmas")
 
 
-def extract(checkout, lean, output, existing_raw=None):
+def extract(checkout, lean, output, existing_raw=None, selected=MODULES):
     pins = read(SOURCES)["sources"]
     revision = pins[SOURCE]["revision"]
     if git(checkout, "rev-parse", "HEAD") != revision or git(
@@ -26,12 +26,12 @@ def extract(checkout, lean, output, existing_raw=None):
     if f"commit {pins['lean-core']['revision']}," not in toolchain:
         raise ValueError("Lean version disagrees with the registered toolchain")
     modules = discover(checkout, ("Smt",), tracked=True)
-    if not set(MODULES) <= modules.keys():
+    if not selected or len(set(selected)) != len(selected) or not set(selected) <= modules.keys():
         raise ValueError("Lean-SMT reconstruction inventory changed")
     context = {key: {"revision": pins[key]["revision"], "modules": sorted(discover(
         lean.parent.parent / "src/lean", LIBRARIES[key], tracked=False))}
         for key in ("lean-core", "lean-std")}
-    context[SOURCE] = {"revision": revision, "modules": sorted(MODULES)}
+    context[SOURCE] = {"revision": revision, "modules": sorted(selected)}
     dest = output.resolve() / SOURCE
     dest.mkdir(parents=True, exist_ok=True)
     target = dest / "propositional-reconstruction.jsonl"
@@ -44,7 +44,7 @@ def extract(checkout, lean, output, existing_raw=None):
             timing = {"returncode": 0}
         else:
             env = {**os.environ, "LEAN_PATH": str(stage), "LEAN_NUM_THREADS": "1"}
-            for name in MODULES:
+            for name in selected:
                 original = checkout / modules[name]
                 compiled = stage / Path(*name.split(".")).with_suffix(".olean")
                 compiled.parent.mkdir(parents=True, exist_ok=True)
@@ -52,10 +52,10 @@ def extract(checkout, lean, output, existing_raw=None):
             subprocess.run([lean, "-o", stage / "FormalExtract.olean", EXTRACTOR],
                            cwd=EXTRACTOR.parents[2], env=env, check=True)
             inventory = stage / "modules.txt"
-            inventory.write_text("\n".join(MODULES) + "\n", encoding="utf-8")
+            inventory.write_text("\n".join(selected) + "\n", encoding="utf-8")
             driver = stage / "Run.lean"
             operands = " ".join(json.dumps(str(x)) for x in (SOURCE, revision, inventory, candidate))
-            driver.write_text("import FormalExtract\n" + "".join(f"import {m}\n" for m in MODULES)
+            driver.write_text("import FormalExtract\n" + "".join(f"import {m}\n" for m in selected)
                               + "set_option maxHeartbeats 0\n" + f"#formal_library {operands}\n",
                               encoding="utf-8")
             timing = run_native([lean, driver], env, dest / "extract.log", cwd=stage)
@@ -67,17 +67,17 @@ def extract(checkout, lean, output, existing_raw=None):
                 row = json.loads(line)
                 if row["record_type"] == "environment_owner":
                     continue
-                if (row["source"], row["revision"]) != (SOURCE, revision) or row["module"] not in MODULES:
+                if (row["source"], row["revision"]) != (SOURCE, revision) or row["module"] not in selected:
                     raise ValueError("Lean-SMT observation outside the pinned pilot")
                 if row["record_type"] == "module_inventory":
                     observations.add(row["module"])
-        if observations != set(MODULES):
+        if observations != set(selected):
             raise ValueError("Lean-SMT extraction module inventory is incomplete")
         candidate.replace(target)
     report = {"source": SOURCE, "revision": revision, "toolchain": toolchain, "context": context,
-              "eligible": sorted(modules), "modules": modules, "selected": sorted(MODULES),
+              "eligible": sorted(modules), "modules": modules, "selected": sorted(selected),
               "missing_compiled_artifact": [],
-              "batches": [{"modules": sorted(MODULES), "raw": target.name, "sha256": checksum(target),
+              "batches": [{"modules": sorted(selected), "raw": target.name, "sha256": checksum(target),
                            "raw_bytes": target.stat().st_size, **timing}]}
     write(dest / "extraction.json", report)
     return report
@@ -89,5 +89,7 @@ if __name__ == "__main__":
     parser.add_argument("lean", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--existing-raw", type=Path)
+    parser.add_argument("--profile", type=Path, help="JSON list of modules in dependency order")
     opts = parser.parse_args()
-    extract(opts.checkout, opts.lean, opts.output, opts.existing_raw)
+    extract(opts.checkout, opts.lean, opts.output, opts.existing_raw,
+            read(opts.profile) if opts.profile else MODULES)

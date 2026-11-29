@@ -16,7 +16,7 @@ DECISIONS = ROOT / "formal/semantic-expansion.json"
 EVIDENCE = ROOT / "formal/semantic-evidence.json"
 ROLES = {"definition", "implementation", "property", "correctness", "alternative", "related"}
 RELATIONS = {"skos:related", "uses", "hasProperty", "guarantees", "requiresPremise", "recognizesExactly",
-             "computes", "implementsAlgorithm", "solves", "supportsOperation"}
+             "computes", "implementsAlgorithm", "solves", "supportsOperation", "requiresAssumption"}
 
 
 def label_key(label):
@@ -51,7 +51,8 @@ def seal(corpus, destination=EVIDENCE, supplements=()):
             if len(records) != 1:
                 raise ValueError(f"Conflicting pinned catalogs for {source}/{name}")
             module, kind, statement, fingerprint = records.pop()
-            relative = ("src/" if source in {"lean-core", "lean-std"} else "") + module.replace(".", "/") + ".lean"
+            prefix = "src/" if source in {"lean-core", "lean-std"} else ""
+            relative = pin.get("source_file", prefix + module.replace(".", "/") + ".lean")
             declarations.append(dict(source=source, revision=revision, name=name, module=module,
                                      kind=kind, statement=statement, fingerprint=fingerprint,
                                      url=f"{pin['repository']}/blob/{revision}/{relative}"))
@@ -102,7 +103,8 @@ def witness(provenance, row):
     provenance.add((identifier, RDF.type, PROV.Entity))
     provenance.add((identifier, PROV.hadPrimarySource, URIRef(row["url"])))
     provenance.add((identifier, DCTERMS.isPartOf, URIRef(BASE + "source/" + row["source"])))
-    provenance.add((identifier, DCTERMS.type, Literal("Lean declaration at pinned revision")))
+    system = "Metamath" if row["source"] == "metamath-set-mm" else "Lean"
+    provenance.add((identifier, DCTERMS.type, Literal(f"{system} declaration at pinned revision")))
     provenance.add((identifier, DCTERMS.identifier, Literal(row["fingerprint"])))
     return identifier
 

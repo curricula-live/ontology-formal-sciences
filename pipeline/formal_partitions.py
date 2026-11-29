@@ -252,6 +252,10 @@ def emit(sink, subj, predicate, obj, graph=ASSERTED_GRAPH):
 
 
 def verify_status(row):
+    if row.get("formal_system") == "Metamath":
+        if row["explicit_axiom"]:
+            return "metamath-axiomatic-entry"
+        return "metamath-proof-verified" if row["native_proof_verified"] else "metamath-proof-unverified"
     if row["explicit_axiom"]:
         return "explicit-axiom"
     if row["direct_admission"]:
@@ -291,10 +295,15 @@ def write_declaration(row, rdf, text, module, resolve, external, stats):
     row["revision_id"] = str(version)
     row["statement_fingerprint"] = digest_text(row["elaborated_type"])
     row["verification_status"] = verify_status(row)
-    row["independently_rechecked"] = False
+    row["independently_rechecked"] = row.get("native_proof_verified", False)
     row["mathematical_status"] = "unknown"
-    row["body_fingerprint"] = ("lean-expr-hash64:" + row["body_hash64"]
-                               if row["body_available"] else None)
+    if row.get("formal_system") == "Metamath":
+        proof = row["native_proof_sha256"]
+        row["body_fingerprint"] = "metamath-proof-sha256:" + proof if proof else None
+        emit(rdf, version, V.formalProofSystem, Literal("Metamath"))
+    else:
+        row["body_fingerprint"] = ("lean-expr-hash64:" + row["body_hash64"]
+                                   if row["body_available"] else None)
     row["module_role"] = module_role(source, row["module"])
     text.line(encoded(row))
     for s, p, o in [
@@ -422,7 +431,8 @@ def write_run(output, path, report, inventory, published, registry, excluded):
                     module = module_iri(*key, name)
                     emit(rdf, module, RDF.type, V.FormalSourceModule)
                     file = report["modules"][name]
-                    if source.startswith("lean-"):
+                    inventory[name]["rdf_shard"] = rdf.path.relative_to(output).as_posix()
+                    if source in {"lean-core", "lean-std"}:
                         file = "src/" + file
                     url = registry[source]["repository"] + f"/blob/{rev}/{quote(file, safe='/')}"
                     emit(rdf, module, PROV.hadPrimarySource, URIRef(url), PROVENANCE_GRAPH)
@@ -524,6 +534,9 @@ def write_navigation(output, db, sources, registry):
             emit(rdf, uri, DCTERMS.identifier, Literal(source), PROVENANCE_GRAPH)
             emit(rdf, uri, DCTERMS.hasVersion, Literal(rev), PROVENANCE_GRAPH)
             emit(rdf, uri, DCTERMS.license, URIRef(metadata["license_url"]), PROVENANCE_GRAPH)
+            for key, predicate in (("system", V.formalProofSystem), ("foundation", V.formalFoundation)):
+                if key in metadata:
+                    emit(rdf, uri, predicate, Literal(metadata[key]), PROVENANCE_GRAPH)
             emit(rdf, uri, PROV.hadPrimarySource, URIRef(f"{metadata['repository']}/tree/{rev}"), PROVENANCE_GRAPH)
         for cls in (V.FormalDeclaration, V.FormalDeclarationRevision, V.ExternalFormalReference,
                     V.FormalSourceRevision, V.FormalSourceModule):
@@ -534,7 +547,8 @@ def write_navigation(output, db, sources, registry):
                       V.formalAlsoObservedIn,
                       V.hasFormalRevision, V.formalDeclaredIn, V.formalDeclarationKind,
                       V.formalStatementText, V.formalStatementFingerprint, V.formalBodyFingerprint,
-                      V.formalVerificationStatus, V.formalMathematicalStatus}
+                      V.formalVerificationStatus, V.formalMathematicalStatus,
+                      V.formalProofSystem, V.formalFoundation}
         for prop in sorted(properties):
             emit(rdf, prop, RDF.type, RDF.Property)
         for review in reviews:
@@ -598,6 +612,9 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
         pin = registry[source]
         if rev not in {pin["revision"], pin.get("historical_evidence_revision")}:
             raise ValueError(f"Unknown source revision {source}@{rev}")
+    licenses = [("NOTICE.md", NOTICE), ("Apache-2.0.txt", APACHE)]
+    if any(source == "metamath-set-mm" for source, _ in runs):
+        licenses.append(("CC0-1.0.txt", ROOT / "formal/metamath-CC0-1.0.txt"))
     inputs = [
         [key, {field: report[field] for field in ("toolchain", "modules", "context",
                                                 "selected", "missing_compiled_artifact")},
@@ -606,8 +623,8 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
         for key, (path, report) in sorted(runs.items())
     ]
     input_digest = digest_text(encoded([inputs, *[checksum(p) for p in
-        (Path(__file__), SOURCES, REVIEW, OBSERVATION_POLICY, CANONICAL, CANONICAL_MAPPINGS, NOTICE, APACHE,
-         formal_semantics.DECISIONS, formal_semantics.EVIDENCE)]]))
+        (Path(__file__), SOURCES, REVIEW, OBSERVATION_POLICY, CANONICAL, CANONICAL_MAPPINGS,
+         formal_semantics.DECISIONS, formal_semantics.EVIDENCE, *(path for _, path in licenses))]]))
     output.mkdir(parents=True, exist_ok=True)
     started = time.monotonic()
     if not rebuild and (output / "current.json").exists():
@@ -647,11 +664,11 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
             db.commit()
             navigated = time.monotonic()
         rights = []
-        for name, origin in (("NOTICE.md", NOTICE), ("Apache-2.0.txt", APACHE)):
+        for name, origin in licenses:
             shutil.copyfile(origin, stage / name)
             rights.append({"path": name, "sha256": checksum(stage / name)})
         manifest = {"contract": CONTRACT, "profile": PARTITION_PROFILE, "input_digest": input_digest,
-                    "development_milestone": "1.1.0-rc.3",
+                    "development_milestone": read(formal_semantics.DECISIONS)["milestone"],
                     "canonical_binding": {"asserted_sha256": checksum(CANONICAL),
                                           "source_alignments_sha256": checksum(CANONICAL_MAPPINGS),
                                           "formal_review_sha256": checksum(formal_semantics.DECISIONS)},
