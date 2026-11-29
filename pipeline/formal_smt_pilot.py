@@ -13,9 +13,30 @@ from pipeline.formal_library import EXTRACTOR, LIBRARIES, discover, git, run_nat
 SOURCE = "lean-smt"
 MODULES = ("Smt.Reconstruct.Prop.Core", "Smt.Reconstruct.Util",
            "Smt.Reconstruct.Prop.Lemmas", "Smt.Reconstruct.Bool.Lemmas")
+DEPENDENCY_ROOTS = {"auto": "Auto", "Qq": "Qq"}
 
 
-def extract(checkout, lean, output, existing_raw=None, selected=MODULES):
+def dependency_artifacts(checkout, dependencies):
+    lock = {entry["name"]: entry["rev"] for entry in read(checkout / "lake-manifest.json")["packages"]}
+    context, artifacts = {}, []
+    for name, root in dependencies:
+        if name not in lock or name not in DEPENDENCY_ROOTS or f"lake-{name.lower()}" in context:
+            raise ValueError(f"Unexpected dependency selection {name}")
+        root = Path(root).resolve()
+        revision = git(root, "rev-parse", "HEAD")
+        if revision != lock[name] or git(root, "status", "--porcelain", "--untracked-files=no"):
+            raise ValueError(f"Use the clean locked dependency for {name}")
+        directory = root / ".lake/build/lib/lean"
+        modules = sorted(".".join(path.relative_to(directory).with_suffix("").parts)
+                         for path in directory.rglob("*.olean"))
+        if DEPENDENCY_ROOTS[name] not in modules:
+            raise ValueError(f"Missing compiled root module for {name}")
+        context[f"lake-{name.lower()}"] = {"revision": revision, "modules": modules}
+        artifacts.append(directory)
+    return context, artifacts
+
+
+def extract(checkout, lean, output, existing_raw=None, selected=MODULES, dependencies=()):
     pins = read(SOURCES)["sources"]
     revision = pins[SOURCE]["revision"]
     if git(checkout, "rev-parse", "HEAD") != revision or git(
@@ -31,6 +52,8 @@ def extract(checkout, lean, output, existing_raw=None, selected=MODULES):
     context = {key: {"revision": pins[key]["revision"], "modules": sorted(discover(
         lean.parent.parent / "src/lean", LIBRARIES[key], tracked=False))}
         for key in ("lean-core", "lean-std")}
+    extras, artifacts = dependency_artifacts(checkout, dependencies) if dependencies else ({}, [])
+    context.update(extras)
     context[SOURCE] = {"revision": revision, "modules": sorted(selected)}
     dest = output.resolve() / SOURCE
     dest.mkdir(parents=True, exist_ok=True)
@@ -43,7 +66,8 @@ def extract(checkout, lean, output, existing_raw=None, selected=MODULES):
             shutil.copyfile(existing_raw, candidate)
             timing = {"returncode": 0}
         else:
-            env = {**os.environ, "LEAN_PATH": str(stage), "LEAN_NUM_THREADS": "1"}
+            env = {**os.environ, "LEAN_PATH": os.pathsep.join(map(str, [stage, *artifacts])),
+                   "LEAN_NUM_THREADS": "1"}
             for name in selected:
                 original = checkout / modules[name]
                 compiled = stage / Path(*name.split(".")).with_suffix(".olean")
@@ -90,6 +114,8 @@ if __name__ == "__main__":
     parser.add_argument("output", type=Path)
     parser.add_argument("--existing-raw", type=Path)
     parser.add_argument("--profile", type=Path, help="JSON list of modules in dependency order")
+    parser.add_argument("--dependency", action="append", nargs=2, default=[], metavar=("NAME", "CHECKOUT"),
+                        help="Compiled dependency checkout matching Lean-SMT's lockfile")
     opts = parser.parse_args()
     extract(opts.checkout, opts.lean, opts.output, opts.existing_raw,
-            read(opts.profile) if opts.profile else MODULES)
+            read(opts.profile) if opts.profile else MODULES, opts.dependency)

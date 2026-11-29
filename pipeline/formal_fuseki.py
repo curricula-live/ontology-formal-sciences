@@ -156,6 +156,16 @@ SELECTED_QUESTIONS = {
           }
         }""",
 }
+POLYNOMIAL_PRESERVATION = """
+    SELECT ?declaration ?statement WHERE {
+      GRAPH g:formal-alignments {
+        c:smt-integer-polynomial-evaluation-preservation v:hasFormalCorrectnessResult ?declaration
+      }
+      GRAPH g:formal-asserted {
+        ?declaration v:formalDeclarationKind "theorem" ; v:formalStatementText ?statement
+      }
+      FILTER(CONTAINS(?statement, "toPolynomial") && CONTAINS(?statement, "denote"))
+    }"""
 
 
 def load_file(server, path):
@@ -189,6 +199,8 @@ def rehearse(jar, corpus, package, concepts=()):
     if concepts:
         paths = select(corpus, concepts)["shards"]
         questions = SELECTED_QUESTIONS
+        if "smt-integer-polynomial-evaluation-preservation" in concepts:
+            questions = questions | {"smt_polynomial_preservation": POLYNOMIAL_PRESERVATION}
         # Load Metamath after measuring the prepared Lean answers.
         paths.sort(key=lambda item: ("metamath-set-mm/" in item["path"], item["path"]))
     with tempfile.TemporaryDirectory(prefix="formal-tdb2-") as temp:

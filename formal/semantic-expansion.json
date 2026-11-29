@@ -999,6 +999,176 @@
       ],
       "role": "alternative",
       "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c6128",
+      "rationale": "The integer division theorem supplies a unique Euclidean remainder and existence of a quotient under a nonzero divisor. It specifies outcomes of integer division.",
+      "ref": [
+        "metamath-set-mm",
+        "divalg"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "product-type",
+      "rationale": "This product type is specialized to two component types in the same universe.",
+      "ref": [
+        "lean-core",
+        "MProd"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "universal-quantification",
+      "rationale": "The theorem establishes universal quantification of a negated formula as the negation of existential quantification.",
+      "ref": [
+        "metamath-set-mm",
+        "alnex"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "weakest-precondition",
+      "rationale": "The interpretation maps monadic programs to predicate transformers parameterized by the postcondition shape.",
+      "ref": [
+        "lean-std",
+        "Std.Do.WP"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "free-monoid",
+      "rationale": "The free monoid on a given set uses the set of finite words and concatenation.",
+      "ref": [
+        "metamath-set-mm",
+        "df-frmd"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e68",
+      "rationale": "The theorem derives explicit normalized coefficients for a complex affine line under distinct endpoint and complex-number premises.",
+      "ref": [
+        "metamath-set-mm",
+        "bj-bary1"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e1578",
+      "rationale": "The construction defines order-preserving functions between two ordered carriers.",
+      "ref": [
+        "metamath-set-mm",
+        "df-mnt"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e2227",
+      "rationale": "The carrier of the free group on the empty generator set has cardinality one.",
+      "ref": [
+        "metamath-set-mm",
+        "0frgp"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ontomath-pro-e2303",
+      "rationale": "The predicate uses a nonzero ring whose carrier elements summing to one include an invertible element.",
+      "ref": [
+        "metamath-set-mm",
+        "df-lring"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "random-variable",
+      "rationale": "Multiplication of a real random variable by a real constant preserves being a random variable on the given probability space.",
+      "ref": [
+        "metamath-set-mm",
+        "rrvmulc"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "conditional-probability",
+      "rationale": "The conditional probability lies in the closed unit interval for measurable events with conditioning event of nonzero probability.",
+      "ref": [
+        "metamath-set-mm",
+        "cndprob01"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "bayes-theorem",
+      "rationale": "The reversal identity applies to two events in the probability measure's domain, with both probabilities explicitly nonzero.",
+      "ref": [
+        "metamath-set-mm",
+        "bayesth"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "probability-measure",
+      "rationale": "This theorem supplies a measure structure on the domain of a set.mm probability measure.",
+      "ref": [
+        "metamath-set-mm",
+        "domprobmeas"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "cumulative-distribution-function",
+      "rationale": "The real distribution function of a real random variable is nondecreasing at real arguments under the stated probability space premises.",
+      "ref": [
+        "metamath-set-mm",
+        "dstfrvinc"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "normal-modal-logic",
+      "rationale": "The statement proves a first-order translation of one modal implication. It supplies no definition or theorem stated in the general normal modal logic setting.",
+      "ref": [
+        "metamath-set-mm",
+        "bj-gl4"
+      ],
+      "role": "related",
+      "state": "rejected"
+    },
+    {
+      "concept": "first-order-logic",
+      "rationale": "The quantified theorem is a modal-logic analogy and does not characterize the first-order logic formalism.",
+      "ref": [
+        "metamath-set-mm",
+        "bj-modal4"
+      ],
+      "role": "related",
+      "state": "rejected"
+    },
+    {
+      "concept": "natural-deduction",
+      "rationale": "The theorem is a deduction-style statement about function composition, with no natural-deduction calculus in the signature.",
+      "ref": [
+        "metamath-set-mm",
+        "fco2d"
+      ],
+      "role": "related",
+      "state": "rejected"
     }
   ],
   "concepts": [
@@ -2872,6 +3042,48 @@
         "WordRAM.exec"
       ],
       "role": "Algorithm"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "A transformation from integer arithmetic expressions to a polynomial representation for SMT proof reconstruction.",
+      "domain": "logic",
+      "id": "smt-integer-polynomial-normalization",
+      "label": "Integer polynomial normalization for SMT reconstruction",
+      "parent": "satisfiability-modulo-theories",
+      "rationale": "The source translates the supported expression constructors into an internal polynomial representation.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Int.PolyNorm.Expr.toPolynomial"
+      ],
+      "role": "Algorithm"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The polynomial produced by normalizing an integer expression has the same value as the expression in the given variable interpretation.",
+      "domain": "logic",
+      "id": "smt-integer-polynomial-evaluation-preservation",
+      "label": "Evaluation preservation by SMT integer polynomial normalization",
+      "parent": "smt-integer-polynomial-normalization",
+      "rationale": "The Lean theorem preserves denotation in its explicit interpretation context and expression language.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Int.PolyNorm.Expr.denote_toPolynomial"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "implementation",
+      "definition": "Reconstructing an equality between applications of an uninterpreted function from proofs that corresponding arguments are equal.",
+      "domain": "logic",
+      "id": "smt-uninterpreted-function-congruence-reconstruction",
+      "label": "Reconstruction of congruence for uninterpreted functions",
+      "parent": "satisfiability-modulo-theories",
+      "rationale": "The Lean-SMT metafunction operates on expressions and an explicit array of equality proofs.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.UF.smtCongrUF"
+      ],
+      "role": "Algorithm"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -3882,6 +4094,18 @@
         "word-ram-fuel-bounded-execution",
         "uses",
         "word-ram-instruction-set"
+      ]
+    },
+    {
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Int.PolyNorm.Expr.denote_toPolynomial"
+      ],
+      "scope": "Denotation is preserved in the given expression and variable interpretation.",
+      "statement": [
+        "smt-integer-polynomial-normalization",
+        "guarantees",
+        "smt-integer-polynomial-evaluation-preservation"
       ]
     }
   ]

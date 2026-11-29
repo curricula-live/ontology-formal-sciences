@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "96424c37a4c26516b00473df0baa0b6f856942fa5693ace144a84c2d4a8f5068",
+  "decisions_sha256": "14d2a4ddfd94c1ffd91956f655451809668986d0e70c0529eb9950749b6f3cee",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -832,6 +832,16 @@
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/List/Sort/Lemmas.lean"
     },
     {
+      "fingerprint": "0a561b9d998d6d59a8965cfaab42bc62c49df8f9ab0cd4b1dd1178323075b8a9",
+      "kind": "inductive",
+      "module": "Init.Prelude",
+      "name": "MProd",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "Type u → Type u → Type u",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Prelude.lean"
+    },
+    {
       "fingerprint": "58fcc3755bac83d149718e93871321025aa6501aadc723d6c97588cc29eb8f4e",
       "kind": "inductive",
       "module": "Init.Prelude",
@@ -922,6 +932,26 @@
       "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Bool/Lemmas.lean"
     },
     {
+      "fingerprint": "e742f7ef205213dbe5aaecea63ac6071d2b75258b15f3ddfbab099510972b729",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Int.Polynorm",
+      "name": "Smt.Reconstruct.Int.PolyNorm.Expr.denote_toPolynomial",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {ctx : Smt.Reconstruct.Int.PolyNorm.Context} {e : Smt.Reconstruct.Int.PolyNorm.Expr},\n  Smt.Reconstruct.Int.PolyNorm.Expr.denote ctx e = Smt.Reconstruct.Int.PolyNorm.Polynomial.denote ctx e.toPolynomial",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Int/Polynorm.lean"
+    },
+    {
+      "fingerprint": "ee61b9f090bd10bf89fa23e4d0eb264cc6bfd2e532b159c160dfb179b71960b0",
+      "kind": "definition",
+      "module": "Smt.Reconstruct.Int.Polynorm",
+      "name": "Smt.Reconstruct.Int.PolyNorm.Expr.toPolynomial",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "Smt.Reconstruct.Int.PolyNorm.Expr → Smt.Reconstruct.Int.PolyNorm.Polynomial",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Int/Polynorm.lean"
+    },
+    {
       "fingerprint": "26e76078196268b49e43fa06f6d9c826e8124da1e67f92a6603031f3a2999345",
       "kind": "theorem",
       "module": "Smt.Reconstruct.Int.Lemmas",
@@ -970,6 +1000,16 @@
       "source": "lean-smt",
       "statement": "∀ {a b c d : Rat}, a < b → c < d → a + c < b + d",
       "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Rat/Lemmas.lean"
+    },
+    {
+      "fingerprint": "8431d98fe90842cc0c78ca13bcd6ea7a58aef884b59e0bc50f37dd6b84718fc7",
+      "kind": "definition",
+      "module": "Smt.Reconstruct.UF.Congruence",
+      "name": "Smt.Reconstruct.UF.smtCongrUF",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "Lean.MVarId → Lean.Expr → Lean.Expr → Array Lean.Expr → Lean.MetaM Unit",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/UF/Congruence.lean"
     },
     {
       "fingerprint": "681dc2db3b63a1afdff66b34223967aded557955e58b8add12cef3e59d0ab0cd",
@@ -1050,6 +1090,16 @@
       "source": "lean-std",
       "statement": "∀ {m : Type u → Type v} {ps : Std.Do.PostShape} {P : Std.Do.SPred ps.args} [inst : Monad m]\n  [inst_1 : Std.Do.WPMonad m ps] {α : Type u} {Q : Std.Do.PostCond α ps} (a : α), (P ⊢ₛ Q.fst a) → ⦃P⦄ pure a ⦃Q⦄",
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Do/Triple/Basic.lean"
+    },
+    {
+      "fingerprint": "32f089d4269194e374c0dae470ca88b8314a6c2890e6d4e0345691fe2143e2f7",
+      "kind": "inductive",
+      "module": "Std.Do.WP.Basic",
+      "name": "Std.Do.WP",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "(Type u → Type v) → outParam Std.Do.PostShape → Type (max (u + 1) v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Do/WP/Basic.lean"
     },
     {
       "fingerprint": "9432ea0dcd561ff8c16209caa6569449c72d5914ce0619c4a888811ceb5270fc",
@@ -1762,6 +1812,76 @@
       "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean"
     },
     {
+      "fingerprint": "e43f5d4977af03b0d3f13035371cbd4e52165be6c9ca2294486ebc08dac73b3b",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "0frgp",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cB: class B\nHypothesis cG: class G\nHypothesis 0frgp.g: |- G = ( freeGrp ` (/) )\nHypothesis 0frgp.b: |- B = ( Base ` G )\n|- B ~~ 1o",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "5b842e566d86b1052741a0ebc3c6af46435661f1092daba8c622e248817f81f3",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "alnex",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis vx: setvar x\n|- ( A. x -. ph <-> -. E. x ph )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "b4d8207c61c58c953c943d987a0310a37168c1a1e218df00fb85b80b3efea994",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "bayesth",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cA: class A\nHypothesis cB: class B\nHypothesis cP: class P\n|- ( ( ( P e. Prob /\\ A e. dom P /\\ B e. dom P ) /\\ ( P ` A ) =/= 0 /\\ ( P ` B ) =/= 0 ) -> ( ( cprob ` P ) ` <. A , B >. ) = ( ( ( ( cprob ` P ) ` <. B , A >. ) x. ( P ` A ) ) / ( P ` B ) ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "f417adfb4c196631a167e709ffa44c55f72cd29c85a9db8a0279187cd9cd4093",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "bj-bary1",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis cA: class A\nHypothesis cB: class B\nHypothesis cS: class S\nHypothesis cT: class T\nHypothesis cX: class X\nHypothesis bj-bary1.a: |- ( ph -> A e. CC )\nHypothesis bj-bary1.b: |- ( ph -> B e. CC )\nHypothesis bj-bary1.x: |- ( ph -> X e. CC )\nHypothesis bj-bary1.neq: |- ( ph -> A =/= B )\nHypothesis bj-bary1.s: |- ( ph -> S e. CC )\nHypothesis bj-bary1.t: |- ( ph -> T e. CC )\n|- ( ph -> ( ( X = ( ( S x. A ) + ( T x. B ) ) /\\ ( S + T ) = 1 ) <-> ( S = ( ( B - X ) / ( B - A ) ) /\\ T = ( ( X - A ) / ( B - A ) ) ) ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "655d1a899b918262591fe5ce62aab30ce3fef5db7f29f46102c81753e2a2a5cd",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "bj-gl4",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis vx: setvar x\n|- ( ( A. x ( A. x ( A. x ph /\\ ph ) -> ( A. x ph /\\ ph ) ) -> A. x ( A. x ph /\\ ph ) ) -> ( A. x ph -> A. x A. x ph ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "8db192fd361ca9c2387fcaabae3d5ba0ff18a11c8919dddc371be08d04f96de8",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "bj-modal4",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis vx: setvar x\n|- ( A. x ph -> A. x A. x ph )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "66db1b543d2acdf2133901774ebb19b42f3e81a2b6ab51927f0af1757752e714",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "cndprob01",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cA: class A\nHypothesis cB: class B\nHypothesis cP: class P\n|- ( ( ( P e. Prob /\\ A e. dom P /\\ B e. dom P ) /\\ ( P ` B ) =/= 0 ) -> ( ( cprob ` P ) ` <. A , B >. ) e. ( 0 [,] 1 ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
       "fingerprint": "a0cfa0563c2e7d1ea7e6eaf11a22ee1fc86b402a36c5a19ae6ff459af645dff2",
       "kind": "definition",
       "module": "Metamath.Set",
@@ -1789,6 +1909,16 @@
       "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
       "source": "metamath-set-mm",
       "statement": "|- ! = ( { <. 0 , 1 >. } u. seq 1 ( x. , _I ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "460290fe175c6b9c3d80076e4664bc296a6f6d0def36c2db8dbb2d3ccb886e86",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-frmd",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vi: setvar i\n|- freeMnd = ( i e. _V |-> { <. ( Base ` ndx ) , Word i >. , <. ( +g ` ndx ) , ( ++ |` ( Word i X. Word i ) ) >. } )",
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
@@ -1822,6 +1952,16 @@
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
+      "fingerprint": "1b4d5e342dde0b8c66adbfca5d4e6b9c52dad90f3a614529e67eeaee045bb8a1",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-lring",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis vr: setvar r\nDisjoint: r x\nDisjoint: r y\nDisjoint: x y\n|- LRing = { r e. NzRing | A. x e. ( Base ` r ) A. y e. ( Base ` r ) ( ( x ( +g ` r ) y ) = ( 1r ` r ) -> ( x e. ( Unit ` r ) \\/ y e. ( Unit ` r ) ) ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
       "fingerprint": "5ad4e481b77b42f3befb49d0f51df9e64bba873c1f6aa4302e920a3964246199",
       "kind": "definition",
       "module": "Metamath.Set",
@@ -1839,6 +1979,16 @@
       "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
       "source": "metamath-set-mm",
       "statement": "Hypothesis vx: setvar x\nHypothesis ve: setvar e\nHypothesis vg: setvar g\nHypothesis vp: setvar p\nHypothesis vb: setvar b\nDisjoint: b e\nDisjoint: b g\nDisjoint: b p\nDisjoint: b x\nDisjoint: e g\nDisjoint: e p\nDisjoint: e x\nDisjoint: g p\nDisjoint: g x\nDisjoint: p x\n|- Mnd = { g e. Smgrp | [. ( Base ` g ) / b ]. [. ( +g ` g ) / p ]. E. e e. b A. x e. b ( ( e p x ) = x /\\ ( x p e ) = x ) }",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "fd18906c95bd9960b95bccf133857cf8d437c8867f5d878fd362a8930a5f9827",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-mnt",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vx: setvar x\nHypothesis vy: setvar y\nHypothesis vw: setvar w\nHypothesis vv: setvar v\nHypothesis vf: setvar f\nHypothesis va: setvar a\nDisjoint: a f\nDisjoint: a v\nDisjoint: a w\nDisjoint: a x\nDisjoint: a y\nDisjoint: f v\nDisjoint: f w\nDisjoint: f x\nDisjoint: f y\nDisjoint: v w\nDisjoint: v x\nDisjoint: v y\nDisjoint: w x\nDisjoint: w y\nDisjoint: x y\n|- Monot = ( v e. _V , w e. _V |-> [_ ( Base ` v ) / a ]_ { f e. ( ( Base ` w ) ^m a ) | A. x e. a A. y e. a ( x ( le ` v ) y -> ( f ` x ) ( le ` w ) ( f ` y ) ) } )",
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
@@ -1892,6 +2042,56 @@
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
+      "fingerprint": "4e561dd4513e857a45cd89270f5ae96f7bed1a70fac3fac523ff1d79874c99e8",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "divalg",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cD: class D\nHypothesis cN: class N\nHypothesis vr: setvar r\nHypothesis vq: setvar q\nDisjoint: D q\nDisjoint: D r\nDisjoint: N q\nDisjoint: N r\nDisjoint: q r\n|- ( ( N e. ZZ /\\ D e. ZZ /\\ D =/= 0 ) -> E! r e. ZZ E. q e. ZZ ( 0 <_ r /\\ r < ( abs ` D ) /\\ N = ( ( q x. D ) + r ) ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "7aef579faa4e05e437bf47a17031f55cda912225880e8d4d039464fb7d193896",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "domprobmeas",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cP: class P\n|- ( P e. Prob -> P e. ( measures ` dom P ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "3ccf1689e80591d86b557922694e494518f848cfe61abebd6f2903ec8ef7ba12",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "dstfrvinc",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis vx: setvar x\nHypothesis cA: class A\nHypothesis cB: class B\nHypothesis cP: class P\nHypothesis cF: class F\nHypothesis cX: class X\nHypothesis dstfrv.1: |- ( ph -> P e. Prob )\nHypothesis dstfrv.2: |- ( ph -> X e. ( rRndVar ` P ) )\nHypothesis dstfrv.3: |- ( ph -> F = ( x e. RR |-> ( P ` ( X oRVC <_ x ) ) ) )\nHypothesis dstfrvinc.1: |- ( ph -> A e. RR )\nHypothesis dstfrvinc.2: |- ( ph -> B e. RR )\nHypothesis dstfrvinc.3: |- ( ph -> A <_ B )\nDisjoint: A x\nDisjoint: B x\nDisjoint: P x\nDisjoint: X x\nDisjoint: ph x\n|- ( ph -> ( F ` A ) <_ ( F ` B ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "116edc649ea45da53398d8330c717dc42fa01f85f7b0e360bd22fe511ee54e12",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "fco2d",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis cA: class A\nHypothesis cB: class B\nHypothesis cC: class C\nHypothesis cF: class F\nHypothesis cG: class G\nHypothesis fco2d.1: |- ( ph -> G : A --> B )\nHypothesis fco2d.2: |- ( ph -> ( F |` B ) : B --> C )\n|- ( ph -> ( F o. G ) : A --> C )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "b3575bac13d7601ef1b2670aaa0712a22f3a954c4e2f1c4c31d3ba649ecc4597",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "rrvmulc",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis wph: wff ph\nHypothesis cC: class C\nHypothesis cP: class P\nHypothesis cX: class X\nHypothesis rrvmulc.1: |- ( ph -> P e. Prob )\nHypothesis rrvmulc.2: |- ( ph -> X e. ( rRndVar ` P ) )\nHypothesis rrvmulc.3: |- ( ph -> C e. RR )\n|- ( ph -> ( X oFC x. C ) e. ( rRndVar ` P ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
       "fingerprint": "9e9c2a28324b2c94596a6eddd182d2bf2e6b80ca5a7f8472d474f4983a7b8fe2",
       "kind": "theorem",
       "module": "Metamath.Set",
@@ -1925,8 +2125,8 @@
   "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
   "supplemental_generations": [
     "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492",
-    "80763009b356c6daf6c27abc40835df80a0b483fc793e8f5125ef57b52441a6d",
     "84a9f0ce0da356900c049666d36da6c356baecc7a7356e7edc655cea00911cc5",
+    "bc98b2d191b1d7a47fd2341a9f0c896116211fd5f8de6915e00ff01f20327511",
     "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
   ]
 }
