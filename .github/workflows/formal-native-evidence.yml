@@ -1,0 +1,73 @@
+name: Capture statements from verified native checkpoints
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-native-evidence.yml'
+
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  tcs-statements:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Verify and capture statements from TCSlib's Boolean and coding theory profiles
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from pipeline.common import read, write
+          from pipeline.formal import digest_text
+          from pipeline.formal_offsite import DraftStore
+          from pipeline.formal_partitions import batches, rows, verify_status
+          from pipeline.formal_restore_primary import restore_batches
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          data = read(Path("formal/tcslib-native-rc4.json"))
+          selected = {"DecisionTree", "DecisionTree.depth", "DecisionTree.eval", "DecisionTree.buildFull_eval", "dtDepth",
+                      "BooleanAnalysis.BooleanFunc", "BooleanAnalysis.walsh_expansion", "BooleanAnalysis.parseval",
+                      "BooleanAnalysis.fourierCoeff", "BooleanAnalysis.influence", "BooleanAnalysis.noise"}
+          evidence = []
+          for topic, profile in data["profiles"].items():
+              root = work / topic
+              root.mkdir()
+              marker = root / "extraction.json"
+              artifact = next(item for item in profile["draft_receipts"] if item["asset_name"].endswith("-native-extraction.json"))
+              digest = artifact["sha256"]
+              store.get(digest, artifact["asset_name"].removeprefix(digest + "-"), marker)
+              report = read(marker)
+              assert report["revision"] == data["revision"]
+              restore_batches(store, root, report)
+              for path, _ in batches(marker, report):
+                  for row in rows(path):
+                      if row["record_type"] != "formal_declaration" or row["is_generated_or_internal"]:
+                          continue
+                      name = row["name"]
+                      if name not in selected and not any(word in name.casefold() for word in ("hamming_bound", "gilbert", "varshamov")):
+                          continue
+                      statement = row["elaborated_type"]
+                      evidence.append({"name": name, "kind": row["kind"], "module": row["module"], "statement": statement,
+                                       "fingerprint": digest_text(statement), "verification": verify_status(row)})
+          assert len(evidence) >= 8
+          result = {"revision": data["revision"], "declarations": sorted(evidence, key=lambda row: row["name"])}
+          write(work / "tcslib-reviewed-statements.json", result)
+          print(json.dumps(result, ensure_ascii=False))
+          print(json.dumps(store.put(work / "tcslib-reviewed-statements.json")))
+          PY
