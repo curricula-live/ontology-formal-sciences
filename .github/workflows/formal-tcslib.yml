@@ -1,0 +1,95 @@
+name: Extend verified TCSlib coverage
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-tcslib.yml'
+
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  tcslib:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - profile: codes
+            modules: TCSlib.ErrorCorrectingCodes.HammingBound TCSlib.ErrorCorrectingCodes.Entropy TCSlib.ErrorCorrectingCodes.GilbertVarshamov
+          - profile: boolean
+            modules: TCSlib.BooleanAnalysis.DecisionTree TCSlib.BooleanAnalysis.Basic TCSlib.BooleanAnalysis.BLR.BoolFourier
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    env:
+      PROFILE: ${{ matrix.profile }}
+      MODULES: ${{ matrix.modules }}
+      LEAN_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Restore the pinned Lean toolchain and TCSlib package lock
+        run: |
+          stem=lean-4.25.0-linux
+          tarball="$RUNNER_TEMP/$stem.tar.zst"
+          curl -fL --retry 3 "https://github.com/leanprover/lean4/releases/download/v4.25.0/$stem.tar.zst" -o "$tarball"
+          printf '%s  %s\n' 97bee7bda676ca54f4b1cebe323242a08323d75134fecd1ba31cee4db66abb8a "$tarball" | sha256sum -c
+          tar -I zstd -xf "$tarball" -C "$RUNNER_TEMP"
+          rm "$tarball"
+          printf '%s\n' "$RUNNER_TEMP/$stem/bin" >> "$GITHUB_PATH"
+          checkout="$RUNNER_TEMP/tcslib"
+          mkdir -p "$checkout"
+          git -C "$checkout" init -q
+          git -C "$checkout" fetch --depth=1 https://github.com/Shilun-Allan-Li/tcslib.git 0fbb65f2072e5cea340e1f69e0bdcd57cd56945b
+          git -C "$checkout" checkout --quiet --detach FETCH_HEAD
+          python -m pipeline.formal_lake_lock "$checkout"
+      - name: Reuse cached Mathlib dependencies and prior TCSlib compilation
+        run: |
+          raw="$RUNNER_TEMP/prior-tcslib"
+          mkdir "$raw"
+          git -C "$raw" init -q
+          git -C "$raw" fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" 830c426dbd40e75ccb7941b693b917b55559d6ea
+          git -C "$raw" checkout --quiet --detach FETCH_HEAD
+          cd "$RUNNER_TEMP/tcslib"
+          lake exe cache get
+          (cd "$raw" && sha256sum -c SHA256SUMS)
+          tar -xzf "$raw/tcslib-compiled.tar.gz" -C . .lake/build/lib/lean
+      - name: Build the additional TCSlib modules
+        run: |
+          cd "$RUNNER_TEMP/tcslib"
+          read -ra modules <<< "$MODULES"
+          targets=()
+          for module in "${modules[@]}"; do targets+=("$module:olean"); done
+          if ! lake --no-cache build "${targets[@]}"; then
+            printf '%s\n' 'Extraction will account for any modules lacking compiled artifacts.'
+          fi
+      - name: Retain compiled output and verified native extraction for the selected modules
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/tcslib"
+          raw="$RUNNER_TEMP/tcslib-raw"
+          archive="$RUNNER_TEMP/tcslib-$PROFILE-compiled.tar.gz"
+          tar -czf "$archive" -C "$checkout" .lake/build/lib/lean lake-manifest.json lean-toolchain LICENSE
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$archive" | tee -a "$GITHUB_STEP_SUMMARY"
+          read -ra modules <<< "$MODULES"
+          options=()
+          for module in "${modules[@]}"; do options+=(--module "$module"); done
+          python -m pipeline.formal_library extract --source tcslib --lean "$(command -v lean)" \
+            --checkout "$checkout" --available --batch-size 1 "${options[@]}" --output "$raw" \
+            --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA" \
+            | tee "$RUNNER_TEMP/tcslib-$PROFILE-extraction-check.json"
+          cp "$raw/tcslib/extraction.json" "$RUNNER_TEMP/tcslib-$PROFILE-native-extraction.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/tcslib-$PROFILE-native-extraction.json" "$RUNNER_TEMP/tcslib-$PROFILE-extraction-check.json" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+          python -m pipeline.formal_library build --raw "$raw" --output "$RUNNER_TEMP/tcslib-corpus"
+          python -m pipeline.formal_library check "$RUNNER_TEMP/tcslib-corpus"
