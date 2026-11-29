@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import re
 import shutil
+import sys
 import tarfile
 import tempfile
 
@@ -50,7 +51,7 @@ class RawSnapshots:
             self.validate(stage, key)
             for name in members:
                 (stage / name).replace(self.directory / name)
-        print(f"Restored native checkpoint {asset['name']}", flush=True)
+        print(f"Restored native checkpoint {asset['name']}", file=sys.stderr, flush=True)
         return True
 
     @staticmethod
@@ -80,5 +81,5 @@ class RawSnapshots:
                 mark.size = len(payload)
                 tar.addfile(mark, io.BytesIO(payload))
             receipt = self.store.put(archive)
-        print(f"Retained native checkpoint {receipt['asset_name']}", flush=True)
+        print(f"Retained native checkpoint {receipt['asset_name']}", file=sys.stderr, flush=True)
         return receipt

@@ -1,0 +1,147 @@
+name: Assemble and qualify complete cross-system corpus
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-combine.yml'
+      - 'formal/rc4-secondary-inputs.json'
+
+permissions:
+  contents: write
+concurrency:
+  group: formal-corpus-draft
+  cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
+jobs:
+  qualify:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Restore the complete pinned primary native inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m pipeline.formal_restore_primary "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            formal/native-inputs-v12.json "$RUNNER_TEMP/primary-raw" | tee "$RUNNER_TEMP/primary-restore.json"
+      - name: Restore independently verified secondary native inputs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          seed="$(jq -r .commit formal/rc4-secondary-inputs.json)"
+          [[ "$seed" =~ ^[a-f0-9]{40}$ ]]
+          checkpoint="$RUNNER_TEMP/secondary-checkpoint"
+          mkdir -p "$checkpoint" "$RUNNER_TEMP/secondary-raw"
+          git -C "$checkpoint" init -q
+          git -C "$checkpoint" fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$seed"
+          git -C "$checkpoint" checkout --quiet --detach FETCH_HEAD
+          test "$(git -C "$checkpoint" rev-parse HEAD)" = "$seed"
+          (cd "$checkpoint" && sha256sum -c SHA256SUMS)
+          for source in lean-smt metamath-set-mm tcslib; do
+            test "$(jq -r --arg source "$source" '.archives[$source]' formal/rc4-secondary-inputs.json)" = \
+              "$(sha256sum "$checkpoint/$source.tar.gz" | cut -d' ' -f1)"
+            tar -xzf "$checkpoint/$source.tar.gz" -C "$RUNNER_TEMP/secondary-raw"
+            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$checkpoint/$source.tar.gz" \
+              >> "$GITHUB_STEP_SUMMARY"
+          done
+      - name: Rebuild the combined corpus and reconcile all primary sources
+        run: |
+          python -m pipeline.formal_library build --raw "$RUNNER_TEMP/primary-raw" --raw "$RUNNER_TEMP/secondary-raw" \
+            --output "$RUNNER_TEMP/formal-corpus" | tee "$RUNNER_TEMP/combined-build.json"
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from pipeline.formal_partitions import generation_path
+
+          prior = {s["source"]: s for s in json.loads(Path("formal/corpus-manifest-v12.json").read_text())["sources"]}
+          expected_replay = json.loads(Path("formal/rc4-primary-replay.json").read_text())["declaration_deltas"]
+          root = generation_path(Path(os.environ["RUNNER_TEMP"]) / "formal-corpus")
+          manifest = json.loads((root / "manifest.json").read_text())
+          current = {s["source"]: s for s in manifest["sources"]}
+          for source in ("lean-core", "lean-std", "mathlib4", "cslib", "batteries"):
+              for field in ("complete", "revision", "modules_discovered", "module_states"):
+                  if current[source][field] != prior[source][field]:
+                      raise ValueError(f"Primary RC3 inventory disagrees for {source} {field}")
+              before = prior[source]["declarations"]
+              after = current[source]["declarations"]
+              delta = {field: after[field] - before[field] for field in before if after[field] != before[field]}
+              if delta != expected_replay.get(source, {}):
+                  raise ValueError(f"Unexpected primary replay declaration delta for {source}: {delta}")
+              print(source, after, "change from RC3", delta)
+          print("Navigation decisions:", manifest["navigation"]["decisions"])
+          PY
+          # The restored raw batches are already durable. Release local disk before archive round-trip validation.
+          rm -r "$RUNNER_TEMP/primary-raw" "$RUNNER_TEMP/secondary-raw"
+      - name: Retain the corpus before extended qualification
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m pipeline.formal_artifacts pack "$RUNNER_TEMP/formal-corpus" "$RUNNER_TEMP/formal-archives" \
+            | tee "$RUNNER_TEMP/combined-archive.json"
+          generation="$(jq -r .generation "$RUNNER_TEMP/combined-archive.json")"
+          archive="$RUNNER_TEMP/formal-archives/$generation.tar"
+          if (( $(stat -c '%s' "$archive") >= 2147483648 )); then
+            split -b 1073741824 -d "$archive" "$archive.part-"
+            sha256sum "$archive".part-* | sed 's@ /[^ ]*/@ @' > "$RUNNER_TEMP/combined-archive-parts.sha256"
+            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+              "$archive".part-* "$RUNNER_TEMP/combined-archive-parts.sha256" >> "$GITHUB_STEP_SUMMARY"
+          else
+            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$archive" >> "$GITHUB_STEP_SUMMARY"
+          fi
+          cp "$RUNNER_TEMP/formal-corpus/$generation/manifest.json" "$RUNNER_TEMP/combined-corpus-manifest.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/combined-archive.json" \
+            "$RUNNER_TEMP/combined-corpus-manifest.json" "$RUNNER_TEMP/primary-restore.json" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Validate each RDF shard and restore the archive into a fresh directory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          generation="$(jq -r .generation "$RUNNER_TEMP/combined-archive.json")"
+          digest="$(jq -r .archive_sha256 "$RUNNER_TEMP/combined-archive.json")"
+          python -m pipeline.formal_library check "$RUNNER_TEMP/formal-corpus" | tee "$RUNNER_TEMP/combined-check.json"
+          python -m pipeline.formal_artifacts restore "$RUNNER_TEMP/formal-archives/$generation.tar" \
+            "$RUNNER_TEMP/formal-restored" --generation "$generation" --sha256 "$digest" \
+            | tee "$RUNNER_TEMP/combined-restore.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/combined-check.json" "$RUNNER_TEMP/combined-restore.json" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Generate and retain comprehensive semantic discovery queues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m pipeline.formal_discovery "$RUNNER_TEMP/formal-corpus" "$RUNNER_TEMP/formal-discovery"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP"/formal-discovery/* | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Benchmark concept-selected shards in a disposable TDB2 store
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JAVA_TOOL_OPTIONS: '-Xmx4g -XX:ActiveProcessorCount=4'
+        run: |
+          curl -fL --retry 3 https://archive.apache.org/dist/jena/binaries/apache-jena-fuseki-5.6.0.tar.gz \
+            -o "$RUNNER_TEMP/fuseki.tar.gz"
+          tar -xzf "$RUNNER_TEMP/fuseki.tar.gz" -C "$RUNNER_TEMP"
+          jar="$RUNNER_TEMP/apache-jena-fuseki-5.6.0/fuseki-server.jar"
+          printf '%s  %s\n' "$(jq -r .engine_jar_sha256 formal/fuseki-rc4.json)" "$jar" | sha256sum -c
+          concepts=(cartesian-product metamath-implication-syllogism hash-map-insertion hash-table-key-value-map
+                    smt-additive-strict-bound-reconstruction smt-lean-goal-normalization
+                    smt-integer-polynomial-evaluation-preservation word-ram-fuel-bounded-execution causal-consistency)
+          if jq -e '.kruskal_native == true' formal/rc4-secondary-inputs.json >/dev/null; then
+            concepts+=(kruskal-s-algorithm)
+          fi
+          options=()
+          for concept in "${concepts[@]}"; do options+=(--concept "$concept"); done
+          python -m pipeline.formal_fuseki "$jar" "$RUNNER_TEMP/formal-restored" \
+            "${options[@]}" --output "$RUNNER_TEMP/combined-fuseki.json"
+          cat "$RUNNER_TEMP/combined-fuseki.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/combined-fuseki.json" | tee -a "$GITHUB_STEP_SUMMARY"

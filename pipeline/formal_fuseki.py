@@ -166,6 +166,18 @@ POLYNOMIAL_PRESERVATION = """
       }
       FILTER(CONTAINS(?statement, "toPolynomial") && CONTAINS(?statement, "denote"))
     }"""
+KRUSKAL_CONNECTIVITY = """
+    SELECT ?implementation ?theorem WHERE {
+      GRAPH g:formal-alignments {
+        c:kruskal-s-algorithm v:hasFormalImplementation ?implementation ;
+                             v:hasFormalCorrectnessResult ?theorem
+      }
+      GRAPH g:formal-asserted {
+        ?implementation v:formalDeclarationKind "definition" .
+        ?theorem v:formalStatementText ?statement
+      }
+      FILTER(CONTAINS(?statement, "Kruskal.SpansLike"))
+    }"""
 
 
 def load_file(server, path):
@@ -201,6 +213,10 @@ def rehearse(jar, corpus, package, concepts=()):
         questions = SELECTED_QUESTIONS
         if "smt-integer-polynomial-evaluation-preservation" in concepts:
             questions = questions | {"smt_polynomial_preservation": POLYNOMIAL_PRESERVATION}
+        if "causal-consistency" in concepts:
+            questions = questions | {"source_and_revision": QUESTIONS["source_and_revision"]}
+        if "kruskal-s-algorithm" in concepts:
+            questions = questions | {"kruskal_connectivity_and_weight": KRUSKAL_CONNECTIVITY}
         # Load Metamath after measuring the prepared Lean answers.
         paths.sort(key=lambda item: ("metamath-set-mm/" in item["path"], item["path"]))
     with tempfile.TemporaryDirectory(prefix="formal-tdb2-") as temp:
