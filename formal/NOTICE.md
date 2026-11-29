@@ -17,3 +17,6 @@ The generation includes the Apache License 2.0 text in `Apache-2.0.txt`.
 The Metamath set.mm contributor declarations are distributed under CC0 1.0.
 The archive includes the upstream license as `CC0-1.0.txt`.
 TCSlib declarations derive from the pinned Apache-2.0 TCSlib checkout.
+Complexity conjecture statements derive from Google DeepMind and the Formal
+Conjectures contributors under Apache-2.0. The pinned source annotations and
+Lean admission checks provide separate evidence for the recorded statuses.

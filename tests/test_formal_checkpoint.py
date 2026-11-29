@@ -1,3 +1,5 @@
+import json
+from pathlib import Path
 import shutil
 from types import SimpleNamespace
 
@@ -6,6 +8,7 @@ import pytest
 from pipeline.common import ROOT, checksum, read, write
 from pipeline.formal_library import batch_groups, module_name
 from pipeline.formal_raw_checkpoint import RawSnapshots
+from pipeline.formal_restore_primary import retain_existing_batches
 
 
 class FileStore:
@@ -27,8 +30,30 @@ class FileStore:
 
 
 def test_formal_conjecture_module_name_matches_lean_quoted_import_components():
-    path = ROOT / "FormalConjectures/Arxiv/2507.17780/1.lean"
-    assert module_name(path.relative_to(ROOT)) == "FormalConjectures.Arxiv.«2507.17780».«1»"
+    path = Path("FormalConjectures/Arxiv/2507.17780/1.lean")
+    assert module_name(path) == "FormalConjectures.Arxiv.«2507.17780».«1»"
+    assert module_name(Path("Mathlib/Tactic/LinearCombination'.olean")) == "Mathlib.Tactic.LinearCombination'"
+
+
+def test_native_extension_preserves_published_module_observations(tmp_path):
+    raw = tmp_path / "batch.jsonl"
+    observations = [
+        {"record_type": "environment_owner", "module": "External"},
+        {"record_type": "module_inventory", "module": "Published"},
+        {"record_type": "module_inventory", "module": "Additional"},
+    ]
+    raw.write_text("".join(json.dumps(row) + "\n" for row in observations))
+    digest = checksum(raw)
+    existing = {"batches": [{"modules": ["Published"], "returncode": 0}]}
+    replay = {"batches": [{"modules": ["Published", "Additional"], "returncode": 0,
+                           "raw": raw.name, "sha256": digest, "raw_bytes": raw.stat().st_size}]}
+    retain_existing_batches(existing, tmp_path, replay)
+    batch, = read(tmp_path / "extraction.json")["batches"]
+    filtered = tmp_path / batch["raw"]
+    assert batch["modules"] == ["Additional"]
+    assert batch["source_batch_sha256"] == digest == checksum(raw)
+    assert checksum(filtered) == batch["sha256"]
+    assert list(map(json.loads, filtered.read_text().splitlines())) == [observations[0], observations[2]]
 
 
 def test_native_checkpoint_replays_identical_bytes_without_timing_dependencies(tmp_path):

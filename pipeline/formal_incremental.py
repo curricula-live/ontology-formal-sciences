@@ -9,7 +9,7 @@ import tempfile
 from pipeline.common import checksum, read, write
 
 
-def combine(base, delta, output):
+def combine(base, delta, output, *, allow_context_growth=False):
     base_reports = {path.parent.name: path for path in base.glob("*/extraction.json")}
     delta_reports = {path.parent.name: path for path in delta.glob("*/extraction.json")}
     if not base_reports or not delta_reports or delta_reports.keys() - base_reports.keys():
@@ -35,11 +35,11 @@ def combine(base, delta, output):
                 for field in ("source", "revision", "toolchain", "eligible", "modules"):
                     if new[field] != old[field]:
                         raise ValueError(f"Delta changes {source} {field}")
-                if old["context"].keys() != new["context"].keys():
+                if not allow_context_growth and old["context"].keys() != new["context"].keys():
                     raise ValueError(f"Dependency context changed for {source}")
-                context = {}
-                for package, left in old["context"].items():
-                    right = new["context"][package]
+                context = {**old["context"], **new["context"]}
+                for package in old["context"].keys() & new["context"].keys():
+                    left, right = old["context"][package], new["context"][package]
                     if {k: v for k, v in left.items() if k != "modules"} != {
                         k: v for k, v in right.items() if k != "modules"
                     }:

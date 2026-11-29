@@ -50,14 +50,14 @@
       "toolchain_version": "4.36.0"
     },
     "lean-smt": {
-      "coverage_scope": "Four compiled Lean-only modules for propositional and Boolean proof reconstruction. The full solver, cvc5 bindings and arithmetic reconstruction are outside the selected profile.",
+      "coverage_scope": "Revision-pinned source modules with coverage accounted per corpus generation. Three solver reconstruction examples are checked independently using the pinned lean-cvc5 binding.",
       "foundation": "Lean dependent type theory",
       "license": "Apache-2.0",
       "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
       "redistribution": "permitted-with-attribution",
       "repository": "https://github.com/ufmg-smite/lean-smt",
       "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
-      "status": "native-propositional-reconstruction-pilot",
+      "status": "native-profile-with-solver-rehearsal",
       "system": "Lean 4",
       "toolchain_version": "4.36.0"
     },

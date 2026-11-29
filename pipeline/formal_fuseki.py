@@ -178,6 +178,27 @@ KRUSKAL_CONNECTIVITY = """
       }
       FILTER(CONTAINS(?statement, "Kruskal.SpansLike"))
     }"""
+SINGLETON_PROOF = """
+    SELECT ?theorem ?statement WHERE {
+      GRAPH g:asserted { c:singleton-bound v:requiresPremise c:code-minimum-hamming-distance }
+      GRAPH g:formal-alignments { c:singleton-bound v:hasFormalCorrectnessResult ?theorem }
+      GRAPH g:formal-asserted {
+        ?stable dct:identifier "ErrorCorrectingCodes.Codeword.singleton_bound" ; v:hasFormalRevision ?theorem .
+        ?theorem v:formalVerificationStatus "compiled-theorem-with-body" ; v:formalStatementText ?statement
+      }
+      FILTER(CONTAINS(?statement, "distance") && CONTAINS(?statement, "Nontrivial"))
+    }"""
+OPEN_COMPLEXITY_STATEMENT = """
+    SELECT ?statement ?verification WHERE {
+      GRAPH g:formal-alignments {
+        c:p-versus-np-separation-conjecture v:hasRelatedFormalDeclaration ?declaration
+      }
+      GRAPH g:formal-asserted {
+        ?declaration v:formalMathematicalStatus "source-reported-open" ;
+                     v:formalVerificationStatus ?verification ; v:formalStatementText ?statement .
+      }
+      FILTER(?verification = "direct-admitted-dependency")
+    }"""
 
 
 def load_file(server, path):
@@ -217,6 +238,10 @@ def rehearse(jar, corpus, package, concepts=()):
             questions = questions | {"source_and_revision": QUESTIONS["source_and_revision"]}
         if "kruskal-s-algorithm" in concepts:
             questions = questions | {"kruskal_connectivity_and_weight": KRUSKAL_CONNECTIVITY}
+        if "singleton-bound" in concepts:
+            questions = questions | {"singleton_bound_with_distance_premise": SINGLETON_PROOF}
+        if "p-versus-np-separation-conjecture" in concepts:
+            questions = questions | {"complexity_conjecture_and_admission": OPEN_COMPLEXITY_STATEMENT}
         # Load Metamath after measuring the prepared Lean answers.
         paths.sort(key=lambda item: ("metamath-set-mm/" in item["path"], item["path"]))
     with tempfile.TemporaryDirectory(prefix="formal-tdb2-") as temp:
