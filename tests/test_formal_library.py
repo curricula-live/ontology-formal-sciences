@@ -35,6 +35,25 @@ def test_resolution_prefers_origin_module_and_revision():
     assert lookup("missing")[1] == "unresolved-in-environment"
 
 
+def test_conflicting_instance_references_resolve_to_the_observed_module():
+    from pipeline.formal_partitions import OBSERVATION_POLICY
+
+    row = read(OBSERVATION_POLICY)["decisions"][0]
+    owner = row["source"], row["revision"]
+    name, retained, alternate = row["name"], row["retained_module"], row["excluded_module"]
+    context = {retained: owner, alternate: owner}
+    names = {name: retained}
+    excluded = {(*owner, name): alternate}
+    local = resolver(owner, context, {}, {alternate}, names, {owner: names}, excluded=excluded)
+    imported = resolver(owner, context, {name: alternate}, set(), names, {owner: names}, excluded=excluded)
+    original = resolver(owner, context, {name: retained}, set(), names, {owner: names}, excluded=excluded)
+    assert imported(name) == local(name)
+    assert imported(name)[1] == "excluded-conflicting-observation"
+    assert "/excluded-declaration/" in str(imported(name)[0])
+    assert original(name)[1] == "imported"
+    assert imported(name)[0] != original(name)[0]
+
+
 def materialize_gcd(tmp_path):
     from pipeline.formal_partitions import rows
 
@@ -175,3 +194,18 @@ def test_corpus_discovery_is_deterministic_and_keeps_candidates_out_of_asserted_
     assert tokens("Büchi ωLanguage") == ("buchi", "omega", "language")
     assert artifact("Lean.Parser.Term", "Lean.Parser.Term.app")
     assert not artifact("Cslib.Computability.Automata", "Cslib.Automata.NA.Buchi")
+
+
+def test_scoped_discovery_can_recover_leads_without_recognizing_homonyms():
+    from pipeline.formal_discovery import contextual_evidence, tokens
+
+    normal_form = tokens("normal form")
+    assert contextual_evidence(normal_form, tokens("term rewriting"), tokens("unique_normal_form"),
+                               tokens("SKI.unique_normal_form"), " a normal form is redex free ",
+                               set(tokens("RedexFree"))) == ["redex"]
+    assert contextual_evidence(tokens("error"), tokens("statistical models"), tokens("error"),
+                               tokens("PACLearning.error"), " prediction error under a joint distribution ",
+                               set(tokens("MeasureTheory.Measure"))) == ["measure"]
+    assert not contextual_evidence(tokens("scheme"), tokens("programming language"), tokens("Scheme"),
+                                   tokens("Commitment.Scheme"), " a commitment scheme ",
+                                   set(tokens("commitment scheme")))

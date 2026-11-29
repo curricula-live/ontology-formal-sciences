@@ -19,6 +19,10 @@ STOP = frozenset("a an and by for in is of on or the to with that this its each 
 GENERATED = re.compile(r"^(inst[A-Z]|mk$|rec(On)?$|casesOn$|noConfusion|injEq$|match_|_aux|coe$|«)")
 ENGINEERING = {"elab", "meta", "parser", "syntax", "tactic", "widget", "linter", "server", "pretty"}
 RELATION_HINTS = {V.uses, V.requiresPremise, V.guarantees, V.hasProperty, V.implementsAlgorithm}
+SCOPE_SIGNALS = {
+    "rewriting": {"redex", "reduction", "rewriting", "transgen"},
+    "statistical": {"measure", "distribution", "likelihood", "random", "variance"},
+}
 
 
 def tokens(text):
@@ -62,6 +66,16 @@ def score(alias, leaf, qualified, opening, signature, context, role, group):
     if role & {"Model", "Structure"} and group == "structure":
         rank += 1
     return rank
+
+
+def contextual_evidence(alias, qualifier, leaf, qualified, opening, signature):
+    """Keep a scoped lead when documentation and structural tokens independently corroborate it."""
+    if " " + " ".join(alias) + " " not in opening:
+        return []
+    if alias != leaf and (len(alias) < 2 or alias != qualified[-len(alias):]):
+        return []
+    signals = set().union(*(SCOPE_SIGNALS.get(word, ()) for word in qualifier))
+    return sorted(signals & signature)
 
 
 def connect_families(root, groups):
@@ -119,7 +133,7 @@ def search(corpus, output, per_concept=8):
                 if alias:
                     label_index[alias[0]].append((alias, qualifier, cid))
 
-    hits, hit_counts, groups = defaultdict(list), Counter(), {}
+    hits, contextual, hit_counts, groups = defaultdict(list), defaultdict(list), Counter(), {}
     scanned, excluded, eligible = Counter(), Counter(), Counter()
     with closing(sqlite3.connect(root.joinpath("catalog.sqlite3").as_uri() + "?mode=ro", uri=True)) as db:
         for s, rev, name, module, kind, statement, doc, fp, private, internal, structure, cls in db.execute("""
@@ -138,18 +152,21 @@ def search(corpus, output, per_concept=8):
             qualified, leaf = tokens(name), tokens(name.rsplit(".", 1)[-1])
             doc_words = tokens(doc[:240]) if doc else ()
             opening = " " + " ".join(doc_words) + " "
-            match = {}
+            match, indirect = {}, {}
             signature = None
             owner_terms = None
             for tok in set(qualified) | set(doc_words):
                 for alias, qualifier, cid in label_index.get(tok, ()):
+                    if signature is None:
+                        signature = set(tokens(statement[:500]))
                     if qualifier:
                         if owner_terms is None:
                             owner_terms = set(tokens(module)) | set(doc_words)
                         if not owner_terms.intersection(qualifier):
+                            evidence = contextual_evidence(alias, qualifier, leaf, qualified, opening, signature)
+                            if evidence:
+                                indirect.setdefault(cid, set()).update(evidence)
                             continue
-                    if signature is None:
-                        signature = set(tokens(statement[:500]))
                     rank = score(alias, leaf, qualified, opening, signature, concepts[cid]["context"],
                                  set(concepts[cid]["roles"]), group)
                     if rank >= 6:
@@ -159,6 +176,13 @@ def search(corpus, output, per_concept=8):
                 hit_counts[cid] += 1
                 pool = hits[cid]
                 pool.append((-rank, s, name, identity))
+                pool.sort(key=lambda row: row[:3])
+                del pool[per_concept:]
+            for cid, signals in indirect.items():
+                if cid in match:
+                    continue
+                pool = contextual[cid]
+                pool.append((-len(signals), s, name, dict(identity, signature_signals=sorted(signals))))
                 pool.sort(key=lambda row: row[:3])
                 del pool[per_concept:]
             owner = name.rpartition(".")[0]
@@ -179,11 +203,13 @@ def search(corpus, output, per_concept=8):
         matches = Compressed(stack, out / "canonical-candidates.jsonl.gz")
         families = Compressed(stack, out / "declaration-families.jsonl.gz")
         for cid, info in sorted(concepts.items()):
-            status = "retired" if info["retired"] else "candidate" if cid in hits else "no-ranked-candidate"
+            status = ("retired" if info["retired"] else "candidate" if cid in hits
+                      else "contextual-only" if cid in contextual else "no-ranked-candidate")
             schemes[info["scheme"]][status] += 1
             matches.line(encoded({k: v for k, v in info.items() if k not in {"context", "retired"}} |
                                   dict(concept=cid, state=status, matches=hit_counts[cid],
-                                       candidates=[dict(row, score=-rank) for rank, _, _, row in hits[cid]])))
+                                       candidates=[dict(row, score=-rank) for rank, _, _, row in hits[cid]],
+                                       contextual_candidates=[row for _, _, _, row in contextual[cid]])))
         for (source, revision, module, namespace), family in sorted(groups.items()):
             if not family["anchors"]:
                 continue
@@ -198,6 +224,7 @@ def search(corpus, output, per_concept=8):
                "canonical_candidates": matches.info(out), "family_candidates": families.info(out),
                "formal_dependency_hints": sum(len(family["links"]) for family in groups.values()
                                               if family["anchors"]),
+               "contextual_candidates": sum(map(len, contextual.values())),
                "canonical_coverage": dict(schemes), "families": dict(family_counts)}
     write(out / "discovery.json", metrics)
     return metrics

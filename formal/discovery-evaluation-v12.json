@@ -30,6 +30,403 @@
     }
   ],
   "basis": "AI-assisted editorial sample checked against pinned native signatures and declaration documentation. Both ranking runs used the Assignment 002 corpus and the same expanded canonical graph.",
+  "continuation": {
+    "limits": "The audit estimates usefulness among sampled returned leads. It does not measure recall in the complete corpus. A direct or scoped lead still requires editorial approval.",
+    "metrics": {
+      "artifact_or_private": {
+        "batteries": 6192,
+        "cslib": 10083,
+        "lean-core": 117225,
+        "lean-std": 22013,
+        "mathlib4": 199626
+      },
+      "canonical_candidates": {
+        "bytes": 129539,
+        "lines": 3078,
+        "logical_bytes": 1019638,
+        "logical_sha256": "cfb055f24fb770a07a27238c9430e71ca87efd035d295e6297c8f423c8958c86",
+        "path": "canonical-candidates.jsonl.gz",
+        "sha256": "0bc18066aaf84f0c5a75e05ece0bbb173d711bacd6cfb29578cbda07e24af68d"
+      },
+      "canonical_coverage": {
+        "https://curricula.live/id/formal-sciences/scheme/computer-science": {
+          "candidate": 31,
+          "no-ranked-candidate": 1198,
+          "retired": 1
+        },
+        "https://curricula.live/id/formal-sciences/scheme/logic": {
+          "candidate": 25,
+          "contextual-only": 1,
+          "no-ranked-candidate": 177
+        },
+        "https://curricula.live/id/formal-sciences/scheme/mathematics": {
+          "candidate": 134,
+          "no-ranked-candidate": 1015
+        },
+        "https://curricula.live/id/formal-sciences/scheme/statistics": {
+          "candidate": 18,
+          "contextual-only": 1,
+          "no-ranked-candidate": 477
+        }
+      },
+      "canonical_sha256": "e285d855777cfd758e9d7dd25ede972307f116c5f1ba264685b84440025ba2c0",
+      "contextual_candidates": 2,
+      "declarations_scanned": {
+        "batteries": 9023,
+        "cslib": 16891,
+        "lean-core": 161700,
+        "lean-std": 50852,
+        "mathlib4": 425971
+      },
+      "families": {
+        "existing-concept-hints": 935,
+        "possible-new-family": 10238
+      },
+      "family_candidates": {
+        "bytes": 4965875,
+        "lines": 11173,
+        "logical_bytes": 34420488,
+        "logical_sha256": "b622a35c9191ed421add264ba7a52474c6a29bc9cca93ec0f7ee1c079539a9ba",
+        "path": "declaration-families.jsonl.gz",
+        "sha256": "eea8e57d51b0dfe6a1fe811e37417aaab070c72deb8a48259c5e6e6da2be0fc7"
+      },
+      "formal_dependency_hints": 98532,
+      "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
+      "per_concept": 8,
+      "public_groupable": {
+        "batteries": 2807,
+        "cslib": 6316,
+        "lean-core": 43431,
+        "lean-std": 28356,
+        "mathlib4": 225217
+      }
+    },
+    "recovered_contextual_leads": {
+      "rewriting-normal-form": [
+        {
+          "fingerprint": "19faa629050c22cc2817ce45634f5ad93f6dc8766c5673390c7b7018ed6c8253",
+          "kind": "theorem",
+          "module": "Cslib.Languages.CombinatoryLogic.Evaluation",
+          "name": "Cslib.SKI.unique_normal_form",
+          "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+          "signature_signals": [
+            "redex"
+          ],
+          "source": "cslib"
+        }
+      ],
+      "stato-0000242": [
+        {
+          "fingerprint": "7a1f88aa17fa6bcee4591bea2a60662ffbf11c30d3b790f1fa11a6fb95340bb4",
+          "kind": "definition",
+          "module": "Cslib.MachineLearning.PACLearning.Defs",
+          "name": "Cslib.MachineLearning.PACLearning.error",
+          "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+          "signature_signals": [
+            "measure"
+          ],
+          "source": "cslib"
+        }
+      ]
+    },
+    "sample": [
+      {
+        "concept": "opencs-c35199",
+        "label": "Insertion sort",
+        "rationale": "The executable procedure implements insertion sort in the comparison-query model.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "c7ac742ea2f603cfced1db6c45bfb24b6da41252747b16a9e5d09e45390d9427",
+          "kind": "abbreviation",
+          "module": "Cslib.Algorithms.Lean.Query.Sort.Insertion.Defs",
+          "name": "Cslib.Query.insertionSort",
+          "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+          "score": 9,
+          "source": "cslib"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "opencs-c8522",
+        "label": "Trie",
+        "rationale": "The data structure is a byte-indexed trie on string keys.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "7cf8d36c76ac24493ffe3f92d8872c355937102fbf112c018da708ecb1c349b1",
+          "kind": "inductive",
+          "module": "Lean.Data.Trie",
+          "name": "Lean.Data.Trie",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "score": 7,
+          "source": "lean-core"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "queue",
+        "label": "Queue (data structure)",
+        "rationale": "The carrier models functional queues using two lists.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+          "kind": "inductive",
+          "module": "Init.Data.Queue",
+          "name": "Std.Queue",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "score": 6,
+          "source": "lean-core"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "context-free-grammar",
+        "label": "Context-free grammar",
+        "rationale": "The structure names the terminals and nonterminals, start symbol and productions.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "ddb1b09debf2d32524b949ef42d796df8aad7f2bf1109fa9141d82024f817ea5",
+          "kind": "inductive",
+          "module": "Mathlib.Computability.ContextFreeGrammar",
+          "name": "ContextFreeGrammar",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 9,
+          "source": "mathlib4"
+        },
+        "verdict": "direct"
+      },
+      {
+        "concept": "opencs-c28516",
+        "label": "Binary classification",
+        "rationale": "The specialization to Boolean outputs supplies a space of binary classifiers.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "d8a3508657549aaddab4a6e6e1bedb6a157e83c3fa7f4da64f673038809e1caf",
+          "kind": "abbreviation",
+          "module": "Cslib.MachineLearning.PACLearning.Defs",
+          "name": "Cslib.MachineLearning.PACLearning.ConceptClass",
+          "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+          "score": 6,
+          "source": "cslib"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "opencs-c39542",
+        "label": "Projection (relational algebra)",
+        "rationale": "This linear projection onto a submodule is unrelated to the relational-algebra operation.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "b560724b5e1ee248c91f28c4ab524db70fdac36ae021d127676510057a34d3f6",
+          "kind": "definition",
+          "module": "Mathlib.LinearAlgebra.Projection",
+          "name": "Submodule.IsCompl.projection",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 6,
+          "source": "mathlib4"
+        },
+        "verdict": "wrong-sense"
+      },
+      {
+        "concept": "opencs-c8565",
+        "label": "Binary tree",
+        "rationale": "The carrier defines binary trees with values at internal nodes.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+          "kind": "inductive",
+          "module": "Mathlib.Data.Tree.Basic",
+          "name": "BinaryTree",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 9,
+          "source": "mathlib4"
+        },
+        "verdict": "direct"
+      },
+      {
+        "concept": "opencs-c7936",
+        "label": "Sample complexity",
+        "rationale": "The definition fixes the PAC learner, distribution, accuracy, and confidence.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "a33bfcccc98a4813d1a44fa38641ccbc243b06f5fc1dae19923d8eadec6edc43",
+          "kind": "definition",
+          "module": "Cslib.MachineLearning.PACLearning.Defs",
+          "name": "Cslib.MachineLearning.PACLearning.sampleComplexity",
+          "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+          "score": 11,
+          "source": "cslib"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "opencs-c24153",
+        "label": "Eventual consistency",
+        "rationale": "Basic eventual consistency is one scoped specification in the replicated model.",
+        "scheme": "computer-science",
+        "top": {
+          "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+          "kind": "definition",
+          "module": "Cslib.Computability.Distributed.Consistency.Specification",
+          "name": "Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency",
+          "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+          "score": 8,
+          "source": "cslib"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "matrix",
+        "label": "Matrix",
+        "rationale": "The candidate instantiates centrality on a matrix algebra and omits the general matrix carrier.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "dc77f3174dafd7946f9ea8f4d019db08a0085624d1fe8a0be74fea85d1667acb",
+          "kind": "theorem",
+          "module": "Mathlib.Algebra.Central.Matrix",
+          "name": "Algebra.IsCentral.matrix",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 7,
+          "source": "mathlib4"
+        },
+        "verdict": "wrong-scope"
+      },
+      {
+        "concept": "ontomath-pro-e2158",
+        "label": "Automorphism group",
+        "rationale": "Continuous linear automorphisms form a specific subgroup of interest.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "3d53a0f4f5b7b2085e585fbb4f200b03a2c97789b6ab7402f5e394858239cb04",
+          "kind": "definition",
+          "module": "Mathlib.Topology.Algebra.Module.Equiv.Basic",
+          "name": "ContinuousLinearEquiv.automorphismGroup",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 10,
+          "source": "mathlib4"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "ontomath-pro-e2342",
+        "label": "Right module",
+        "rationale": "The result instantiates a right module using the opposite ring action on an ideal.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "f89f3bd4c2d77d2cc2314d9d4496c66b8d8534638e75ff29d8838a4ef0edc352",
+          "kind": "definition",
+          "module": "Mathlib.RingTheory.TwoSidedIdeal.Operations",
+          "name": "TwoSidedIdeal.rightModule",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 9,
+          "source": "mathlib4"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "complex-plane",
+        "label": "Complex plane",
+        "rationale": "The slit plane is a proper subset and cannot define the whole plane.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "bd41648308cd466b2ac2c314f5d26c30a4998eb6c282766e8402ca548182e98e",
+          "kind": "definition",
+          "module": "Mathlib.Analysis.Complex.Basic",
+          "name": "Complex.slitPlane",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 6,
+          "source": "mathlib4"
+        },
+        "verdict": "wrong-scope"
+      },
+      {
+        "concept": "path-graph-theory",
+        "label": "Path (graph theory)",
+        "rationale": "The declaration packages a walk satisfying the graph path invariant.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "6e0a0dca428419e23b6b056847157529602ded82e01d4e5dafc71c73ff2369a1",
+          "kind": "abbreviation",
+          "module": "Mathlib.Combinatorics.SimpleGraph.Paths",
+          "name": "SimpleGraph.Path",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 7,
+          "source": "mathlib4"
+        },
+        "verdict": "direct"
+      },
+      {
+        "concept": "ontomath-pro-e3108",
+        "label": "Triangle inequality",
+        "rationale": "The theorem is the triangle inequality for integer-valued distance on natural numbers.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "d1f5fb46955241f02ea5d390ce510d70f50f18f2c5dcd1fa86f26fa6fba6f7d9",
+          "kind": "theorem",
+          "module": "Mathlib.Data.Nat.Dist",
+          "name": "Nat.dist.triangle_inequality",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 9,
+          "source": "mathlib4"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "vector-space",
+        "label": "Vector space",
+        "rationale": "The formalization gives existence of a basis under a division-ring scalar structure.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "0ef8391269e9ea2a78a84c4c7870df716f4d59624c9c0c457c430af414f60abc",
+          "kind": "definition",
+          "module": "Mathlib.LinearAlgebra.Basis.VectorSpace",
+          "name": "Module.Basis.ofVectorSpace",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 9,
+          "source": "mathlib4"
+        },
+        "verdict": "scoped-support"
+      },
+      {
+        "concept": "strongly-connected-component",
+        "label": "Strongly connected component",
+        "rationale": "The type consists of the mutual reachability classes of the quiver.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "d212217e608d0ba3e17becc63c95275e6454593d23c7f31e618e0c8ad760c477",
+          "kind": "definition",
+          "module": "Mathlib.Combinatorics.Quiver.ConnectedComponent",
+          "name": "Quiver.StronglyConnectedComponent",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 9,
+          "source": "mathlib4"
+        },
+        "verdict": "direct"
+      },
+      {
+        "concept": "topology",
+        "label": "Topology",
+        "rationale": "This constructor gives an individual topological space structure. The canonical concept describes a discipline.",
+        "scheme": "mathematics",
+        "top": {
+          "fingerprint": "49cea621e53aab5a5d3c058473be65b6d5625c8064b1b714ee5a3a5e32f61c1a",
+          "kind": "definition",
+          "module": "Mathlib.Topology.Algebra.FilterBasis",
+          "name": "AddGroupFilterBasis.topology",
+          "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+          "score": 6,
+          "source": "mathlib4"
+        },
+        "verdict": "wrong-scope"
+      }
+    ],
+    "selection": "Nine computer science and nine mathematics concepts sampled by ascending SHA-256 of rc3-second-audit/ and the concept ID. The frame is primary hits in the 664,437-declaration generation for canonical concepts absent from both the first audit and the expansion ledger. The sample was selected after freezing the scoring rules.",
+    "verdicts": {
+      "direct": 4,
+      "scoped-support": 10,
+      "wrong-scope": 3,
+      "wrong-sense": 1
+    }
+  },
   "initial_metrics": {
     "artifact_or_private": {
       "batteries": 4944,

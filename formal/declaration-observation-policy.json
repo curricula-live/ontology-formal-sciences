@@ -1,0 +1,25 @@
+{
+  "decisions": [
+    {
+      "excluded_module": "Mathlib.CategoryTheory.Abelian.CommSq",
+      "excluded_sha256": "f34743311a226d08b737ccb38db625741c5b1ba6a16cba0c857b644dc717f7eb",
+      "name": "CategoryTheory.Abelian.instIsStableUnderBaseChangeEpimorphisms",
+      "reason": "Lean generated the same instance name in two modules. The full Mathlib root resolves the name to CommSq. The published identity retains the previously indexed Monomorphisms declaration. References that resolve to CommSq identify the distinct excluded observation.",
+      "retained_module": "Mathlib.CategoryTheory.Abelian.Monomorphisms",
+      "retained_sha256": "afcdfdb19f0d566ba714a00708d7af90e7b018dfa27a6e78a0ddb316af9d2142",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4"
+    },
+    {
+      "excluded_module": "Mathlib.CategoryTheory.Abelian.CommSq",
+      "excluded_sha256": "059f744dd03133cf586f558c58afe486e5deb3d152985d30941f8c190a3637a9",
+      "name": "CategoryTheory.Abelian.instIsStableUnderCobaseChangeMonomorphisms",
+      "reason": "Lean generated the same instance name in two modules. The full Mathlib root resolves the name to CommSq. The published identity retains the previously indexed Monomorphisms declaration. References that resolve to CommSq identify the distinct excluded observation.",
+      "retained_module": "Mathlib.CategoryTheory.Abelian.Monomorphisms",
+      "retained_sha256": "f628fa5883e62e0639ba258875064eee9f224f7bd8d93b0626a069138f214ffb",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4"
+    }
+  ],
+  "profile": "pinned-distinct-observations/v1"
+}

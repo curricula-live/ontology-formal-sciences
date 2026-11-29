@@ -84,6 +84,27 @@ QUESTIONS = {
         } ORDER BY ?predicate ?dependency LIMIT 20""",
 }
 MINIMUM_ROWS = {"declaration_to_concept": 2, "relevant_theorems": 3}
+PILOT_QUESTIONS = {
+    "proof_reconstruction_witness": """
+        SELECT ?theorem ?statement WHERE {
+          GRAPH g:formal-alignments {
+            c:list-clause-resolution-soundness v:hasFormalCorrectnessResult ?theorem .
+            c:propositional-resolution-soundness v:hasFormalCorrectnessResult ?theorem
+          }
+          GRAPH g:formal-asserted { ?theorem v:formalStatementText ?statement }
+        }""",
+    "turing_translation_correctness": """
+        SELECT ?compiler ?theorem WHERE {
+          GRAPH g:formal-alignments {
+            c:turing-program-to-post-turing-translation v:hasFormalization ?compiler ;
+                                                       v:hasFormalCorrectnessResult ?theorem
+          }
+          GRAPH g:formal-asserted {
+            ?compiler v:formalStatementText ?signature .
+            ?theorem v:formalDeclarationKind "theorem"
+          }
+        }""",
+}
 
 
 def load_file(server, path):
@@ -107,6 +128,13 @@ def rehearse(jar, corpus, package):
                                                 for family in ("Computability", "Algorithms")))
     if len(paths) == 1:
         raise ValueError("Missing CSLib computability partitions")
+    selected_pilot = any(s["source"] == "lean-smt" for s in manifest["sources"])
+    questions = QUESTIONS
+    if selected_pilot:
+        paths.extend(p["rdf"] for s in manifest["sources"] for p in s["partitions"]
+                     if s["source"] == "lean-smt" or
+                     s["source"] == "mathlib4" and "-Mathlib.Computability." in p["rdf"]["path"])
+        questions = QUESTIONS | PILOT_QUESTIONS
     with tempfile.TemporaryDirectory(prefix="formal-tdb2-") as temp:
         directory = Path(temp)
         (directory / "tdb2").mkdir()
@@ -133,7 +161,7 @@ def rehearse(jar, corpus, package):
                 counts = {r["g"]["value"]: int(r["size"]["value"]) for r in counts["results"]["bindings"]}
                 count_seconds = round(monotonic() - started, 3)
                 results = {}
-                for label, sparql in QUESTIONS.items():
+                for label, sparql in questions.items():
                     started = monotonic()
                     rows = query(server, PREFIXES + sparql)["results"]["bindings"]
                     if len(rows) < MINIMUM_ROWS.get(label, 1):

@@ -35,6 +35,7 @@ RELATIONS = {
     "structure_parents": V.formalStructureParent,
 }
 REVIEW = ROOT / "formal/reviews-v11.json"
+OBSERVATION_POLICY = ROOT / "formal/declaration-observation-policy.json"
 CANONICAL = ROOT / "dist/formal-sciences.ttl"
 CANONICAL_MAPPINGS = ROOT / "dist/source-alignments.trig"
 NOTICE = ROOT / "formal/NOTICE.md"
@@ -124,12 +125,13 @@ def auxiliary_signature(row):
                                 if key not in {"module", "package_metadata"}}))
 
 
-def index_run(db, path, report):
+def index_run(db, path, report, collisions=None):
     source, rev = report["source"], report["revision"]
     selected = set(report["selected"])
     inventory = {mod: {"status": "unavailable", "discovered": None} for mod in selected}
     seen = set()
     generated = {}
+    collisions = collisions or {}
     if len(selected) != len(report["selected"]) or not selected <= set(report["eligible"]):
         raise ValueError(f"Invalid selection for {source}")
     for raw, planned in batches(path, report):
@@ -165,6 +167,19 @@ def index_run(db, path, report):
                 raise ValueError(f"Unexpected record in {module}")
             fingerprint = digest_text(row["elaborated_type"])
             name = row["name"]
+            decision = collisions.get((source, rev, name))
+            if decision and module in {decision["retained_module"], decision["excluded_module"]}:
+                side = "retained" if module == decision["retained_module"] else "excluded"
+                observed = digest_text(encoded(row))
+                if observed != decision[side + "_sha256"]:
+                    raise ValueError(f"Reviewed distinct declaration observation changed: {name} in {module}")
+                if side == "excluded":
+                    entry["excluded"] += 1
+                    entry.setdefault("distinct_observations", []).append({
+                        "name": name, "record_sha256": observed, "retained_module": decision["retained_module"],
+                        "reason": decision["reason"], "record": row,
+                    })
+                    continue
             auxiliary = auxiliary_signature(row)
             previous = generated.get(name)
             if previous is not None and auxiliary == previous[0] and previous[1] not in planned:
@@ -334,14 +349,29 @@ def module_owners(context):
     return result
 
 
-def resolver(run_key, context, env_names, planned, local_names, published, aliases=frozenset()):
+def excluded_observation_iri(owner, module, name):
+    return URIRef(f"{module_iri(*owner, module)}/excluded-declaration/{quote(name, safe='')}")
+
+
+def resolver(run_key, context, env_names, planned, local_names, published, aliases=frozenset(),
+             excluded=None):
+    excluded = excluded or {}
+    local_exclusions = {name: module for (source, revision, name), module in excluded.items()
+                        if (source, revision) == run_key and module in planned}
+
     @cache
     def resolve(name):
         module = env_names.get(name)
         owner = context.get(module)
-        if module is None and (local_names.get(name) in planned or name in aliases):
-            module = local_names[name]
-            owner = run_key
+        if module is None:
+            module = local_exclusions.get(name)
+            if module is None and (local_names.get(name) in planned or name in aliases):
+                module = local_names[name]
+            if module is not None:
+                owner = run_key
+        if owner and excluded.get((*owner, name)) == module:
+            return (excluded_observation_iri(owner, module, name), "excluded-conflicting-observation",
+                    module_iri(*owner, module))
         if owner is not None and name in published.get(owner, ()):
             return URIRef(revision_id(*owner, name)), "imported", None
         if owner:
@@ -356,7 +386,7 @@ def resolver(run_key, context, env_names, planned, local_names, published, alias
     return resolve
 
 
-def write_run(output, path, report, inventory, published, registry):
+def write_run(output, path, report, inventory, published, registry, excluded):
     key = report["source"], report["revision"]
     source, rev = key
     context = module_owners(report["context"])
@@ -371,7 +401,7 @@ def write_run(output, path, report, inventory, published, registry):
         shard = None
         with ExitStack() as stack:
             aliases = {row["name"] for mod in planned for row in inventory[mod].get("duplicate_observations", ())}
-            resolve = resolver(key, context, env_names, planned, local_names, published, aliases)
+            resolve = resolver(key, context, env_names, planned, local_names, published, aliases, excluded)
             for row in rows(raw):
                 kind = row["record_type"]
                 if kind == "environment_owner":
@@ -405,7 +435,17 @@ def write_run(output, path, report, inventory, published, registry):
                         emit(rdf, module, V.formalModuleImports, target)
                         stats["dependencies"]["formalModuleImports"] += 1
                 elif kind == "formal_declaration":
-                    if local_names[row["name"]] == row["module"]:
+                    name = row["name"]
+                    if excluded.get((*key, name)) == row["module"]:
+                        alt = excluded_observation_iri(key, row["module"], name)
+                        if alt not in external:
+                            emit(rdf, alt, RDF.type, V.ExternalFormalReference)
+                            emit(rdf, alt, DCTERMS.identifier, Literal(name))
+                            emit(rdf, alt, V.formalReferenceStatus, Literal("excluded-conflicting-observation"))
+                            emit(rdf, alt, DCTERMS.isPartOf, module, PROVENANCE_GRAPH)
+                            external.add(alt)
+                        emit(rdf, alt, DCTERMS.identifier, Literal(digest_text(encoded(row))), PROVENANCE_GRAPH)
+                    elif local_names[name] == row["module"]:
                         write_declaration(row, rdf, text, module, resolve, external, stats)
                     else:
                         version = URIRef(revision_id(*key, row["name"]))
@@ -566,7 +606,7 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
         for key, (path, report) in sorted(runs.items())
     ]
     input_digest = digest_text(encoded([inputs, *[checksum(p) for p in
-        (Path(__file__), SOURCES, REVIEW, CANONICAL, CANONICAL_MAPPINGS, NOTICE, APACHE,
+        (Path(__file__), SOURCES, REVIEW, OBSERVATION_POLICY, CANONICAL, CANONICAL_MAPPINGS, NOTICE, APACHE,
          formal_semantics.DECISIONS, formal_semantics.EVIDENCE)]]))
     output.mkdir(parents=True, exist_ok=True)
     started = time.monotonic()
@@ -584,16 +624,21 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
     with tempfile.TemporaryDirectory(dir=output, prefix=".build-") as temp:
         stage = Path(temp) / "generation"
         stage.mkdir()
+        observations = read(OBSERVATION_POLICY)["decisions"]
+        collisions = {(r["source"], r["revision"], r["name"]): r for r in observations}
+        if len(collisions) != len(observations):
+            raise ValueError("Duplicate distinct observation decision")
+        excluded = {key: row["excluded_module"] for key, row in collisions.items()}
         with closing(sqlite3.connect(stage / "catalog.sqlite3")) as db:
             create_catalog(db)
-            inventories = {key: index_run(db, *record) for key, record in runs.items()}
+            inventories = {key: index_run(db, *record, collisions) for key, record in runs.items()}
             db.commit()
             indexed = time.monotonic()
             published = defaultdict(dict)
             for source, revision, name, module in db.execute("SELECT source,revision,name,module FROM declarations"):
                 published[(source, revision)][name] = module
             serialize_started = time.monotonic()
-            sources = [write_run(stage, *runs[key], inventories[key], published, registry)
+            sources = [write_run(stage, *runs[key], inventories[key], published, registry, excluded)
                        for key in sorted(runs)]
             serialized = time.monotonic()
             if require_complete and any(not row["complete"] for row in sources):
@@ -607,6 +652,9 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
             rights.append({"path": name, "sha256": checksum(stage / name)})
         manifest = {"contract": CONTRACT, "profile": PARTITION_PROFILE, "input_digest": input_digest,
                     "development_milestone": "1.1.0-rc.3",
+                    "canonical_binding": {"asserted_sha256": checksum(CANONICAL),
+                                          "source_alignments_sha256": checksum(CANONICAL_MAPPINGS),
+                                          "formal_review_sha256": checksum(formal_semantics.DECISIONS)},
                     "sources": sources, "navigation": navigation, "rights": rights,
                     "catalog": {"path": "catalog.sqlite3",
                                                     "sha256": checksum(stage / "catalog.sqlite3")}}
