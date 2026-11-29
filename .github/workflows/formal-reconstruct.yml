@@ -11,6 +11,9 @@ permissions:
 concurrency:
   group: formal-corpus-draft
   cancel-in-progress: false
+defaults:
+  run:
+    shell: bash
 jobs:
   primary-inventory:
     if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
@@ -18,7 +21,6 @@ jobs:
     timeout-minutes: 330
     env:
       LEAN_NUM_THREADS: '2'
-      MATHLIB_CACHE_DIR: ${{ runner.temp }}/formal-mathlib-cache
     steps:
       - uses: actions/checkout@v4
         with:
@@ -51,6 +53,7 @@ jobs:
       - name: Build the complete pinned CSLib, Mathlib and Batteries workspace
         run: |
           checkout="$RUNNER_TEMP/formal-cslib"
+          export MATHLIB_CACHE_DIR="$RUNNER_TEMP/formal-mathlib-cache"
           mkdir -p "$checkout" "$MATHLIB_CACHE_DIR"
           git -C "$checkout" init -q
           git -C "$checkout" fetch --depth=1 https://github.com/leanprover/cslib.git 22b39634cb3dc80d829683ad1f65c5680b722309

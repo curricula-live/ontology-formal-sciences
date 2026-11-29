@@ -121,7 +121,7 @@ def batch_groups(args, revision, selected, ready):
     profile = read(args.plan)["sources"][args.source]
     groups = [entry["modules"] for entry in profile["batches"] if entry["returncode"] == 0]
     listed = [module for group in groups for module in group]
-    if (profile["revision"] != revision or set(profile["eligible_modules"]) != set(selected)
+    if (profile["revision"] != revision or profile["eligible_modules"] != len(selected)
             or len(listed) != len(set(listed)) or set(listed) != set(ready) or set(ready) != set(selected)):
         raise ValueError(f"Compiled inventory differs from the extraction plan for {args.source}")
     return groups
