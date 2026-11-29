@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "dc976cbbc3c2bde1cc95a5be5f7e3fbd401564f9dd2c2e7e1e389ca8807ff8db",
+  "decisions_sha256": "c2dbeb53c090ef018153b81305660b7c7e179b8cbc24175606b4d311319d4402",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -780,6 +780,36 @@
       "source": "cslib",
       "statement": "∀ {α : Type} {l : Language α} {x y : List α},\n  l.homSyntacticMonoid { toList := x } = l.homSyntacticMonoid { toList := y } ↔ l.MyhillCongruence.eq x y",
       "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/SyntacticMonoid.lean"
+    },
+    {
+      "fingerprint": "a2828fee023d9926f6d909b07d2c61f4aaa70605a67eb75c1bd9f460c40b132d",
+      "kind": "theorem",
+      "module": "FormalConjectures.Millennium.PvsNP",
+      "name": "ComplexityTheory.NP_ne_coNP",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "ComplexityTheory.NP ≠ ComplexityTheory.coNP",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/PvsNP.lean#L53"
+    },
+    {
+      "fingerprint": "7e4b51d453996afc42ca8cee9999adb3c948dc584b0c2042a32429f4add7fcf9",
+      "kind": "theorem",
+      "module": "FormalConjectures.Millennium.PvsNP",
+      "name": "ComplexityTheory.P_eq_BPP",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "ComplexityTheory.P = ComplexityTheory.BPP",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/PvsNP.lean#L61"
+    },
+    {
+      "fingerprint": "d91f21f86a0dfcb210cf08fe00f62959aee7970bfddbff003156ff53068197cb",
+      "kind": "theorem",
+      "module": "FormalConjectures.Millennium.PvsNP",
+      "name": "ComplexityTheory.P_ne_NP",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "ComplexityTheory.P ≠ ComplexityTheory.NP",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/PvsNP.lean#L45"
     },
     {
       "fingerprint": "d6a27c8104f9b3640cdb892b69c42e23534f60abe7282ebcb54b2024fe911c4b",

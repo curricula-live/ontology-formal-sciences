@@ -3444,6 +3444,48 @@
         "ErrorCorrectingCodes.Codeword.singleton_bound"
       ],
       "role": "Result"
+    },
+    {
+      "alignment": "related",
+      "definition": "The conjecture that deterministic polynomial-time decision problems form a proper subset of problems with polynomial-time verifiable certificates.",
+      "domain": "computer-science",
+      "id": "p-versus-np-separation-conjecture",
+      "label": "P versus NP separation conjecture",
+      "parent": "computational-complexity-theory",
+      "rationale": "The registered upstream source marks this statement research open. Native inspection records a direct admission.",
+      "ref": [
+        "formal-conjectures",
+        "ComplexityTheory.P_ne_NP"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "The conjecture that NP differs from the class of complements of languages in NP.",
+      "domain": "computer-science",
+      "id": "np-versus-conp-separation-conjecture",
+      "label": "NP versus coNP separation conjecture",
+      "parent": "computational-complexity-theory",
+      "rationale": "The registered upstream source marks this statement research open. Native inspection records a direct admission.",
+      "ref": [
+        "formal-conjectures",
+        "ComplexityTheory.NP_ne_coNP"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "The conjecture that bounded-error randomized polynomial time decides exactly the same languages as deterministic polynomial time.",
+      "domain": "computer-science",
+      "id": "p-bpp-equality-conjecture",
+      "label": "P and BPP equality conjecture",
+      "parent": "computational-complexity-theory",
+      "rationale": "The registered upstream source marks this statement research open. Native inspection records a direct admission.",
+      "ref": [
+        "formal-conjectures",
+        "ComplexityTheory.P_eq_BPP"
+      ],
+      "role": "Problem"
     }
   ],
   "milestone": "1.1.0-rc.4",
