@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+from collections import deque
 import fcntl
 import hashlib
 import json
@@ -220,7 +221,9 @@ def extract(args) -> dict:
         subprocess.run([lean, "-DwarningAsError=true", "-o", scratch / "FormalExtract.olean",
                         extractor], env=env, cwd=scratch if extractor != EXTRACTOR else None,
                        check=True, timeout=180)
-        for group in groups:
+        pending = deque(groups)
+        while pending:
+            group = pending.popleft()
             plan = [args.source, revision, version, checksum(extractor), group, context]
             if plugin_pins:
                 plan.append(plugin_pins)
@@ -256,6 +259,11 @@ def extract(args) -> dict:
                 atomic_write(mark, batch)
             else:
                 staged.unlink(missing_ok=True)
+                if args.split_failed and len(group) > 1:
+                    middle = len(group) // 2
+                    pending.appendleft(group[middle:])
+                    pending.appendleft(group[:middle])
+                    continue
             report["batches"].append(batch)
             atomic_write(dest / "extraction.json", report)
             if snapshots and stats["returncode"] == 0:
@@ -288,6 +296,8 @@ def main():
     native.add_argument("--checkpoint-repository")
     native.add_argument("--checkpoint-commit")
     native.add_argument("--available", action="store_true")
+    native.add_argument("--split-failed", action="store_true",
+                        help="Retry a failed multi-module import as smaller batches")
     build_parser = commands.add_parser("build")
     build_parser.add_argument("--raw", type=Path, action="append", required=True)
     build_parser.add_argument("--output", type=Path, required=True)
@@ -307,7 +317,7 @@ def main():
     if args.command == "extract":
         if args.batch_size < 0:
             parser.error("batch size must be nonnegative")
-        if args.plan and (args.module or args.batch_size or args.available):
+        if args.plan and (args.module or args.batch_size or args.available or args.split_failed):
             parser.error("--plan requires a complete inventory and supplies its own batch boundaries")
         if bool(args.checkpoint_repository) != bool(args.checkpoint_commit):
             parser.error("Supply both checkpoint repository and commit")

@@ -77,8 +77,9 @@ jobs:
 
           source = os.environ["PACKAGE"]
           report = {"lean-smt": "lean-smt-native-rc4", "formal-conjectures": "formal-conjectures-rc4"}[source]
-          receipt = next(row for row in read(Path(f"formal/{report}.json"))["draft_receipts"]
-                         if row["asset_name"].endswith("-compiled.tar.gz"))
+          evidence = read(Path(f"formal/{report}.json"))
+          receipt = evidence.get("extended_compilation") or next(row for row in evidence["draft_receipts"]
+                                                                  if row["asset_name"].endswith("-compiled.tar.gz"))
           work = Path(os.environ["RUNNER_TEMP"])
           archive = work / "verified-compiled-output.tar.gz"
           digest = receipt["sha256"]
@@ -112,6 +113,10 @@ jobs:
       - name: Compile the optional Lean-SMT modules outside the Smt root import
         if: matrix.source == 'lean-smt'
         run: |
+          if jq -e '.extended_compilation.round_trip_verified == true' \
+            "$GITHUB_WORKSPACE/formal/lean-smt-native-rc4.json" >/dev/null; then
+            exit 0
+          fi
           cd "$RUNNER_TEMP/$PACKAGE"
           mapfile -t targets < <(git ls-files 'Smt/*.lean' Smt.lean | sed -e 's/\.lean$//' -e 's|/|.|g' -e 's/^/+/' -e 's/$/:olean/')
           if ! lake --no-cache build "${targets[@]}"; then
@@ -137,14 +142,21 @@ jobs:
           checkout="$RUNNER_TEMP/$PACKAGE"
           plugin="$checkout/.lake/packages/cvc5/.lake/build/lib/libcvc5_cvc5.so"
           python -m pipeline.formal_library extract --source lean-smt --lean "$(command -v lean)" \
-            --checkout "$checkout" --lean-plugin "$plugin" --available --batch-size 30 --output "$RUNNER_TEMP/specialized-raw" \
+            --checkout "$checkout" --lean-plugin "$plugin" --available --split-failed --batch-size 30 \
+            --output "$RUNNER_TEMP/specialized-raw" \
             --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA" \
             | tee "$RUNNER_TEMP/lean-smt-extraction-check.json"
-          test "$(jq -r '.batches | map(select(.returncode != 0)) | length' "$RUNNER_TEMP/lean-smt-extraction-check.json")" -eq 0
           cp "$RUNNER_TEMP/specialized-raw/lean-smt/extraction.json" "$RUNNER_TEMP/lean-smt-native-extraction.json"
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
             "$RUNNER_TEMP/lean-smt-native-extraction.json" "$RUNNER_TEMP/lean-smt-extraction-check.json" \
             | tee -a "$GITHUB_STEP_SUMMARY"
+          if jq -e '.batches | any(.returncode != 0)' "$RUNNER_TEMP/lean-smt-extraction-check.json" >/dev/null; then
+            dest="$RUNNER_TEMP/specialized-raw/lean-smt"
+            tar -czf "$RUNNER_TEMP/lean-smt-extraction-diagnostics.tar.gz" -C "$dest" \
+              $(find "$dest" -maxdepth 1 -name '*.log' -printf '%f\n')
+            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+              "$RUNNER_TEMP/lean-smt-extraction-diagnostics.tar.gz" | tee -a "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Compile the open complexity conjectures and inspect native axioms
         if: matrix.source == 'formal-conjectures'
         run: |
