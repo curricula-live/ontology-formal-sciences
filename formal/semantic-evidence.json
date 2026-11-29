@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "9aab4b3612c868a7dcc13d3548c37cd435fdb6991dc22f950f435d5d024e3e91",
+  "decisions_sha256": "dc976cbbc3c2bde1cc95a5be5f7e3fbd401564f9dd2c2e7e1e389ca8807ff8db",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -822,6 +822,46 @@
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/LawfulHashable.lean"
     },
     {
+      "fingerprint": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+      "kind": "definition",
+      "module": "Lean.Expr",
+      "name": "Lean.FVarIdHashSet",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "Type",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/lean/Lean/Expr.lean"
+    },
+    {
+      "fingerprint": "195e9bac5c44b50ebd7d48b8a037ba1e5f9000fe2ff2059178b0133af62c5a9d",
+      "kind": "abbreviation",
+      "module": "Init.Internal.Order.Basic",
+      "name": "Lean.Order.CCPO.toPartialOrder",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "{α : Sort u} → [self : Lean.Order.CCPO α] → Lean.Order.PartialOrder α",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/lean/Init/Internal/Order/Basic.lean"
+    },
+    {
+      "fingerprint": "c108df6f560cbb4e8d3eaf04f461ef911644006847bf4ff7986c6ead49091ebc",
+      "kind": "abbreviation",
+      "module": "Init.Internal.Order.Basic",
+      "name": "Lean.Order.CompleteLattice.toPartialOrder",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "{α : Sort u} → [self : Lean.Order.CompleteLattice α] → Lean.Order.PartialOrder α",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/lean/Init/Internal/Order/Basic.lean"
+    },
+    {
+      "fingerprint": "0a1aff78a6afa7108cf0be5ada991a62693f5dfa522dbf7d79f73abe2bc8f05b",
+      "kind": "inductive",
+      "module": "Init.Internal.Order.Basic",
+      "name": "Lean.Order.PartialOrder",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "Sort u → Sort (max 1 u)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/lean/Init/Internal/Order/Basic.lean"
+    },
+    {
       "fingerprint": "7ebba426fbaba6efe58121b7a17d811f41097c803e33ae95cf88fd347fc7d678",
       "kind": "theorem",
       "module": "Init.Data.List.Sort.Lemmas",
@@ -860,6 +900,16 @@
       "source": "lean-core",
       "statement": "Type u → Type v → Type (max u v)",
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Prelude.lean"
+    },
+    {
+      "fingerprint": "3457e0fa6bec7fedf71daee08544e7e2cefae6822affe8b5ddee1fbd315346de",
+      "kind": "inductive",
+      "module": "Init.Data.Order.Classes",
+      "name": "Std.IsPartialOrder",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "(α : Type u) → [LE α] → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/lean/Init/Data/Order/Classes.lean"
     },
     {
       "fingerprint": "9e8969d22819f03f1d6f2f80dddbdb6d671a7247b6238c053d017d3ccb75e3ae",
@@ -1822,6 +1872,36 @@
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
+      "fingerprint": "d1d4fd4a34173a5dcb69b7b2e8b511dc60cabad12dbde9f803f8a579efc243d5",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "0xp",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cA: class A\n|- ( (/) X. A ) = (/)",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "555c35a033b127a2dc9fb288881f9173279cffbdf3633dbab3d6eb7dd0297c4d",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "3xpexg",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cV: class V\nHypothesis cW: class W\n|- ( V e. W -> ( ( V X. V ) X. V ) e. _V )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "9c18762223043c78e32fc4b9b601c7413d0304b36884269ba9256bbe37fff5b2",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "3xpfi",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cV: class V\n|- ( V e. Fin -> ( ( V X. V ) X. V ) e. Fin )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
       "fingerprint": "5b842e566d86b1052741a0ebc3c6af46435661f1092daba8c622e248817f81f3",
       "kind": "theorem",
       "module": "Metamath.Set",
@@ -2032,6 +2112,16 @@
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
+      "fingerprint": "91151f16487b685755da32558fabb037a6d5bcdb0ebad0d23ff613aba52081ee",
+      "kind": "definition",
+      "module": "Metamath.Set",
+      "name": "df-vrmd",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis vi: setvar i\nHypothesis vj: setvar j\nDisjoint: i j\n|- varFMnd = ( i e. _V |-> ( j e. i |-> <\" j \"> ) )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
       "fingerprint": "d801002a23e2582fab2e42d3e36d894117114a940384bdf136e909a283c203ec",
       "kind": "definition",
       "module": "Metamath.Set",
@@ -2079,6 +2169,26 @@
       "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
       "source": "metamath-set-mm",
       "statement": "Hypothesis wph: wff ph\nHypothesis cA: class A\nHypothesis cB: class B\nHypothesis cC: class C\nHypothesis cF: class F\nHypothesis cG: class G\nHypothesis fco2d.1: |- ( ph -> G : A --> B )\nHypothesis fco2d.2: |- ( ph -> ( F |` B ) : B --> C )\n|- ( ph -> ( F o. G ) : A --> C )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "aef3c89c48788cc73feb83b51a6a3de20eb3fd80ba61dca04918cc7db3199c4e",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "frfi",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cA: class A\nHypothesis cR: class R\n|- ( ( R Po A /\\ A e. Fin ) -> R Fr A )",
+      "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "9b4e90062f37a78cc37f84665be9d5c527b05ec615ce34ca34b22295df2bdb18",
+      "kind": "theorem",
+      "module": "Metamath.Set",
+      "name": "frmdmnd",
+      "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+      "source": "metamath-set-mm",
+      "statement": "Hypothesis cI: class I\nHypothesis cM: class M\nHypothesis cV: class V\nHypothesis frmdmnd.m: |- M = ( freeMnd ` I )\n|- ( I e. V -> M e. Mnd )",
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
@@ -2304,10 +2414,12 @@
   ],
   "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
   "supplemental_generations": [
+    "0276872bf6c4beb6723669f2d403b88e2aa02b9bbef9f57292522084ed40846d",
     "47423c182b0ed641a4ff8ccd49f9cee9f0310bc07a4972a23c20888ce8b306a3",
     "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492",
     "6512e8a346f91f7793cfb797471dd9ec344820bbfc492a829cd6079e4dd67406",
     "84a9f0ce0da356900c049666d36da6c356baecc7a7356e7edc655cea00911cc5",
+    "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
     "bc98b2d191b1d7a47fd2341a9f0c896116211fd5f8de6915e00ff01f20327511",
     "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
   ]

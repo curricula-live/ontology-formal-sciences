@@ -1,0 +1,665 @@
+{
+  "canonical_sha256": "d3e74a64356d74c90e4920c578c877509e6856f45bf60879c33ce51b90f65385",
+  "cases": [
+    {
+      "baseline": [
+        {
+          "documentation": "Binary search for an element equivalent to `k` in the sorted array `as`. Returns the element from\nthe array, if it is found, or `none` otherwise.\n\nThe array `as` must be sorted according to the comparison operator `lt`, which should be a total\norder.\n\nThe optional parameters `lo` and `hi` determine the region of the array indices to be searched. Both\nare inclusive, and default to searching the entire array.",
+          "fingerprint": "f811707bf2cb8912a58bc214de6c9bf4de0b719affe78407f9b3717bfa2ee121",
+          "kind": "definition",
+          "module": "Init.Data.Array.BinSearch",
+          "name": "Array.binSearch",
+          "review_state": "reviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "Existing review: executable search over a sorted array and bounded index range.",
+          "score": 7,
+          "source": "lean-core",
+          "statement": "{α : Type} → (as : Array α) → α → (α → α → Bool) → optParam Nat 0 → optParam Nat (as.size - 1) → Option α",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "Binary search for an element equivalent to `k` in the sorted array `as`. Returns `true` if the\nelement is found, or `false` otherwise.\n\nThe array `as` must be sorted according to the comparison operator `lt`, which should be a total\norder.\n\nThe optional parameters `lo` and `hi` determine the region of the array indices to be searched. Both\nare inclusive, and default to searching the entire array.",
+          "fingerprint": "6f26bec3eafc105a05f75502d19336af06e073e31aa101819e140da9f980af5b",
+          "kind": "definition",
+          "module": "Init.Data.Array.BinSearch",
+          "name": "Array.binSearchContains",
+          "review_state": "reviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "Existing review: membership variant over a sorted array range.",
+          "score": 7,
+          "source": "lean-core",
+          "statement": "{α : Type} → (as : Array α) → α → (α → α → Bool) → optParam Nat 0 → optParam Nat (as.size - 1) → Bool",
+          "verdict": "scoped"
+        }
+      ],
+      "concept": "binary-search",
+      "label": "Binary search",
+      "revised": [
+        {
+          "documentation": "Binary search for an element equivalent to `k` in the sorted array `as`. Returns the element from\nthe array, if it is found, or `none` otherwise.\n\nThe array `as` must be sorted according to the comparison operator `lt`, which should be a total\norder.\n\nThe optional parameters `lo` and `hi` determine the region of the array indices to be searched. Both\nare inclusive, and default to searching the entire array.",
+          "fingerprint": "f811707bf2cb8912a58bc214de6c9bf4de0b719affe78407f9b3717bfa2ee121",
+          "kind": "definition",
+          "module": "Init.Data.Array.BinSearch",
+          "name": "Array.binSearch",
+          "review_state": "reviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "Existing review: executable search over a sorted array and bounded index range.",
+          "score": 9,
+          "source": "lean-core",
+          "statement": "{α : Type} → (as : Array α) → α → (α → α → Bool) → optParam Nat 0 → optParam Nat (as.size - 1) → Option α",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "Binary search for an element equivalent to `k` in the sorted array `as`. Returns `true` if the\nelement is found, or `false` otherwise.\n\nThe array `as` must be sorted according to the comparison operator `lt`, which should be a total\norder.\n\nThe optional parameters `lo` and `hi` determine the region of the array indices to be searched. Both\nare inclusive, and default to searching the entire array.",
+          "fingerprint": "6f26bec3eafc105a05f75502d19336af06e073e31aa101819e140da9f980af5b",
+          "kind": "definition",
+          "module": "Init.Data.Array.BinSearch",
+          "name": "Array.binSearchContains",
+          "review_state": "reviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "Existing review: membership variant over a sorted array range.",
+          "score": 9,
+          "source": "lean-core",
+          "statement": "{α : Type} → (as : Array α) → α → (α → α → Bool) → optParam Nat 0 → optParam Nat (as.size - 1) → Bool",
+          "verdict": "scoped"
+        }
+      ],
+      "stratum": "algorithms-and-data-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "binary-heap",
+      "label": "Binary heap",
+      "revised": [],
+      "stratum": "algorithms-and-data-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "hash-table",
+      "label": "Hash table",
+      "revised": [
+        {
+          "documentation": "Hash maps.\n\nThis is a simple separate-chaining hash table. The data of the hash map consists of a cached size\nand an array of buckets, where each bucket is a linked list of key-value pairs. The number of buckets\nis always a power of two. The hash map doubles its size upon inserting an element such that the\nnumber of elements is more than 75% of the number of buckets.\n\nThe hash table is backed by an `Array`. Users should make sure that the hash map is used linearly to\navoid expensive copies.\n\nThe hash map uses `==` (provided by the `BEq` typeclass) to compare keys and `hash` (provided by\nthe `Hashable` typeclass) to hash them. To ensure that the operations behave as expected, `==`\nshould be an equivalence relation and `a == b` should imply `hash a = hash b` (see also the\n`EquivBEq` and `LawfulHashable` typeclasses). Both of these conditions are automatic if the BEq\ninstance is lawful, i.e., if `a == b` implies `a = b`.\n\nThese hash maps contain a bundled well-formedness invariant, which means that they cannot\nbe used in nested inductive types. For these use cases, `Std.Data.HashMap.Raw` and\n`Std.Data.HashMap.Raw.WF` unbundle the invariant from the hash map. When in doubt, prefer\n`HashMap` over `HashMap.Raw`.\n\nDependent hash maps, in which keys may occur in their values' types, are available as\n`Std.Data.DHashMap`.",
+          "fingerprint": "41c166843934a367f2f7733250aae7ec4f03c42426cdef6c7573fc6f8ae37d73",
+          "kind": "inductive",
+          "module": "Std.Data.HashMap.Basic",
+          "name": "Std.HashMap",
+          "review_state": "reviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "Existing review: finite hash-map specialization using separate chaining.",
+          "score": 9,
+          "source": "lean-std",
+          "statement": "(α : Type u) → Type v → [BEq α] → [Hashable α] → Type (max u v)",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "Hash sets.\n\nThis is a simple separate-chaining hash table. The data of the hash set consists of a cached size\nand an array of buckets, where each bucket is a linked list of keys. The number of buckets\nis always a power of two. The hash set doubles its size upon inserting an element such that the\nnumber of elements is more than 75% of the number of buckets.\n\nThe hash table is backed by an `Array`. Users should make sure that the hash set is used linearly to\navoid expensive copies.\n\nThe hash set uses `==` (provided by the `BEq` typeclass) to compare elements and `hash` (provided by\nthe `Hashable` typeclass) to hash them. To ensure that the operations behave as expected, `==`\nshould be an equivalence relation and `a == b` should imply `hash a = hash b` (see also the\n`EquivBEq` and `LawfulHashable` typeclasses). Both of these conditions are automatic if the BEq\ninstance is lawful, i.e., if `a == b` implies `a = b`.\n\nThese hash sets contain a bundled well-formedness invariant, which means that they cannot\nbe used in nested inductive types. For these use cases, `Std.Data.HashSet.Raw` and\n`Std.Data.HashSet.Raw.WF` unbundle the invariant from the hash set. When in doubt, prefer\n`HashSet` over `HashSet.Raw`.",
+          "fingerprint": "c16bb9862277082458c07d731d305aa39184e23fcb3f4c112be611486b03182d",
+          "kind": "inductive",
+          "module": "Std.Data.HashSet.Basic",
+          "name": "Std.HashSet",
+          "review_state": "reviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "Existing review: a separate-chaining hash set.",
+          "score": 9,
+          "source": "lean-std",
+          "statement": "(α : Type u) → [BEq α] → [Hashable α] → Type u",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "A set of unique free variable identifiers implemented using hashtables.\nHashtables are faster than red-black trees if they are used linearly.\nThey are not persistent data-structures.",
+          "fingerprint": "baaddf70fb5d432b8bd948ef91d6f910124a6d138edae4d5f000c4610ddc8eae",
+          "kind": "definition",
+          "module": "Lean.Expr",
+          "name": "Lean.FVarIdHashSet",
+          "review_state": "unreviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "A specialized table-backed set for unique free variable identifiers.",
+          "score": 6,
+          "source": "lean-core",
+          "statement": "Type",
+          "verdict": "scoped"
+        }
+      ],
+      "stratum": "algorithms-and-data-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "disjoint-set-data-structure",
+      "label": "Disjoint-set data structure",
+      "revised": [],
+      "stratum": "algorithms-and-data-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "kruskal-s-algorithm",
+      "label": "Kruskal's algorithm",
+      "revised": [
+        {
+          "documentation": null,
+          "fingerprint": "74982ddc6e51c8ed347725d8ebecfd5ae9dd8cb56040d6efdf9a2ab161355d14",
+          "kind": "definition",
+          "module": "TCSlib.GraphTheory.Kruskal.Basic",
+          "name": "Kruskal.kruskal",
+          "review_state": "reviewed",
+          "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+          "scope": "Existing review: executable list algorithm on finitely indexed, natural-weight edges.",
+          "score": 8,
+          "source": "tcslib",
+          "statement": "(n : ℕ) → List (Kruskal.WEdge n) → List (Kruskal.WEdge n)",
+          "verdict": "scoped"
+        }
+      ],
+      "stratum": "algorithms-and-data-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "comparison-sorting-lower-bound",
+      "label": "Worst-case comparison lower bound for sorting",
+      "revised": [],
+      "stratum": "algorithms-and-data-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "binary-decision-diagram",
+      "label": "Binary decision diagram",
+      "revised": [],
+      "stratum": "computation-and-systems"
+    },
+    {
+      "baseline": [],
+      "concept": "causal-consistency",
+      "label": "Causal consistency",
+      "revised": [],
+      "stratum": "computation-and-systems"
+    },
+    {
+      "baseline": [],
+      "concept": "finite-automaton",
+      "label": "Finite automaton",
+      "revised": [],
+      "stratum": "computation-and-systems"
+    },
+    {
+      "baseline": [],
+      "concept": "np-completeness",
+      "label": "NP-completeness",
+      "revised": [],
+      "stratum": "computation-and-systems"
+    },
+    {
+      "baseline": [],
+      "concept": "pushdown-automaton",
+      "label": "Pushdown automaton",
+      "revised": [],
+      "stratum": "computation-and-systems"
+    },
+    {
+      "baseline": [
+        {
+          "documentation": "**Singleton bound**: every code of block-length `n` and minimum distance `d` has at most\n`|α|^(n - d + 1)` codewords.\n\nProof sketch: project each codeword onto its first `n - d + 1` coordinates.\nTwo distinct codewords in `C` must have distinct projections (otherwise their distance\nwould be less than `d`), so `|C|` is at most the number of possible projections. ",
+          "fingerprint": "6a32d3788c33444d8c6be182fe0b598e13ee718dff5f7a8583ef47a9dbd20e32",
+          "kind": "theorem",
+          "module": "TCSlib.ErrorCorrectingCodes.SingletonBound",
+          "name": "ErrorCorrectingCodes.Codeword.singleton_bound",
+          "review_state": "unreviewed",
+          "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+          "scope": "Existing review: requires an attained minimum distance over a finite nontrivial field.",
+          "score": 12,
+          "source": "tcslib",
+          "statement": "∀ {α : Type u_1} [inst : Fintype α] [Nonempty α] [inst_2 : DecidableEq α] [Field α] {n : ℕ}\n  (C : ErrorCorrectingCodes.Codeword.Code n α) (d : ℕ),\n  ErrorCorrectingCodes.Codeword.distance C d → Nontrivial α → Finset.card C ≤ Fintype.card α ^ (n - d + 1)",
+          "verdict": "scoped"
+        }
+      ],
+      "concept": "singleton-bound",
+      "label": "Singleton bound",
+      "revised": [
+        {
+          "documentation": "**Singleton bound**: every code of block-length `n` and minimum distance `d` has at most\n`|α|^(n - d + 1)` codewords.\n\nProof sketch: project each codeword onto its first `n - d + 1` coordinates.\nTwo distinct codewords in `C` must have distinct projections (otherwise their distance\nwould be less than `d`), so `|C|` is at most the number of possible projections. ",
+          "fingerprint": "6a32d3788c33444d8c6be182fe0b598e13ee718dff5f7a8583ef47a9dbd20e32",
+          "kind": "theorem",
+          "module": "TCSlib.ErrorCorrectingCodes.SingletonBound",
+          "name": "ErrorCorrectingCodes.Codeword.singleton_bound",
+          "review_state": "unreviewed",
+          "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+          "scope": "Existing review: requires an attained minimum distance over a finite nontrivial field.",
+          "score": 12,
+          "source": "tcslib",
+          "statement": "∀ {α : Type u_1} [inst : Fintype α] [Nonempty α] [inst_2 : DecidableEq α] [Field α] {n : ℕ}\n  (C : ErrorCorrectingCodes.Codeword.Code n α) (d : ℕ),\n  ErrorCorrectingCodes.Codeword.distance C d → Nontrivial α → Finset.card C ≤ Fintype.card α ^ (n - d + 1)",
+          "verdict": "scoped"
+        }
+      ],
+      "stratum": "computation-and-systems"
+    },
+    {
+      "baseline": [
+        {
+          "documentation": "The Cartesian product with the empty set is empty. Part of Theorem 3.13(ii) of [Monk1] p. 37. (Contributed by NM, 4-Jul-1994.)",
+          "fingerprint": "d1d4fd4a34173a5dcb69b7b2e8b511dc60cabad12dbde9f803f8a579efc243d5",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "0xp",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "ZFC theorem that a product with the empty set as its first factor is empty.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cA: class A\n|- ( (/) X. A ) = (/)",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "The Cartesian product of three sets is a set. (Contributed by Alexander van der Vekens, 21-Feb-2018.)",
+          "fingerprint": "555c35a033b127a2dc9fb288881f9173279cffbdf3633dbab3d6eb7dd0297c4d",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "3xpexg",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "ZFC theorem that the iterated product of three sets is a set.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cV: class V\nHypothesis cW: class W\n|- ( V e. W -> ( ( V X. V ) X. V ) e. _V )",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "The Cartesian product of three finite sets is a finite set. (Contributed by Alexander van der Vekens, 11-Mar-2018.)",
+          "fingerprint": "9c18762223043c78e32fc4b9b601c7413d0304b36884269ba9256bbe37fff5b2",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "3xpfi",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "The three factors are copies of one arbitrary finite set. The theorem establishes finiteness of the iterated product.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cV: class V\n|- ( V e. Fin -> ( ( V X. V ) X. V ) e. Fin )",
+          "verdict": "scoped"
+        }
+      ],
+      "concept": "cartesian-product",
+      "label": "Cartesian product",
+      "revised": [
+        {
+          "documentation": "The Cartesian product with the empty set is empty. Part of Theorem 3.13(ii) of [Monk1] p. 37. (Contributed by NM, 4-Jul-1994.)",
+          "fingerprint": "d1d4fd4a34173a5dcb69b7b2e8b511dc60cabad12dbde9f803f8a579efc243d5",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "0xp",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "ZFC theorem that a product with the empty set as its first factor is empty.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cA: class A\n|- ( (/) X. A ) = (/)",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "The Cartesian product of three sets is a set. (Contributed by Alexander van der Vekens, 21-Feb-2018.)",
+          "fingerprint": "555c35a033b127a2dc9fb288881f9173279cffbdf3633dbab3d6eb7dd0297c4d",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "3xpexg",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "ZFC theorem that the iterated product of three sets is a set.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cV: class V\nHypothesis cW: class W\n|- ( V e. W -> ( ( V X. V ) X. V ) e. _V )",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "The Cartesian product of three finite sets is a finite set. (Contributed by Alexander van der Vekens, 11-Mar-2018.)",
+          "fingerprint": "9c18762223043c78e32fc4b9b601c7413d0304b36884269ba9256bbe37fff5b2",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "3xpfi",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "The three factors are copies of one arbitrary finite set. The theorem establishes finiteness of the iterated product.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cV: class V\n|- ( V e. Fin -> ( ( V X. V ) X. V ) e. Fin )",
+          "verdict": "scoped"
+        }
+      ],
+      "stratum": "algebra-and-discrete-mathematics"
+    },
+    {
+      "baseline": [],
+      "concept": "monoid",
+      "label": "Monoid",
+      "revised": [],
+      "stratum": "algebra-and-discrete-mathematics"
+    },
+    {
+      "baseline": [
+        {
+          "documentation": null,
+          "fingerprint": "195e9bac5c44b50ebd7d48b8a037ba1e5f9000fe2ff2059178b0133af62c5a9d",
+          "kind": "abbreviation",
+          "module": "Init.Internal.Order.Basic",
+          "name": "Lean.Order.CCPO.toPartialOrder",
+          "review_state": "unreviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "The abbreviation obtains an already existing partial order instance from a chain-complete partial order.",
+          "score": 9,
+          "source": "lean-core",
+          "statement": "{α : Sort u} → [self : Lean.Order.CCPO α] → Lean.Order.PartialOrder α",
+          "verdict": "rejected"
+        },
+        {
+          "documentation": null,
+          "fingerprint": "c108df6f560cbb4e8d3eaf04f461ef911644006847bf4ff7986c6ead49091ebc",
+          "kind": "abbreviation",
+          "module": "Init.Internal.Order.Basic",
+          "name": "Lean.Order.CompleteLattice.toPartialOrder",
+          "review_state": "unreviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "The abbreviation obtains an already existing partial order instance from a complete lattice.",
+          "score": 9,
+          "source": "lean-core",
+          "statement": "{α : Sort u} → [self : Lean.Order.CompleteLattice α] → Lean.Order.PartialOrder α",
+          "verdict": "rejected"
+        },
+        {
+          "documentation": "A partial order is a reflexive, transitive and antisymmetric relation.\n\nThis is intended to be used in the construction of `partial_fixpoint`, and not meant to be used otherwise.",
+          "fingerprint": "0a1aff78a6afa7108cf0be5ada991a62693f5dfa522dbf7d79f73abe2bc8f05b",
+          "kind": "inductive",
+          "module": "Init.Internal.Order.Basic",
+          "name": "Lean.Order.PartialOrder",
+          "review_state": "unreviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "The bundled Lean class axiomatizes partial order on a Sort for use by partial_fixpoint.",
+          "score": 9,
+          "source": "lean-core",
+          "statement": "Sort u → Sort (max 1 u)",
+          "verdict": "scoped"
+        }
+      ],
+      "concept": "partial-order",
+      "label": "Partial order",
+      "revised": [
+        {
+          "documentation": "A partial order is a reflexive, transitive and antisymmetric relation.\n\nThis is intended to be used in the construction of `partial_fixpoint`, and not meant to be used otherwise.",
+          "fingerprint": "0a1aff78a6afa7108cf0be5ada991a62693f5dfa522dbf7d79f73abe2bc8f05b",
+          "kind": "inductive",
+          "module": "Init.Internal.Order.Basic",
+          "name": "Lean.Order.PartialOrder",
+          "review_state": "unreviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "The bundled Lean class axiomatizes partial order on a Sort for use by partial_fixpoint.",
+          "score": 9,
+          "source": "lean-core",
+          "statement": "Sort u → Sort (max 1 u)",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "This typeclass states that the order structure on `α`, represented by an `LE α` instance,\nis a partial order.\nIn other words, the less-or-equal relation is reflexive, transitive and antisymmetric.",
+          "fingerprint": "3457e0fa6bec7fedf71daee08544e7e2cefae6822affe8b5ddee1fbd315346de",
+          "kind": "inductive",
+          "module": "Init.Data.Order.Classes",
+          "name": "Std.IsPartialOrder",
+          "review_state": "unreviewed",
+          "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+          "scope": "A property of a supplied less-than-or-equal relation requiring reflexivity, transitivity and antisymmetry.",
+          "score": 9,
+          "source": "lean-core",
+          "statement": "(α : Type u) → [LE α] → Prop",
+          "verdict": "scoped"
+        },
+        {
+          "documentation": "A partial order is well-founded on a finite set. (Contributed by Jeff Madsen, 18-Jun-2010.) (Proof shortened by Mario Carneiro, 29-Jan-2014.)",
+          "fingerprint": "aef3c89c48788cc73feb83b51a6a3de20eb3fd80ba61dca04918cc7db3199c4e",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "frfi",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "In set.mm a partial order on a finite set is founded. The result is a finite-set property.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cA: class A\nHypothesis cR: class R\n|- ( ( R Po A /\\ A e. Fin ) -> R Fr A )",
+          "verdict": "scoped"
+        }
+      ],
+      "stratum": "algebra-and-discrete-mathematics"
+    },
+    {
+      "baseline": [],
+      "concept": "adjacency-matrix",
+      "label": "Adjacency matrix",
+      "revised": [],
+      "stratum": "algebra-and-discrete-mathematics"
+    },
+    {
+      "baseline": [
+        {
+          "documentation": "Define a free monoid over a set ` i ` of generators, defined as the set of finite strings on ` I ` with the operation of concatenation. (Contributed by Mario Carneiro, 27-Sep-2015.)",
+          "fingerprint": "460290fe175c6b9c3d80076e4664bc296a6f6d0def36c2db8dbb2d3ccb886e86",
+          "kind": "definition",
+          "module": "Metamath.Set",
+          "name": "df-frmd",
+          "review_state": "reviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "Existing review: defines a monoid on strings over the generators with concatenation as the operation.",
+          "score": 8,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis vi: setvar i\n|- freeMnd = ( i e. _V |-> { <. ( Base ` ndx ) , Word i >. , <. ( +g ` ndx ) , ( ++ |` ( Word i X. Word i ) ) >. } )",
+          "verdict": "direct"
+        },
+        {
+          "documentation": "Define a free monoid over a set ` i ` of generators, defined as the set of finite strings on ` I ` with the operation of concatenation. (Contributed by Mario Carneiro, 27-Sep-2015.)",
+          "fingerprint": "91151f16487b685755da32558fabb037a6d5bcdb0ebad0d23ff613aba52081ee",
+          "kind": "definition",
+          "module": "Metamath.Set",
+          "name": "df-vrmd",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "The formula defines the generator map into singleton words. The documentation describes the surrounding free monoid construction.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis vi: setvar i\nHypothesis vj: setvar j\nDisjoint: i j\n|- varFMnd = ( i e. _V |-> ( j e. i |-> <\" j \"> ) )",
+          "verdict": "rejected"
+        },
+        {
+          "documentation": "A free monoid is a monoid. (Contributed by Mario Carneiro, 27-Sep-2015.) (Revised by Mario Carneiro, 27-Feb-2016.)",
+          "fingerprint": "9b4e90062f37a78cc37f84665be9d5c527b05ec615ce34ca34b22295df2bdb18",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "frmdmnd",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "ZFC theorem that the free monoid construction gives a monoid for every set of generators.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cI: class I\nHypothesis cM: class M\nHypothesis cV: class V\nHypothesis frmdmnd.m: |- M = ( freeMnd ` I )\n|- ( I e. V -> M e. Mnd )",
+          "verdict": "scoped"
+        }
+      ],
+      "concept": "free-monoid",
+      "label": "Free monoid",
+      "revised": [
+        {
+          "documentation": "Define a free monoid over a set ` i ` of generators, defined as the set of finite strings on ` I ` with the operation of concatenation. (Contributed by Mario Carneiro, 27-Sep-2015.)",
+          "fingerprint": "460290fe175c6b9c3d80076e4664bc296a6f6d0def36c2db8dbb2d3ccb886e86",
+          "kind": "definition",
+          "module": "Metamath.Set",
+          "name": "df-frmd",
+          "review_state": "reviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "Existing review: defines a monoid on strings over the generators with concatenation as the operation.",
+          "score": 8,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis vi: setvar i\n|- freeMnd = ( i e. _V |-> { <. ( Base ` ndx ) , Word i >. , <. ( +g ` ndx ) , ( ++ |` ( Word i X. Word i ) ) >. } )",
+          "verdict": "direct"
+        },
+        {
+          "documentation": "Define a free monoid over a set ` i ` of generators, defined as the set of finite strings on ` I ` with the operation of concatenation. (Contributed by Mario Carneiro, 27-Sep-2015.)",
+          "fingerprint": "91151f16487b685755da32558fabb037a6d5bcdb0ebad0d23ff613aba52081ee",
+          "kind": "definition",
+          "module": "Metamath.Set",
+          "name": "df-vrmd",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "The formula defines the generator map into singleton words. The documentation describes the surrounding free monoid construction.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis vi: setvar i\nHypothesis vj: setvar j\nDisjoint: i j\n|- varFMnd = ( i e. _V |-> ( j e. i |-> <\" j \"> ) )",
+          "verdict": "rejected"
+        },
+        {
+          "documentation": "A free monoid is a monoid. (Contributed by Mario Carneiro, 27-Sep-2015.) (Revised by Mario Carneiro, 27-Feb-2016.)",
+          "fingerprint": "9b4e90062f37a78cc37f84665be9d5c527b05ec615ce34ca34b22295df2bdb18",
+          "kind": "theorem",
+          "module": "Metamath.Set",
+          "name": "frmdmnd",
+          "review_state": "unreviewed",
+          "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+          "scope": "ZFC theorem that the free monoid construction gives a monoid for every set of generators.",
+          "score": 7,
+          "source": "metamath-set-mm",
+          "statement": "Hypothesis cI: class I\nHypothesis cM: class M\nHypothesis cV: class V\nHypothesis frmdmnd.m: |- M = ( freeMnd ` I )\n|- ( I e. V -> M e. Mnd )",
+          "verdict": "scoped"
+        }
+      ],
+      "stratum": "algebra-and-discrete-mathematics"
+    },
+    {
+      "baseline": [],
+      "concept": "ontomath-pro-e2171",
+      "label": "Permutation group",
+      "revised": [],
+      "stratum": "algebra-and-discrete-mathematics"
+    },
+    {
+      "baseline": [],
+      "concept": "euler-characteristic",
+      "label": "Euler characteristic",
+      "revised": [],
+      "stratum": "analysis-and-mathematical-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "unique-factorization-monoid",
+      "label": "Unique factorization monoid",
+      "revised": [],
+      "stratum": "analysis-and-mathematical-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "ontomath-pro-e1562",
+      "label": "Hamming metric",
+      "revised": [],
+      "stratum": "analysis-and-mathematical-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "ontomath-pro-e1519",
+      "label": "Convex function",
+      "revised": [],
+      "stratum": "analysis-and-mathematical-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "additive-commutative-monoid",
+      "label": "Additive commutative monoid",
+      "revised": [],
+      "stratum": "analysis-and-mathematical-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "multiplicative-monoid-action",
+      "label": "Multiplicative monoid action",
+      "revised": [],
+      "stratum": "analysis-and-mathematical-structures"
+    },
+    {
+      "baseline": [],
+      "concept": "unification",
+      "label": "Unification",
+      "revised": [],
+      "stratum": "logic-and-automated-reasoning"
+    },
+    {
+      "baseline": [],
+      "concept": "lrat-certificate-checking",
+      "label": "LRAT certificate checking",
+      "revised": [],
+      "stratum": "logic-and-automated-reasoning"
+    },
+    {
+      "baseline": [],
+      "concept": "rewriting-confluence",
+      "label": "Confluence (term rewriting)",
+      "revised": [],
+      "stratum": "logic-and-automated-reasoning"
+    },
+    {
+      "baseline": [],
+      "concept": "satisfiability-modulo-theories",
+      "label": "Satisfiability modulo theories",
+      "revised": [],
+      "stratum": "logic-and-automated-reasoning"
+    },
+    {
+      "baseline": [],
+      "concept": "bernoulli-distribution",
+      "label": "Bernoulli distribution",
+      "revised": [],
+      "stratum": "probability-and-statistics"
+    },
+    {
+      "baseline": [],
+      "concept": "ontomath-pro-e1856",
+      "label": "Central limit theorem",
+      "revised": [],
+      "stratum": "probability-and-statistics"
+    },
+    {
+      "baseline": [],
+      "concept": "stato-0000612",
+      "label": "Goodman and Kruskal's gamma",
+      "revised": [],
+      "stratum": "probability-and-statistics"
+    },
+    {
+      "baseline": [],
+      "concept": "stato-0000094",
+      "label": "Kruskal–Wallis test",
+      "revised": [],
+      "stratum": "probability-and-statistics"
+    }
+  ],
+  "generations": [
+    "0276872bf6c4beb6723669f2d403b88e2aa02b9bbef9f57292522084ed40846d",
+    "47423c182b0ed641a4ff8ccd49f9cee9f0310bc07a4972a23c20888ce8b306a3",
+    "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60"
+  ],
+  "metrics": {
+    "baseline": {
+      "no_ranked_candidate": 27,
+      "queries": 32,
+      "top_direct": 1,
+      "top_rejected": 1,
+      "top_scoped": 3,
+      "witness_direct": 1,
+      "witness_rejected": 3,
+      "witness_scoped": 8,
+      "witnesses": 12
+    },
+    "revised": {
+      "no_ranked_candidate": 25,
+      "queries": 32,
+      "top_direct": 1,
+      "top_scoped": 6,
+      "witness_direct": 1,
+      "witness_rejected": 1,
+      "witness_scoped": 14,
+      "witnesses": 16
+    }
+  },
+  "profile_sha256": "0eb69943ae6019ede5565bbcbeafd8ec15d2376898e569f37e69cc74303f1291",
+  "promoted": 8,
+  "rejected": 3,
+  "scope": "Fixed diagnostic cohort on complete bundled Lean catalogs, recovered Metamath and Lean-SMT, and selected TCSlib. Aliases and conversion penalty were tuned against this cohort."
+}

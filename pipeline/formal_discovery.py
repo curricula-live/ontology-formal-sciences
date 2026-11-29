@@ -17,11 +17,21 @@ from pipeline.formal_partitions import (CANONICAL, CANONICAL_MAPPINGS, Compresse
 
 STOP = frozenset("a an and by for in is of on or the to with that this its each be are".split())
 GENERATED = re.compile(r"^(inst[A-Z]|mk$|rec(On)?$|casesOn$|noConfusion|injEq$|match_|_aux|coe$|«)")
+CONVERSION = re.compile(r"^to[A-Z_]")
 ENGINEERING = {"elab", "meta", "parser", "syntax", "tactic", "widget", "linter", "server", "pretty"}
 RELATION_HINTS = {V.uses, V.requiresPremise, V.guarantees, V.hasProperty, V.implementsAlgorithm}
 SCOPE_SIGNALS = {
     "rewriting": {"redex", "reduction", "rewriting", "transgen"},
     "statistical": {"measure", "distribution", "likelihood", "random", "variance"},
+}
+# Common source spellings and specialized implementations that merit candidate review.
+SOURCE_ALIASES = {
+    "binary-search": ("bin search", "bin search contains"),
+    "disjoint-set-data-structure": ("union find",),
+    "finite-automaton": ("dfa", "nfa"),
+    "hash-table": ("hash map", "hash set"),
+    "kruskal-s-algorithm": ("kruskal",),
+    "lrat-certificate-checking": ("lrat checker", "check lrat"),
 }
 
 
@@ -49,7 +59,7 @@ def label_variants(label):
         yield tokens(bare), tokens(scope)
 
 
-def score(alias, leaf, qualified, opening, signature, context, role, group):
+def score(alias, leaf, qualified, opening, signature, context, role, group, *, conversion=False):
     phrase = " " + " ".join(alias) + " "
     if alias == leaf:
         rank = 9 if len(alias) > 1 else 6
@@ -68,6 +78,8 @@ def score(alias, leaf, qualified, opening, signature, context, role, group):
         rank += 1
     if role & {"Model", "Structure"} and group == "structure":
         rank += 1
+    if conversion and not {"conversion", "coercion"}.intersection(alias):
+        rank -= 3
     return rank
 
 
@@ -120,6 +132,7 @@ def search(corpus, output, per_concept=8):
         labels = {variant for pred in (SKOS.prefLabel, SKOS.altLabel)
                   for x in graph.objects(subject, pred) if x.language in {None, "en"}
                   for variant in label_variants(x)}
+        labels.update((tokens(alias), ()) for alias in SOURCE_ALIASES.get(cid, ()))
         parent_words = {t for p in graph.objects(subject, SKOS.broader)
                         for l in graph.objects(p, SKOS.prefLabel) for t in tokens(str(l))}
         role = {str(r).removeprefix(str(V)) for r in graph.objects(subject, V.hasScientificRole)}
@@ -159,7 +172,9 @@ def search(corpus, output, per_concept=8):
             if group is None:
                 continue
             eligible[s] += 1
-            qualified, leaf = tokens(name), tokens(name.rsplit(".", 1)[-1])
+            basename = name.rsplit(".", 1)[-1]
+            qualified, leaf = tokens(name), tokens(basename)
+            conversion = bool(CONVERSION.match(basename))
             doc_words = tokens(doc[:240]) if doc else ()
             opening = " " + " ".join(doc_words) + " "
             match, indirect = {}, {}
@@ -178,7 +193,7 @@ def search(corpus, output, per_concept=8):
                                 indirect.setdefault(cid, set()).update(evidence)
                             continue
                     rank = score(alias, leaf, qualified, opening, signature, concepts[cid]["context"],
-                                 set(concepts[cid]["roles"]), group)
+                                 set(concepts[cid]["roles"]), group, conversion=conversion)
                     if rank >= 6:
                         match[cid] = max(rank, match.get(cid, 0))
             identity = dict(source=s, revision=rev, name=name, module=module, fingerprint=fp, kind=kind)

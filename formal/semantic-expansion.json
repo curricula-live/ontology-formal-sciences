@@ -1279,6 +1279,116 @@
       ],
       "role": "property",
       "state": "reviewed"
+    },
+    {
+      "concept": "hash-table",
+      "rationale": "A specialized table-backed set for unique free variable identifiers.",
+      "ref": [
+        "lean-core",
+        "Lean.FVarIdHashSet"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "cartesian-product",
+      "rationale": "ZFC theorem that a product with the empty set as its first factor is empty.",
+      "ref": [
+        "metamath-set-mm",
+        "0xp"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "cartesian-product",
+      "rationale": "ZFC theorem that the iterated product of three sets is a set.",
+      "ref": [
+        "metamath-set-mm",
+        "3xpexg"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "cartesian-product",
+      "rationale": "The three factors are copies of one arbitrary finite set. The theorem establishes finiteness of the iterated product.",
+      "ref": [
+        "metamath-set-mm",
+        "3xpfi"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "partial-order",
+      "rationale": "The abbreviation obtains an already existing partial order instance from a chain-complete partial order.",
+      "ref": [
+        "lean-core",
+        "Lean.Order.CCPO.toPartialOrder"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "partial-order",
+      "rationale": "The abbreviation obtains an already existing partial order instance from a complete lattice.",
+      "ref": [
+        "lean-core",
+        "Lean.Order.CompleteLattice.toPartialOrder"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "partial-order",
+      "rationale": "The bundled Lean class axiomatizes partial order on a Sort for use by partial_fixpoint.",
+      "ref": [
+        "lean-core",
+        "Lean.Order.PartialOrder"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "partial-order",
+      "rationale": "A property of a supplied less-than-or-equal relation requiring reflexivity, transitivity and antisymmetry.",
+      "ref": [
+        "lean-core",
+        "Std.IsPartialOrder"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "partial-order",
+      "rationale": "In set.mm a partial order on a finite set is founded. The result is a finite-set property.",
+      "ref": [
+        "metamath-set-mm",
+        "frfi"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "free-monoid",
+      "rationale": "The formula defines the generator map into singleton words. The documentation describes the surrounding free monoid construction.",
+      "ref": [
+        "metamath-set-mm",
+        "df-vrmd"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "free-monoid",
+      "rationale": "ZFC theorem that the free monoid construction gives a monoid for every set of generators.",
+      "ref": [
+        "metamath-set-mm",
+        "frmdmnd"
+      ],
+      "role": "property",
+      "state": "reviewed"
     }
   ],
   "concepts": [
