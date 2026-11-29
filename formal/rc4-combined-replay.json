@@ -1,0 +1,805 @@
+{
+  "feature_commit": "ead3453",
+  "run_id": 46298885293,
+  "job_id": 141458994476,
+  "check": {
+    "rdf_statements": 48924232,
+    "declarations": 886066,
+    "candidate_declarations": 169577
+  },
+  "archive": {
+    "archive_sha256": "80d78ce43dfc8832d0aa45dee3844be18be459603ff066140f7f7b01fd981a09",
+    "bytes": 1900974080,
+    "files": 587,
+    "generation": "64668bbaaf5958d9980cbfdc8513d69a84788706b7f27387299dc5f511b66dc2"
+  },
+  "restore": {
+    "candidate_declarations": 169577,
+    "declarations": 886066,
+    "generation": "64668bbaaf5958d9980cbfdc8513d69a84788706b7f27387299dc5f511b66dc2",
+    "rdf_statements": 48924232
+  },
+  "build": {
+    "generation": "64668bbaaf5958d9980cbfdc8513d69a84788706b7f27387299dc5f511b66dc2",
+    "index_seconds": 36.616,
+    "rdf_and_jsonl_seconds": 270.652,
+    "navigation_seconds": 7.393,
+    "total_seconds": 315.96,
+    "sources": [
+      {
+        "source": "batteries",
+        "revision": "b4b25a3886a16daacaf6615c2eea7170a6e8f458",
+        "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "complete": true,
+        "license": "Apache-2.0",
+        "repository": "https://github.com/leanprover-community/batteries",
+        "module_inventory": {
+          "path": "batteries/b4b25a3886a16daacaf6615c2eea7170a6e8f458/inventory.json",
+          "sha256": "a3a9275688f37dc12d79389d5b34aea6d3c03486cbaf20ec9339da1788c3c410"
+        },
+        "modules_discovered": 187,
+        "module_states": {
+          "processed": 187
+        },
+        "declarations": {
+          "discovered": 9023,
+          "imported": 9023,
+          "excluded": 0,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalModuleImports": 850,
+          "formalTypeDependsOn": 74014,
+          "formalDefinitionDependsOn": 55777,
+          "formalAssociatedDeclaration": 262,
+          "formalStructureField": 141,
+          "formalProofDependsOn": 133889,
+          "formalUsesAxiom": 12456,
+          "formalStructureParent": 15
+        },
+        "target_states": {
+          "imported": 276554
+        },
+        "kinds": {
+          "definition": 1677,
+          "inductive": 69,
+          "abbreviation": 2005,
+          "constructor": 96,
+          "recursor": 70,
+          "theorem": 5028,
+          "opaque": 78
+        },
+        "verification": {
+          "compiled-declaration": 3995,
+          "compiled-theorem-with-body": 5028
+        },
+        "metadata": {
+          "body_available": 8788,
+          "source_range": 3828,
+          "documentation": 1457,
+          "is_private": 3880,
+          "is_generated_or_internal": 5235,
+          "is_structure": 48,
+          "is_type_class": 10,
+          "opaque": 78
+        },
+        "module_roles": {
+          "library": 9023
+        }
+      },
+      {
+        "source": "cslib",
+        "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+        "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "complete": true,
+        "license": "Apache-2.0",
+        "repository": "https://github.com/leanprover/cslib",
+        "module_inventory": {
+          "path": "cslib/22b39634cb3dc80d829683ad1f65c5680b722309/inventory.json",
+          "sha256": "c4fa5ee370abbc77cbee6f89bcca97ffc106003c166d9795dbbe286134dc99de"
+        },
+        "modules_discovered": 307,
+        "module_states": {
+          "processed": 307
+        },
+        "declarations": {
+          "discovered": 16891,
+          "imported": 16891,
+          "excluded": 0,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalModuleImports": 1720,
+          "formalTypeDependsOn": 150562,
+          "formalDefinitionDependsOn": 64140,
+          "formalAssociatedDeclaration": 1595,
+          "formalProofDependsOn": 283250,
+          "formalUsesAxiom": 26984,
+          "formalStructureField": 333,
+          "formalStructureParent": 47
+        },
+        "target_states": {
+          "imported": 526908,
+          "other-pinned-source": 3
+        },
+        "kinds": {
+          "abbreviation": 3089,
+          "inductive": 280,
+          "definition": 2153,
+          "recursor": 285,
+          "constructor": 654,
+          "theorem": 10425,
+          "opaque": 5
+        },
+        "verification": {
+          "compiled-declaration": 6466,
+          "compiled-theorem-with-body": 10425
+        },
+        "metadata": {
+          "body_available": 15672,
+          "source_range": 7979,
+          "documentation": 3885,
+          "is_private": 4658,
+          "is_generated_or_internal": 7846,
+          "is_structure": 149,
+          "is_type_class": 56,
+          "opaque": 5
+        },
+        "module_roles": {
+          "library": 16891
+        }
+      },
+      {
+        "source": "lean-core",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "complete": true,
+        "license": "Apache-2.0",
+        "repository": "https://github.com/leanprover/lean4",
+        "module_inventory": {
+          "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/inventory.json",
+          "sha256": "f6e86d3de545c8687c8c6b7a5fbdc5ddb19d677aeaa8ab6c8bcf180e60c8a399"
+        },
+        "modules_discovered": 1920,
+        "module_states": {
+          "processed": 1920
+        },
+        "declarations": {
+          "discovered": 161700,
+          "imported": 161700,
+          "excluded": 0,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalModuleImports": 8719,
+          "formalTypeDependsOn": 986938,
+          "formalProofDependsOn": 1196364,
+          "formalDefinitionDependsOn": 1486874,
+          "formalUsesAxiom": 224116,
+          "formalAssociatedDeclaration": 11110,
+          "formalStructureField": 6231,
+          "formalStructureParent": 213
+        },
+        "target_states": {
+          "imported": 3911846
+        },
+        "kinds": {
+          "abbreviation": 50571,
+          "theorem": 55562,
+          "definition": 43219,
+          "inductive": 2586,
+          "constructor": 4050,
+          "recursor": 2703,
+          "opaque": 2993,
+          "axiom": 12,
+          "quotient": 4
+        },
+        "verification": {
+          "compiled-declaration": 106126,
+          "compiled-theorem-with-body": 55562,
+          "explicit-axiom": 12
+        },
+        "metadata": {
+          "body_available": 152345,
+          "source_range": 89005,
+          "documentation": 17902,
+          "is_private": 50809,
+          "is_generated_or_internal": 70333,
+          "is_structure": 2038,
+          "is_type_class": 360,
+          "opaque": 2993
+        },
+        "module_roles": {
+          "foundation-and-runtime": 66150,
+          "lean-infrastructure": 23969,
+          "compiler": 9505,
+          "elaborator": 19724,
+          "kernel-interface": 1317,
+          "metaprogramming": 30362,
+          "parser": 4562,
+          "presentation": 1446,
+          "infrastructure": 4665
+        }
+      },
+      {
+        "source": "lean-smt",
+        "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+        "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "complete": false,
+        "license": "Apache-2.0",
+        "repository": "https://github.com/ufmg-smite/lean-smt",
+        "module_inventory": {
+          "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/inventory.json",
+          "sha256": "7a7bd1d0acedf18eb5665bd296a7c17d931324beb959c35202f2551903f07e4d"
+        },
+        "modules_discovered": 159,
+        "module_states": {
+          "processed": 75,
+          "outside-selection": 84
+        },
+        "declarations": {
+          "discovered": 3804,
+          "imported": 3804,
+          "excluded": 0,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalModuleImports": 415,
+          "formalUsesAxiom": 5156,
+          "formalDefinitionDependsOn": 35290,
+          "formalTypeDependsOn": 24631,
+          "formalAssociatedDeclaration": 173,
+          "formalProofDependsOn": 48565,
+          "formalStructureField": 31
+        },
+        "target_states": {
+          "imported": 113686,
+          "other-pinned-source": 160
+        },
+        "kinds": {
+          "abbreviation": 1100,
+          "definition": 857,
+          "opaque": 44,
+          "inductive": 24,
+          "theorem": 1680,
+          "constructor": 74,
+          "recursor": 25
+        },
+        "verification": {
+          "compiled-declaration": 2124,
+          "compiled-theorem-with-body": 1674,
+          "direct-admitted-dependency": 5,
+          "transitive-admitted-dependency": 1
+        },
+        "metadata": {
+          "body_available": 3681,
+          "source_range": 1872,
+          "documentation": 151,
+          "is_private": 1128,
+          "is_generated_or_internal": 1803,
+          "is_structure": 11,
+          "is_type_class": 2,
+          "opaque": 44
+        },
+        "module_roles": {
+          "library": 3804
+        }
+      },
+      {
+        "source": "lean-std",
+        "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+        "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "complete": true,
+        "license": "Apache-2.0",
+        "repository": "https://github.com/leanprover/lean4",
+        "module_inventory": {
+          "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/inventory.json",
+          "sha256": "25008e02aff181998289813cf6dc9f6cecffa1c0294bcee6a1d7b48d53d468e1"
+        },
+        "modules_discovered": 499,
+        "module_states": {
+          "processed": 499
+        },
+        "declarations": {
+          "discovered": 50852,
+          "imported": 50852,
+          "excluded": 0,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalModuleImports": 1804,
+          "formalDefinitionDependsOn": 156714,
+          "formalTypeDependsOn": 500136,
+          "formalUsesAxiom": 99471,
+          "formalAssociatedDeclaration": 2199,
+          "formalProofDependsOn": 647822,
+          "formalStructureField": 964,
+          "formalStructureParent": 6
+        },
+        "target_states": {
+          "imported": 1407312
+        },
+        "kinds": {
+          "abbreviation": 6830,
+          "definition": 7898,
+          "inductive": 443,
+          "constructor": 877,
+          "theorem": 34190,
+          "recursor": 445,
+          "opaque": 169
+        },
+        "verification": {
+          "compiled-declaration": 16662,
+          "compiled-theorem-with-body": 34190
+        },
+        "metadata": {
+          "body_available": 49087,
+          "source_range": 32850,
+          "documentation": 5883,
+          "is_private": 10745,
+          "is_generated_or_internal": 16473,
+          "is_structure": 348,
+          "is_type_class": 47,
+          "opaque": 169
+        },
+        "module_roles": {
+          "standard-library": 15204,
+          "standard-data-structures": 32024,
+          "automated-reasoning": 3624
+        }
+      },
+      {
+        "source": "mathlib4",
+        "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+        "toolchain": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+        "complete": true,
+        "license": "Apache-2.0",
+        "repository": "https://github.com/leanprover-community/mathlib4",
+        "module_inventory": {
+          "path": "mathlib4/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/inventory.json",
+          "sha256": "67ffce1cab5c82ccebb8a088a6b846380809347f468dc5dbce608ce0ce4d31f9"
+        },
+        "modules_discovered": 8713,
+        "module_states": {
+          "processed": 8713
+        },
+        "declarations": {
+          "discovered": 592212,
+          "imported": 592057,
+          "excluded": 155,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalModuleImports": 50630,
+          "formalTypeDependsOn": 9864871,
+          "formalDefinitionDependsOn": 2231925,
+          "formalProofDependsOn": 13947202,
+          "formalUsesAxiom": 1337558,
+          "formalAssociatedDeclaration": 14660,
+          "formalStructureField": 8970,
+          "formalStructureParent": 1412
+        },
+        "target_states": {
+          "imported": 27395105,
+          "other-pinned-source": 11479,
+          "outside-publication-scope": 11,
+          "environment-only": 1,
+          "excluded-conflicting-observation": 2
+        },
+        "kinds": {
+          "definition": 68470,
+          "theorem": 458767,
+          "abbreviation": 50681,
+          "inductive": 4186,
+          "constructor": 5226,
+          "recursor": 4192,
+          "opaque": 535
+        },
+        "verification": {
+          "compiled-declaration": 133290,
+          "compiled-theorem-with-body": 458767
+        },
+        "metadata": {
+          "body_available": 578453,
+          "source_range": 364792,
+          "documentation": 94948,
+          "is_private": 89427,
+          "is_generated_or_internal": 228840,
+          "is_structure": 3756,
+          "is_type_class": 2032,
+          "opaque": 535
+        },
+        "module_roles": {
+          "library": 592057
+        }
+      },
+      {
+        "source": "metamath-set-mm",
+        "revision": "4ff0bac046478ecb1a9996939c08efcd7d272534",
+        "toolchain": "Metamath 0.200.pre at 580b4bd5ae6f2a0d746398b0033cddccba1b418b",
+        "complete": true,
+        "license": "CC0-1.0",
+        "repository": "https://github.com/metamath/set.mm",
+        "module_inventory": {
+          "path": "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/inventory.json",
+          "sha256": "6efe29172ed48f3dc0a94a6cc39a79b947f926eb40174e839acee4d03673b203"
+        },
+        "modules_discovered": 1,
+        "module_states": {
+          "processed": 1
+        },
+        "declarations": {
+          "discovered": 51546,
+          "imported": 51546,
+          "excluded": 0,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalUsesAxiom": 1357274,
+          "formalProofDependsOn": 1531617
+        },
+        "target_states": {
+          "imported": 2888891
+        },
+        "kinds": {
+          "theorem": 48458,
+          "syntax": 1485,
+          "axiom": 126,
+          "definition": 1477
+        },
+        "verification": {
+          "metamath-proof-verified": 48458,
+          "metamath-axiomatic-entry": 3088
+        },
+        "metadata": {
+          "body_available": 48458,
+          "source_range": 51546,
+          "documentation": 51546,
+          "is_private": 0,
+          "is_generated_or_internal": 0,
+          "is_structure": 0,
+          "is_type_class": 0,
+          "opaque": 0
+        },
+        "module_roles": {
+          "library": 51546
+        }
+      },
+      {
+        "source": "tcslib",
+        "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+        "toolchain": "Lean (version 4.25.0, x86_64-unknown-linux-gnu, commit cdd38ac5115bdeec5f609e9126cce00f51ae88b3, Release)",
+        "complete": false,
+        "license": "Apache-2.0",
+        "repository": "https://github.com/Shilun-Allan-Li/tcslib",
+        "module_inventory": {
+          "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/inventory.json",
+          "sha256": "49d36abde11894f3a1c2215c7985eb85c0591d1d4bd1f57ad545f64d39db2de3"
+        },
+        "modules_discovered": 1014,
+        "module_states": {
+          "processed": 6,
+          "outside-selection": 1008
+        },
+        "declarations": {
+          "discovered": 193,
+          "imported": 193,
+          "excluded": 0,
+          "failed": 0
+        },
+        "dependencies": {
+          "formalModuleImports": 16,
+          "formalAssociatedDeclaration": 22,
+          "formalTypeDependsOn": 1438,
+          "formalDefinitionDependsOn": 766,
+          "formalProofDependsOn": 2831,
+          "formalUsesAxiom": 115,
+          "formalStructureField": 3
+        },
+        "target_states": {
+          "imported": 1366,
+          "other-pinned-source": 3809
+        },
+        "kinds": {
+          "inductive": 2,
+          "abbreviation": 48,
+          "constructor": 10,
+          "theorem": 104,
+          "recursor": 2,
+          "definition": 27
+        },
+        "verification": {
+          "compiled-declaration": 89,
+          "compiled-theorem-with-body": 104
+        },
+        "metadata": {
+          "body_available": 179,
+          "source_range": 92,
+          "documentation": 3,
+          "is_private": 9,
+          "is_generated_or_internal": 59,
+          "is_structure": 1,
+          "is_type_class": 0,
+          "opaque": 0
+        },
+        "module_roles": {
+          "library": 193
+        }
+      }
+    ]
+  },
+  "decisions": {
+    "reviewed": 310,
+    "candidate": 4,
+    "rejected": 11,
+    "review_sources_unavailable": 0
+  },
+  "discovery": {
+    "artifact_or_private": {
+      "batteries": 6192,
+      "cslib": 10083,
+      "lean-core": 117225,
+      "lean-smt": 2270,
+      "lean-std": 22013,
+      "mathlib4": 283900,
+      "metamath-set-mm": 2,
+      "tcslib": 88
+    },
+    "canonical_candidates": {
+      "bytes": 199996,
+      "lines": 3105,
+      "logical_bytes": 1325572,
+      "logical_sha256": "eabfd420763b4e1a22a2ab20d81a57c516bc06dfafd93258e9a391c239a6b405",
+      "path": "canonical-candidates.jsonl.gz",
+      "sha256": "ecb2ef41c8934d79db2a664a09c7fbb8f23723d191fb89069d470e9be6c89f05"
+    },
+    "canonical_coverage": {
+      "https://curricula.live/id/formal-sciences/scheme/computer-science": {
+        "candidate": 44,
+        "no-ranked-candidate": 1200,
+        "retired": 1
+      },
+      "https://curricula.live/id/formal-sciences/scheme/logic": {
+        "candidate": 40,
+        "contextual-only": 1,
+        "no-ranked-candidate": 174
+      },
+      "https://curricula.live/id/formal-sciences/scheme/mathematics": {
+        "candidate": 284,
+        "no-ranked-candidate": 865
+      },
+      "https://curricula.live/id/formal-sciences/scheme/statistics": {
+        "candidate": 42,
+        "contextual-only": 1,
+        "no-ranked-candidate": 453
+      }
+    },
+    "canonical_sha256": "b4fe922d1e3fd020fef0fc164dc71550c750c7ae859e7c5ff253788089538b8b",
+    "contextual_candidates": 2,
+    "declarations_scanned": {
+      "batteries": 9023,
+      "cslib": 16891,
+      "lean-core": 161700,
+      "lean-smt": 3804,
+      "lean-std": 50852,
+      "mathlib4": 592057,
+      "metamath-set-mm": 51546,
+      "tcslib": 193
+    },
+    "families": {
+      "existing-concept-hints": 1474,
+      "possible-new-family": 13769
+    },
+    "family_candidates": {
+      "bytes": 7159822,
+      "lines": 15243,
+      "logical_bytes": 50268826,
+      "logical_sha256": "2476eac0b6a6388beed1bb0ba9a40c9b666c364146f405ca367e91dba371f1bb",
+      "path": "declaration-families.jsonl.gz",
+      "sha256": "a94461cdfdb19305fb92a17972fb96e2a16261061fd466e3f83ed0838f8d7bd0"
+    },
+    "formal_dependency_hints": 139743,
+    "generation": "64668bbaaf5958d9980cbfdc8513d69a84788706b7f27387299dc5f511b66dc2",
+    "per_concept": 8,
+    "public_groupable": {
+      "batteries": 2807,
+      "cslib": 6316,
+      "lean-core": 43431,
+      "lean-smt": 1474,
+      "lean-std": 28356,
+      "mathlib4": 306968,
+      "metamath-set-mm": 51418,
+      "tcslib": 96
+    }
+  },
+  "fuseki": {
+    "canonical_manifest_sha256": "41853a7824e8a41a82f15c8144b1e07825fb56ed6a04eb736f8947085db09744",
+    "count_seconds": 0.908,
+    "engine_jar_sha256": "d28c1eaf703122ee628895a460c20fa4aa60a892f435d403ea8c036f241da1f8",
+    "generation": "64668bbaaf5958d9980cbfdc8513d69a84788706b7f27387299dc5f511b66dc2",
+    "loads": [
+      {
+        "bytes": 10836863,
+        "path": "formal-sciences.nq",
+        "seconds": 1.027
+      },
+      {
+        "bytes": 115654182,
+        "path": "cslib/22b39634cb3dc80d829683ad1f65c5680b722309/0002-Cslib.Computability.nq.gz",
+        "seconds": 2.84
+      },
+      {
+        "bytes": 19017880,
+        "path": "lean-core/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0028-Init.Prelude.nq.gz",
+        "seconds": 0.646
+      },
+      {
+        "bytes": 3288778,
+        "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0009-Smt.Preprocess.nq.gz",
+        "seconds": 0.16
+      },
+      {
+        "bytes": 10540400,
+        "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0010-Smt.Reconstruct.nq.gz",
+        "seconds": 0.422
+      },
+      {
+        "bytes": 26261577,
+        "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0013-Smt.Reconstruct.nq.gz",
+        "seconds": 0.626
+      },
+      {
+        "bytes": 8022237,
+        "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0023-Smt.Reconstruct.nq.gz",
+        "seconds": 0.312
+      },
+      {
+        "bytes": 610310377,
+        "path": "lean-std/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/0002-Std.Data.nq.gz",
+        "seconds": 13.455
+      },
+      {
+        "bytes": 998843,
+        "path": "navigation.nq.gz",
+        "seconds": 0.09
+      },
+      {
+        "bytes": 789161,
+        "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.nq.gz",
+        "seconds": 0.061
+      },
+      {
+        "bytes": 2974021,
+        "path": "tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0001-TCSlib.GraphTheory.nq.gz",
+        "seconds": 0.147
+      },
+      {
+        "bytes": 1468630084,
+        "path": "metamath-set-mm/4ff0bac046478ecb1a9996939c08efcd7d272534/0000-Metamath.Set.nq.gz",
+        "seconds": 34.019
+      }
+    ],
+    "named_graph_counts": {
+      "https://curricula.live/id/formal-sciences/graph/alignments": 234,
+      "https://curricula.live/id/formal-sciences/graph/asserted": 14556,
+      "https://curricula.live/id/formal-sciences/graph/formal-alignments": 314,
+      "https://curricula.live/id/formal-sciences/graph/formal-asserted": 5382615,
+      "https://curricula.live/id/formal-sciences/graph/formal-provenance": 176113,
+      "https://curricula.live/id/formal-sciences/graph/inferred": 3278,
+      "https://curricula.live/id/formal-sciences/graph/provenance": 22650
+    },
+    "peak_java_rss_kib": 2951628,
+    "queries": {
+      "cross_foundation_product": {
+        "before_rows": 1,
+        "rows": 2,
+        "seconds": 0.012,
+        "systems": [
+          "Lean 4",
+          "Metamath"
+        ]
+      },
+      "hash_map_operation_and_property": {
+        "rows": 1,
+        "seconds": 0.007
+      },
+      "kruskal_connectivity_and_weight": {
+        "rows": 2,
+        "seconds": 0.005
+      },
+      "metamath_proof_scope": {
+        "rows": 3,
+        "seconds": 0.013
+      },
+      "smt_polynomial_preservation": {
+        "rows": 1,
+        "seconds": 0.005
+      },
+      "smt_preprocessing_and_arithmetic": {
+        "rows": 1,
+        "seconds": 0.005
+      },
+      "source_and_revision": {
+        "rows": 1,
+        "seconds": 0.005
+      }
+    },
+    "restart_seconds": 1.109,
+    "tdb2_bytes": 2420903099,
+    "tdb2_reopened": true
+  },
+  "draft_receipts": [
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809547824,
+      "asset_name": "cc4fafaf4511538fa172d73c145c2510b6b02f8f50c474523216d1097c3b1959-combined-archive.json",
+      "sha256": "cc4fafaf4511538fa172d73c145c2510b6b02f8f50c474523216d1097c3b1959",
+      "bytes": 214,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809547897,
+      "asset_name": "64668bbaaf5958d9980cbfdc8513d69a84788706b7f27387299dc5f511b66dc2-combined-corpus-manifest.json",
+      "sha256": "64668bbaaf5958d9980cbfdc8513d69a84788706b7f27387299dc5f511b66dc2",
+      "bytes": 262391,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809547986,
+      "asset_name": "93a0cc9b8560f8ab504cc59784bd697eab90b88db3f66e74aede154ee7ac689f-primary-restore.json",
+      "sha256": "93a0cc9b8560f8ab504cc59784bd697eab90b88db3f66e74aede154ee7ac689f",
+      "bytes": 869,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809555506,
+      "asset_name": "75bf8a38e5bba9d15b332b458e84837789e9bdabecb3df93fdc9ec624a899d14-combined-check.json",
+      "sha256": "75bf8a38e5bba9d15b332b458e84837789e9bdabecb3df93fdc9ec624a899d14",
+      "bytes": 95,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809555574,
+      "asset_name": "582d5f9526e18575ad06d083e25a8ab3558103b39be69d270b27513fe126ab55-combined-restore.json",
+      "sha256": "582d5f9526e18575ad06d083e25a8ab3558103b39be69d270b27513fe126ab55",
+      "bytes": 179,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809557919,
+      "asset_name": "ecb2ef41c8934d79db2a664a09c7fbb8f23723d191fb89069d470e9be6c89f05-canonical-candidates.jsonl.gz",
+      "sha256": "ecb2ef41c8934d79db2a664a09c7fbb8f23723d191fb89069d470e9be6c89f05",
+      "bytes": 199996,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809557975,
+      "asset_name": "a94461cdfdb19305fb92a17972fb96e2a16261061fd466e3f83ed0838f8d7bd0-declaration-families.jsonl.gz",
+      "sha256": "a94461cdfdb19305fb92a17972fb96e2a16261061fd466e3f83ed0838f8d7bd0",
+      "bytes": 7159822,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809558063,
+      "asset_name": "93a95be04e459c4196c94ed9063565cc513f45b6b4e7fa65cbde56e80d7457e4-discovery.json",
+      "sha256": "93a95be04e459c4196c94ed9063565cc513f45b6b4e7fa65cbde56e80d7457e4",
+      "bytes": 2271,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 809561747,
+      "asset_name": "3824a88f7b19fedc3bf416f3008617491da6ab3abf7429fcec066da3ec51ab67-combined-fuseki.json",
+      "sha256": "3824a88f7b19fedc3bf416f3008617491da6ab3abf7429fcec066da3ec51ab67",
+      "bytes": 3410,
+      "round_trip_verified": true
+    }
+  ]
+}
