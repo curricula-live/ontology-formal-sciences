@@ -1,0 +1,141 @@
+name: Verify specialized formal sources
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-specialized.yml'
+
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  specialized:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - source: lean-smt
+            repository: https://github.com/ufmg-smite/lean-smt.git
+            revision: 253c9233ae636fb2665b44f05f72909019eb8f7d
+            lean: 4.36.0
+            lean_sha256: 2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb
+          - source: formal-conjectures
+            repository: https://github.com/google-deepmind/formal-conjectures.git
+            revision: 7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc
+            lean: 4.33.1
+            lean_sha256: 890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      PACKAGE: ${{ matrix.source }}
+      SOURCE_URL: ${{ matrix.repository }}
+      SOURCE_REVISION: ${{ matrix.revision }}
+      LEAN_VERSION: ${{ matrix.lean }}
+      LEAN_SHA256: ${{ matrix.lean_sha256 }}
+      LEAN_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Restore the pinned source and official Lean distribution
+        run: |
+          stem="lean-$LEAN_VERSION-linux"
+          tarball="$RUNNER_TEMP/$stem.tar.zst"
+          curl -fL --retry 3 "https://github.com/leanprover/lean4/releases/download/v$LEAN_VERSION/$stem.tar.zst" -o "$tarball"
+          printf '%s  %s\n' "$LEAN_SHA256" "$tarball" | sha256sum -c
+          tar -I zstd -xf "$tarball" -C "$RUNNER_TEMP"
+          rm "$tarball"
+          printf '%s\n' "$RUNNER_TEMP/$stem/bin" >> "$GITHUB_PATH"
+          checkout="$RUNNER_TEMP/$PACKAGE"
+          mkdir -p "$checkout"
+          git -C "$checkout" init -q
+          git -C "$checkout" fetch --depth=1 "$SOURCE_URL" "$SOURCE_REVISION"
+          git -C "$checkout" checkout --quiet --detach FETCH_HEAD
+          python -m pipeline.formal_lake_lock "$checkout"
+      - name: Restore Mathlib's official build cache
+        run: |
+          cd "$RUNNER_TEMP/$PACKAGE"
+          lake exe cache get
+      - name: Build and exercise the cvc5 binding and Lean-SMT on its pinned main revision
+        if: matrix.source == 'lean-smt'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clang libc++-dev libc++abi-dev
+          cd "$RUNNER_TEMP/$PACKAGE"
+          clang --version
+          lake --no-cache --fail-fast build cvc5:shared Smt:elabArts
+          plugin="$PWD/.lake/packages/cvc5/.lake/build/lib/libcvc5_cvc5.so"
+          lake env lean --plugin="$plugin" "$GITHUB_WORKSPACE/pipeline/lean/SMTProofSmoke.lean" \
+            | tee "$RUNNER_TEMP/lean-smt-reconstruction.txt"
+          test "$(grep -cF 'result: unsat' "$RUNNER_TEMP/lean-smt-reconstruction.txt")" -eq 3
+          ! grep -E 'sorryAx|uses .sorry.|: error:' "$RUNNER_TEMP/lean-smt-reconstruction.txt"
+          grep -F "'rc4SmtInteger'" "$RUNNER_TEMP/lean-smt-reconstruction.txt"
+          grep -F "'rc4SmtCongruence'" "$RUNNER_TEMP/lean-smt-reconstruction.txt"
+          grep -F "'rc4SmtProposition'" "$RUNNER_TEMP/lean-smt-reconstruction.txt"
+      - name: Preserve the solver compilation and transcript
+        if: matrix.source == 'lean-smt'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tar -czf "$RUNNER_TEMP/lean-smt-compiled.tar.gz" -C "$RUNNER_TEMP/$PACKAGE" \
+            .lake/build .lake/packages/cvc5/.lake/build lake-manifest.json lean-toolchain LICENSE
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/lean-smt-compiled.tar.gz" "$RUNNER_TEMP/lean-smt-reconstruction.txt" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Extract the complete pinned Lean-SMT library and checkpoint each batch
+        if: matrix.source == 'lean-smt'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/$PACKAGE"
+          plugin="$checkout/.lake/packages/cvc5/.lake/build/lib/libcvc5_cvc5.so"
+          python -m pipeline.formal_library extract --source lean-smt --lean "$(command -v lean)" \
+            --checkout "$checkout" --lean-plugin "$plugin" --batch-size 45 --output "$RUNNER_TEMP/specialized-raw" \
+            --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA" \
+            | tee "$RUNNER_TEMP/lean-smt-extraction-check.json"
+          test "$(jq -r '.batches | map(select(.returncode != 0)) | length' "$RUNNER_TEMP/lean-smt-extraction-check.json")" -eq 0
+          cp "$RUNNER_TEMP/specialized-raw/lean-smt/extraction.json" "$RUNNER_TEMP/lean-smt-complete-extraction.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/lean-smt-complete-extraction.json" "$RUNNER_TEMP/lean-smt-extraction-check.json" \
+            | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Compile the open complexity conjectures and inspect native axioms
+        if: matrix.source == 'formal-conjectures'
+        run: |
+          cd "$RUNNER_TEMP/$PACKAGE"
+          lake --no-cache --fail-fast build FormalConjectures.Millennium.PvsNP:olean
+          cat > "$RUNNER_TEMP/ConjectureProofStatus.lean" <<'EOF'
+          import FormalConjectures.Millennium.PvsNP
+
+          #check ComplexityTheory.P_ne_NP
+          #check ComplexityTheory.NP_ne_coNP
+          #check ComplexityTheory.P_eq_BPP
+          #print axioms ComplexityTheory.P_ne_NP
+          #print axioms ComplexityTheory.NP_ne_coNP
+          #print axioms ComplexityTheory.P_eq_BPP
+          #print axioms ComplexityTheory.P_subset_NP
+          #print axioms ComplexityTheory.P_subset_coNP
+          EOF
+          lake env lean "$RUNNER_TEMP/ConjectureProofStatus.lean" | tee "$RUNNER_TEMP/conjectures-native-status.txt"
+          for theorem in P_ne_NP NP_ne_coNP P_eq_BPP P_subset_NP P_subset_coNP; do
+            grep -E "ComplexityTheory\.$theorem.*depends on axioms:.*sorryAx" "$RUNNER_TEMP/conjectures-native-status.txt"
+          done
+      - name: Retain the compiled conjecture module, native status and metadata
+        if: matrix.source == 'formal-conjectures'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/$PACKAGE"
+          python -m pipeline.formal_conjecture_index "$checkout" "$RUNNER_TEMP/conjectures-source-index.json"
+          tar -czf "$RUNNER_TEMP/conjectures-complexity-compiled.tar.gz" -C "$checkout" \
+            .lake/build/lib/lean/FormalConjectures/Millennium lake-manifest.json lean-toolchain LICENSE
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/conjectures-complexity-compiled.tar.gz" "$RUNNER_TEMP/conjectures-native-status.txt" \
+            "$RUNNER_TEMP/conjectures-source-index.json" | tee -a "$GITHUB_STEP_SUMMARY"

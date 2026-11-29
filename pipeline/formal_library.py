@@ -21,6 +21,7 @@ LIBRARIES = {
     "mathlib4": ("Mathlib",),
     "cslib": ("Cslib",),
     "batteries": ("Batteries",),
+    "lean-smt": ("Smt",),
     "tcslib": ("TCSlib",),
 }
 EXTRACTOR = ROOT / "pipeline/lean/FormalExtract.lean"
@@ -69,7 +70,8 @@ def package_context(lake_dir: Path, env: dict) -> tuple[list[Path], dict[str, di
             raise ValueError(f"Lake dependency {package['name']} does not match its lock")
         packages[package["name"]] = directory, actual
     revisions = {}
-    registered = {"mathlib": "mathlib4", "cslib": "cslib", "batteries": "batteries", "tcslib": "tcslib"}
+    registered = {"mathlib": "mathlib4", "cslib": "cslib", "batteries": "batteries", "smt": "lean-smt",
+                  "tcslib": "tcslib"}
     for name, (directory, revision) in packages.items():
         if git(directory, "status", "--porcelain", "--untracked-files=no"):
             raise ValueError(f"Dirty Lake package: {name}")
@@ -134,6 +136,9 @@ def extract(args) -> dict:
     if revision not in {pin["revision"], pin.get("historical_evidence_revision")}:
         raise ValueError(f"Revision is not registered for {args.source}: {revision}")
     lean = args.lean.resolve(strict=True)
+    plugins = [path.resolve(strict=True) for path in args.lean_plugin]
+    plugin_pins = [checksum(path) for path in plugins]
+    plugin_options = [f"--plugin={path}" for path in plugins]
     env = {**os.environ, "PATH": str(lean.parent) + os.pathsep + os.environ["PATH"]}
     for name in ("LEAN_PATH", "GH_TOKEN", "GITHUB_TOKEN"):
         env.pop(name, None)
@@ -205,6 +210,8 @@ def extract(args) -> dict:
                        check=True, timeout=180)
         for group in groups:
             plan = [args.source, revision, version, checksum(extractor), group, context]
+            if plugin_pins:
+                plan.append(plugin_pins)
             key = hashlib.sha256(json.dumps(plan, sort_keys=True).encode()).hexdigest()
             raw = dest / (key + ".jsonl")
             mark = dest / (key + ".json")
@@ -229,7 +236,7 @@ def extract(args) -> dict:
                               + "set_option maxHeartbeats 0\n"
                               + "set_option maxRecDepth 4096\n"
                               + f"#formal_library {operands}\n", encoding="utf-8")
-            stats = run_native([lean, driver], env, dest / (key + ".log"))
+            stats = run_native([lean, *plugin_options, driver], env, dest / (key + ".log"))
             batch = {"modules": group, **stats, "log": key + ".log"}
             if stats["returncode"] == 0:
                 staged.replace(raw)
@@ -262,6 +269,8 @@ def main():
     native.add_argument("--lake-workspace", type=Path)
     native.add_argument("--output", type=Path, required=True)
     native.add_argument("--module", action="append")
+    native.add_argument("--lean-plugin", action="append", default=[], type=Path,
+                        help="Load a pinned native Lean plugin for this extraction")
     native.add_argument("--batch-size", type=int, default=0)
     native.add_argument("--plan", type=Path, help="Replay the batch boundaries of a complete native input inventory")
     native.add_argument("--checkpoint-repository")
