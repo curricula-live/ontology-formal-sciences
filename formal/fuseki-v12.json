@@ -1,0 +1,96 @@
+{
+  "canonical_manifest_sha256": "46fd2cf00aea5bffe7e2badf752fc2bc893b7e75d5af3120d6e96c4d95881b56",
+  "count_seconds": 0.567,
+  "engine_jar_sha256": "d28c1eaf703122ee628895a460c20fa4aa60a892f435d403ea8c036f241da1f8",
+  "generation": "84710252d0c899780de39c53768f002405e570b706c7e03ec2c5bb34c6e94245",
+  "loads": [
+    {
+      "bytes": 10625554,
+      "path": "formal-sciences.nq",
+      "seconds": 4.587
+    },
+    {
+      "bytes": 751492,
+      "path": "navigation.nq.gz",
+      "seconds": 0.246
+    },
+    {
+      "bytes": 11516866,
+      "path": "cslib/22b39634cb3dc80d829683ad1f65c5680b722309/0001-Cslib.Algorithms.nq.gz",
+      "seconds": 1.853
+    },
+    {
+      "bytes": 115654182,
+      "path": "cslib/22b39634cb3dc80d829683ad1f65c5680b722309/0002-Cslib.Computability.nq.gz",
+      "seconds": 6.682
+    },
+    {
+      "bytes": 5138039,
+      "path": "lean-smt/253c9233ae636fb2665b44f05f72909019eb8f7d/0000-Smt.Reconstruct.nq.gz",
+      "seconds": 0.198
+    },
+    {
+      "bytes": 24832399,
+      "path": "mathlib4/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/0005-Mathlib.Computability.nq.gz",
+      "seconds": 0.869
+    },
+    {
+      "bytes": 40394661,
+      "path": "mathlib4/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/0036-Mathlib.Computability.nq.gz",
+      "seconds": 1.909
+    },
+    {
+      "bytes": 9572532,
+      "path": "mathlib4/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/0083-Mathlib.Computability.nq.gz",
+      "seconds": 0.332
+    }
+  ],
+  "named_graph_counts": {
+    "https://curricula.live/id/formal-sciences/graph/alignments": 234,
+    "https://curricula.live/id/formal-sciences/graph/asserted": 14382,
+    "https://curricula.live/id/formal-sciences/graph/formal-alignments": 237,
+    "https://curricula.live/id/formal-sciences/graph/formal-asserted": 459518,
+    "https://curricula.live/id/formal-sciences/graph/formal-provenance": 17946,
+    "https://curricula.live/id/formal-sciences/graph/inferred": 3251,
+    "https://curricula.live/id/formal-sciences/graph/provenance": 22143
+  },
+  "queries": {
+    "algorithm_and_correctness": {
+      "rows": 1,
+      "seconds": 0.063
+    },
+    "alternative_formalization": {
+      "rows": 1,
+      "seconds": 0.012
+    },
+    "concept_to_formalization": {
+      "rows": 1,
+      "seconds": 0.026
+    },
+    "declaration_to_concept": {
+      "rows": 2,
+      "seconds": 0.063
+    },
+    "proof_dependencies": {
+      "rows": 20,
+      "seconds": 0.03
+    },
+    "proof_reconstruction_witness": {
+      "rows": 1,
+      "seconds": 0.039
+    },
+    "relevant_theorems": {
+      "rows": 3,
+      "seconds": 0.04
+    },
+    "source_and_revision": {
+      "rows": 1,
+      "seconds": 0.01
+    },
+    "turing_translation_correctness": {
+      "rows": 1,
+      "seconds": 0.009
+    }
+  },
+  "tdb2_reopened": true
+}

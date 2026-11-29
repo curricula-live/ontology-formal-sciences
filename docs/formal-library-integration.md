@@ -1,5 +1,7 @@
 # Comprehensive Lean corpus
 
+The tables below record the Assignment 002 baseline. See the [Semantic Expansion candidate](semantic-expansion-rc3.md) for current coverage, incremental checkpoints and archive recovery.
+
 The native profile uses Lean 4.36.0 at
 `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`. The measured source revision,
 module inventory, declaration kinds, dependency families, metadata coverage,

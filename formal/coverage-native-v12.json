@@ -1,0 +1,1943 @@
+{
+  "areas": {
+    "algebra": {
+      "canonically_aligned_concepts": [
+        "additive-commutative-monoid",
+        "base-semiring-algebra",
+        "bezout-coprimality",
+        "field-algebra",
+        "free-monoid",
+        "group",
+        "group-homomorphism",
+        "linearly-independent-family",
+        "monoid",
+        "monoid-homomorphism",
+        "monoid-homomorphism-kernel",
+        "multiplicative-monoid-action",
+        "multivariate-polynomial",
+        "noetherian-module",
+        "ontomath-pro-e1088",
+        "ontomath-pro-e2243",
+        "ontomath-pro-e2288",
+        "ontomath-pro-e2299",
+        "ontomath-pro-e2351",
+        "ontomath-pro-e2361",
+        "polynomial-ring",
+        "ring",
+        "semigroup",
+        "semilinear-map",
+        "semiring",
+        "semiring-localization",
+        "semiring-module",
+        "semiring-subalgebra",
+        "semiring-two-sided-homomorphism",
+        "submonoid",
+        "unique-factorization-monoid"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Algebra",
+        "Mathlib.GroupTheory",
+        "Mathlib.LinearAlgebra",
+        "Mathlib.RingTheory"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 185699,
+          "module_examples": [
+            "Mathlib.Algebra.AddConstMap.Basic",
+            "Mathlib.Algebra.AddConstMap.Equiv",
+            "Mathlib.Algebra.AddTorsor.Basic",
+            "Mathlib.Algebra.AddTorsor.Defs"
+          ],
+          "module_states": {
+            "processed": 2699
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "finite-monoid-recognition-theorem",
+          "skos:related",
+          "monoid"
+        ],
+        [
+          "noetherian-module",
+          "uses",
+          "ontomath-pro-e2361"
+        ]
+      ]
+    },
+    "algorithms": {
+      "canonically_aligned_concepts": [
+        "binary-heap",
+        "binary-heap-well-formedness",
+        "comparison-query-sorting",
+        "comparison-sort-correctness",
+        "comparison-sorting-lower-bound",
+        "heap-sort",
+        "heap-sort-output-order",
+        "monadic-list-merge-sort",
+        "opencs-c32507",
+        "opencs-c35199",
+        "simple-graph-connectivity",
+        "simple-graph-walk-closure-characterization",
+        "simple-graph-walk-reachability"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Batteries.Data.BinaryHeap",
+        "Cslib.Algorithms",
+        "Init.Data.List.Sort",
+        "Mathlib.Combinatorics.SimpleGraph"
+      ],
+      "native_sources": {
+        "batteries": {
+          "imported_declarations": 715,
+          "module_examples": [
+            "Batteries.Data.BinaryHeap",
+            "Batteries.Data.BinaryHeap.Basic",
+            "Batteries.Data.BinaryHeap.Lemmas",
+            "Batteries.Data.BinaryHeap.WF"
+          ],
+          "module_states": {
+            "processed": 4
+          }
+        },
+        "cslib": {
+          "imported_declarations": 579,
+          "module_examples": [
+            "Cslib.Algorithms.CCS.VendingMachine",
+            "Cslib.Algorithms.Lean.MergeSort.MergeSort",
+            "Cslib.Algorithms.Lean.Query.Arith.Defs",
+            "Cslib.Algorithms.Lean.Query.Arith.Lemmas"
+          ],
+          "module_states": {
+            "processed": 18
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 289,
+          "module_examples": [
+            "Init.Data.List.Sort",
+            "Init.Data.List.Sort.Basic",
+            "Init.Data.List.Sort.Impl",
+            "Init.Data.List.Sort.Lemmas"
+          ],
+          "module_states": {
+            "processed": 4
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 8134,
+          "module_examples": [
+            "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+            "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+            "Mathlib.Combinatorics.SimpleGraph.Basic",
+            "Mathlib.Combinatorics.SimpleGraph.Bipartite"
+          ],
+          "module_states": {
+            "processed": 78
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "heap-sort",
+          "uses",
+          "binary-heap"
+        ],
+        [
+          "binary-heap-well-formedness",
+          "uses",
+          "binary-heap"
+        ],
+        [
+          "heap-sort-output-order",
+          "requiresPremise",
+          "sorting-comparator-transitivity"
+        ],
+        [
+          "heap-sort",
+          "solves",
+          "sorting-problem"
+        ],
+        [
+          "simple-graph-connectivity",
+          "uses",
+          "simple-graph-walk-reachability"
+        ],
+        [
+          "simple-graph-walk-closure-characterization",
+          "skos:related",
+          "simple-graph-walk-reachability"
+        ]
+      ]
+    },
+    "analysis": {
+      "canonically_aligned_concepts": [
+        "probability-measure",
+        "sigma-algebra-of-subsets"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Analysis",
+        "Mathlib.MeasureTheory"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 73559,
+          "module_examples": [
+            "Mathlib.Analysis.AbsoluteValue.Equivalence",
+            "Mathlib.Analysis.Analytic.Basic",
+            "Mathlib.Analysis.Analytic.Binomial",
+            "Mathlib.Analysis.Analytic.CPolynomial"
+          ],
+          "module_states": {
+            "processed": 1159
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "automata and formal languages": {
+      "canonically_aligned_concepts": [
+        "ardens-lemma",
+        "automaton-accepted-language",
+        "basic-string-regular-expression",
+        "buchi-automaton",
+        "buchi-intersection-construction",
+        "deterministic-buchi-acceptor",
+        "deterministic-buchi-expressiveness-gap",
+        "epsilon-nondeterministic-automaton",
+        "finite-monoid-recognition-theorem",
+        "finite-state-elimination-regular-expression",
+        "finite-state-nondeterministic-buchi-automaton",
+        "finite-syntactic-monoid-characterization",
+        "finite-word-subset-determinization",
+        "finite-word-subset-determinization-language",
+        "finite-word-transducer",
+        "myhill-nerode-regularity",
+        "nerode-minimal-dfa",
+        "nerode-right-congruence",
+        "nfa-dfa-language-preservation",
+        "nfa-subset-construction",
+        "omega-regular-complement-closure",
+        "omega-regular-finite-union-normal-form",
+        "omega-regular-intersection-closure",
+        "omega-regular-language",
+        "omega-regular-union-closure",
+        "opencs-c21398",
+        "opencs-c30272",
+        "regular-language",
+        "state-elimination-path-language",
+        "syntactic-language-congruence",
+        "syntactic-monoid",
+        "thompson-construction",
+        "two-way-automaton-complement-construction",
+        "two-way-automaton-complement-correctness",
+        "two-way-automaton-configuration",
+        "two-way-automaton-rejection-certificate",
+        "two-way-nondeterministic-automaton",
+        "word-monoid-homomorphism"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Automata",
+        "Cslib.Computability.Languages",
+        "Mathlib.Computability.DFA",
+        "Mathlib.Computability.Language",
+        "Mathlib.Computability.NFA",
+        "Mathlib.Computability.RegularExpressions"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1756,
+          "module_examples": [
+            "Cslib.Computability.Automata.Acceptors.Acceptor",
+            "Cslib.Computability.Automata.Acceptors.OmegaAcceptor",
+            "Cslib.Computability.Automata.DA.Basic",
+            "Cslib.Computability.Automata.DA.Buchi"
+          ],
+          "module_states": {
+            "processed": 46
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 594,
+          "module_examples": [
+            "Mathlib.Computability.DFA",
+            "Mathlib.Computability.Language",
+            "Mathlib.Computability.NFA",
+            "Mathlib.Computability.RegularExpressions"
+          ],
+          "module_states": {
+            "processed": 4
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "finite-state-nondeterministic-buchi-automaton",
+          "recognizesExactly",
+          "omega-regular-language"
+        ],
+        [
+          "buchi-intersection-construction",
+          "uses",
+          "buchi-automaton"
+        ],
+        [
+          "two-way-automaton-complement-construction",
+          "uses",
+          "two-way-automaton-rejection-certificate"
+        ],
+        [
+          "two-way-automaton-complement-construction",
+          "uses",
+          "two-way-nondeterministic-automaton"
+        ],
+        [
+          "two-way-automaton-complement-correctness",
+          "skos:related",
+          "two-way-automaton-complement-construction"
+        ],
+        [
+          "two-way-nondeterministic-automaton",
+          "uses",
+          "two-way-automaton-configuration"
+        ],
+        [
+          "syntactic-monoid",
+          "uses",
+          "syntactic-language-congruence"
+        ],
+        [
+          "finite-syntactic-monoid-characterization",
+          "skos:related",
+          "syntactic-monoid"
+        ],
+        [
+          "finite-syntactic-monoid-characterization",
+          "skos:related",
+          "regular-language"
+        ],
+        [
+          "finite-monoid-recognition-theorem",
+          "skos:related",
+          "monoid"
+        ],
+        [
+          "finite-monoid-recognition-theorem",
+          "skos:related",
+          "regular-language"
+        ],
+        [
+          "omega-regular-intersection-closure",
+          "requiresPremise",
+          "omega-regular-language"
+        ],
+        [
+          "omega-regular-union-closure",
+          "requiresPremise",
+          "omega-regular-language"
+        ],
+        [
+          "omega-regular-complement-closure",
+          "requiresPremise",
+          "omega-regular-language"
+        ],
+        [
+          "omega-regular-finite-union-normal-form",
+          "skos:related",
+          "regular-language"
+        ],
+        [
+          "finite-word-subset-determinization",
+          "uses",
+          "opencs-c30272"
+        ],
+        [
+          "finite-word-subset-determinization",
+          "uses",
+          "power-set"
+        ],
+        [
+          "finite-word-subset-determinization-language",
+          "skos:related",
+          "automaton-accepted-language"
+        ],
+        [
+          "finite-word-subset-determinization-language",
+          "skos:related",
+          "finite-word-subset-determinization"
+        ],
+        [
+          "finite-state-elimination-regular-expression",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "finite-state-elimination-regular-expression",
+          "computes",
+          "basic-string-regular-expression"
+        ],
+        [
+          "state-elimination-path-language",
+          "skos:related",
+          "finite-state-elimination-regular-expression"
+        ],
+        [
+          "deterministic-buchi-expressiveness-gap",
+          "skos:related",
+          "deterministic-buchi-acceptor"
+        ],
+        [
+          "deterministic-buchi-expressiveness-gap",
+          "skos:related",
+          "omega-regular-language"
+        ],
+        [
+          "word-monoid-homomorphism",
+          "uses",
+          "word-concatenation"
+        ]
+      ]
+    },
+    "automated reasoning, SAT, and SMT": {
+      "canonically_aligned_concepts": [
+        "boolean-exclusive-or",
+        "cnf-unsatisfiability",
+        "conjunctive-normal-form",
+        "full-adder-circuit",
+        "list-clause-disjunction",
+        "list-clause-resolution-soundness",
+        "lrat-certificate-action",
+        "lrat-certificate-checking",
+        "lrat-success-implies-cnf-unsatisfiability",
+        "propositional-resolution-soundness",
+        "resolution-logic",
+        "satisfiability-modulo-theories",
+        "unit-propagation"
+      ],
+      "coverage_gap": "The Lean-SMT pilot covers propositional and Boolean reconstruction. Theory plugins and end-to-end calls to cvc5 remain outside scope.",
+      "module_prefixes": [
+        "Lean.Meta.Tactic.Grind",
+        "Smt.Reconstruct.Bool",
+        "Smt.Reconstruct.Prop",
+        "Std.Sat",
+        "Std.Tactic.BVDecide"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 10307,
+          "module_examples": [
+            "Lean.Meta.Tactic.Grind",
+            "Lean.Meta.Tactic.Grind.AC",
+            "Lean.Meta.Tactic.Grind.AC.Action",
+            "Lean.Meta.Tactic.Grind.AC.DenoteExpr"
+          ],
+          "module_states": {
+            "processed": 161
+          }
+        },
+        "lean-smt": {
+          "imported_declarations": 276,
+          "module_examples": [
+            "Smt.Reconstruct.Bool.Lemmas",
+            "Smt.Reconstruct.Prop.Core",
+            "Smt.Reconstruct.Prop.Lemmas"
+          ],
+          "module_states": {
+            "outside-selection": 9,
+            "processed": 3
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 5445,
+          "module_examples": [
+            "Std.Sat",
+            "Std.Sat.AIG",
+            "Std.Sat.AIG.Basic",
+            "Std.Sat.AIG.CNF"
+          ],
+          "module_states": {
+            "processed": 116
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "lrat-success-implies-cnf-unsatisfiability",
+          "guarantees",
+          "cnf-unsatisfiability"
+        ],
+        [
+          "lrat-success-implies-cnf-unsatisfiability",
+          "skos:related",
+          "lrat-certificate-checking"
+        ],
+        [
+          "cnf-unsatisfiability",
+          "uses",
+          "conjunctive-normal-form"
+        ],
+        [
+          "list-clause-resolution-soundness",
+          "skos:related",
+          "list-clause-disjunction"
+        ]
+      ]
+    },
+    "category theory": {
+      "canonically_aligned_concepts": [
+        "category-functor",
+        "category-natural-transformation",
+        "category-with-morphisms"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Algebra.Category",
+        "Mathlib.CategoryTheory"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 90173,
+          "module_examples": [
+            "Mathlib.Algebra.Category.AlgCat.Basic",
+            "Mathlib.Algebra.Category.AlgCat.FilteredColimits",
+            "Mathlib.Algebra.Category.AlgCat.Limits",
+            "Mathlib.Algebra.Category.AlgCat.Monoidal"
+          ],
+          "module_states": {
+            "processed": 1294
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "category-natural-transformation",
+          "uses",
+          "category-functor"
+        ]
+      ]
+    },
+    "combinatorics": {
+      "canonically_aligned_concepts": [
+        "simple-graph-connectivity",
+        "simple-graph-walk-closure-characterization",
+        "simple-graph-walk-reachability"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Combinatorics"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 16499,
+          "module_examples": [
+            "Mathlib.Combinatorics.Additive.AP.Three.Behrend",
+            "Mathlib.Combinatorics.Additive.AP.Three.Defs",
+            "Mathlib.Combinatorics.Additive.ApproximateSubgroup",
+            "Mathlib.Combinatorics.Additive.CauchyDavenport"
+          ],
+          "module_states": {
+            "processed": 192
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "simple-graph-connectivity",
+          "uses",
+          "simple-graph-walk-reachability"
+        ],
+        [
+          "simple-graph-walk-closure-characterization",
+          "skos:related",
+          "simple-graph-walk-reachability"
+        ]
+      ]
+    },
+    "compilers": {
+      "canonically_aligned_concepts": [
+        "ccs-bisimilarity-congruence",
+        "ccs-parallel-commutation",
+        "simply-typed-lambda-calculus",
+        "stlc-full-beta-preservation",
+        "stlc-full-beta-progress",
+        "stlc-saturated-term-set",
+        "strong-normalization",
+        "type-progress"
+      ],
+      "coverage_gap": "The formalized TM1-to-TM0 example covers one machine translation. General-purpose verified compiler coverage remains sparse.",
+      "module_prefixes": [
+        "Cslib.Languages",
+        "Lean.Compiler"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 4360,
+          "module_examples": [
+            "Cslib.Languages.CCS.Basic",
+            "Cslib.Languages.CCS.BehaviouralTheory",
+            "Cslib.Languages.CCS.Semantics",
+            "Cslib.Languages.CombinatoryLogic.Basic"
+          ],
+          "module_states": {
+            "processed": 45
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 9505,
+          "module_examples": [
+            "Lean.Compiler",
+            "Lean.Compiler.BorrowedAnnotation",
+            "Lean.Compiler.CSimpAttr",
+            "Lean.Compiler.ClosedTermCache"
+          ],
+          "module_states": {
+            "processed": 119
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "stlc-full-beta-preservation",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "stlc-full-beta-progress",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ]
+      ]
+    },
+    "complexity theory": {
+      "canonically_aligned_concepts": [
+        "circuit-depth",
+        "circuit-depth-size-bound",
+        "comparison-query-sorting",
+        "comparison-sort-correctness",
+        "comparison-sorting-lower-bound",
+        "de-morgan-circuit-fan-in-bound",
+        "de-morgan-circuit-gate-basis",
+        "lupanov-circuit-size-upper-bound",
+        "opencs-c32507",
+        "opencs-c35199",
+        "program-depth-gate-count-bound",
+        "shannon-circuit-counting-bound"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Algorithms.Lean.Query",
+        "Cslib.Complexity",
+        "Cslib.Computability.Circuit"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1065,
+          "module_examples": [
+            "Cslib.Algorithms.Lean.Query.Arith.Defs",
+            "Cslib.Algorithms.Lean.Query.Arith.Lemmas",
+            "Cslib.Algorithms.Lean.Query.Bounds",
+            "Cslib.Algorithms.Lean.Query.FreeM"
+          ],
+          "module_states": {
+            "processed": 35
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "circuit-depth-size-bound",
+          "skos:related",
+          "circuit-depth"
+        ],
+        [
+          "de-morgan-circuit-fan-in-bound",
+          "requiresPremise",
+          "de-morgan-circuit-gate-basis"
+        ],
+        [
+          "shannon-circuit-counting-bound",
+          "requiresPremise",
+          "de-morgan-circuit-gate-basis"
+        ],
+        [
+          "lupanov-circuit-size-upper-bound",
+          "requiresPremise",
+          "de-morgan-circuit-gate-basis"
+        ]
+      ]
+    },
+    "computability and decidability": {
+      "canonically_aligned_concepts": [
+        "ardens-lemma",
+        "opencs-c21398",
+        "post-turing-machine-configuration",
+        "stack-machine-turing-configuration",
+        "turing-half-tape-blank-quotient",
+        "turing-machine",
+        "turing-machine-tape",
+        "turing-program-to-post-turing-simulation",
+        "turing-program-to-post-turing-translation"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Machines",
+        "Mathlib.Computability",
+        "Mathlib.Computability.TuringMachine"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1296,
+          "module_examples": [
+            "Cslib.Computability.Machines.Turing.MultiTape.Combinators.AlmostConstant",
+            "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Concatenate",
+            "Cslib.Computability.Machines.Turing.MultiTape.Combinators.Id",
+            "Cslib.Computability.Machines.Turing.MultiTape.ConfigBound"
+          ],
+          "module_states": {
+            "processed": 24
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 4619,
+          "module_examples": [
+            "Mathlib.Computability.Ackermann",
+            "Mathlib.Computability.AkraBazzi.AkraBazzi",
+            "Mathlib.Computability.AkraBazzi.GrowsPolynomially",
+            "Mathlib.Computability.AkraBazzi.SumTransform"
+          ],
+          "module_states": {
+            "processed": 29
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "turing-machine-tape",
+          "uses",
+          "turing-half-tape-blank-quotient"
+        ],
+        [
+          "post-turing-machine-configuration",
+          "uses",
+          "turing-machine-tape"
+        ],
+        [
+          "turing-program-to-post-turing-simulation",
+          "skos:related",
+          "turing-program-to-post-turing-translation"
+        ]
+      ]
+    },
+    "computer architecture": {
+      "canonically_aligned_concepts": [
+        "circuit-depth",
+        "circuit-depth-size-bound",
+        "de-morgan-circuit-fan-in-bound",
+        "de-morgan-circuit-gate-basis",
+        "full-adder-circuit",
+        "lupanov-circuit-size-upper-bound",
+        "program-depth-gate-count-bound",
+        "shannon-circuit-counting-bound"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Circuit",
+        "Std.Tactic.BVDecide.Bitblast"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 850,
+          "module_examples": [
+            "Cslib.Computability.Circuit.Basic",
+            "Cslib.Computability.Circuit.Boolean.Basic",
+            "Cslib.Computability.Circuit.Boolean.Complexity",
+            "Cslib.Computability.Circuit.Boolean.Counting"
+          ],
+          "module_states": {
+            "processed": 23
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 2476,
+          "module_examples": [
+            "Std.Tactic.BVDecide.Bitblast",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr.Basic",
+            "Std.Tactic.BVDecide.Bitblast.BVExpr.Circuit"
+          ],
+          "module_states": {
+            "processed": 63
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "circuit-depth-size-bound",
+          "skos:related",
+          "circuit-depth"
+        ],
+        [
+          "de-morgan-circuit-fan-in-bound",
+          "requiresPremise",
+          "de-morgan-circuit-gate-basis"
+        ],
+        [
+          "shannon-circuit-counting-bound",
+          "requiresPremise",
+          "de-morgan-circuit-gate-basis"
+        ],
+        [
+          "lupanov-circuit-size-upper-bound",
+          "requiresPremise",
+          "de-morgan-circuit-gate-basis"
+        ]
+      ]
+    },
+    "computer security": {
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Crypto"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 301,
+          "module_examples": [
+            "Cslib.Crypto.Negligible",
+            "Cslib.Crypto.Primitives.PRG.Asymptotic",
+            "Cslib.Crypto.Primitives.PRG.Basic",
+            "Cslib.Crypto.Primitives.PRG.Defs"
+          ],
+          "module_states": {
+            "processed": 15
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "concurrent and distributed systems": {
+      "canonically_aligned_concepts": [
+        "abstract-execution-happens-before",
+        "abstract-execution-replicated-storage",
+        "basic-eventual-consistency",
+        "causal-arbitration",
+        "causal-consistency",
+        "causal-consistency-implies-basic-eventual-consistency",
+        "causal-visibility",
+        "causal-visibility-implies-monotonic-reads",
+        "causal-visibility-implies-read-my-writes",
+        "ccs-bisimilarity-congruence",
+        "ccs-parallel-commutation",
+        "consistent-prefix",
+        "distributed-consensus",
+        "eventual-visibility",
+        "flp-consensus-impossibility",
+        "monotonic-reads",
+        "no-circular-causality",
+        "read-my-writes",
+        "replica-linearizability",
+        "replica-linearizability-implies-sequential-consistency",
+        "replica-real-time-order",
+        "replica-return-value-consistency",
+        "replica-sequential-consistency",
+        "replica-sequential-consistency-implies-causal-consistency",
+        "replica-single-order",
+        "replicated-data-type-specification",
+        "replicated-operation-context",
+        "replicated-operation-history"
+      ],
+      "coverage_gap": "The reviewed slice covers abstract executions and CCS. Consensus algorithms and fault models remain thin.",
+      "module_prefixes": [
+        "Cslib.Algorithms.StatefulProcesses",
+        "Cslib.Computability.Distributed",
+        "Cslib.Languages.CCS"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 1257,
+          "module_examples": [
+            "Cslib.Algorithms.StatefulProcesses.DiffieHellman.Basic",
+            "Cslib.Computability.Distributed.Consistency.Hierarchy",
+            "Cslib.Computability.Distributed.Consistency.Specification",
+            "Cslib.Computability.Distributed.FLP.Algorithm"
+          ],
+          "module_states": {
+            "processed": 14
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "abstract-execution-replicated-storage",
+          "uses",
+          "replicated-operation-history"
+        ],
+        [
+          "replica-return-value-consistency",
+          "uses",
+          "replicated-operation-context"
+        ],
+        [
+          "replica-return-value-consistency",
+          "uses",
+          "replicated-data-type-specification"
+        ],
+        [
+          "replica-linearizability",
+          "hasProperty",
+          "replica-single-order"
+        ],
+        [
+          "replica-linearizability",
+          "hasProperty",
+          "replica-real-time-order"
+        ],
+        [
+          "replica-linearizability",
+          "hasProperty",
+          "replica-return-value-consistency"
+        ],
+        [
+          "replica-sequential-consistency",
+          "hasProperty",
+          "read-my-writes"
+        ],
+        [
+          "replica-sequential-consistency",
+          "hasProperty",
+          "replica-single-order"
+        ],
+        [
+          "basic-eventual-consistency",
+          "hasProperty",
+          "eventual-visibility"
+        ],
+        [
+          "basic-eventual-consistency",
+          "hasProperty",
+          "no-circular-causality"
+        ],
+        [
+          "replica-linearizability-implies-sequential-consistency",
+          "requiresPremise",
+          "replica-linearizability"
+        ],
+        [
+          "replica-linearizability-implies-sequential-consistency",
+          "guarantees",
+          "replica-sequential-consistency"
+        ],
+        [
+          "replica-sequential-consistency-implies-causal-consistency",
+          "requiresPremise",
+          "replica-sequential-consistency"
+        ],
+        [
+          "replica-sequential-consistency-implies-causal-consistency",
+          "guarantees",
+          "causal-consistency"
+        ],
+        [
+          "causal-visibility-implies-monotonic-reads",
+          "requiresPremise",
+          "causal-visibility"
+        ],
+        [
+          "causal-visibility-implies-monotonic-reads",
+          "guarantees",
+          "monotonic-reads"
+        ],
+        [
+          "causal-visibility-implies-read-my-writes",
+          "requiresPremise",
+          "causal-visibility"
+        ],
+        [
+          "causal-visibility-implies-read-my-writes",
+          "guarantees",
+          "read-my-writes"
+        ],
+        [
+          "abstract-execution-happens-before",
+          "uses",
+          "abstract-execution-replicated-storage"
+        ],
+        [
+          "causal-arbitration",
+          "uses",
+          "abstract-execution-happens-before"
+        ],
+        [
+          "causal-visibility",
+          "uses",
+          "abstract-execution-happens-before"
+        ],
+        [
+          "causal-consistency-implies-basic-eventual-consistency",
+          "requiresPremise",
+          "causal-consistency"
+        ],
+        [
+          "causal-consistency-implies-basic-eventual-consistency",
+          "guarantees",
+          "basic-eventual-consistency"
+        ]
+      ]
+    },
+    "cryptography": {
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Algorithms.StatefulProcesses.DiffieHellman",
+        "Cslib.Crypto"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 401,
+          "module_examples": [
+            "Cslib.Algorithms.StatefulProcesses.DiffieHellman.Basic",
+            "Cslib.Crypto.Negligible",
+            "Cslib.Crypto.Primitives.PRG.Asymptotic",
+            "Cslib.Crypto.Primitives.PRG.Basic"
+          ],
+          "module_states": {
+            "processed": 16
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "data structures": {
+      "canonically_aligned_concepts": [
+        "binary-heap",
+        "binary-heap-well-formedness",
+        "dependent-tree-map",
+        "finite-set-container",
+        "heap-sort",
+        "heap-sort-output-order",
+        "ordered-map-data-structure",
+        "ordered-map-insert-cardinality",
+        "ordered-map-successor-key",
+        "ordered-map-successor-key-extensionality",
+        "tree-based-ordered-map"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Batteries.Data",
+        "Cslib.Foundations.Data",
+        "Mathlib.Data.Finset",
+        "Std.Data"
+      ],
+      "native_sources": {
+        "batteries": {
+          "imported_declarations": 6910,
+          "module_examples": [
+            "Batteries.Data.Array",
+            "Batteries.Data.Array.Basic",
+            "Batteries.Data.Array.Init.Lemmas",
+            "Batteries.Data.Array.Lemmas"
+          ],
+          "module_states": {
+            "processed": 100
+          }
+        },
+        "cslib": {
+          "imported_declarations": 1099,
+          "module_examples": [
+            "Cslib.Foundations.Data.BiTape",
+            "Cslib.Foundations.Data.BitString",
+            "Cslib.Foundations.Data.DecidableEqZero",
+            "Cslib.Foundations.Data.Fin.Tuple"
+          ],
+          "module_states": {
+            "processed": 26
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 32024,
+          "module_examples": [
+            "Std.Data",
+            "Std.Data.ByteSlice",
+            "Std.Data.DHashMap",
+            "Std.Data.DHashMap.AdditionalOperations"
+          ],
+          "module_states": {
+            "processed": 187
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 4235,
+          "module_examples": [
+            "Mathlib.Data.Finset.Attach",
+            "Mathlib.Data.Finset.Attr",
+            "Mathlib.Data.Finset.Basic",
+            "Mathlib.Data.Finset.BooleanAlgebra"
+          ],
+          "module_states": {
+            "processed": 56
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "heap-sort",
+          "uses",
+          "binary-heap"
+        ],
+        [
+          "binary-heap-well-formedness",
+          "uses",
+          "binary-heap"
+        ],
+        [
+          "heap-sort-output-order",
+          "requiresPremise",
+          "sorting-comparator-transitivity"
+        ],
+        [
+          "tree-based-ordered-map",
+          "supportsOperation",
+          "ordered-map-successor-key"
+        ],
+        [
+          "ordered-map-insert-cardinality",
+          "requiresPremise",
+          "ordered-map-comparator-transitivity"
+        ],
+        [
+          "ordered-map-successor-key-extensionality",
+          "requiresPremise",
+          "ordered-map-comparator-transitivity"
+        ],
+        [
+          "ordered-map-successor-key-extensionality",
+          "skos:related",
+          "ordered-map-successor-key"
+        ],
+        [
+          "heap-sort",
+          "solves",
+          "sorting-problem"
+        ]
+      ]
+    },
+    "databases": {
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "No native database theory profile selected.",
+      "module_prefixes": [],
+      "native_sources": {},
+      "new_cited_relationships": []
+    },
+    "foundations": {
+      "canonically_aligned_concepts": [
+        "finite-transition-system-execution",
+        "infinite-transition-system-execution",
+        "label-sequence-transition",
+        "label-sequence-transition-concatenation",
+        "labeled-transition-system",
+        "opencs-c7825"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Foundations",
+        "Cslib.Logics",
+        "Init.Prelude",
+        "Mathlib.Logic"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 6495,
+          "module_examples": [
+            "Cslib.Foundations.Combinatorics.InfiniteGraphRamsey",
+            "Cslib.Foundations.Control.Monad.Free",
+            "Cslib.Foundations.Control.Monad.Free.Effects",
+            "Cslib.Foundations.Control.Monad.Free.Fold"
+          ],
+          "module_states": {
+            "processed": 108
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 2352,
+          "module_examples": [
+            "Init.Prelude"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 3877,
+          "module_examples": [
+            "Mathlib.Logic.Embedding.Basic",
+            "Mathlib.Logic.Embedding.Set",
+            "Mathlib.Logic.Encodable.Basic",
+            "Mathlib.Logic.Encodable.Lattice"
+          ],
+          "module_states": {
+            "processed": 47
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "finite-state-elimination-regular-expression",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "label-sequence-transition",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "label-sequence-transition-concatenation",
+          "skos:related",
+          "label-sequence-transition"
+        ]
+      ]
+    },
+    "geometry and topology": {
+      "canonically_aligned_concepts": [
+        "compact-topological-space",
+        "compactness-topology",
+        "metric-space",
+        "ontomath-pro-e1166",
+        "pseudometric-space",
+        "topological-space",
+        "uniform-space"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Geometry",
+        "Mathlib.Topology"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 61224,
+          "module_examples": [
+            "Mathlib.Geometry.Convex.AffineMap.Defs",
+            "Mathlib.Geometry.Convex.AffineMap.Module",
+            "Mathlib.Geometry.Convex.Cone.Basic",
+            "Mathlib.Geometry.Convex.Cone.Dual"
+          ],
+          "module_states": {
+            "processed": 875
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "compact-topological-space",
+          "uses",
+          "topological-space"
+        ]
+      ]
+    },
+    "graph algorithms and graph theory": {
+      "canonically_aligned_concepts": [
+        "simple-graph-connectivity",
+        "simple-graph-walk-closure-characterization",
+        "simple-graph-walk-reachability"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Combinatorics.SimpleGraph"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 8134,
+          "module_examples": [
+            "Mathlib.Combinatorics.SimpleGraph.Acyclic",
+            "Mathlib.Combinatorics.SimpleGraph.AdjMatrix",
+            "Mathlib.Combinatorics.SimpleGraph.Basic",
+            "Mathlib.Combinatorics.SimpleGraph.Bipartite"
+          ],
+          "module_states": {
+            "processed": 78
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "simple-graph-connectivity",
+          "uses",
+          "simple-graph-walk-reachability"
+        ],
+        [
+          "simple-graph-walk-closure-characterization",
+          "skos:related",
+          "simple-graph-walk-reachability"
+        ]
+      ]
+    },
+    "information and coding theory": {
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "The source review identified TCSlib as a candidate for coding theory. Its published toolchain differs from the pinned Lean workspace.",
+      "module_prefixes": [
+        "Mathlib.Combinatorics.Coding",
+        "Mathlib.InformationTheory"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 275,
+          "module_examples": [
+            "Mathlib.InformationTheory.Coding.Kraft",
+            "Mathlib.InformationTheory.Coding.KraftMcMillan",
+            "Mathlib.InformationTheory.Coding.PrefixFree",
+            "Mathlib.InformationTheory.Coding.UniquelyDecodable"
+          ],
+          "module_states": {
+            "processed": 9
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "machine learning theory": {
+      "canonically_aligned_concepts": [
+        "concept-class-shattering",
+        "finite-vc-dimension"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.MachineLearning",
+        "Mathlib.Analysis.Convex"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 100,
+          "module_examples": [
+            "Cslib.MachineLearning.PACLearning.Defs",
+            "Cslib.MachineLearning.PACLearning.VCDimension",
+            "Cslib.MachineLearning.PACLearning.VersionSpace",
+            "Cslib.MachineLearning.PACLearning.VersionSpaceLattice"
+          ],
+          "module_states": {
+            "processed": 4
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 3000,
+          "module_examples": [
+            "Mathlib.Analysis.Convex.AmpleSet",
+            "Mathlib.Analysis.Convex.Approximation",
+            "Mathlib.Analysis.Convex.Basic",
+            "Mathlib.Analysis.Convex.Between"
+          ],
+          "module_states": {
+            "processed": 67
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "networks": {
+      "canonically_aligned_concepts": [
+        "abstract-execution-happens-before",
+        "abstract-execution-replicated-storage",
+        "basic-eventual-consistency",
+        "causal-arbitration",
+        "causal-consistency",
+        "causal-consistency-implies-basic-eventual-consistency",
+        "causal-visibility",
+        "causal-visibility-implies-monotonic-reads",
+        "causal-visibility-implies-read-my-writes",
+        "consistent-prefix",
+        "distributed-consensus",
+        "eventual-visibility",
+        "flp-consensus-impossibility",
+        "monotonic-reads",
+        "no-circular-causality",
+        "read-my-writes",
+        "replica-linearizability",
+        "replica-linearizability-implies-sequential-consistency",
+        "replica-real-time-order",
+        "replica-return-value-consistency",
+        "replica-sequential-consistency",
+        "replica-sequential-consistency-implies-causal-consistency",
+        "replica-single-order",
+        "replicated-data-type-specification",
+        "replicated-operation-context",
+        "replicated-operation-history"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Computability.Distributed"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 638,
+          "module_examples": [
+            "Cslib.Computability.Distributed.Consistency.Hierarchy",
+            "Cslib.Computability.Distributed.Consistency.Specification",
+            "Cslib.Computability.Distributed.FLP.Algorithm",
+            "Cslib.Computability.Distributed.FLP.CanReachVia"
+          ],
+          "module_states": {
+            "processed": 10
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "abstract-execution-replicated-storage",
+          "uses",
+          "replicated-operation-history"
+        ],
+        [
+          "replica-return-value-consistency",
+          "uses",
+          "replicated-operation-context"
+        ],
+        [
+          "replica-return-value-consistency",
+          "uses",
+          "replicated-data-type-specification"
+        ],
+        [
+          "replica-linearizability",
+          "hasProperty",
+          "replica-single-order"
+        ],
+        [
+          "replica-linearizability",
+          "hasProperty",
+          "replica-real-time-order"
+        ],
+        [
+          "replica-linearizability",
+          "hasProperty",
+          "replica-return-value-consistency"
+        ],
+        [
+          "replica-sequential-consistency",
+          "hasProperty",
+          "read-my-writes"
+        ],
+        [
+          "replica-sequential-consistency",
+          "hasProperty",
+          "replica-single-order"
+        ],
+        [
+          "basic-eventual-consistency",
+          "hasProperty",
+          "eventual-visibility"
+        ],
+        [
+          "basic-eventual-consistency",
+          "hasProperty",
+          "no-circular-causality"
+        ],
+        [
+          "replica-linearizability-implies-sequential-consistency",
+          "requiresPremise",
+          "replica-linearizability"
+        ],
+        [
+          "replica-linearizability-implies-sequential-consistency",
+          "guarantees",
+          "replica-sequential-consistency"
+        ],
+        [
+          "replica-sequential-consistency-implies-causal-consistency",
+          "requiresPremise",
+          "replica-sequential-consistency"
+        ],
+        [
+          "replica-sequential-consistency-implies-causal-consistency",
+          "guarantees",
+          "causal-consistency"
+        ],
+        [
+          "causal-visibility-implies-monotonic-reads",
+          "requiresPremise",
+          "causal-visibility"
+        ],
+        [
+          "causal-visibility-implies-monotonic-reads",
+          "guarantees",
+          "monotonic-reads"
+        ],
+        [
+          "causal-visibility-implies-read-my-writes",
+          "requiresPremise",
+          "causal-visibility"
+        ],
+        [
+          "causal-visibility-implies-read-my-writes",
+          "guarantees",
+          "read-my-writes"
+        ],
+        [
+          "abstract-execution-happens-before",
+          "uses",
+          "abstract-execution-replicated-storage"
+        ],
+        [
+          "causal-arbitration",
+          "uses",
+          "abstract-execution-happens-before"
+        ],
+        [
+          "causal-visibility",
+          "uses",
+          "abstract-execution-happens-before"
+        ],
+        [
+          "causal-consistency-implies-basic-eventual-consistency",
+          "requiresPremise",
+          "causal-consistency"
+        ],
+        [
+          "causal-consistency-implies-basic-eventual-consistency",
+          "guarantees",
+          "basic-eventual-consistency"
+        ]
+      ]
+    },
+    "number theory": {
+      "canonically_aligned_concepts": [
+        "greatest-common-divisor",
+        "prime-number"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Init.Data.Nat.Gcd",
+        "Mathlib.Data.Nat.Prime",
+        "Mathlib.NumberTheory"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 135,
+          "module_examples": [
+            "Init.Data.Nat.Gcd"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 15582,
+          "module_examples": [
+            "Mathlib.Data.Nat.Prime.Basic",
+            "Mathlib.Data.Nat.Prime.Defs",
+            "Mathlib.Data.Nat.Prime.Factorial",
+            "Mathlib.Data.Nat.Prime.Infinite"
+          ],
+          "module_states": {
+            "processed": 261
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "numerical and scientific computation": {
+      "canonically_aligned_concepts": [],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Mathlib.Analysis.Normed",
+        "Mathlib.LinearAlgebra.Matrix",
+        "Mathlib.Numerics"
+      ],
+      "native_sources": {
+        "mathlib4": {
+          "imported_declarations": 18427,
+          "module_examples": [
+            "Mathlib.Analysis.Normed.Affine.AddTorsor",
+            "Mathlib.Analysis.Normed.Affine.AddTorsorBases",
+            "Mathlib.Analysis.Normed.Affine.AsymptoticCone",
+            "Mathlib.Analysis.Normed.Affine.Ceva"
+          ],
+          "module_states": {
+            "processed": 258
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "operating systems": {
+      "canonically_aligned_concepts": [],
+      "coverage_gap": "No native systems-verification profile selected.",
+      "module_prefixes": [],
+      "native_sources": {},
+      "new_cited_relationships": []
+    },
+    "probability": {
+      "canonically_aligned_concepts": [
+        "probability-measure"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Probability",
+        "Mathlib.MeasureTheory.Measure.Typeclasses.Probability",
+        "Mathlib.Probability"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 56,
+          "module_examples": [
+            "Cslib.Probability.PMF",
+            "Cslib.Probability.StatisticalDistance"
+          ],
+          "module_states": {
+            "processed": 2
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 6565,
+          "module_examples": [
+            "Mathlib.MeasureTheory.Measure.Typeclasses.Probability",
+            "Mathlib.Probability.BorelCantelli",
+            "Mathlib.Probability.BrownianMotion.Basic",
+            "Mathlib.Probability.BrownianMotion.GaussianProjectiveFamily"
+          ],
+          "module_states": {
+            "processed": 142
+          }
+        }
+      },
+      "new_cited_relationships": []
+    },
+    "program verification": {
+      "canonically_aligned_concepts": [
+        "ccs-bisimilarity-congruence",
+        "ccs-parallel-commutation",
+        "finite-transition-system-execution",
+        "infinite-transition-system-execution",
+        "label-sequence-transition",
+        "label-sequence-transition-concatenation",
+        "labeled-transition-system",
+        "simply-typed-lambda-calculus",
+        "stlc-full-beta-preservation",
+        "stlc-full-beta-progress",
+        "stlc-saturated-term-set",
+        "strong-normalization",
+        "type-progress"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Foundations.Semantics",
+        "Cslib.Languages",
+        "Std.Do"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 5398,
+          "module_examples": [
+            "Cslib.Foundations.Semantics.FLTS.Basic",
+            "Cslib.Foundations.Semantics.FLTS.FLTSToLTS",
+            "Cslib.Foundations.Semantics.FLTS.LTSToFLTS",
+            "Cslib.Foundations.Semantics.FLTS.Prod"
+          ],
+          "module_states": {
+            "processed": 70
+          }
+        },
+        "lean-std": {
+          "imported_declarations": 1411,
+          "module_examples": [
+            "Std.Do",
+            "Std.Do.Internal",
+            "Std.Do.Internal.Ensures",
+            "Std.Do.Internal.Ensures.Def"
+          ],
+          "module_states": {
+            "processed": 22
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "stlc-full-beta-preservation",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "stlc-full-beta-progress",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "finite-state-elimination-regular-expression",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "label-sequence-transition",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "label-sequence-transition-concatenation",
+          "skos:related",
+          "label-sequence-transition"
+        ]
+      ]
+    },
+    "programming languages and semantics": {
+      "canonically_aligned_concepts": [
+        "ccs-bisimilarity-congruence",
+        "ccs-parallel-commutation",
+        "finite-transition-system-execution",
+        "infinite-transition-system-execution",
+        "label-sequence-transition",
+        "label-sequence-transition-concatenation",
+        "labeled-transition-system",
+        "simply-typed-lambda-calculus",
+        "stlc-full-beta-preservation",
+        "stlc-full-beta-progress",
+        "stlc-saturated-term-set",
+        "strong-normalization",
+        "type-progress"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Foundations.Semantics",
+        "Cslib.Languages"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 5398,
+          "module_examples": [
+            "Cslib.Foundations.Semantics.FLTS.Basic",
+            "Cslib.Foundations.Semantics.FLTS.FLTSToLTS",
+            "Cslib.Foundations.Semantics.FLTS.LTSToFLTS",
+            "Cslib.Foundations.Semantics.FLTS.Prod"
+          ],
+          "module_states": {
+            "processed": 70
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "stlc-full-beta-preservation",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "stlc-full-beta-progress",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "finite-state-elimination-regular-expression",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "label-sequence-transition",
+          "uses",
+          "labeled-transition-system"
+        ],
+        [
+          "label-sequence-transition-concatenation",
+          "skos:related",
+          "label-sequence-transition"
+        ]
+      ]
+    },
+    "set theory": {
+      "canonically_aligned_concepts": [
+        "accessible-element-of-relation",
+        "complete-lattice",
+        "filter-convergence",
+        "finite-set-container",
+        "finite-type",
+        "galois-connection",
+        "lattice-order-theory",
+        "order-embedding",
+        "order-isomorphism",
+        "partial-order",
+        "well-founded-relation",
+        "well-ordering-of-relation"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Init.WF",
+        "Mathlib.Data.Finset",
+        "Mathlib.Data.Fintype",
+        "Mathlib.Data.Set",
+        "Mathlib.Order",
+        "Mathlib.SetTheory"
+      ],
+      "native_sources": {
+        "lean-core": {
+          "imported_declarations": 129,
+          "module_examples": [
+            "Init.WF"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 50884,
+          "module_examples": [
+            "Mathlib.Data.Finset.Attach",
+            "Mathlib.Data.Finset.Attr",
+            "Mathlib.Data.Finset.Basic",
+            "Mathlib.Data.Finset.BooleanAlgebra"
+          ],
+          "module_states": {
+            "processed": 535
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "well-founded-relation",
+          "uses",
+          "accessible-element-of-relation"
+        ]
+      ]
+    },
+    "term rewriting": {
+      "canonically_aligned_concepts": [
+        "boolean-exclusive-or",
+        "conjunctive-normal-form",
+        "list-clause-disjunction",
+        "list-clause-resolution-soundness",
+        "propositional-resolution-soundness",
+        "resolution-logic",
+        "satisfiability-modulo-theories",
+        "simply-typed-lambda-calculus",
+        "stlc-full-beta-preservation",
+        "stlc-full-beta-progress",
+        "stlc-saturated-term-set",
+        "strong-normalization",
+        "type-progress"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Foundations.Relation",
+        "Cslib.Languages.LambdaCalculus",
+        "Mathlib.Logic.Relation",
+        "Smt.Reconstruct.Prop"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 3151,
+          "module_examples": [
+            "Cslib.Foundations.Relation.Attr",
+            "Cslib.Foundations.Relation.Basic",
+            "Cslib.Foundations.Relation.Confluence",
+            "Cslib.Foundations.Relation.Defs"
+          ],
+          "module_states": {
+            "processed": 40
+          }
+        },
+        "lean-smt": {
+          "imported_declarations": 262,
+          "module_examples": [
+            "Smt.Reconstruct.Prop.Core",
+            "Smt.Reconstruct.Prop.Lemmas"
+          ],
+          "module_states": {
+            "outside-selection": 8,
+            "processed": 2
+          }
+        },
+        "mathlib4": {
+          "imported_declarations": 296,
+          "module_examples": [
+            "Mathlib.Logic.Relation"
+          ],
+          "module_states": {
+            "processed": 1
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "stlc-full-beta-preservation",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "stlc-full-beta-progress",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "cnf-unsatisfiability",
+          "uses",
+          "conjunctive-normal-form"
+        ],
+        [
+          "list-clause-resolution-soundness",
+          "skos:related",
+          "list-clause-disjunction"
+        ]
+      ]
+    },
+    "type systems": {
+      "canonically_aligned_concepts": [
+        "simply-typed-lambda-calculus",
+        "stlc-full-beta-preservation",
+        "stlc-full-beta-progress",
+        "stlc-saturated-term-set",
+        "strong-normalization",
+        "type-progress"
+      ],
+      "coverage_gap": null,
+      "module_prefixes": [
+        "Cslib.Languages.LambdaCalculus",
+        "Cslib.Languages.SystemF",
+        "Lean.Meta"
+      ],
+      "native_sources": {
+        "cslib": {
+          "imported_declarations": 2725,
+          "module_examples": [
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Context",
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Basic",
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Opening",
+            "Cslib.Languages.LambdaCalculus.LocallyNameless.Fsub.Reduction"
+          ],
+          "module_states": {
+            "processed": 30
+          }
+        },
+        "lean-core": {
+          "imported_declarations": 30362,
+          "module_examples": [
+            "Lean.Meta",
+            "Lean.Meta.ACLt",
+            "Lean.Meta.AbstractMVars",
+            "Lean.Meta.AbstractNestedProofs"
+          ],
+          "module_states": {
+            "processed": 494
+          }
+        }
+      },
+      "new_cited_relationships": [
+        [
+          "stlc-full-beta-preservation",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ],
+        [
+          "stlc-full-beta-progress",
+          "skos:related",
+          "simply-typed-lambda-calculus"
+        ]
+      ]
+    }
+  },
+  "baseline": "coverage-native-v11.json",
+  "generation": "84710252d0c899780de39c53768f002405e570b706c7e03ec2c5bb34c6e94245",
+  "measurement_note": "Module prefix counts and link lists overlap across areas. They measure the checked generation and its editorial decisions.",
+  "observed_at": "2026-11-29",
+  "profile": "formal-disciplinary-coverage-matrix-v1"
+}
