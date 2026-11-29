@@ -1,0 +1,47 @@
+{
+  "binding": {
+    "compilation_log_sha256": "03948520389c152e034f6d0dbcb9a050324d2276d254295552e8a2e6382ce980",
+    "compiler": "Debian clang 19.1.7 with matching libc++, libc++abi and libunwind",
+    "shared_library_sha256": "564e0b08abf780c315e91f050e8eacfc82b3cf4f606aaca9668327063ba51b8a",
+    "validation": [
+      "SAT model",
+      "UNSAT proof"
+    ],
+    "verified_target": "lake --no-cache build +cvc5Test.Solver1Parse:olean"
+  },
+  "lean_commit": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+  "lean_smt_reconstruction": {
+    "admitted_dependency": false,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "cases": [
+      "rc4SmtInteger",
+      "rc4SmtCongruence",
+      "rc4SmtProposition"
+    ],
+    "checkpoint_commit": "830c426dbd40e75ccb7941b693b917b55559d6ea",
+    "files": {
+      "SMTProofSmoke.lean": "cec0a52935004ffd5d21f31dd0aaab25b47d9c4d11f45c80f0658a0c8c975470",
+      "lean-smt-no-mathlib-compiled.tar.gz": "70bbf00236b42fda8d63687babf86a0cb099358681387b9fca15e884bf600af6",
+      "lean-smt-no-mathlib-proof.txt": "4d0f6f69ca3466b67b4e0647f6b483b003669065ff95e42a364f863923d61ba2"
+    },
+    "result": "three cvc5 UNSAT certificates reconstructed and checked by the Lean kernel",
+    "upstream_profile": "no_mathlib",
+    "upstream_revision": "c11ac54de44b5e0218ac01239d70c7bd9950ef87"
+  },
+  "solver_git_version": "86cecd8",
+  "solver_version": "cvc5 1.3.2",
+  "standalone_solver": {
+    "case_sha256": "cddb962156d48d265e6bbbe3f7df62ceb02aa15b0ca57caca1986bfd6cd46ad6",
+    "flags": [
+      "--check-proofs",
+      "--dump-proofs"
+    ],
+    "output_sha256": "8a3d6fa109d1d3c510fff3915a3128320b9a909a6fb3a6675b7eb7de9d47240a",
+    "result": "unsat"
+  },
+  "wrapper_commit": "8744fd2b77e226858177cd41de600b7ff6041fa9"
+}
