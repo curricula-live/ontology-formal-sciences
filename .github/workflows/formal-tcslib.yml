@@ -51,6 +51,9 @@ jobs:
           git -C "$checkout" fetch --depth=1 https://github.com/Shilun-Allan-Li/tcslib.git 0fbb65f2072e5cea340e1f69e0bdcd57cd56945b
           git -C "$checkout" checkout --quiet --detach FETCH_HEAD
           python -m pipeline.formal_lake_lock "$checkout"
+          widgets="$checkout/.lake/packages/proofwidgets"
+          git -C "$widgets" fetch --depth=1 origin refs/tags/v0.0.77:refs/tags/v0.0.77
+          test "$(git -C "$widgets" rev-parse v0.0.77)" = "$(git -C "$widgets" rev-parse HEAD)"
       - name: Reuse cached Mathlib dependencies and prior TCSlib compilation
         run: |
           raw="$RUNNER_TEMP/prior-tcslib"
