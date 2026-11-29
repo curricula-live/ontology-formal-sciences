@@ -87,10 +87,10 @@ def atomic_write(path: Path, payload: dict) -> None:
         temp.unlink(missing_ok=True)
 
 
-def run_native(command: list, env: dict, log: Path) -> dict:
+def run_native(command: list, env: dict, log: Path, *, cwd=None) -> dict:
     start = time.monotonic()
     with log.open("wb") as output, subprocess.Popen(
-            command, env=env, stdout=output, stderr=subprocess.STDOUT) as child:
+            command, env=env, cwd=cwd, stdout=output, stderr=subprocess.STDOUT) as child:
         _, status, usage = os.wait4(child.pid, 0)
         child.returncode = os.waitstatus_to_exitcode(status)
     return {"seconds": round(time.monotonic() - start, 3),

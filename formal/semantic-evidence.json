@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a",
+  "decisions_sha256": "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -64,6 +64,36 @@
     {
       "fingerprint": "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322",
       "kind": "inductive",
+      "module": "Cslib.Computability.Automata.DA.Basic",
+      "name": "Cslib.Automata.DA.Buchi",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_3 → Type u_4 → Type (max u_3 u_4)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/DA/Basic.lean"
+    },
+    {
+      "fingerprint": "11be57d4602804cd771289d3f5928820c934f76b70c746f65d6d7c2b33d2ad27",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Automata.DA.ToNA",
+      "name": "Cslib.Automata.DA.Buchi.toNABuchi_language_eq",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {State : Type u_1} {Symbol : Type u_2} {a : Cslib.Automata.DA.Buchi State Symbol},\n  Cslib.Automata.ωAcceptor.language a.toNABuchi = Cslib.Automata.ωAcceptor.language a",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/DA/ToNA.lean"
+    },
+    {
+      "fingerprint": "862625fcde0a8213e30ca2775147a52c79d45f3a3b3bc8d9bf0e7204509a2af0",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Automata.DA.ToNA",
+      "name": "Cslib.Automata.DA.FinAcc.toNAFinAcc_language_eq",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {State : Type u_1} {Symbol : Type u_2} {a : Cslib.Automata.DA.FinAcc State Symbol},\n  Cslib.Automata.Acceptor.language a.toNAFinAcc = Cslib.Automata.Acceptor.language a",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/DA/ToNA.lean"
+    },
+    {
+      "fingerprint": "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322",
+      "kind": "inductive",
       "module": "Cslib.Computability.Automata.NA.Basic",
       "name": "Cslib.Automata.NA.Buchi",
       "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
@@ -100,6 +130,26 @@
       "source": "cslib",
       "statement": "Type u_3 → Type u_4 → Type (max u_3 u_4)",
       "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/Basic.lean"
+    },
+    {
+      "fingerprint": "1ee3a4f5815ea8f2b6605ddb6861d205a2af6329675bbd486009ef594210c1cb",
+      "kind": "definition",
+      "module": "Cslib.Computability.Automata.NA.ToDA",
+      "name": "Cslib.Automata.NA.FinAcc.toDAFinAcc",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{State : Type u_1} →\n  {Symbol : Type u_2} → Cslib.Automata.NA.FinAcc State Symbol → Cslib.Automata.DA.FinAcc (Set State) Symbol",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/ToDA.lean"
+    },
+    {
+      "fingerprint": "106aefb0b9f5a29d53924978e2b862f4d559fb527ad5de15024f474968ada965",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Automata.NA.ToDA",
+      "name": "Cslib.Automata.NA.FinAcc.toDAFinAcc_language_eq",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {State : Type u_1} {Symbol : Type u_2} {na : Cslib.Automata.NA.FinAcc State Symbol},\n  Cslib.Automata.Acceptor.language na.toDAFinAcc = Cslib.Automata.Acceptor.language na",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/ToDA.lean"
     },
     {
       "fingerprint": "c4e0ca66cc926b3eb1dc6b4334ef6e3a18202bfe458d37b45200c2af9d59b08a",
@@ -422,6 +472,16 @@
       "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
     },
     {
+      "fingerprint": "3a6be0a3a597a0a3b1ba3f00751efd5dd2555b0d65362a0d396b83d3160848e1",
+      "kind": "definition",
+      "module": "Cslib.Computability.Distributed.Consistency.Specification",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.hb",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} →\n        Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Event → Event → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
       "fingerprint": "a98e9946ab24a43ca47415fd73902ca5382cc2d189e7c058d3a477732a0f0727",
       "kind": "inductive",
       "module": "Cslib.Computability.Distributed.Consistency.Specification",
@@ -450,6 +510,16 @@
       "source": "cslib",
       "statement": "Type u_5 → Type u_6 → Type u_7 → Type (max (max u_5 u_6) u_7)",
       "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+    },
+    {
+      "fingerprint": "ca6b9935e61fe333f7dc020a9ed921569d19f3255be88a8c363c2ee34c259679",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Distributed.Consistency.Hierarchy",
+      "name": "Cslib.DistributedConsistency.causalConsistency_imp_basicEventualConsistency",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Event : Type u_1} {Operation : Type u_2} {Value : Type u_3} {Session : Type u_4}\n  {d : Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value}\n  {a : Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session},\n  a.CausalConsistency d → a.BasicEventualConsistency d",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Hierarchy.lean"
     },
     {
       "fingerprint": "463a03fdb844795873c9c06f95f67bebac8305f06a10b842b9b114bfa44396d9",
@@ -490,6 +560,56 @@
       "source": "cslib",
       "statement": "∀ {Event : Type u_1} {Operation : Type u_2} {Value : Type u_3} {Session : Type u_4}\n  {d : Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value}\n  {a : Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session},\n  a.SequentialConsistency d → a.CausalConsistency d",
       "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Hierarchy.lean"
+    },
+    {
+      "fingerprint": "7372e214842b2031e700a768e93d469c59063732e66fb953289934366478e248",
+      "kind": "inductive",
+      "module": "Cslib.Foundations.Semantics.LTS.Basic",
+      "name": "Cslib.LTS.MTr",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{State : Type u} → {Label : Type v} → Cslib.LTS State Label → State → List Label → State → Prop",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/Basic.lean"
+    },
+    {
+      "fingerprint": "86c997e03ab951e8e23cf29b8d5536721d7339086d06b7977c715a714957bc05",
+      "kind": "theorem",
+      "module": "Cslib.Foundations.Semantics.LTS.Basic",
+      "name": "Cslib.LTS.MTr.append_iff",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {State : Type u} {Label : Type v} (lts : Cslib.LTS State Label) {s1 : State} {μs μs' : List Label} {s2 : State},\n  lts.MTr s1 (μs ++ μs') s2 ↔ ∃ s, lts.MTr s1 μs s ∧ lts.MTr s μs' s2",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/Basic.lean"
+    },
+    {
+      "fingerprint": "f326bc0f22b675d30ed23eeeb5f23abd7a08e51a4d6177bd04b583f59cdd2af5",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.KleeneAlgorithm",
+      "name": "Cslib.LTS.bddLang_eq_regex",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Symbol : Type u_1} {n : ℕ} [inst : Finite Symbol] {r : ℕ} {lts : Cslib.LTS (Fin n) Symbol} {s t : Fin n},\n  lts.bddLang s t r = (lts.regex s t r).matches'",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/KleeneAlgorithm.lean"
+    },
+    {
+      "fingerprint": "f11f1d09a502b56fa8efad3a0a4cbc8519e5e7743b4437a6f71197ee45d5a3d6",
+      "kind": "theorem",
+      "module": "Cslib.Computability.Languages.KleeneAlgorithm",
+      "name": "Cslib.LTS.fin_nfa_single_start_accept_eq_regex",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "∀ {Symbol : Type u_1} {n : ℕ} [inst : Finite Symbol] (lts : Cslib.LTS (Fin n) Symbol) (s t : Fin n),\n  Cslib.Automata.Acceptor.language { toLTS := lts, start := {s}, accept := {t} } = (lts.regex s t n).matches'",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/KleeneAlgorithm.lean"
+    },
+    {
+      "fingerprint": "c1dd1d159f015349d676b0f463cdb1c4d3577c13a9b9820696c5c3bf308c58fa",
+      "kind": "definition",
+      "module": "Cslib.Computability.Languages.KleeneAlgorithm",
+      "name": "Cslib.LTS.regex",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "{Symbol : Type u_1} →\n  {n : ℕ} → [Finite Symbol] → Cslib.LTS (Fin n) Symbol → Fin n → Fin n → ℕ → RegularExpression Symbol",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/KleeneAlgorithm.lean"
     },
     {
       "fingerprint": "906e58acf9d09a42f31d900a17a3fa3397292aa9153b2bd7fc871e858d6f2107",
@@ -612,6 +732,16 @@
       "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/SyntacticMonoid.lean"
     },
     {
+      "fingerprint": "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322",
+      "kind": "inductive",
+      "module": "Cslib.Computability.Languages.LanguageHom",
+      "name": "Language.Hom",
+      "revision": "22b39634cb3dc80d829683ad1f65c5680b722309",
+      "source": "cslib",
+      "statement": "Type u_3 → Type u_4 → Type (max u_3 u_4)",
+      "url": "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/LanguageHom.lean"
+    },
+    {
       "fingerprint": "4fc593bfe147753373ca9da393606a92ab546f505f7547a47f804eb1fc7d9d62",
       "kind": "theorem",
       "module": "Cslib.Computability.Languages.SyntacticMonoid",
@@ -662,6 +792,16 @@
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/WF.lean"
     },
     {
+      "fingerprint": "7ebba426fbaba6efe58121b7a17d811f41097c803e33ae95cf88fd347fc7d678",
+      "kind": "theorem",
+      "module": "Init.Data.List.Sort.Lemmas",
+      "name": "List.pairwise_mergeSort",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "∀ {α : Type u_1} {le : α → α → Bool},\n  (∀ (a b c : α), le a b = true → le b c = true → le a c = true) →\n    (∀ (a b : α), (le a b || le b a) = true) → ∀ (l : List α), List.Pairwise (fun a b => le a b = true) (l.mergeSort le)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/List/Sort/Lemmas.lean"
+    },
+    {
       "fingerprint": "58fcc3755bac83d149718e93871321025aa6501aadc723d6c97588cc29eb8f4e",
       "kind": "inductive",
       "module": "Init.Prelude",
@@ -670,6 +810,16 @@
       "source": "lean-core",
       "statement": "(Type u → Type v) → Type (max (u + 1) v)",
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Prelude.lean"
+    },
+    {
+      "fingerprint": "9e8969d22819f03f1d6f2f80dddbdb6d671a7247b6238c053d017d3ccb75e3ae",
+      "kind": "inductive",
+      "module": "Init.Data.Order.Ord",
+      "name": "Std.TransCmp",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-core",
+      "statement": "{α : Type u} → (α → α → Ordering) → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/Order/Ord.lean"
     },
     {
       "fingerprint": "0851a53b0e0a006dd0c53e0a3cdb42a3ffff160045f46c3682309e8df3327b25",
@@ -692,6 +842,66 @@
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/WF.lean"
     },
     {
+      "fingerprint": "66bbfe270f28cb06db384bea041b23d30cc94c4bd73b8c03cb918843a551e0ba",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Bool.Lemmas",
+      "name": "Smt.Reconstruct.Bool.decide_eq_eq",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {p q : Prop} [hp : Decidable p] [hq : Decidable q], decide (p = q) = (decide p == decide q)",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Bool/Lemmas.lean"
+    },
+    {
+      "fingerprint": "85f07c430531554854070cbafd1d03186b91a3ededcebbcc47f11912bf63cf5f",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Bool.Lemmas",
+      "name": "Smt.Reconstruct.Bool.decide_xor_eq",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {p q : Prop} [hp : Decidable p] [hq : Decidable q], decide (XOr p q) = (decide p ^^ decide q)",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Bool/Lemmas.lean"
+    },
+    {
+      "fingerprint": "fb0f17513d3dfd55ed2c6e3042ca4510366e0720ac29e316e3b2abb44fa1a097",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Prop.Lemmas",
+      "name": "Smt.Reconstruct.Prop.cnfAndNeg",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {l : List Prop}, orN (andN l :: notN l)",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Lemmas.lean"
+    },
+    {
+      "fingerprint": "a15fde690ab81463424047c6055ceb09c30e3c59d23ef29b9db2992b987dd1b4",
+      "kind": "theorem",
+      "module": "Smt.Reconstruct.Prop.Lemmas",
+      "name": "Smt.Reconstruct.Prop.orN_resolution",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "∀ {ps qs : List Prop} {i j : Nat},\n  orN ps → orN qs → ∀ (hi : i < ps.length) (hj : j < qs.length), ps[i] = ¬qs[j] → orN (ps.eraseIdx i ++ qs.eraseIdx j)",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Lemmas.lean"
+    },
+    {
+      "fingerprint": "681dc2db3b63a1afdff66b34223967aded557955e58b8add12cef3e59d0ab0cd",
+      "kind": "inductive",
+      "module": "Smt.Reconstruct.Prop.Core",
+      "name": "XOr",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "Prop → Prop → Prop",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Core.lean"
+    },
+    {
+      "fingerprint": "c77df4f4c9b0f933d7bd57753ee3afe33e058a5698496b6358797e6220596ac6",
+      "kind": "definition",
+      "module": "Smt.Reconstruct.Prop.Core",
+      "name": "orN",
+      "revision": "253c9233ae636fb2665b44f05f72909019eb8f7d",
+      "source": "lean-smt",
+      "statement": "List Prop → Prop",
+      "url": "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Core.lean"
+    },
+    {
       "fingerprint": "2ba6bcc2149726f515e50af2ba4922a9e48c91712a221f66e431e57f59ee3db4",
       "kind": "inductive",
       "module": "Std.Data.DTreeMap.Basic",
@@ -702,6 +912,46 @@
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/DTreeMap/Basic.lean"
     },
     {
+      "fingerprint": "2c100d3ffa16706e79034ddcac1d40b78ecf14f7e415f271c1cc70a7b2e030fb",
+      "kind": "definition",
+      "module": "Std.Data.DTreeMap.Basic",
+      "name": "Std.DTreeMap.containsThenInsertIfNew",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "{α : Type u} →\n  {β : α → Type v} → {cmp : α → α → Ordering} → Std.DTreeMap α β cmp → (a : α) → β a → Bool × Std.DTreeMap α β cmp",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/DTreeMap/Basic.lean"
+    },
+    {
+      "fingerprint": "fd7936825e98fdbf9fdd627dbbb3d7c71481fe7b83085c6e2f0897fe2984b237",
+      "kind": "definition",
+      "module": "Std.Sat.CNF.Sat",
+      "name": "Std.Sat.CNF.Unsat",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "{α : Type u_1} → Std.Sat.CNF α → Prop",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Sat/CNF/Sat.lean"
+    },
+    {
+      "fingerprint": "abe056305d138fa3e89b0c297b3b888ce8d4ae7d40ba5cf93066a315a6a0f5b3",
+      "kind": "inductive",
+      "module": "Std.Tactic.BVDecide.LRAT.Actions",
+      "name": "Std.Tactic.BVDecide.LRAT.Action",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "Type u → Type v → Type (max u v)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Tactic/BVDecide/LRAT/Actions.lean"
+    },
+    {
+      "fingerprint": "72c43098a6a16e63023e141c4712567ca125da4aa3d5918e0ea34e8608f09176",
+      "kind": "theorem",
+      "module": "Std.Tactic.BVDecide.LRAT.Checker",
+      "name": "Std.Tactic.BVDecide.LRAT.check_sound",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "∀ (lratProof : Array Std.Tactic.BVDecide.LRAT.IntAction) (cnf : Std.Sat.CNF Nat),\n  Std.Tactic.BVDecide.LRAT.check lratProof cnf = true → cnf.Unsat",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Tactic/BVDecide/LRAT/Checker.lean"
+    },
+    {
       "fingerprint": "7998d87cc85c19b4ef7f084d082c040ecb1f268d99474d7773c4b98282889ef6",
       "kind": "inductive",
       "module": "Std.Data.TreeMap.Basic",
@@ -710,6 +960,46 @@
       "source": "lean-std",
       "statement": "(α : Type u) → Type v → autoParam (α → α → Ordering) Std.TreeMap._auto_1 → Type (max u v)",
       "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Basic.lean"
+    },
+    {
+      "fingerprint": "24ef0467b2a878c0b43f1e26d799f6e988e484b10d0629b13629c1d429b0a3b3",
+      "kind": "theorem",
+      "module": "Std.Data.TreeMap.Lemmas",
+      "name": "Std.TreeMap.Equiv.getKeyGE?_eq",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "∀ {α : Type u} {β : Type v} {cmp : α → α → Ordering} {t₁ t₂ : Std.TreeMap α β cmp} [Std.TransCmp cmp] {k : α},\n  t₁.Equiv t₂ → t₁.getKeyGE? k = t₂.getKeyGE? k",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Lemmas.lean"
+    },
+    {
+      "fingerprint": "58f10142ab2d1e205feeeeac4ccf0de4abce26ff95cda6332b022008d1cdedd0",
+      "kind": "theorem",
+      "module": "Std.Data.TreeMap.Lemmas",
+      "name": "Std.TreeMap.contains_insert",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "∀ {α : Type u} {β : Type v} {cmp : α → α → Ordering} {t : Std.TreeMap α β cmp} [h : Std.TransCmp cmp] {k a : α} {v : β},\n  (t.insert k v).contains a = (cmp k a == Ordering.eq || t.contains a)",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Lemmas.lean"
+    },
+    {
+      "fingerprint": "ab38410c9227ea9c540d8dab5118657a6505d640bb5f5bc47d50e9746dc2cb07",
+      "kind": "definition",
+      "module": "Std.Data.TreeMap.Basic",
+      "name": "Std.TreeMap.getKeyGE?",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "{α : Type u} → {β : Type v} → {cmp : α → α → Ordering} → Std.TreeMap α β cmp → α → Option α",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Basic.lean"
+    },
+    {
+      "fingerprint": "34b27cfe225729ce7bccaec20a611e299a5185cfc5a0476e895e048c3358cfc4",
+      "kind": "theorem",
+      "module": "Std.Data.TreeMap.Lemmas",
+      "name": "Std.TreeMap.size_insert",
+      "revision": "611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9",
+      "source": "lean-std",
+      "statement": "∀ {α : Type u} {β : Type v} {cmp : α → α → Ordering} {t : Std.TreeMap α β cmp} [Std.TransCmp cmp] {k : α} {v : β},\n  (t.insert k v).size = if t.contains k = true then t.size else t.size + 1",
+      "url": "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Lemmas.lean"
     },
     {
       "fingerprint": "d59d640da78b15b83e6cd97823bdc6906ddb136c9eda3cd5f84668a85baad5ea",
@@ -952,6 +1242,16 @@
       "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/LinearAlgebra/LinearIndependent/Defs.lean"
     },
     {
+      "fingerprint": "5ba76b6ed35f1aef26ef0d7758eb495bb2aa4446aee237b02b4acfa3ad3de28f",
+      "kind": "theorem",
+      "module": "Mathlib.Data.List.Sort",
+      "name": "List.pairwise_mergeSort'",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "∀ {α : Type u_1} (r : α → α → Prop) [inst : DecidableRel r] [Std.Total r] [IsTrans α r] (l : List α),\n  List.Pairwise r (l.mergeSort fun x1 x2 => decide (r x1 x2))",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Data/List/Sort.lean"
+    },
+    {
       "fingerprint": "557319b5d495066cff0098a7b84660c21705afeaa3ec13f14049773ff7192a6a",
       "kind": "inductive",
       "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
@@ -1122,6 +1422,46 @@
       "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Algebra/Ring/Defs.lean"
     },
     {
+      "fingerprint": "e70683f1ece6ff567e2bd713dd2d0c0a7a5175df1fa6bd13256410add7e8c640",
+      "kind": "inductive",
+      "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+      "name": "SimpleGraph.Connected",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{V : Type u} → SimpleGraph V → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean"
+    },
+    {
+      "fingerprint": "16b5089a4705e2264cf585cc8e6aa2fe213a54f560053f6e2b4efda77d57bf87",
+      "kind": "definition",
+      "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+      "name": "SimpleGraph.Reachable",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{V : Type u} → SimpleGraph V → V → V → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean"
+    },
+    {
+      "fingerprint": "df57ca6a2f0cc0abcf180dec5afefe2ca95883234f6fa9a3d6789d1bbaf684e2",
+      "kind": "theorem",
+      "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+      "name": "SimpleGraph.connected_iff_exists_forall_reachable",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "∀ {V : Type u} (G : SimpleGraph V), G.Connected ↔ ∃ v, ∀ (w : V), G.Reachable v w",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean"
+    },
+    {
+      "fingerprint": "9710cc9ba34903aba8501c27d971de16c6b73081b827ed14c0114e93ea9c0487",
+      "kind": "theorem",
+      "module": "Mathlib.Combinatorics.SimpleGraph.Connectivity.Connected",
+      "name": "SimpleGraph.reachable_eq_reflTransGen",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "∀ {V : Type u} {G : SimpleGraph V}, G.Reachable = Relation.ReflTransGen G.Adj",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean"
+    },
+    {
       "fingerprint": "ddeaca45d75a1c7bdd135078cd888114d12572ba381973c88d476694968d0c4f",
       "kind": "inductive",
       "module": "Mathlib.Algebra.Algebra.Subalgebra.Basic",
@@ -1172,6 +1512,46 @@
       "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/Tape.lean"
     },
     {
+      "fingerprint": "5ecf63db706e138fbf3fe77349201739b07e5d5f5405148c483f0173c67681c5",
+      "kind": "inductive",
+      "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
+      "name": "Turing.TM0.Cfg",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "(Γ : Type u_1) → Type u_2 → [Inhabited Γ] → Type (max u_1 u_2)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/PostTuringMachine.lean"
+    },
+    {
+      "fingerprint": "c6a11821e100ac2c082eeeb193f913e56625d5d268b88ef2849380057105f450",
+      "kind": "definition",
+      "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
+      "name": "Turing.TM1to0.tr",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{Γ : Type u_1} →\n  {Λ : Type u_2} →\n    [inst : Inhabited Λ] →\n      {σ : Type u_3} →\n        [inst_1 : Inhabited σ] → (M : Λ → Turing.TM1.Stmt Γ Λ σ) → Turing.TM0.Machine Γ (Turing.TM1to0.Λ' M)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/PostTuringMachine.lean"
+    },
+    {
+      "fingerprint": "f139526aac68dedb5bbcec02c677cd2e2db0dab3ee710b3612e6aae672b1c963",
+      "kind": "theorem",
+      "module": "Mathlib.Computability.TuringMachine.PostTuringMachine",
+      "name": "Turing.TM1to0.tr_eval",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "∀ {Γ : Type u_1} {Λ : Type u_2} [inst : Inhabited Λ] {σ : Type u_3} [inst_1 : Inhabited σ]\n  (M : Λ → Turing.TM1.Stmt Γ Λ σ) [inst_2 : Inhabited Γ] (l : List Γ),\n  Turing.TM0.eval (Turing.TM1to0.tr M) l = Turing.TM1.eval M l",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/PostTuringMachine.lean"
+    },
+    {
+      "fingerprint": "e1306099de563181614d8084470fd5362f73f0f123dacf2a0b14b1507b879319",
+      "kind": "inductive",
+      "module": "Mathlib.Computability.TuringMachine.StackTuringMachine",
+      "name": "Turing.TM2.Cfg",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{K : Type u_1} → (K → Type u_2) → Type u_3 → Type u_4 → Type (max (max (max u_1 u_2) u_3) u_4)",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/StackTuringMachine.lean"
+    },
+    {
       "fingerprint": "b3bc38870f30019b29ea1e93d229f6b22f3eb3a9cd2bac3d11ef430444096863",
       "kind": "inductive",
       "module": "Mathlib.Computability.TuringMachine.Tape",
@@ -1202,5 +1582,8 @@
       "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/RingTheory/UniqueFactorizationDomain/Defs.lean"
     }
   ],
-  "generation": "a1cd1e1967914241e865533e8db0d2c61dc016408a493a733ad4c6d49479bdd7"
+  "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
+  "supplemental_generations": [
+    "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492"
+  ]
 }

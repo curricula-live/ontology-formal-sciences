@@ -204,6 +204,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.DistributedConsistency.AbstractExecution.hb",
+            "identifier_or_digest": [
+              "3a6be0a3a597a0a3b1ba3f00751efd5dd2555b0d65362a0d396b83d3160848e1"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Specification.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/374c30cb211ba5687d251efc336bc621f84273f969956e0a21d76fe62dd15e4e",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The witness closes the union of the exact visibility and session orders used by CSLib."
+        ],
+        "subject": {
+          "definitions": [
+            "The transitive closure of visibility together with each session's order in the replicated abstract-execution model."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before",
+          "labels": [
+            "Happens-before in a replicated abstract execution"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/replicated-operation-history"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Structure"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Structure"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.DistributedConsistency.AbstractExecution.hb",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.DistributedConsistency.AbstractExecution",
             "identifier_or_digest": [
               "a98e9946ab24a43ca47415fd73902ca5382cc2d189e7c058d3a477732a0f0727"
@@ -225,7 +304,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -304,7 +383,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -556,7 +635,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -635,7 +714,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -830,7 +909,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -909,7 +988,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1047,7 +1126,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1126,7 +1205,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1205,7 +1284,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1284,7 +1363,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1363,7 +1442,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1421,6 +1500,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.DistributedConsistency.causalConsistency_imp_basicEventualConsistency",
+            "identifier_or_digest": [
+              "ca6b9935e61fe333f7dc020a9ed921569d19f3255be88a8c363c2ee34c259679"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Distributed/Consistency/Hierarchy.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/9a641d307a6bf3e3ff223e305118979bec6f1fe889ff218c08de4a17c623a178",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The theorem is an implication on the same execution and object specification."
+        ],
+        "subject": {
+          "definitions": [
+            "An abstract execution satisfying causal consistency for a specified replicated data type also satisfies basic eventual consistency for that data type."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency",
+          "labels": [
+            "Causal consistency implies basic eventual consistency in the abstract-execution model"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/distributed-computing"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.DistributedConsistency.causalConsistency_imp_basicEventualConsistency",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.DistributedConsistency.AbstractExecution.CausalVisibility",
             "identifier_or_digest": [
               "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7"
@@ -1442,7 +1600,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1521,7 +1679,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1600,7 +1758,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1679,7 +1837,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1758,7 +1916,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1837,7 +1995,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1916,7 +2074,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1974,6 +2132,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.Sat.CNF.Unsat",
+            "identifier_or_digest": [
+              "fd7936825e98fdbf9fdd627dbbb3d7c71481fe7b83085c6e2f0897fe2984b237"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Sat/CNF/Sat.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-std"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/803b3757834adeab1f62770975d58bfa5f279c197ced207f4298637f70a46137",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The native predicate specifies unsatisfiability for the CNF formula consumed by the LRAT checker."
+        ],
+        "subject": {
+          "definitions": [
+            "The absence of an assignment that evaluates the given conjunctive-normal-form Boolean formula to true."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability",
+          "labels": [
+            "Unsatisfiability of a conjunctive-normal-form formula"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/conjunctive-normal-form"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Property"
+          ],
+          "scheme": "logic"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Property"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.Sat.CNF.Unsat",
+          "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/CompactSpace",
             "identifier_or_digest": [
               "21527aaca99a5096348b3a9736eb9dbd45c713d4f062e60d028110f3f3061182"
@@ -1995,7 +2232,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2251,7 +2488,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2387,7 +2624,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2466,7 +2703,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2545,7 +2782,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2585,6 +2822,164 @@
         ],
         "witnesses": [
           "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.DTreeMap",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.DA.Buchi",
+            "identifier_or_digest": [
+              "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/DA/Basic.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/8e735171d5e9b9a988cd6165dbd3fe208f62d4fc1ceaadb3432c0539714b1a4a",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The source uses a deterministic automaton carrier, a set of accepting states, and a Büchi acceptance instance."
+        ],
+        "subject": {
+          "definitions": [
+            "An infinite-word acceptor using a deterministic transition rule and accepting when its run visits the designated accepting states infinitely often."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor",
+          "labels": [
+            "Deterministic Büchi acceptor"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/buchi-automaton"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Model"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Model"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.DA.Buchi",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.%CF%89Language.IsRegular.not_da_buchi",
+            "identifier_or_digest": [
+              "9245ef859b919187b797754f8ba349f77c4b500d291363d8d571be3c5350b042"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/355c01e0ebb3f7c8d33d0ca286999eb39cfa28c55771176d92dd4a8cdf48b54b",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The existential counterexample is omega-regular, while the excluded representation requires deterministic Büchi acceptance."
+        ],
+        "subject": {
+          "definitions": [
+            "There exists an omega-regular language with no deterministic Büchi presentation."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap",
+          "labels": [
+            "Deterministic Büchi expressiveness gap"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/automata-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.%CF%89Language.IsRegular.not_da_buchi",
           "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
         ]
       },
@@ -2750,7 +3145,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2829,7 +3224,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2908,7 +3303,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2987,7 +3382,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3045,6 +3440,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.regex",
+            "identifier_or_digest": [
+              "c1dd1d159f015349d676b0f463cdb1c4d3577c13a9b9820696c5c3bf308c58fa"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/KleeneAlgorithm.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/70a9221007f810d6ebe83c3a56381d79b864ec388597314308ef1c8745241b9d",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The formal recursion is on the bound and uses expressions for paths that either avoid or pass through the next indexed state."
+        ],
+        "subject": {
+          "definitions": [
+            "The recursive construction of a regular expression for labelled paths between two fixed states whose intermediate vertices lie below a state-index bound."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression",
+          "labels": [
+            "Regular expression construction by bounded state elimination"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/automata-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Method"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Method"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.regex",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.%CF%89Language.IsRegular",
             "identifier_or_digest": [
               "7d2ae850324d5efe874ef514e29ce166c54363ce592e1d92acaae926dc01883d"
@@ -3066,7 +3540,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3145,7 +3619,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3224,7 +3698,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3282,6 +3756,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.NA.FinAcc.toDAFinAcc",
+            "identifier_or_digest": [
+              "1ee3a4f5815ea8f2b6605ddb6861d205a2af6329675bbd486009ef594210c1cb"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/ToDA.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/cc307509435d356a77f1d53d487f77badcdab8b5222f40807010f66bee835ae8",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The output state carrier is Set State. A finite input state type makes the resulting state type finite."
+        ],
+        "subject": {
+          "definitions": [
+            "A construction that simulates a nondeterministic finite-word automaton by a deterministic one whose states are sets of possible nondeterministic states."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization",
+          "labels": [
+            "Subset determinization for finite-word automata"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/automata-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Method"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Method"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.NA.FinAcc.toDAFinAcc",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.NA.FinAcc.toDAFinAcc_language_eq",
+            "identifier_or_digest": [
+              "106aefb0b9f5a29d53924978e2b862f4d559fb527ad5de15024f474968ada965"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Automata/NA/ToDA.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/d4676e3d48d562f3534da3ef9742a89211107da1dfa8eac331b61c27b991ee82",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The equality compares accepted finite-word languages under the specific CSLib conversion."
+        ],
+        "subject": {
+          "definitions": [
+            "For the set-of-states translation of a nondeterministic finite-word automaton, the deterministic output accepts the same language."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language",
+          "labels": [
+            "Language preservation by finite-word subset determinization"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/automata-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.NA.FinAcc.toDAFinAcc_language_eq",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.Transducer",
             "identifier_or_digest": [
               "c4e0ca66cc926b3eb1dc6b4334ef6e3a18202bfe458d37b45200c2af9d59b08a"
@@ -3303,7 +3935,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3382,7 +4014,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3461,7 +4093,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3637,6 +4269,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.MTr",
+            "identifier_or_digest": [
+              "7372e214842b2031e700a768e93d469c59063732e66fb953289934366478e248"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/Basic.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/a8d8108055b9ad1392f9cf46911adf942b41441066bfec4e2a5b5c0ceca04e39",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The inductive witness builds runs by single-step extension and supplies an empty run."
+        ],
+        "subject": {
+          "definitions": [
+            "Reachability by a finite sequence of labelled steps whose labels form the given list, including the zero-step case for the empty list."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/label-sequence-transition",
+          "labels": [
+            "Label-sequence transition relation"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/labeled-transition-system"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Property"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/label-sequence-transition",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Property"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.MTr",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.MTr.append_iff",
+            "identifier_or_digest": [
+              "86c997e03ab951e8e23cf29b8d5536721d7339086d06b7977c715a714957bc05"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Foundations/Semantics/LTS/Basic.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/f32bd94dc2d8d01b25f0f071149f5e025256093da9355838f44bce1049848335",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The proof retains both endpoint states and the existential intermediate state."
+        ],
+        "subject": {
+          "definitions": [
+            "A run along the concatenation of two label lists exists exactly when it factors through an intermediate state along the first and second lists."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation",
+          "labels": [
+            "Concatenation law for label-sequence transitions"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/labeled-transition-system"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.MTr.append_iff",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/LinearIndependent",
             "identifier_or_digest": [
               "4c67d1a9afc19104b85502375794e21da0c0c92bf7248239f5096ed2d9f8cefa"
@@ -3658,7 +4448,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3716,6 +4506,322 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-smt/revision/253c9233ae636fb2665b44f05f72909019eb8f7d/declaration/orN",
+            "identifier_or_digest": [
+              "c77df4f4c9b0f933d7bd57753ee3afe33e058a5698496b6358797e6220596ac6"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Core.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-smt"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/b3d65bed432baf5f7364a6eacc99a143b2fa6e1b23c4d321adf5378d178df97c",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The Lean-SMT fold is the clause representation used in its binary resolution lemma."
+        ],
+        "subject": {
+          "definitions": [
+            "A right-associated disjunction of the propositions in a list, using false for the empty list."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/list-clause-disjunction",
+          "labels": [
+            "Disjunction represented by a list of propositions"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/resolution-logic"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Structure"
+          ],
+          "scheme": "logic"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/list-clause-disjunction",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Structure"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-smt/revision/253c9233ae636fb2665b44f05f72909019eb8f7d/declaration/orN",
+          "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-smt/revision/253c9233ae636fb2665b44f05f72909019eb8f7d/declaration/Smt.Reconstruct.Prop.orN_resolution",
+            "identifier_or_digest": [
+              "a15fde690ab81463424047c6055ceb09c30e3c59d23ef29b9db2992b987dd1b4"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/ufmg-smite/lean-smt/blob/253c9233ae636fb2665b44f05f72909019eb8f7d/Smt/Reconstruct/Prop/Lemmas.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-smt"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/cdf397255449a302b19969318fa2eeb1cb13a61351f17b7ecf1d4721a1152556",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The Lean-SMT witness removes exactly the two selected indices and retains the complementary-literal premise."
+        ],
+        "subject": {
+          "definitions": [
+            "If both list clauses hold and the selected literal of one is the negation of the selected literal of the other, the clause combining their remaining literals holds."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness",
+          "labels": [
+            "Soundness of binary resolution on list clauses"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/resolution-logic"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "logic"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-smt/revision/253c9233ae636fb2665b44f05f72909019eb8f7d/declaration/Smt.Reconstruct.Prop.orN_resolution",
+          "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.Tactic.BVDecide.LRAT.Action",
+            "identifier_or_digest": [
+              "abe056305d138fa3e89b0c297b3b888ce8d4ae7d40ba5cf93066a315a6a0f5b3"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Tactic/BVDecide/LRAT/Actions.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-std"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/c963102cc271fd40a178a6604beda261570cfadcf8dc2a7840eea091f8c31dab",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The inductive action type determines the admissible instruction forms consumed by the checker."
+        ],
+        "subject": {
+          "definitions": [
+            "An instruction in a Linear Resolution Asymmetric Tautology certificate for adding a clause with hints or deleting clauses by identifier."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/lrat-certificate-action",
+          "labels": [
+            "LRAT certificate action"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Structure"
+          ],
+          "scheme": "logic"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/lrat-certificate-action",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Structure"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.Tactic.BVDecide.LRAT.Action",
+          "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.Tactic.BVDecide.LRAT.check_sound",
+            "identifier_or_digest": [
+              "72c43098a6a16e63023e141c4712567ca125da4aa3d5918e0ea34e8608f09176"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Tactic/BVDecide/LRAT/Checker.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-std"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/2e22775d5919e5f3a6e6aa5f4141a2da6a926b1147880aa8aaaa23a938f4636c",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The theorem connects the Boolean checker result to the native CNF unsatisfiability predicate."
+        ],
+        "subject": {
+          "definitions": [
+            "If the Std checker accepts a certificate for the supplied conjunctive-normal-form formula, that formula has no satisfying assignment."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability",
+          "labels": [
+            "Soundness of the Std LRAT checker"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "logic"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.Tactic.BVDecide.LRAT.check_sound",
+          "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Circuits.Boolean.Lupanov.complexity_le",
             "identifier_or_digest": [
               "cfae88060617d00a4ba9fa363bfb851cf68b25fd273dd010ae89be17b7d58666"
@@ -3737,7 +4843,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3816,7 +4922,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3895,7 +5001,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4031,7 +5137,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4110,7 +5216,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4189,7 +5295,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4268,7 +5374,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4404,7 +5510,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4483,7 +5589,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4562,7 +5668,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4641,7 +5747,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4720,7 +5826,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5039,7 +6145,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5118,7 +6224,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5159,6 +6265,322 @@
         "witnesses": [
           "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/OrderIso",
           "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-core/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TransCmp",
+            "identifier_or_digest": [
+              "9e8969d22819f03f1d6f2f80dddbdb6d671a7247b6238c053d017d3ccb75e3ae"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Init/Data/Order/Ord.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-core"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/16c19e7e2f6748c3662f5998d2b1e0e988b7a7f29d0baaaf48fd937734f5b1a5",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The comparator law is an explicit argument of the map insertion and key lookup results."
+        ],
+        "subject": {
+          "definitions": [
+            "A law for a three-way comparator that ensures chained non-strict comparisons remain valid in the order represented by the comparator."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity",
+          "labels": [
+            "Transitive comparator for an ordered map"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Property"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Property"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-core/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TransCmp",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TreeMap.size_insert",
+            "identifier_or_digest": [
+              "34b27cfe225729ce7bccaec20a611e299a5185cfc5a0476e895e048c3358cfc4"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Lemmas.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-std"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/2bf2ecba1e3ce31f219d117acecc2939152e6f0680eecf03f90d0d6b7d2250b0",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The piecewise equation distinguishes replacement from a fresh key and records Std.TransCmp."
+        ],
+        "subject": {
+          "definitions": [
+            "Inserting a value leaves the map size unchanged if the key existed and increases it by one otherwise, under the transitive comparison condition of the map."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality",
+          "labels": [
+            "Ordered-map cardinality after insertion"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TreeMap.size_insert",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TreeMap.getKeyGE%3F",
+            "identifier_or_digest": [
+              "ab38410c9227ea9c540d8dab5118657a6505d640bb5f5bc47d50e9746dc2cb07"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Basic.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-std"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/ce2ae2a91b065516c2c83ae2a74e2a9e15de97832adc80de86367ef7c0b6c1df",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The Std optional result specifies this directional order query and its empty outcome."
+        ],
+        "subject": {
+          "definitions": [
+            "A query returning the least stored key greater than or equal to the supplied key, with no result when such a key is absent."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key",
+          "labels": [
+            "Least-key search at or above a bound"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Method"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Method"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TreeMap.getKeyGE%3F",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TreeMap.Equiv.getKeyGE%3F_eq",
+            "identifier_or_digest": [
+              "24ef0467b2a878c0b43f1e26d799f6e988e484b10d0629b13629c1d429b0a3b3"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/lean4/blob/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/src/Std/Data/TreeMap/Lemmas.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/lean-std"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/68841ad4db4afbc36a751c78678bc25724d5419b0750b0d27af6fecaf5368570",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The theorem quantifies over equivalent maps using one comparator and one query key."
+        ],
+        "subject": {
+          "definitions": [
+            "Extensionally equivalent tree maps return the same optional least key at or above a supplied bound when the comparator is transitive."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality",
+          "labels": [
+            "Extensionality of the least-key bound query"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.TreeMap.Equiv.getKeyGE%3F_eq",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
         ]
       },
       {
@@ -5288,6 +6710,85 @@
         "citations": [],
         "evidence": [
           {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM0.Cfg",
+            "identifier_or_digest": [
+              "5ecf63db706e138fbf3fe77349201739b07e5d5f5405148c483f0173c67681c5"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/PostTuringMachine.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/mathlib4"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/5a27631ed2dac515fd66eabd6b0f00d3f0e14080ed03a2124ab1ed47ead06c2e",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The configuration carries the control label and tape state of TM0."
+        ],
+        "subject": {
+          "definitions": [
+            "A configuration of the formal elementary tape-machine model pairing its finite-control label with the current tape."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration",
+          "labels": [
+            "Configuration of a Post–Turing machine"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/turing-machine"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Model"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Model"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM0.Cfg",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
             "evidence_type": [],
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/modules/cs-evidence.ttl",
@@ -5370,7 +6871,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5449,7 +6950,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5528,7 +7029,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5607,7 +7108,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5686,7 +7187,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5765,7 +7266,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5844,7 +7345,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5923,7 +7424,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6002,7 +7503,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6081,7 +7582,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6160,7 +7661,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6239,7 +7740,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6318,7 +7819,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6397,7 +7898,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6476,7 +7977,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6555,7 +8056,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6634,7 +8135,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6713,7 +8214,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6792,7 +8293,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6871,7 +8372,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6911,6 +8412,243 @@
         ],
         "witnesses": [
           "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/MeasurableSpace",
+          "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/SimpleGraph.Connected",
+            "identifier_or_digest": [
+              "e70683f1ece6ff567e2bd713dd2d0c0a7a5175df1fa6bd13256410add7e8c640"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/mathlib4"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/fa27ccc5b09a9be2fd23c4c2485510fedcbd002fee26c4c5d77642cd72563067",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "Mathlib's Connected predicate explicitly requires a nonempty vertex carrier."
+        ],
+        "subject": {
+          "definitions": [
+            "The property of a nonempty simple graph in which every pair of vertices is joined by a walk."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity",
+          "labels": [
+            "Connectivity of a nonempty simple graph"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/graph-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Property"
+          ],
+          "scheme": "mathematics"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Property"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/SimpleGraph.Connected",
+          "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/SimpleGraph.reachable_eq_reflTransGen",
+            "identifier_or_digest": [
+              "9710cc9ba34903aba8501c27d971de16c6b73081b827ed14c0114e93ea9c0487"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/mathlib4"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/e064141a3dc22ec757f4a7d6e5a0185a7f786a24a7eb8f6564df74bfe280768a",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The equality identifies two presentations of the same binary relation on a fixed graph."
+        ],
+        "subject": {
+          "definitions": [
+            "Walk reachability in a simple graph equals the reflexive transitive closure of the adjacency relation."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization",
+          "labels": [
+            "Reachability as adjacency closure"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/graph-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "mathematics"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/SimpleGraph.reachable_eq_reflTransGen",
+          "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/SimpleGraph.Reachable",
+            "identifier_or_digest": [
+              "16b5089a4705e2264cf585cc8e6aa2fe213a54f560053f6e2b4efda77d57bf87"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Combinatorics/SimpleGraph/Connectivity/Connected.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/mathlib4"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/df573c4aa6d12b3b3fcad8ed612e623ef68a234aa5c4362258faea7978547dfa",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The pinned predicate is witnessed by a graph walk and does not require a globally connected graph."
+        ],
+        "subject": {
+          "definitions": [
+            "The relation between vertices holding when there exists a walk from the first vertex to the second."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability",
+          "labels": [
+            "Walk reachability in a simple graph"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/graph-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Property"
+          ],
+          "scheme": "mathematics"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Property"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/SimpleGraph.Reachable",
           "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json"
         ]
       },
@@ -7066,7 +8804,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7124,6 +8862,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM2.Cfg",
+            "identifier_or_digest": [
+              "e1306099de563181614d8084470fd5362f73f0f123dacf2a0b14b1507b879319"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/StackTuringMachine.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/mathlib4"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/9ab57ac653aa62947b8b06b597cd5efd7c9235b439689421b5f66339a78d2a56",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The TM2 configuration separates program control, local variables and the indexed stack store."
+        ],
+        "subject": {
+          "definitions": [
+            "The state of the formal multiple-stack machine consisting of its optional control label, local memory, and the contents of its stacks."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration",
+          "labels": [
+            "Configuration of a stack-based Turing machine"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/turing-machine"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Model"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Model"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM2.Cfg",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.bddLang_eq_regex",
+            "identifier_or_digest": [
+              "f326bc0f22b675d30ed23eeeb5f23abd7a08e51a4d6177bd04b583f59cdd2af5"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/KleeneAlgorithm.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/0004b1184c14189e179865f87af7eb94022e3a38c34f93ffa4fb203f03f5672d",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The declaration compares language membership with bounded paths of the finitely indexed system."
+        ],
+        "subject": {
+          "definitions": [
+            "The language of the constructed expression consists precisely of labels of paths whose intermediate states satisfy the given state-index bound."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/state-elimination-path-language",
+          "labels": [
+            "Correctness of bounded state elimination"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/automata-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/state-elimination-path-language",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LTS.bddLang_eq_regex",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.preservation",
             "identifier_or_digest": [
               "906e58acf9d09a42f31d900a17a3fa3397292aa9153b2bd7fc871e858d6f2107"
@@ -7145,7 +9041,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7224,7 +9120,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7303,7 +9199,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7382,7 +9278,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7461,7 +9357,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7540,7 +9436,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7619,7 +9515,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7698,7 +9594,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7756,6 +9652,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM1to0.tr_eval",
+            "identifier_or_digest": [
+              "f139526aac68dedb5bbcec02c677cd2e2db0dab3ee710b3612e6aae672b1c963"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/PostTuringMachine.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/mathlib4"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/ccd620299114df430c9270d5cf38905183c8410a92c57db48e24e3cd21e789f8",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The formal equality is stated for the exact source and target evaluations with inhabited symbol, store and label types."
+        ],
+        "subject": {
+          "definitions": [
+            "Evaluating the translated TM0 machine on a list input gives the same partial output as evaluating the original TM1 program on the same input."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation",
+          "labels": [
+            "Evaluation preservation by the TM1-to-TM0 translation"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/turing-machine"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM1to0.tr_eval",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM1to0.tr",
+            "identifier_or_digest": [
+              "c6a11821e100ac2c082eeeb193f913e56625d5d268b88ef2849380057105f450"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/TuringMachine/PostTuringMachine.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/mathlib4"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/2e9279a90e23efb8ec54c599278ee7e9c50f6cdacae45543e4a1643199d7fe4b",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The native compiler maps a label-indexed source program to the corresponding TM0 computation."
+        ],
+        "subject": {
+          "definitions": [
+            "A translation from the structured TM1 program language into the primitive TM0 machine with tape operations and compiled control labels."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation",
+          "labels": [
+            "Translation from the TM1 language to the elementary tape machine"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/turing-machine"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Method"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Method"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Turing.TM1to0.tr",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.Automata.TwoWayNA.complToNA",
             "identifier_or_digest": [
               "ed2929f5b2c62996bc0debed18199c358ce6a64a03c6ed619e242a70fe4902d7"
@@ -7777,7 +9831,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7856,7 +9910,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7935,7 +9989,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8014,7 +10068,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8093,7 +10147,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8172,7 +10226,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8251,7 +10305,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8330,7 +10384,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8409,7 +10463,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "0c5f25ea17df4593d5c705bec75b69cbea0edb2353239dcdf37189f8fcc7485a"
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8451,12 +10505,91 @@
           "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/IsWellOrder",
           "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json"
         ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Language.Hom",
+            "identifier_or_digest": [
+              "9a61e676e9d6eb01dcca50e818c3e661ef5b2cc2ca4aa637d5faf0fdbf85c322"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/LanguageHom.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/cslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "7cd3bf2dbb54d85d7e30bf61b93f87a013d189089456ebbc7f6468d54c9b2548"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/8c274b73ffafaab9c96811b583644fad741701152d22efb2c19960a617713b8d",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The structure is formulated between words over two alphabets and records the two monoid laws."
+        ],
+        "subject": {
+          "definitions": [
+            "A map between word monoids preserving the empty word and concatenation."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism",
+          "labels": [
+            "Homomorphism of word monoids"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/automata-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Structure"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Structure"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Language.Hom",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
       }
     ],
     "scientific_statements_without_citation": []
   },
   "evidence_note": "A stored rationale records the producer judgment. Compare RDF terms, source snapshot and actual scientific scope before completing an assessment.",
-  "manifest_sha256": "240a6c3430b423b4d295dc33864ed95e54669203a5177bfc3b8f054285c21daf",
+  "manifest_sha256": "46fd2cf00aea5bffe7e2badf752fc2bc893b7e75d5af3120d6e96c4d95881b56",
   "method": "Largest-remainder allocation proportional to stratum size, followed by hash ranking without replacement. Zero allocations are recorded. Census and targeted cases are separate and cannot estimate an overall error rate.",
   "representative": {
     "alignments": {
@@ -9015,7 +11148,7 @@
       ]
     },
     "concepts": {
-      "population": 3051,
+      "population": 3078,
       "sample": [
         {
           "assessment": {
@@ -10040,7 +12173,7 @@
       ],
       "strata": [
         {
-          "population": 293,
+          "population": 312,
           "selected": 3,
           "stratum": [
             "computer-science",
@@ -10072,7 +12205,7 @@
           ]
         },
         {
-          "population": 184,
+          "population": 189,
           "selected": 2,
           "stratum": [
             "logic",
@@ -10088,7 +12221,7 @@
           ]
         },
         {
-          "population": 279,
+          "population": 282,
           "selected": 3,
           "stratum": [
             "mathematics",
@@ -10154,7 +12287,7 @@
       ]
     },
     "scientific_relations": {
-      "population": 737,
+      "population": 756,
       "sample": [
         {
           "assessment": {
@@ -11563,6 +13696,83 @@
             "verdict": "unassessed"
           },
           "citations": [
+            "https://algs4.cs.princeton.edu/44sp/"
+          ],
+          "evidence": [
+            {
+              "evidence_type": [],
+              "extraction_level": [],
+              "id": "https://curricula.live/id/formal-sciences/module/computer-science/links/scientific-methods.ttl",
+              "identifier_or_digest": [
+                "01023717bf64915609a9ad718fdd4bfa745710d374d901be4f25b2e07a9778b7"
+              ],
+              "native_terms": {
+                "22-rdf-syntax-ns#object": [],
+                "22-rdf-syntax-ns#predicate": [],
+                "22-rdf-syntax-ns#subject": []
+              },
+              "source_link": [],
+              "source_resource": []
+            }
+          ],
+          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+          "id": "https://curricula.live/id/formal-sciences/assertion/368c96f603cc53ea81b51e1d7b720c6f3759acec95a26ee53dab580aa5de4679",
+          "object": {
+            "definitions": [
+              "A shortest-path update that compares the current distance estimate with the estimate obtained by extending a path across one edge."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/edge-relaxation",
+            "labels": [
+              "Edge relaxation"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/algorithms"
+            ],
+            "roles": [],
+            "scheme": "computer-science"
+          },
+          "previous_interpretations": [],
+          "review_scopes": [],
+          "stratum": [
+            "computer-science",
+            "methods-and-dependencies"
+          ],
+          "subject": {
+            "definitions": [
+              "A shortest-path algorithm that repeatedly settles an unsettled vertex of minimum tentative distance. Its standard correctness guarantee assumes nonnegative edge weights."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/dijkstra-s-algorithm",
+            "labels": [
+              "Dijkstra's algorithm"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/algorithms",
+              "https://curricula.live/id/formal-sciences/concept/graph-algorithm"
+            ],
+            "roles": [
+              "https://curricula.live/id/formal-sciences/vocab/Algorithm",
+              "https://curricula.live/id/formal-sciences/vocab/Method"
+            ],
+            "scheme": "computer-science"
+          },
+          "triple": [
+            "https://curricula.live/id/formal-sciences/concept/dijkstra-s-algorithm",
+            "https://curricula.live/id/formal-sciences/vocab/uses",
+            "https://curricula.live/id/formal-sciences/concept/edge-relaxation"
+          ],
+          "witnesses": [
+            "https://curricula.live/id/formal-sciences/module/computer-science/links/scientific-methods.ttl"
+          ]
+        },
+        {
+          "assessment": {
+            "correction_or_followup": null,
+            "evidence_checked": [],
+            "reason": null,
+            "reviewer": null,
+            "verdict": "unassessed"
+          },
+          "citations": [
             "https://github.com/scikit-learn/scikit-learn/blob/25dee604bae18205b01548348388baf7a1cdfe0e/doc/modules/linear_model.rst#L1335-L1359"
           ],
           "evidence": [
@@ -12452,85 +14662,6 @@
           ],
           "witnesses": [
             "https://curricula.live/id/formal-sciences/relation-evidence/openmath/8f58ecc1b3425d4d78402bfe871ae508bf387d10b4b7e9f02373bee95790e7eb"
-          ]
-        },
-        {
-          "assessment": {
-            "correction_or_followup": null,
-            "evidence_checked": [],
-            "reason": null,
-            "reviewer": null,
-            "verdict": "unassessed"
-          },
-          "citations": [
-            "https://doi.org/10.2140/pjm.1955.5.285"
-          ],
-          "evidence": [
-            {
-              "evidence_type": [],
-              "extraction_level": [],
-              "id": "https://curricula.live/id/formal-sciences/module/mathematics/links/advanced-methods.ttl",
-              "identifier_or_digest": [
-                "94b62c410fa16248df49edcdc9a59549caef573a10cfca0de28b4c7eb3bab084"
-              ],
-              "native_terms": {
-                "22-rdf-syntax-ns#object": [],
-                "22-rdf-syntax-ns#predicate": [],
-                "22-rdf-syntax-ns#subject": []
-              },
-              "source_link": [],
-              "source_resource": []
-            }
-          ],
-          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
-          "id": "https://curricula.live/id/formal-sciences/assertion/39046bc0e0fc7b4ef72e23f2b86bf2601e215817e55c70189d4ff6612b6b28f5",
-          "object": {
-            "definitions": [
-              "A map preserving the order relation between comparable elements."
-            ],
-            "iri": "https://curricula.live/id/formal-sciences/concept/monotone-map",
-            "labels": [
-              "Monotone map of partially ordered sets"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/partial-order"
-            ],
-            "roles": [],
-            "scheme": "mathematics"
-          },
-          "previous_interpretations": [
-            "https://curricula.live/id/formal-sciences/assertion/151ca05113871de52243daa22ac3a273bae9615982e410ae9d1e853bb6ebe15a"
-          ],
-          "review_scopes": [
-            "The theorem requires a monotone self-map on the stated complete lattice."
-          ],
-          "stratum": [
-            "mathematics",
-            "formal-results-and-conditions"
-          ],
-          "subject": {
-            "definitions": [
-              "The fixed points of a monotone self-map of a complete lattice form a complete lattice under the induced order. Suprema and infima in the fixed-point lattice can differ from the corresponding bounds in the ambient lattice."
-            ],
-            "iri": "https://curricula.live/id/formal-sciences/concept/knaster-tarski-fixed-point-theorem",
-            "labels": [
-              "Knaster–Tarski fixed-point theorem"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/lattice-order-theory"
-            ],
-            "roles": [
-              "https://curricula.live/id/formal-sciences/vocab/Result"
-            ],
-            "scheme": "mathematics"
-          },
-          "triple": [
-            "https://curricula.live/id/formal-sciences/concept/knaster-tarski-fixed-point-theorem",
-            "https://curricula.live/id/formal-sciences/vocab/requiresPremise",
-            "https://curricula.live/id/formal-sciences/concept/monotone-map"
-          ],
-          "witnesses": [
-            "https://curricula.live/id/formal-sciences/module/mathematics/links/advanced-methods.ttl"
           ]
         },
         {
@@ -13937,7 +16068,7 @@
       ],
       "strata": [
         {
-          "population": 46,
+          "population": 50,
           "selected": 3,
           "stratum": [
             "computer-science",
@@ -13945,8 +16076,8 @@
           ]
         },
         {
-          "population": 216,
-          "selected": 14,
+          "population": 228,
+          "selected": 15,
           "stratum": [
             "computer-science",
             "methods-and-dependencies"
@@ -13969,7 +16100,7 @@
           ]
         },
         {
-          "population": 21,
+          "population": 22,
           "selected": 1,
           "stratum": [
             "logic",
@@ -13977,7 +16108,7 @@
           ]
         },
         {
-          "population": 106,
+          "population": 107,
           "selected": 7,
           "stratum": [
             "logic",
@@ -13994,14 +16125,14 @@
         },
         {
           "population": 54,
-          "selected": 4,
+          "selected": 3,
           "stratum": [
             "mathematics",
             "formal-results-and-conditions"
           ]
         },
         {
-          "population": 43,
+          "population": 44,
           "selected": 3,
           "stratum": [
             "mathematics",

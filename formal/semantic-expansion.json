@@ -429,6 +429,276 @@
       ],
       "role": "correctness",
       "state": "reviewed"
+    },
+    {
+      "concept": "finite-word-subset-determinization",
+      "rationale": "The theorem connects the converted deterministic automaton's accepted language to the original one.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc.toDAFinAcc_language_eq"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "finite-state-elimination-regular-expression",
+      "rationale": "Bounded-path acceptance supplies the semantics of the recursively computed regular expression.",
+      "ref": [
+        "cslib",
+        "Cslib.LTS.bddLang_eq_regex"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "finite-state-elimination-regular-expression",
+      "rationale": "The result specializes to finite nondeterministic automata with designated single start and single accepting states.",
+      "ref": [
+        "cslib",
+        "Cslib.LTS.fin_nfa_single_start_accept_eq_regex"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "deterministic-buchi-acceptor",
+      "rationale": "The counterexample demonstrates an expressiveness limit of this acceptance model.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.not_da_buchi"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "deterministic-buchi-acceptor",
+      "rationale": "The nondeterministic embedding preserves the source automaton's omega-language.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.DA.Buchi.toNABuchi_language_eq"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "regular-language",
+      "rationale": "This gives finite monoid recognition as a language-level characterization.",
+      "ref": [
+        "cslib",
+        "Language.IsRegular.iff_finite_monoid"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c21398",
+      "rationale": "Embedding the deterministic finite-word automaton into the nondeterministic representation preserves acceptance.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.DA.FinAcc.toNAFinAcc_language_eq"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "labeled-transition-system",
+      "rationale": "The theorem factors a labelled multi-step run at a specified split of its labels.",
+      "ref": [
+        "cslib",
+        "Cslib.LTS.MTr.append_iff"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ordered-map-data-structure",
+      "rationale": "The size law is for the particular Std ordered-map representation and a transitive comparator.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.size_insert"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "dependent-tree-map",
+      "rationale": "The dependent value supplied at a key is inserted only when that key is absent.",
+      "ref": [
+        "lean-std",
+        "Std.DTreeMap.containsThenInsertIfNew"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "tree-based-ordered-map",
+      "rationale": "The Std insertion law relates membership after insertion to key comparison and previous membership.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.contains_insert"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "ordered-map-successor-key",
+      "rationale": "Changing tree layout within an equivalence class leaves the bound query result unchanged.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.Equiv.getKeyGE?_eq"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "turing-machine",
+      "rationale": "The native declaration specifies a configuration representation for the elementary tape-machine model.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM0.Cfg"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "turing-machine",
+      "rationale": "The native declaration provides state representation for the multiple-stack model.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM2.Cfg"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "turing-program-to-post-turing-translation",
+      "rationale": "Compilation preserves the partial evaluation result for each list input.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM1to0.tr_eval"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c32507",
+      "rationale": "The Core implementation gives a pairwise-ordered output when its Boolean comparison is transitive and total.",
+      "ref": [
+        "lean-core",
+        "List.pairwise_mergeSort"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c32507",
+      "rationale": "The Mathlib result supplies the propositional formulation of Core merge-sort correctness for a decidable total transitive relation.",
+      "ref": [
+        "mathlib4",
+        "List.pairwise_mergeSort'"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "simple-graph-walk-reachability",
+      "rationale": "This alternative presents graph reachability as a closure of adjacency.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.reachable_eq_reflTransGen"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "simple-graph-connectivity",
+      "rationale": "A single vertex reachable from every vertex characterizes the same connectedness predicate.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.connected_iff_exists_forall_reachable"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "resolution-logic",
+      "rationale": "The Lean-SMT proof supplies an indexed list-clause presentation of binary resolution.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Prop.orN_resolution"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "propositional-resolution-soundness",
+      "rationale": "The theorem formalizes the one-step binary conclusion under true premises and complementary pivots.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Prop.orN_resolution"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-exclusive-or",
+      "rationale": "The pinned proposition-level XOR is an alternative presentation at the level of propositions.",
+      "ref": [
+        "lean-smt",
+        "XOr"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-exclusive-or",
+      "rationale": "Deciding the proposition-level exclusive-or agrees with Boolean XOR when the input propositions are decidable.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Bool.decide_xor_eq"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "conjunctive-normal-form",
+      "rationale": "The proof provides a clausal tautology used for propositional conjunction reconstruction.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Prop.cnfAndNeg"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "satisfiability-modulo-theories",
+      "rationale": "This is a propositional proof-reconstruction ingredient in Lean-SMT, with no statement about the full solver or other theories.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Prop.orN_resolution"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c42063",
+      "rationale": "The declaration defines configurations of a multiple-stack model. It does not specify a multitape machine.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM2.Cfg"
+      ],
+      "role": "definition",
+      "state": "rejected"
+    },
+    {
+      "concept": "satisfiability-modulo-theories",
+      "rationale": "Agreement between two decidable Boolean equality tests covers one reconstruction lemma. It does not establish end-to-end SMT solver soundness.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Bool.decide_eq_eq"
+      ],
+      "role": "correctness",
+      "state": "rejected"
     }
   ],
   "concepts": [
@@ -1644,6 +1914,384 @@
         "Array.heapSort_sorted"
       ],
       "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A construction that simulates a nondeterministic finite-word automaton by a deterministic one whose states are sets of possible nondeterministic states.",
+      "domain": "computer-science",
+      "id": "finite-word-subset-determinization",
+      "label": "Subset determinization for finite-word automata",
+      "parent": "automata-theory",
+      "rationale": "The output state carrier is Set State. A finite input state type makes the resulting state type finite.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc.toDAFinAcc"
+      ],
+      "role": "Method"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The recursive construction of a regular expression for labelled paths between two fixed states whose intermediate vertices lie below a state-index bound.",
+      "domain": "computer-science",
+      "id": "finite-state-elimination-regular-expression",
+      "label": "Regular expression construction by bounded state elimination",
+      "parent": "automata-theory",
+      "rationale": "The formal recursion is on the bound and uses expressions for paths that either avoid or pass through the next indexed state.",
+      "ref": [
+        "cslib",
+        "Cslib.LTS.regex"
+      ],
+      "role": "Method"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For the set-of-states translation of a nondeterministic finite-word automaton, the deterministic output accepts the same language.",
+      "domain": "computer-science",
+      "id": "finite-word-subset-determinization-language",
+      "label": "Language preservation by finite-word subset determinization",
+      "parent": "automata-theory",
+      "rationale": "The equality compares accepted finite-word languages under the specific CSLib conversion.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc.toDAFinAcc_language_eq"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The language of the constructed expression consists precisely of labels of paths whose intermediate states satisfy the given state-index bound.",
+      "domain": "computer-science",
+      "id": "state-elimination-path-language",
+      "label": "Correctness of bounded state elimination",
+      "parent": "automata-theory",
+      "rationale": "The declaration compares language membership with bounded paths of the finitely indexed system.",
+      "ref": [
+        "cslib",
+        "Cslib.LTS.bddLang_eq_regex"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "There exists an omega-regular language with no deterministic Büchi presentation.",
+      "domain": "computer-science",
+      "id": "deterministic-buchi-expressiveness-gap",
+      "label": "Deterministic Büchi expressiveness gap",
+      "parent": "automata-theory",
+      "rationale": "The existential counterexample is omega-regular, while the excluded representation requires deterministic Büchi acceptance.",
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.not_da_buchi"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An infinite-word acceptor using a deterministic transition rule and accepting when its run visits the designated accepting states infinitely often.",
+      "domain": "computer-science",
+      "id": "deterministic-buchi-acceptor",
+      "label": "Deterministic Büchi acceptor",
+      "parent": "buchi-automaton",
+      "rationale": "The source uses a deterministic automaton carrier, a set of accepting states, and a Büchi acceptance instance.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.DA.Buchi"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "property",
+      "definition": "Reachability by a finite sequence of labelled steps whose labels form the given list, including the zero-step case for the empty list.",
+      "domain": "computer-science",
+      "id": "label-sequence-transition",
+      "label": "Label-sequence transition relation",
+      "parent": "labeled-transition-system",
+      "rationale": "The inductive witness builds runs by single-step extension and supplies an empty run.",
+      "ref": [
+        "cslib",
+        "Cslib.LTS.MTr"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A run along the concatenation of two label lists exists exactly when it factors through an intermediate state along the first and second lists.",
+      "domain": "computer-science",
+      "id": "label-sequence-transition-concatenation",
+      "label": "Concatenation law for label-sequence transitions",
+      "parent": "labeled-transition-system",
+      "rationale": "The proof retains both endpoint states and the existential intermediate state.",
+      "ref": [
+        "cslib",
+        "Cslib.LTS.MTr.append_iff"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The transitive closure of visibility together with each session's order in the replicated abstract-execution model.",
+      "domain": "computer-science",
+      "id": "abstract-execution-happens-before",
+      "label": "Happens-before in a replicated abstract execution",
+      "parent": "replicated-operation-history",
+      "rationale": "The witness closes the union of the exact visibility and session orders used by CSLib.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.hb"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "An abstract execution satisfying causal consistency for a specified replicated data type also satisfies basic eventual consistency for that data type.",
+      "domain": "computer-science",
+      "id": "causal-consistency-implies-basic-eventual-consistency",
+      "label": "Causal consistency implies basic eventual consistency in the abstract-execution model",
+      "parent": "distributed-computing",
+      "rationale": "The theorem is an implication on the same execution and object specification.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalConsistency_imp_basicEventualConsistency"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A query returning the least stored key greater than or equal to the supplied key, with no result when such a key is absent.",
+      "domain": "computer-science",
+      "id": "ordered-map-successor-key",
+      "label": "Least-key search at or above a bound",
+      "parent": "tree-based-ordered-map",
+      "rationale": "The Std optional result specifies this directional order query and its empty outcome.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.getKeyGE?"
+      ],
+      "role": "Method"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Inserting a value leaves the map size unchanged if the key existed and increases it by one otherwise, under the transitive comparison condition of the map.",
+      "domain": "computer-science",
+      "id": "ordered-map-insert-cardinality",
+      "label": "Ordered-map cardinality after insertion",
+      "parent": "tree-based-ordered-map",
+      "rationale": "The piecewise equation distinguishes replacement from a fresh key and records Std.TransCmp.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.size_insert"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Extensionally equivalent tree maps return the same optional least key at or above a supplied bound when the comparator is transitive.",
+      "domain": "computer-science",
+      "id": "ordered-map-successor-key-extensionality",
+      "label": "Extensionality of the least-key bound query",
+      "parent": "tree-based-ordered-map",
+      "rationale": "The theorem quantifies over equivalent maps using one comparator and one query key.",
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.Equiv.getKeyGE?_eq"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "property",
+      "definition": "A law for a three-way comparator that ensures chained non-strict comparisons remain valid in the order represented by the comparator.",
+      "domain": "computer-science",
+      "id": "ordered-map-comparator-transitivity",
+      "label": "Transitive comparator for an ordered map",
+      "parent": "tree-based-ordered-map",
+      "rationale": "The comparator law is an explicit argument of the map insertion and key lookup results.",
+      "ref": [
+        "lean-core",
+        "Std.TransCmp"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An instruction in a Linear Resolution Asymmetric Tautology certificate for adding a clause with hints or deleting clauses by identifier.",
+      "domain": "logic",
+      "id": "lrat-certificate-action",
+      "label": "LRAT certificate action",
+      "parent": "lrat-certificate-checking",
+      "rationale": "The inductive action type determines the admissible instruction forms consumed by the checker.",
+      "ref": [
+        "lean-std",
+        "Std.Tactic.BVDecide.LRAT.Action"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If the Std checker accepts a certificate for the supplied conjunctive-normal-form formula, that formula has no satisfying assignment.",
+      "domain": "logic",
+      "id": "lrat-success-implies-cnf-unsatisfiability",
+      "label": "Soundness of the Std LRAT checker",
+      "parent": "lrat-certificate-checking",
+      "rationale": "The theorem connects the Boolean checker result to the native CNF unsatisfiability predicate.",
+      "ref": [
+        "lean-std",
+        "Std.Tactic.BVDecide.LRAT.check_sound"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "property",
+      "definition": "The absence of an assignment that evaluates the given conjunctive-normal-form Boolean formula to true.",
+      "domain": "logic",
+      "id": "cnf-unsatisfiability",
+      "label": "Unsatisfiability of a conjunctive-normal-form formula",
+      "parent": "conjunctive-normal-form",
+      "rationale": "The native predicate specifies unsatisfiability for the CNF formula consumed by the LRAT checker.",
+      "ref": [
+        "lean-std",
+        "Std.Sat.CNF.Unsat"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If both list clauses hold and the selected literal of one is the negation of the selected literal of the other, the clause combining their remaining literals holds.",
+      "domain": "logic",
+      "id": "list-clause-resolution-soundness",
+      "label": "Soundness of binary resolution on list clauses",
+      "parent": "resolution-logic",
+      "rationale": "The Lean-SMT witness removes exactly the two selected indices and retains the complementary-literal premise.",
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Prop.orN_resolution"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A right-associated disjunction of the propositions in a list, using false for the empty list.",
+      "domain": "logic",
+      "id": "list-clause-disjunction",
+      "label": "Disjunction represented by a list of propositions",
+      "parent": "resolution-logic",
+      "rationale": "The Lean-SMT fold is the clause representation used in its binary resolution lemma.",
+      "ref": [
+        "lean-smt",
+        "orN"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A configuration of the formal elementary tape-machine model pairing its finite-control label with the current tape.",
+      "domain": "computer-science",
+      "id": "post-turing-machine-configuration",
+      "label": "Configuration of a Post–Turing machine",
+      "parent": "turing-machine",
+      "rationale": "The configuration carries the control label and tape state of TM0.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM0.Cfg"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The state of the formal multiple-stack machine consisting of its optional control label, local memory, and the contents of its stacks.",
+      "domain": "computer-science",
+      "id": "stack-machine-turing-configuration",
+      "label": "Configuration of a stack-based Turing machine",
+      "parent": "turing-machine",
+      "rationale": "The TM2 configuration separates program control, local variables and the indexed stack store.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM2.Cfg"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A translation from the structured TM1 program language into the primitive TM0 machine with tape operations and compiled control labels.",
+      "domain": "computer-science",
+      "id": "turing-program-to-post-turing-translation",
+      "label": "Translation from the TM1 language to the elementary tape machine",
+      "parent": "turing-machine",
+      "rationale": "The native compiler maps a label-indexed source program to the corresponding TM0 computation.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM1to0.tr"
+      ],
+      "role": "Method"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Evaluating the translated TM0 machine on a list input gives the same partial output as evaluating the original TM1 program on the same input.",
+      "domain": "computer-science",
+      "id": "turing-program-to-post-turing-simulation",
+      "label": "Evaluation preservation by the TM1-to-TM0 translation",
+      "parent": "turing-machine",
+      "rationale": "The formal equality is stated for the exact source and target evaluations with inhabited symbol, store and label types.",
+      "ref": [
+        "mathlib4",
+        "Turing.TM1to0.tr_eval"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "property",
+      "definition": "The relation between vertices holding when there exists a walk from the first vertex to the second.",
+      "domain": "mathematics",
+      "id": "simple-graph-walk-reachability",
+      "label": "Walk reachability in a simple graph",
+      "parent": "graph-theory",
+      "rationale": "The pinned predicate is witnessed by a graph walk and does not require a globally connected graph.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Reachable"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "property",
+      "definition": "The property of a nonempty simple graph in which every pair of vertices is joined by a walk.",
+      "domain": "mathematics",
+      "id": "simple-graph-connectivity",
+      "label": "Connectivity of a nonempty simple graph",
+      "parent": "graph-theory",
+      "rationale": "Mathlib's Connected predicate explicitly requires a nonempty vertex carrier.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Walk reachability in a simple graph equals the reflexive transitive closure of the adjacency relation.",
+      "domain": "mathematics",
+      "id": "simple-graph-walk-closure-characterization",
+      "label": "Reachability as adjacency closure",
+      "parent": "graph-theory",
+      "rationale": "The equality identifies two presentations of the same binary relation on a fixed graph.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.reachable_eq_reflTransGen"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A map between word monoids preserving the empty word and concatenation.",
+      "domain": "computer-science",
+      "id": "word-monoid-homomorphism",
+      "label": "Homomorphism of word monoids",
+      "parent": "automata-theory",
+      "rationale": "The structure is formulated between words over two alphabets and records the two monoid laws.",
+      "ref": [
+        "cslib",
+        "Language.Hom"
+      ],
+      "role": "Structure"
     }
   ],
   "milestone": "1.1.0-rc.3",
@@ -2210,6 +2858,366 @@
         "heap-sort-output-order",
         "requiresPremise",
         "sorting-comparator-transitivity"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc.toDAFinAcc"
+      ],
+      "scope": "The transformation takes a nondeterministic finite-word automaton as input and uses the finite-state case for canonical NFA.",
+      "statement": [
+        "finite-word-subset-determinization",
+        "uses",
+        "opencs-c30272"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc.toDAFinAcc"
+      ],
+      "scope": "The translated state type is the powerset of the source state type.",
+      "statement": [
+        "finite-word-subset-determinization",
+        "uses",
+        "power-set"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc.toDAFinAcc_language_eq"
+      ],
+      "scope": "The theorem compares the accepted language of the input automaton and the converted automaton.",
+      "statement": [
+        "finite-word-subset-determinization-language",
+        "skos:related",
+        "automaton-accepted-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.NA.FinAcc.toDAFinAcc_language_eq"
+      ],
+      "scope": "The theorem concerns this exact nondeterministic-to-deterministic construction.",
+      "statement": [
+        "finite-word-subset-determinization-language",
+        "skos:related",
+        "finite-word-subset-determinization"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LTS.regex"
+      ],
+      "scope": "The input is an explicitly finite-index labelled transition system.",
+      "statement": [
+        "finite-state-elimination-regular-expression",
+        "uses",
+        "labeled-transition-system"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LTS.regex"
+      ],
+      "scope": "The recursive construction returns a regular expression over the finite alphabet.",
+      "statement": [
+        "finite-state-elimination-regular-expression",
+        "computes",
+        "basic-string-regular-expression"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LTS.bddLang_eq_regex"
+      ],
+      "scope": "The proof gives semantics to the output of the bounded state elimination construction.",
+      "statement": [
+        "state-elimination-path-language",
+        "skos:related",
+        "finite-state-elimination-regular-expression"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.not_da_buchi"
+      ],
+      "scope": "The excluded representation is a deterministic Büchi automaton.",
+      "statement": [
+        "deterministic-buchi-expressiveness-gap",
+        "skos:related",
+        "deterministic-buchi-acceptor"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.ωLanguage.IsRegular.not_da_buchi"
+      ],
+      "scope": "The counterexample lies in the family of omega-regular languages.",
+      "statement": [
+        "deterministic-buchi-expressiveness-gap",
+        "skos:related",
+        "omega-regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LTS.MTr"
+      ],
+      "scope": "The multistep relation is defined over one labelled transition system.",
+      "statement": [
+        "label-sequence-transition",
+        "uses",
+        "labeled-transition-system"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LTS.MTr.append_iff"
+      ],
+      "scope": "The factorization theorem equates a concatenated run with two consecutive multistep runs.",
+      "statement": [
+        "label-sequence-transition-concatenation",
+        "skos:related",
+        "label-sequence-transition"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.hb"
+      ],
+      "scope": "The construction takes visibility and session orders from the abstract execution.",
+      "statement": [
+        "abstract-execution-happens-before",
+        "uses",
+        "abstract-execution-replicated-storage"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.CausalArbitration"
+      ],
+      "scope": "The property includes happens-before in the arbitration order.",
+      "statement": [
+        "causal-arbitration",
+        "uses",
+        "abstract-execution-happens-before"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution.CausalVisibility"
+      ],
+      "scope": "The property includes happens-before in visibility.",
+      "statement": [
+        "causal-visibility",
+        "uses",
+        "abstract-execution-happens-before"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalConsistency_imp_basicEventualConsistency"
+      ],
+      "scope": "The theorem assumes causal consistency for this abstract execution and replicated data type.",
+      "statement": [
+        "causal-consistency-implies-basic-eventual-consistency",
+        "requiresPremise",
+        "causal-consistency"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.causalConsistency_imp_basicEventualConsistency"
+      ],
+      "scope": "The conclusion preserves the execution and replicated data type.",
+      "statement": [
+        "causal-consistency-implies-basic-eventual-consistency",
+        "guarantees",
+        "basic-eventual-consistency"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.getKeyGE?"
+      ],
+      "scope": "The optional lookup returns the least key at or above the query bound when one exists.",
+      "statement": [
+        "tree-based-ordered-map",
+        "supportsOperation",
+        "ordered-map-successor-key"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.size_insert"
+      ],
+      "scope": "The theorem carries Std.TransCmp for the supplied comparator.",
+      "statement": [
+        "ordered-map-insert-cardinality",
+        "requiresPremise",
+        "ordered-map-comparator-transitivity"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.Equiv.getKeyGE?_eq"
+      ],
+      "scope": "The equivalence result is qualified by the same transitive comparator on both maps.",
+      "statement": [
+        "ordered-map-successor-key-extensionality",
+        "requiresPremise",
+        "ordered-map-comparator-transitivity"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.TreeMap.Equiv.getKeyGE?_eq"
+      ],
+      "scope": "The equality concerns repeated queries with the same lower bound.",
+      "statement": [
+        "ordered-map-successor-key-extensionality",
+        "skos:related",
+        "ordered-map-successor-key"
+      ]
+    },
+    {
+      "ref": [
+        "batteries",
+        "Array.heapSort_sorted"
+      ],
+      "scope": "Together with Array.heapSort_perm, the theorem establishes sorting of an array with the specified transitive comparator.",
+      "statement": [
+        "heap-sort",
+        "solves",
+        "sorting-problem"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.Tactic.BVDecide.LRAT.check_sound"
+      ],
+      "scope": "The guarantee applies when check returns true for the supplied certificate and formula.",
+      "statement": [
+        "lrat-success-implies-cnf-unsatisfiability",
+        "guarantees",
+        "cnf-unsatisfiability"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.Tactic.BVDecide.LRAT.check_sound"
+      ],
+      "scope": "The result refers to successful invocation of the Std certificate checker.",
+      "statement": [
+        "lrat-success-implies-cnf-unsatisfiability",
+        "skos:related",
+        "lrat-certificate-checking"
+      ]
+    },
+    {
+      "ref": [
+        "lean-std",
+        "Std.Sat.CNF.Unsat"
+      ],
+      "scope": "The predicate quantifies over assignments to a CNF formula.",
+      "statement": [
+        "cnf-unsatisfiability",
+        "uses",
+        "conjunctive-normal-form"
+      ]
+    },
+    {
+      "ref": [
+        "lean-smt",
+        "Smt.Reconstruct.Prop.orN_resolution"
+      ],
+      "scope": "The premise and resulting clauses use list-folded disjunctions.",
+      "statement": [
+        "list-clause-resolution-soundness",
+        "skos:related",
+        "list-clause-disjunction"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "Turing.TM0.Cfg"
+      ],
+      "scope": "The TM0 configuration contains the machine tape together with its current label.",
+      "statement": [
+        "post-turing-machine-configuration",
+        "uses",
+        "turing-machine-tape"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "Turing.TM1to0.tr_eval"
+      ],
+      "scope": "The evaluation equality applies to this particular translation.",
+      "statement": [
+        "turing-program-to-post-turing-simulation",
+        "skos:related",
+        "turing-program-to-post-turing-translation"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected"
+      ],
+      "scope": "The all-pairs reachability component is accompanied by nonemptiness of the vertex type.",
+      "statement": [
+        "simple-graph-connectivity",
+        "uses",
+        "simple-graph-walk-reachability"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.reachable_eq_reflTransGen"
+      ],
+      "scope": "The theorem identifies the walk relation with a closure construction.",
+      "statement": [
+        "simple-graph-walk-closure-characterization",
+        "skos:related",
+        "simple-graph-walk-reachability"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Language.Hom"
+      ],
+      "scope": "Preservation of concatenation is one of the structure fields.",
+      "statement": [
+        "word-monoid-homomorphism",
+        "uses",
+        "word-concatenation"
       ]
     }
   ]

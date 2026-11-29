@@ -1,7 +1,7 @@
 """Explicit editorial decisions backed by declarations from the native catalog."""
 import argparse
 from collections import Counter
-from contextlib import closing
+from contextlib import ExitStack, closing
 import re
 import sqlite3
 
@@ -16,7 +16,7 @@ DECISIONS = ROOT / "formal/semantic-expansion.json"
 EVIDENCE = ROOT / "formal/semantic-evidence.json"
 ROLES = {"definition", "implementation", "property", "correctness", "alternative", "related"}
 RELATIONS = {"skos:related", "uses", "hasProperty", "guarantees", "requiresPremise", "recognizesExactly",
-             "computes", "implementsAlgorithm"}
+             "computes", "implementsAlgorithm", "solves", "supportsOperation"}
 
 
 def label_key(label):
@@ -28,29 +28,35 @@ def decision_references(ledger):
             for row in ledger[section]}
 
 
-def seal(corpus, destination=EVIDENCE):
+def seal(corpus, destination=EVIDENCE, supplements=()):
     from pipeline.formal_partitions import generation_path
 
     generation = generation_path(corpus)
+    extra = [generation_path(path) for path in supplements]
     ledger = read(DECISIONS)
     pins = read(SOURCES)["sources"]
     declarations = []
-    with closing(sqlite3.connect(generation.joinpath("catalog.sqlite3").as_uri() + "?mode=ro", uri=True)) as db:
+    with ExitStack() as stack:
+        catalogs = [stack.enter_context(closing(sqlite3.connect(
+            path.joinpath("catalog.sqlite3").as_uri() + "?mode=ro", uri=True))) for path in [generation, *extra]]
         for source, name in sorted(decision_references(ledger)):
             pin = pins[source]
             revision = pin["revision"]
-            found = db.execute("""
+            records = {result for db in catalogs if (result := db.execute("""
                 SELECT module,kind,statement,fingerprint FROM declarations
                 WHERE source=? AND revision=? AND name=? AND private=0 AND internal=0
-            """, (source, revision, name)).fetchone()
-            if found is None:
+            """, (source, revision, name)).fetchone()) is not None}
+            if not records:
                 raise ValueError(f"Public pinned declaration unavailable: {source}/{name}")
-            module, kind, statement, fingerprint = found
+            if len(records) != 1:
+                raise ValueError(f"Conflicting pinned catalogs for {source}/{name}")
+            module, kind, statement, fingerprint = records.pop()
             relative = ("src/" if source in {"lean-core", "lean-std"} else "") + module.replace(".", "/") + ".lean"
             declarations.append(dict(source=source, revision=revision, name=name, module=module,
                                      kind=kind, statement=statement, fingerprint=fingerprint,
                                      url=f"{pin['repository']}/blob/{revision}/{relative}"))
-    write(destination, {"generation": generation.name, "decisions_sha256": checksum(DECISIONS),
+    write(destination, {"generation": generation.name, "supplemental_generations": [p.name for p in extra],
+                        "decisions_sha256": checksum(DECISIONS),
                         "declarations": declarations})
 
 
@@ -151,6 +157,7 @@ def apply(graph, provenance):
                                                       if r["state"] == "reviewed" and r["concept"] not in active}),
                    "alignment_decisions": dict(Counter(r["state"] for r in alignments)),
                    "evidence_generation": read(EVIDENCE)["generation"],
+                   "supplemental_evidence_generations": read(EVIDENCE).get("supplemental_generations", []),
                    "decisions_sha256": checksum(DECISIONS), "evidence_sha256": checksum(EVIDENCE)}
 
 
@@ -159,6 +166,7 @@ if __name__ == "__main__":
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("corpus", type=Path)
+    parser.add_argument("--supplement", action="append", type=Path, default=[])
     parser.add_argument("--output", type=Path, default=EVIDENCE)
     args = parser.parse_args()
-    seal(args.corpus.absolute(), args.output)
+    seal(args.corpus.absolute(), args.output, [path.absolute() for path in args.supplement])

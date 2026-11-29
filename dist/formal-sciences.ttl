@@ -9,6 +9,13 @@
 <https://curricula.live/id/formal-sciences/concept/a-star-search> <https://curricula.live/id/formal-sciences/vocab/requiresAssumption> <https://curricula.live/id/formal-sciences/concept/admissible-search-heuristic> .
 <https://curricula.live/id/formal-sciences/concept/a-star-search> <https://curricula.live/id/formal-sciences/vocab/solves> <https://curricula.live/id/formal-sciences/concept/shortest-path-problem> .
 <https://curricula.live/id/formal-sciences/concept/a-star-search> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/priority-queue> .
+<https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/replicated-operation-history> .
+<https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> <http://www.w3.org/2004/02/skos/core#definition> "The transitive closure of visibility together with each session's order in the replicated abstract-execution model."@en .
+<https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> <http://www.w3.org/2004/02/skos/core#prefLabel> "Happens-before in a replicated abstract execution"@en .
+<https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/abstract-execution-replicated-storage> .
 <https://curricula.live/id/formal-sciences/concept/abstract-execution-replicated-storage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/abstract-execution-replicated-storage> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-computing> .
 <https://curricula.live/id/formal-sciences/concept/abstract-execution-replicated-storage> <http://www.w3.org/2004/02/skos/core#definition> "A history of operations equipped with a visibility relation and an arbitration order, used to state consistency conditions for replicated data."@en .
@@ -533,6 +540,15 @@
 <https://curricula.live/id/formal-sciences/concept/causal-arbitration> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/causal-arbitration> <http://www.w3.org/2004/02/skos/core#prefLabel> "Causal arbitration"@en .
 <https://curricula.live/id/formal-sciences/concept/causal-arbitration> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/causal-arbitration> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-computing> .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <http://www.w3.org/2004/02/skos/core#definition> "An abstract execution satisfying causal consistency for a specified replicated data type also satisfies basic eventual consistency for that data type."@en .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <http://www.w3.org/2004/02/skos/core#prefLabel> "Causal consistency implies basic eventual consistency in the abstract-execution model"@en .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <https://curricula.live/id/formal-sciences/vocab/guarantees> <https://curricula.live/id/formal-sciences/concept/basic-eventual-consistency> .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/causal-consistency-implies-basic-eventual-consistency> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/causal-consistency> .
 <https://curricula.live/id/formal-sciences/concept/causal-consistency> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/causal-consistency> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-computing> .
 <https://curricula.live/id/formal-sciences/concept/causal-consistency> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -559,6 +575,7 @@
 <https://curricula.live/id/formal-sciences/concept/causal-visibility> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/causal-visibility> <http://www.w3.org/2004/02/skos/core#prefLabel> "Causal visibility"@en .
 <https://curricula.live/id/formal-sciences/concept/causal-visibility> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/causal-visibility> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/abstract-execution-happens-before> .
 <https://curricula.live/id/formal-sciences/concept/ccs-bisimilarity-congruence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/ccs-bisimilarity-congruence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/operational-semantics> .
 <https://curricula.live/id/formal-sciences/concept/ccs-bisimilarity-congruence> <http://www.w3.org/2004/02/skos/core#definition> "Strong bisimilarity of CCS processes is preserved by the operators covered by the formal congruence theorem."@en .
@@ -628,6 +645,13 @@
 <https://curricula.live/id/formal-sciences/concept/closed-real-interval> <http://www.w3.org/2004/02/skos/core#definition> "The set of real numbers between the stated bounds inclusive."@en .
 <https://curricula.live/id/formal-sciences/concept/closed-real-interval> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/closed-real-interval> <http://www.w3.org/2004/02/skos/core#prefLabel> "Closed real interval"@en .
+<https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/conjunctive-normal-form> .
+<https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#definition> "The absence of an assignment that evaluates the given conjunctive-normal-form Boolean formula to true."@en .
+<https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Unsatisfiability of a conjunctive-normal-form formula"@en .
+<https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/conjunctive-normal-form> .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/proof-theory> .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/2004/02/skos/core#definition> "Prove membership in a greatest fixed point of a monotone operation by exhibiting a post-fixed set containing the element."@en .
@@ -1155,6 +1179,20 @@
 <https://curricula.live/id/formal-sciences/concept/design-matrix> <http://www.w3.org/2004/02/skos/core#definition> "A matrix whose rows encode observations and whose columns encode model terms for those observations."@en .
 <https://curricula.live/id/formal-sciences/concept/design-matrix> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
 <https://curricula.live/id/formal-sciences/concept/design-matrix> <http://www.w3.org/2004/02/skos/core#prefLabel> "Design matrix"@en .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/buchi-automaton> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor> <http://www.w3.org/2004/02/skos/core#definition> "An infinite-word acceptor using a deterministic transition rule and accepting when its run visits the designated accepting states infinitely often."@en .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor> <http://www.w3.org/2004/02/skos/core#prefLabel> "Deterministic Büchi acceptor"@en .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <http://www.w3.org/2004/02/skos/core#definition> "There exists an omega-regular language with no deterministic Büchi presentation."@en .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <http://www.w3.org/2004/02/skos/core#prefLabel> "Deterministic Büchi expressiveness gap"@en .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/deterministic-buchi-acceptor> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/omega-regular-language> .
+<https://curricula.live/id/formal-sciences/concept/deterministic-buchi-expressiveness-gap> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/deterministic-context-free-language> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/deterministic-context-free-language> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
 <https://curricula.live/id/formal-sciences/concept/deterministic-context-free-language> <http://www.w3.org/2004/02/skos/core#definition> "A language recognized by a deterministic pushdown automaton under the specified acceptance convention."@en .
@@ -1503,6 +1541,14 @@
 <https://curricula.live/id/formal-sciences/concept/finite-set-container> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/finite-set-container> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite set with an explicit enumeration"@en .
 <https://curricula.live/id/formal-sciences/concept/finite-set-container> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <http://www.w3.org/2004/02/skos/core#definition> "The recursive construction of a regular expression for labelled paths between two fixed states whose intermediate vertices lie below a state-index bound."@en .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <http://www.w3.org/2004/02/skos/core#prefLabel> "Regular expression construction by bounded state elimination"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <https://curricula.live/id/formal-sciences/vocab/computes> <https://curricula.live/id/formal-sciences/concept/basic-string-regular-expression> .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Method> .
+<https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
 <https://curricula.live/id/formal-sciences/concept/finite-state-nondeterministic-buchi-automaton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/finite-state-nondeterministic-buchi-automaton> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/buchi-automaton> .
 <https://curricula.live/id/formal-sciences/concept/finite-state-nondeterministic-buchi-automaton> <http://www.w3.org/2004/02/skos/core#definition> "A Büchi automaton with a finite state set, accepting an infinite word when a run visits designated accepting states infinitely often."@en .
@@ -1537,6 +1583,22 @@
 <https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite Vapnik–Chervonenkis dimension"@en .
 <https://curricula.live/id/formal-sciences/concept/finite-vc-dimension> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/concept-class-shattering> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <http://www.w3.org/2004/02/skos/core#definition> "For the set-of-states translation of a nondeterministic finite-word automaton, the deterministic output accepts the same language."@en .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <http://www.w3.org/2004/02/skos/core#prefLabel> "Language preservation by finite-word subset determinization"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/automaton-accepted-language> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization-language> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <http://www.w3.org/2004/02/skos/core#definition> "A construction that simulates a nondeterministic finite-word automaton by a deterministic one whose states are sets of possible nondeterministic states."@en .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <http://www.w3.org/2004/02/skos/core#prefLabel> "Subset determinization for finite-word automata"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Method> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/opencs-c30272> .
+<https://curricula.live/id/formal-sciences/concept/finite-word-subset-determinization> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/power-set> .
 <https://curricula.live/id/formal-sciences/concept/finite-word-transducer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/finite-word-transducer> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
 <https://curricula.live/id/formal-sciences/concept/finite-word-transducer> <http://www.w3.org/2004/02/skos/core#definition> "An automaton equipped with a relation expressing whether one finite input word can be translated to a finite output word."@en .
@@ -1841,6 +1903,7 @@
 <https://curricula.live/id/formal-sciences/concept/heap-sort> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/heap-sort> <http://www.w3.org/2004/02/skos/core#prefLabel> "Heapsort"@en .
 <https://curricula.live/id/formal-sciences/concept/heap-sort> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Algorithm> .
+<https://curricula.live/id/formal-sciences/concept/heap-sort> <https://curricula.live/id/formal-sciences/vocab/solves> <https://curricula.live/id/formal-sciences/concept/sorting-problem> .
 <https://curricula.live/id/formal-sciences/concept/heap-sort> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/binary-heap> .
 <https://curricula.live/id/formal-sciences/concept/herbrand-term-universe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/herbrand-term-universe> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/model-theory> .
@@ -2128,6 +2191,20 @@
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <http://www.w3.org/2004/02/skos/core#prefLabel> "Kullback–Leibler divergence"@en .
 <https://curricula.live/id/formal-sciences/concept/kullback-leibler-divergence> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/expected-value> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation> <http://www.w3.org/2004/02/skos/core#definition> "A run along the concatenation of two label lists exists exactly when it factors through an intermediate state along the first and second lists."@en .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Concatenation law for label-sequence transitions"@en .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/label-sequence-transition> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition-concatenation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition> <http://www.w3.org/2004/02/skos/core#definition> "Reachability by a finite sequence of labelled steps whose labels form the given list, including the zero-step case for the empty list."@en .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Label-sequence transition relation"@en .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/label-sequence-transition> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
 <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/2004/02/skos/core#altLabel> "Labelled transition system"@en .
 <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/operational-semantics> .
@@ -2222,6 +2299,19 @@
 <https://curricula.live/id/formal-sciences/concept/linearly-independent-family> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/linearly-independent-family> <http://www.w3.org/2004/02/skos/core#prefLabel> "Linearly independent family of vectors"@en .
 <https://curricula.live/id/formal-sciences/concept/linearly-independent-family> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-disjunction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-disjunction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/resolution-logic> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-disjunction> <http://www.w3.org/2004/02/skos/core#definition> "A right-associated disjunction of the propositions in a list, using false for the empty list."@en .
+<https://curricula.live/id/formal-sciences/concept/list-clause-disjunction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-disjunction> <http://www.w3.org/2004/02/skos/core#prefLabel> "Disjunction represented by a list of propositions"@en .
+<https://curricula.live/id/formal-sciences/concept/list-clause-disjunction> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/resolution-logic> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness> <http://www.w3.org/2004/02/skos/core#definition> "If both list clauses hold and the selected literal of one is the negation of the selected literal of the other, the clause combining their remaining literals holds."@en .
+<https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness> <http://www.w3.org/2004/02/skos/core#prefLabel> "Soundness of binary resolution on list clauses"@en .
+<https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/list-clause-disjunction> .
+<https://curricula.live/id/formal-sciences/concept/list-clause-resolution-soundness> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/literal-propositional-logic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/literal-propositional-logic> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
 <https://curricula.live/id/formal-sciences/concept/literal-propositional-logic> <http://www.w3.org/2004/02/skos/core#definition> "A propositional variable or its negation."@en .
@@ -2314,11 +2404,25 @@
 <https://curricula.live/id/formal-sciences/concept/los-theorem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/los-theorem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Łoś's theorem"@en .
 <https://curricula.live/id/formal-sciences/concept/los-theorem> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/ultraproduct> .
+<https://curricula.live/id/formal-sciences/concept/lrat-certificate-action> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/lrat-certificate-action> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> .
+<https://curricula.live/id/formal-sciences/concept/lrat-certificate-action> <http://www.w3.org/2004/02/skos/core#definition> "An instruction in a Linear Resolution Asymmetric Tautology certificate for adding a clause with hints or deleting clauses by identifier."@en .
+<https://curricula.live/id/formal-sciences/concept/lrat-certificate-action> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/lrat-certificate-action> <http://www.w3.org/2004/02/skos/core#prefLabel> "LRAT certificate action"@en .
+<https://curricula.live/id/formal-sciences/concept/lrat-certificate-action> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/proof-checker> .
 <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> <http://www.w3.org/2004/02/skos/core#definition> "Validation of a linear resolution asymmetric tautology certificate by replaying its clause additions and deletions and checking the required propagation or asymmetric-tautology conditions."@en .
 <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> <http://www.w3.org/2004/02/skos/core#prefLabel> "LRAT certificate checking"@en .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#definition> "If the Std checker accepts a certificate for the supplied conjunctive-normal-form formula, that formula has no satisfying assignment."@en .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Soundness of the Std LRAT checker"@en .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/lrat-certificate-checking> .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <https://curricula.live/id/formal-sciences/vocab/guarantees> <https://curricula.live/id/formal-sciences/concept/cnf-unsatisfiability> .
+<https://curricula.live/id/formal-sciences/concept/lrat-success-implies-cnf-unsatisfiability> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/lupanov-circuit-size-upper-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/lupanov-circuit-size-upper-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computational-complexity-theory> .
 <https://curricula.live/id/formal-sciences/concept/lupanov-circuit-size-upper-bound> <http://www.w3.org/2004/02/skos/core#definition> "The constructive upper bound on the size needed to realize Boolean functions over the De Morgan basis as the input arity grows."@en .
@@ -10957,11 +11061,38 @@
 <https://curricula.live/id/formal-sciences/concept/ordered-dictionary> <http://www.w3.org/2004/02/skos/core#definition> "An associative data type whose total key order supports order-sensitive queries as well as lookup."@en .
 <https://curricula.live/id/formal-sciences/concept/ordered-dictionary> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/ordered-dictionary> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ordered dictionary"@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> <http://www.w3.org/2004/02/skos/core#definition> "A law for a three-way comparator that ensures chained non-strict comparisons remain valid in the order represented by the comparator."@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> <http://www.w3.org/2004/02/skos/core#prefLabel> "Transitive comparator for an ordered map"@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/ordered-map-data-structure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/ordered-map-data-structure> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/data-structures> .
 <https://curricula.live/id/formal-sciences/concept/ordered-map-data-structure> <http://www.w3.org/2004/02/skos/core#definition> "A finite key-value map that maintains keys under a specified ordering and supports order-sensitive lookup and traversal operations."@en .
 <https://curricula.live/id/formal-sciences/concept/ordered-map-data-structure> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/ordered-map-data-structure> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ordered map (data structure)"@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality> <http://www.w3.org/2004/02/skos/core#definition> "Inserting a value leaves the map size unchanged if the key existed and increases it by one otherwise, under the transitive comparison condition of the map."@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ordered-map cardinality after insertion"@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-insert-cardinality> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <http://www.w3.org/2004/02/skos/core#definition> "Extensionally equivalent tree maps return the same optional least key at or above a supplied bound when the comparator is transitive."@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <http://www.w3.org/2004/02/skos/core#prefLabel> "Extensionality of the least-key bound query"@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key-extensionality> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/ordered-map-comparator-transitivity> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> <http://www.w3.org/2004/02/skos/core#definition> "A query returning the least stored key greater than or equal to the supplied key, with no result when such a key is absent."@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> <http://www.w3.org/2004/02/skos/core#prefLabel> "Least-key search at or above a bound"@en .
+<https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Method> .
 <https://curricula.live/id/formal-sciences/concept/ordinary-generating-function> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/ordinary-generating-function> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/generating-function> .
 <https://curricula.live/id/formal-sciences/concept/ordinary-generating-function> <http://www.w3.org/2004/02/skos/core#definition> "The formal power series whose coefficient of x to degree n is the n-th term of the sequence."@en .
@@ -11089,6 +11220,13 @@
 <https://curricula.live/id/formal-sciences/concept/post-correspondence-problem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/post-correspondence-problem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Post correspondence problem"@en .
 <https://curricula.live/id/formal-sciences/concept/post-correspondence-problem> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/word-concatenation> .
+<https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/turing-machine> .
+<https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration> <http://www.w3.org/2004/02/skos/core#definition> "A configuration of the formal elementary tape-machine model pairing its finite-control label with the current tape."@en .
+<https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration> <http://www.w3.org/2004/02/skos/core#prefLabel> "Configuration of a Post–Turing machine"@en .
+<https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
+<https://curricula.live/id/formal-sciences/concept/post-turing-machine-configuration> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/turing-machine-tape> .
 <https://curricula.live/id/formal-sciences/concept/posterior-distribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/posterior-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/bayesian-statistics> .
 <https://curricula.live/id/formal-sciences/concept/posterior-distribution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
@@ -11927,6 +12065,26 @@
 <https://curricula.live/id/formal-sciences/concept/sigma-algebra-of-subsets> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/sigma-algebra-of-subsets> <http://www.w3.org/2004/02/skos/core#prefLabel> "Measurable space"@en .
 <https://curricula.live/id/formal-sciences/concept/sigma-algebra-of-subsets> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/2004/02/skos/core#definition> "The property of a nonempty simple graph in which every pair of vertices is joined by a walk."@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/2004/02/skos/core#prefLabel> "Connectivity of a nonempty simple graph"@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization> <http://www.w3.org/2004/02/skos/core#definition> "Walk reachability in a simple graph equals the reflexive transitive closure of the adjacency relation."@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization> <http://www.w3.org/2004/02/skos/core#prefLabel> "Reachability as adjacency closure"@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-closure-characterization> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> <http://www.w3.org/2004/02/skos/core#definition> "The relation between vertices holding when there exists a walk from the first vertex to the second."@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Walk reachability in a simple graph"@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-walk-reachability> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/simplicial-boundary-map> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/simplicial-boundary-map> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/simplicial-chain-complex> .
 <https://curricula.live/id/formal-sciences/concept/simplicial-boundary-map> <http://www.w3.org/2004/02/skos/core#definition> "The group homomorphism sending an oriented simplex to the alternating sum of its oriented codimension-one faces."@en .
@@ -12044,6 +12202,19 @@
 <https://curricula.live/id/formal-sciences/concept/stack-data-structure> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/data-structures> .
 <https://curricula.live/id/formal-sciences/concept/stack-data-structure> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/stack-data-structure> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stack (data structure)"@en .
+<https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/turing-machine> .
+<https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration> <http://www.w3.org/2004/02/skos/core#definition> "The state of the formal multiple-stack machine consisting of its optional control label, local memory, and the contents of its stacks."@en .
+<https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration> <http://www.w3.org/2004/02/skos/core#prefLabel> "Configuration of a stack-based Turing machine"@en .
+<https://curricula.live/id/formal-sciences/concept/stack-machine-turing-configuration> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
+<https://curricula.live/id/formal-sciences/concept/state-elimination-path-language> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/state-elimination-path-language> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/state-elimination-path-language> <http://www.w3.org/2004/02/skos/core#definition> "The language of the constructed expression consists precisely of labels of paths whose intermediate states satisfy the given state-index bound."@en .
+<https://curricula.live/id/formal-sciences/concept/state-elimination-path-language> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/state-elimination-path-language> <http://www.w3.org/2004/02/skos/core#prefLabel> "Correctness of bounded state elimination"@en .
+<https://curricula.live/id/formal-sciences/concept/state-elimination-path-language> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/finite-state-elimination-regular-expression> .
+<https://curricula.live/id/formal-sciences/concept/state-elimination-path-language> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/state-machine-replication> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/state-machine-replication> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-computing> .
 <https://curricula.live/id/formal-sciences/concept/state-machine-replication> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -13671,6 +13842,7 @@
 <https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> <http://www.w3.org/2004/02/skos/core#prefLabel> "Tree-based ordered map"@en .
 <https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/tree-based-ordered-map> <https://curricula.live/id/formal-sciences/vocab/supportsOperation> <https://curricula.live/id/formal-sciences/concept/ordered-map-successor-key> .
 <https://curricula.live/id/formal-sciences/concept/tree-graph-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/tree-graph-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-graph-theory> .
 <https://curricula.live/id/formal-sciences/concept/tree-graph-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
@@ -13719,6 +13891,19 @@
 <https://curricula.live/id/formal-sciences/concept/turing-machine> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computability-theory> .
 <https://curricula.live/id/formal-sciences/concept/turing-machine> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/turing-machine> <http://www.w3.org/2004/02/skos/core#prefLabel> "Turing machine"@en .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/turing-machine> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation> <http://www.w3.org/2004/02/skos/core#definition> "Evaluating the translated TM0 machine on a list input gives the same partial output as evaluating the original TM1 program on the same input."@en .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Evaluation preservation by the TM1-to-TM0 translation"@en .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-simulation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/turing-machine> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation> <http://www.w3.org/2004/02/skos/core#definition> "A translation from the structured TM1 program language into the primitive TM0 machine with tape operations and compiled control labels."@en .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Translation from the TM1 language to the elementary tape machine"@en .
+<https://curricula.live/id/formal-sciences/concept/turing-program-to-post-turing-translation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Method> .
 <https://curricula.live/id/formal-sciences/concept/two-sat-implication-graph-algorithm> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/two-sat-implication-graph-algorithm> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automated-reasoning> .
 <https://curricula.live/id/formal-sciences/concept/two-sat-implication-graph-algorithm> <http://www.w3.org/2004/02/skos/core#definition> "A decision procedure that checks whether a literal and its negation lie in the same strongly connected component of a 2-SAT implication graph."@en .
@@ -13970,6 +14155,13 @@
 <https://curricula.live/id/formal-sciences/concept/word-concatenation> <http://www.w3.org/2004/02/skos/core#definition> "The finite word formed by placing the second word's symbols, in order, immediately after the first word's symbols."@en .
 <https://curricula.live/id/formal-sciences/concept/word-concatenation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/word-concatenation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Concatenation of finite words"@en .
+<https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#definition> "A map between word monoids preserving the empty word and concatenation."@en .
+<https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <http://www.w3.org/2004/02/skos/core#prefLabel> "Homomorphism of word monoids"@en .
+<https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/word-monoid-homomorphism> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/word-concatenation> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/databases> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/2004/02/skos/core#definition> "A sequence of recovery records persisted before the associated data updates are made durable."@en .
