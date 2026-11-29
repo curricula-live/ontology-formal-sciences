@@ -113,7 +113,7 @@ jobs:
         if: matrix.source == 'lean-smt'
         run: |
           cd "$RUNNER_TEMP/$PACKAGE"
-          mapfile -t targets < <(git ls-files 'Smt/*.lean' Smt.lean | sed -e 's/\.lean$//' -e 's|/|.|g' -e 's/$/:olean/')
+          mapfile -t targets < <(git ls-files 'Smt/*.lean' Smt.lean | sed -e 's/\.lean$//' -e 's|/|.|g' -e 's/^/+/' -e 's/$/:olean/')
           if ! lake --no-cache build "${targets[@]}"; then
             printf '%s\n' 'Some optional modules failed to compile. The extraction records their missing artifact states.'
           fi
