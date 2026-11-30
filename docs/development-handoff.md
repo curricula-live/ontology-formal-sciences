@@ -108,6 +108,8 @@ gh run watch 46515551996 --repo curricula-live/ontology-formal-sciences --exit-s
 | Metamath | Use the pinned set.mm checkout and checker from [the registry](../formal/sources.json). `python -m pipeline.formal_metamath CHECKOUT CHECKER work/metamath-raw` runs the proof verifier before exporting declarations. The durable RC4 seed is already included in the combined plan. |
 | Rocq | Use the pinned 9.2 OCI digest and exact checkout from [the source registry](../formal/sources.json). Restore the compiled archive in [rc5-rocq-broad.json](../formal/rc5-rocq-broad.json), then run `python -m pipeline.formal_rocq CHECKOUT work/rocq-raw --repository curricula-live/ontology-formal-sciences --commit "$(git rev-parse HEAD)"` to reuse or retain the module batches. With Docker host UID mapping, the pinned image uses `HOME=/home/rocq` for its existing Opam switch. [Workflow](../.github/workflows/formal-rocq.yml) |
 
+The Lean-SMT extension also has an independent restore-only replay. Its compiled Lean-SMT modules, cvc5 wrapper and compiled Quote4 and Lean Auto libraries are pinned by checksum; the hosted replay produced the same transcript byte for byte. [Runtime receipts](../formal/lean-smt-extension-rc5.json) · [Exact restore and proof commands](../.github/workflows/formal-smt-replay.yml) · [Hosted replay](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46518436884)
+
 Given the two restored input directories, rebuild and verify the combined corpus as follows. The full qualification workflow performs additional agreement checks on the historical inventory, the typed witness seal and the downstream workload.
 
 ```sh
