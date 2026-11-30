@@ -1,0 +1,80 @@
+name: Replay Lean-SMT extension from saved runtime artifacts
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-smt-replay.yml'
+      - 'pipeline/lean/SMTAdditionalProofs.lean'
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  replay:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Checkpoint and restore the exact compiled dependencies
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          seed="$RUNNER_TEMP/smt-runtime-inputs"
+          runtime="$RUNNER_TEMP/smt-runtime"
+          revision="$(jq -r '.runtime_checkpoint.commit' formal/lean-smt-extension-rc5.json)"
+          mkdir -p "$seed" "$runtime"
+          git -C "$seed" init -q
+          git -C "$seed" fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" "$revision"
+          git -C "$seed" checkout --quiet --detach FETCH_HEAD
+          test "$(git -C "$seed" rev-parse HEAD)" = "$revision"
+          (cd "$seed" && sha256sum -c SHA256SUMS)
+          for package in cvc5 quote4 auto; do
+            asset="$seed/$package-runtime.tar.gz"
+            test "$(sha256sum "$asset" | cut -d' ' -f1)" = \
+              "$(jq -r --arg name "$package" '.runtime_checkpoint.dependencies[$name].archive_sha256' formal/lean-smt-extension-rc5.json)"
+            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$asset" | tee -a "$GITHUB_STEP_SUMMARY"
+            mkdir "$runtime/$package"
+            tar -xzf "$asset" -C "$runtime/$package"
+          done
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline.common import read
+          from pipeline.formal_offsite import DraftStore
+
+          base = read(Path("formal/lean-smt-extension-rc5.json"))["runtime_checkpoint"]["smt_modules"]
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          store.get(base["sha256"], base["filename"], Path(os.environ["RUNNER_TEMP"]) / base["filename"])
+          PY
+          tar -xzf "$RUNNER_TEMP/lean-smt-no-mathlib-compiled.tar.gz" -C "$runtime"
+      - name: Replay the fixed-width and quantified cases without recompilation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          stem=lean-4.36.0-linux
+          toolchain="$RUNNER_TEMP/$stem.tar.zst"
+          curl -fL --retry 3 "https://github.com/leanprover/lean4/releases/download/v4.36.0/$stem.tar.zst" -o "$toolchain"
+          printf '%s  %s\n' "$(jq -r '.runtime_checkpoint.lean_distribution_sha256' formal/lean-smt-extension-rc5.json)" \
+            "$toolchain" | sha256sum -c
+          tar -I zstd -xf "$toolchain" -C "$RUNNER_TEMP"
+          runtime="$RUNNER_TEMP/smt-runtime"
+          export LEAN_PATH="$runtime/.lake/build/lib/lean:$runtime/cvc5/.lake/build/lib/lean:$runtime/quote4/.lake/build/lib/lean:$runtime/auto/.lake/build/lib/lean"
+          plugin="$runtime/cvc5/.lake/build/lib/libcvc5_cvc5.so"
+          printf '%s  %s\n' "$(jq -r '.runtime_checkpoint.wrapper_binary_sha256' formal/lean-smt-extension-rc5.json)" \
+            "$plugin" | sha256sum -c
+          proof="$RUNNER_TEMP/lean-smt-rc5-restored-proof.txt"
+          "$RUNNER_TEMP/$stem/bin/lean" --plugin="$plugin" pipeline/lean/SMTAdditionalProofs.lean | tee "$proof"
+          test "$(grep -cF 'result: unsat' "$proof")" -eq 2
+          test "$(grep -cF 'depends on axioms: [propext, Classical.choice, Quot.sound]' "$proof")" -eq 2
+          ! grep -E 'sorryAx|uses .sorry.|: error:' "$proof"
+          cmp formal/lean-smt-proof-rc5.txt "$proof"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$proof" | tee -a "$GITHUB_STEP_SUMMARY"
