@@ -43,7 +43,8 @@ jobs:
           find "$checkout/theories" -type f \( -name '*.vo' -o -name '*.glob' -o -name '*.vos' -o -name '*.vok' \) -exec touch {} +
           image="$(jq -r '.sources["rocq-undecidability"].image' formal/sources.json)"
           docker pull "$image"
-          docker run --rm --network none --pull never "$image" rocq --version
+          docker run --rm --network none --pull never --user "$(id -u):$(id -g)" \
+            --env HOME=/home/rocq "$image" rocq --version
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$data/rocq-pilot-compiled.tar.gz"
       - name: Verify the native extraction and checkpoint the computability pilot
         env:
@@ -57,7 +58,8 @@ jobs:
           cp "$raw/rocq-undecidability/extraction.json" "$RUNNER_TEMP/rocq-pilot-native-extraction.json"
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/rocq-pilot-native-extraction.json"
           python -m pipeline.formal_library build --raw "$raw" --output "$RUNNER_TEMP/rocq-pilot-corpus"
-          python -m pipeline.formal_library check "$RUNNER_TEMP/rocq-pilot-corpus"
+          python -m pipeline.formal_library check "$RUNNER_TEMP/rocq-pilot-corpus" | tee "$RUNNER_TEMP/rocq-pilot-validation.json"
+          jq -e '.declarations > 0' "$RUNNER_TEMP/rocq-pilot-validation.json" >/dev/null
       - name: Attempt the full pinned library build and retain available compiled modules
         env:
           GH_TOKEN: ${{ github.token }}
@@ -65,7 +67,8 @@ jobs:
           checkout="$RUNNER_TEMP/undecidability"
           image="$(jq -r '.sources["rocq-undecidability"].image' formal/sources.json)"
           if ! timeout 35m docker run --rm --network none --pull never --user "$(id -u):$(id -g)" \
-            -v "$checkout:/project" -w /project "$image" /bin/bash -c 'make -j3 -k all' 2>&1 | tee "$RUNNER_TEMP/rocq-build.log"; then
+            --env HOME=/home/rocq -v "$checkout:/project" -w /project "$image" \
+            /bin/bash -c 'make -j3 -k all' 2>&1 | tee "$RUNNER_TEMP/rocq-build.log"; then
             printf '%s\n' 'The full compile encountered a failure or time limit. Qualification will account for available artifacts.'
           fi
           (
@@ -87,6 +90,7 @@ jobs:
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/rocq-native-extraction.json"
           python -m pipeline.formal_library build --raw "$raw" --output "$RUNNER_TEMP/rocq-corpus"
           python -m pipeline.formal_library check "$RUNNER_TEMP/rocq-corpus" | tee "$RUNNER_TEMP/rocq-validation.json"
+          jq -e '.declarations > 0' "$RUNNER_TEMP/rocq-validation.json" >/dev/null
           python - <<'PY'
           import os
           from pathlib import Path

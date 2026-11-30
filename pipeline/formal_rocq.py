@@ -23,6 +23,7 @@ KINDS = {"def": "definition", "abbrev": "abbreviation", "prf": "theorem",
          "proj": "definition", "ax": "axiom", "axiom": "axiom", "cl": "inductive"}
 IDENTIFIER = re.compile(r"[^\W\d][\w']*(?:\.[^\W\d][\w']*)*")
 ASSUMPTION = re.compile(r"^([\w'.]+)\s*:", re.M)
+OPAM_HOME = "/home/rocq"
 
 
 def qualified(*components):
@@ -70,11 +71,14 @@ def native_probe(checkout, image, modules, declarations):
             driver = stage / "Probe.v"
             driver.write_text("\n".join(commands) + "\n", encoding="utf-8")
             args = ["docker", "run", "--rm", "--network", "none", "--pull", "never", "--user",
-                    f"{os.getuid()}:{os.getgid()}", "-v", f"{checkout}:/project", "-w", "/project", image,
+                    f"{os.getuid()}:{os.getgid()}", "--env", f"HOME={OPAM_HOME}",
+                    "-v", f"{checkout}:/project", "-w", "/project", image,
                     "/bin/bash", "-c", 'cd theories && exec rocq repl -batch -quiet -Q . Undecidability -l "$1"',
                     "rocq-export", f"/project/{stage.name}/Probe.v"]
             result = subprocess.run(args, capture_output=True, text=True, timeout=150)
             if result.returncode:
+                if "Opam has not been initialised" in result.stderr:
+                    raise RuntimeError(result.stderr.strip())
                 if len(group) > 1:
                     halfway = len(group) // 2
                     ask(group[:halfway])
@@ -98,12 +102,14 @@ def native_probe(checkout, image, modules, declarations):
                 axioms = sorted(set(ASSUMPTION.findall(assumptions or "")) - {"Axioms"})
                 if assumptions and assumptions.startswith("Axioms:") and not axioms:
                     raise ValueError(f"Rocq assumption names could not be read for {name}")
+                own_assumption = kind == "theorem" and any(
+                    name == axiom or name.endswith("." + axiom) for axiom in axioms)
                 records.append(dict(record_type="formal_declaration", name=name, module=module, kind=kind, formal_system="Rocq",
                                     elaborated_type=statement.strip(), documentation=None, source_range={"start_line": line},
                                     rocq_assumptions=assumptions, type_dependencies=[], value_dependencies=[], transitive_axioms=axioms,
                                     related_declarations=[], structure_fields=[], structure_parents=[], is_private=False,
                                     is_generated_or_internal=False, is_structure=False, is_type_class=False, explicit_axiom=kind == "axiom",
-                                    direct_admission=False, opaque=False, body_available=False, body_hash64=None))
+                                    direct_admission=own_assumption, opaque=False, body_available=False, body_hash64=None))
         if names:
             ask(names)
     return records

@@ -276,6 +276,8 @@ def verify_status(row):
             return "rocq-explicit-axiom"
         if row["kind"] != "theorem":
             return "rocq-compiled-declaration"
+        if row["direct_admission"]:
+            return "rocq-theorem-with-self-assumption"
         return ("rocq-compiled-theorem-with-global-assumptions" if row["transitive_axioms"] else
                 "rocq-compiled-theorem-closed-under-global-context")
     if row["explicit_axiom"]:
