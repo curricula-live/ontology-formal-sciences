@@ -196,6 +196,30 @@ def test_corpus_discovery_is_deterministic_and_keeps_candidates_out_of_asserted_
     assert not artifact("Cslib.Computability.Automata", "Cslib.Automata.NA.Buchi")
 
 
+def test_source_archive_parts_recover_independently_and_preserve_generation(tmp_path):
+    from pipeline.formal_archive_parts import pack_parts, restore_parts, selected_parts
+
+    raw, _ = materialize_gcd(tmp_path)
+    corpus, storage = tmp_path / "corpus", tmp_path / "parts"
+    build([raw], corpus)
+    index = pack_parts(corpus, storage, target=40000)
+    assert pack_parts(corpus, storage, target=40000) == index
+    generation = index["generation"]
+    manifest = storage / f"{generation}-parts.json"
+    assert restore_parts(manifest, storage, tmp_path / "restored")["declarations"] == 1
+    selected = tmp_path / "selected"
+    for part in index["parts"]:
+        if part["group"] == "catalog":
+            (storage / part["filename"]).unlink()
+    assert restore_parts(manifest, storage, selected, sources=["lean-core"])["groups"] == ["lean-core"]
+    assert not (selected / "current.json").exists()
+    native = next(part for part in selected_parts(index, ["lean-core"]) if part["group"] == "lean-core")
+    with (storage / native["filename"]).open("ab") as output:
+        output.write(b"changed")
+    with pytest.raises(ValueError, match="Archive part checksum differs"):
+        restore_parts(manifest, storage, selected, sources=["lean-core"])
+
+
 def test_scoped_discovery_can_recover_leads_without_recognizing_homonyms():
     from pipeline.formal_discovery import contextual_evidence, tokens
 

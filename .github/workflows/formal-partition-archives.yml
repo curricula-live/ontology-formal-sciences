@@ -1,0 +1,66 @@
+name: Preserve and restore source-partitioned formal archives
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-partition-archives.yml'
+      - 'pipeline/formal_archive_parts.py'
+
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  partition:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Reuse the prior qualified generation and preserve independent archive parts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline.common import read
+          from pipeline.formal_archive_parts import pack_parts, restore_parts, selected_parts
+          from pipeline.formal_artifacts import restore
+          from pipeline.formal_offsite import DraftStore
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          qualified = read(Path("formal/rc4-final-validation.json"))
+          generation = qualified["archive"]["generation"]
+          digest = qualified["archive"]["archive_sha256"]
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          previous = work / f"{generation}.tar"
+          store.get(digest, previous.name, previous)
+          print(restore(previous, work / "corpus", generation, digest))
+          previous.unlink()
+          parts = work / "parts"
+          index = pack_parts(work / "corpus", parts)
+          for entry in index["parts"]:
+              print(store.put(parts / entry["filename"]), flush=True)
+          index_path = parts / f"{generation}-parts.json"
+          receipt = store.put(index_path)
+          print(receipt, flush=True)
+          selective = work / "selective"
+          selective.mkdir()
+          store.get(receipt["sha256"], index_path.name, selective / index_path.name)
+          for part in selected_parts(index, ["tcslib"]):
+              store.get(part["sha256"], part["filename"], selective / part["filename"])
+          print("Selected restore", restore_parts(selective / index_path.name, selective, work / "selected",
+                                                  sources=["tcslib"]))
+          full = restore_parts(index_path, parts, work / "full")
+          assert full == qualified["restore"]
+          print("Full restore", full)
+          PY
