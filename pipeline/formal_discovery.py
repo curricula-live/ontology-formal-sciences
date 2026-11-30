@@ -94,9 +94,11 @@ def contextual_evidence(alias, qualifier, leaf, qualified, opening, signature):
     return sorted(signals & signature)
 
 
-def connect_families(root, groups):
+def connect_families(root, groups, *, owned):
     examples = {}
     anchors = {r["name"] for family in groups.values() for r in family["anchors"]}
+    exact = {(r["source"], r["revision"], r["name"]): r
+             for family in groups.values() for r in family["anchors"]}
     for (source, revision, _, _), family in groups.items():
         family["links"] = []
         for row in [*family["anchors"], *family["theorems"]]:
@@ -114,7 +116,14 @@ def connect_families(root, groups):
                         for name in targets[:4]:
                             if len(family["links"]) >= 12:
                                 break
-                            family["links"].append({"from": row["name"], "to_name": name, "basis": basis})
+                            link = {"from": row["name"], "to_name": name, "basis": basis}
+                            if owned:
+                                target = exact.get((row["source"], row["revision"], name))
+                                if target is None:
+                                    continue
+                                link.update(state="candidate", source=target["source"], revision=target["revision"],
+                                            target_module=target["module"], target_fingerprint=target["fingerprint"])
+                            family["links"].append(link)
 
 
 def search(corpus, output, per_concept=8, *, method="hybrid"):
@@ -204,7 +213,7 @@ def search(corpus, output, per_concept=8, *, method="hybrid"):
             if retriever is not None:
                 for cid, (rank, signals) in retriever.rank(
                     name=qualified, leaf=leaf, module=tokens(module), documentation=tokens(doc[:1600]) if doc else (),
-                    signature=tokens(statement[:700]), group=group,
+                    signature=tokens(statement[:700]), group=group, kind=kind, conversion=conversion,
                 ).items():
                     if rank >= match.get(cid, 0):
                         match[cid] = rank
@@ -241,7 +250,7 @@ def search(corpus, output, per_concept=8, *, method="hybrid"):
                     row = dict(identity, evidence=statement)
                     ranked.append(row)
 
-    connect_families(root, groups)
+    connect_families(root, groups, owned=retriever is not None)
     schemes, family_counts = defaultdict(Counter), Counter()
     with ExitStack() as stack:
         matches = Compressed(stack, out / "canonical-candidates.jsonl.gz")

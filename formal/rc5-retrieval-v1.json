@@ -1,0 +1,186 @@
+{
+  "workflow_run": 46459470690,
+  "job_id": 141991420412,
+  "algorithm_commit": "01a08ae",
+  "generation": "37d90cd2b5807f5a78448ae6a217d6d62f26d8c00d7f5fadbc00243b9e9700a9",
+  "cohort": {
+    "computer-science/ambiguous": [
+      "opencs-c11144",
+      "opencs-c42516",
+      "opencs-c29868",
+      "opencs-c42685",
+      "opencs-c39542"
+    ],
+    "computer-science/multiple-reviewed": [
+      "opencs-c35138",
+      "regular-language",
+      "two-way-nondeterministic-automaton",
+      "labeled-transition-system",
+      "code-minimum-hamming-distance"
+    ],
+    "computer-science/reviewed": [
+      "omega-regular-complement-closure",
+      "replica-sequential-consistency",
+      "error-correcting-codeword",
+      "array-range-binary-search",
+      "epsilon-nondeterministic-automaton"
+    ],
+    "computer-science/unreviewed": [
+      "congestion-control",
+      "opencs-c44098",
+      "opencs-c35849",
+      "opencs-c3286",
+      "opencs-c41674"
+    ],
+    "mathematics/ambiguous": [
+      "mathmoddb-q6821397",
+      "mathmoddb-q6675441",
+      "mathmoddb-q6684552",
+      "mathmoddb-q6822166",
+      "mathmoddb-q6674363"
+    ],
+    "mathematics/multiple-reviewed": [
+      "greatest-common-divisor",
+      "ring",
+      "factorial",
+      "topological-space",
+      "group"
+    ],
+    "mathematics/reviewed": [
+      "monoid-homomorphism",
+      "galois-connection",
+      "filter-convergence",
+      "semiring-subalgebra",
+      "ontomath-pro-e2351"
+    ],
+    "mathematics/unreviewed": [
+      "complex-real-coordinate-projection",
+      "real-ceiling",
+      "ontomath-pro-e2188",
+      "state-transition-matrix",
+      "ontomath-pro-e3110"
+    ]
+  },
+  "comparison": {
+    "baseline": {
+      "computer-science": {
+        "queries": 20,
+        "ranked": 7,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 2,
+        "reviewed_target_at_3": 3,
+        "reviewed_target_at_8": 3
+      },
+      "mathematics": {
+        "queries": 20,
+        "ranked": 7,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 1,
+        "reviewed_target_at_3": 1,
+        "reviewed_target_at_8": 1
+      }
+    },
+    "hybrid": {
+      "computer-science": {
+        "queries": 20,
+        "ranked": 9,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 3,
+        "reviewed_target_at_3": 6,
+        "reviewed_target_at_8": 6
+      },
+      "mathematics": {
+        "queries": 20,
+        "ranked": 9,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 1,
+        "reviewed_target_at_3": 2,
+        "reviewed_target_at_8": 2
+      }
+    },
+    "previous_holdout_retest": {
+      "computer-science": {
+        "queries": 8,
+        "ranked": 6,
+        "with_reviewed_target": 5,
+        "reviewed_target_at_1": 2,
+        "reviewed_target_at_3": 2,
+        "reviewed_target_at_8": 3
+      },
+      "mathematics": {
+        "queries": 8,
+        "ranked": 8,
+        "with_reviewed_target": 6,
+        "reviewed_target_at_1": 0,
+        "reviewed_target_at_3": 0,
+        "reviewed_target_at_8": 2
+      }
+    }
+  },
+  "draft_receipts": [
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813449437,
+      "asset_name": "421fcc8be8e8f167728af7d35c29fb7cdb7a1c062a0d1c3e05da8201cc65f15c-canonical-candidates.jsonl.gz",
+      "sha256": "421fcc8be8e8f167728af7d35c29fb7cdb7a1c062a0d1c3e05da8201cc65f15c",
+      "bytes": 473853,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813449536,
+      "asset_name": "d72cfc1c31ec193049190b5f47a88ee144f2baab959abfa36dadd54d5dedfdac-declaration-families.jsonl.gz",
+      "sha256": "d72cfc1c31ec193049190b5f47a88ee144f2baab959abfa36dadd54d5dedfdac",
+      "bytes": 7960288,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813449660,
+      "asset_name": "b491d260f6edd0d11c32d9c3e334dd59b34529e324b3a197d9104baa39c4f445-discovery.json",
+      "sha256": "b491d260f6edd0d11c32d9c3e334dd59b34529e324b3a197d9104baa39c4f445",
+      "bytes": 2364,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813449752,
+      "asset_name": "46622d706f93dc1f1b6e2fcf59dca3713c1e395b9106e120fa908aa0381a3b77-rc5-baseline-evidence.json",
+      "sha256": "46622d706f93dc1f1b6e2fcf59dca3713c1e395b9106e120fa908aa0381a3b77",
+      "bytes": 60964,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813449837,
+      "asset_name": "6d89053c6a27ea117ab3dc2f08b6aceb94c79f63dcf0f08c74f87831b9c192b5-rc5-held-out-cohort.json",
+      "sha256": "6d89053c6a27ea117ab3dc2f08b6aceb94c79f63dcf0f08c74f87831b9c192b5",
+      "bytes": 1623,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813449946,
+      "asset_name": "da5f5cc89fd50df6d7f3a1191c99ecc5df0d2a16722b975bf61b42ff85b13657-rc5-hybrid-evidence.json",
+      "sha256": "da5f5cc89fd50df6d7f3a1191c99ecc5df0d2a16722b975bf61b42ff85b13657",
+      "bytes": 143875,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813450070,
+      "asset_name": "6656b720fbde23523d8540a5bba88fb008c75d3ce82a1be36b6989374600091b-rc5-previous-holdout-retest.json",
+      "sha256": "6656b720fbde23523d8540a5bba88fb008c75d3ce82a1be36b6989374600091b",
+      "bytes": 122691,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813450160,
+      "asset_name": "330823bb84257de2988b8cc9982d9e283b58141a0d3708d756cab816a2edd5ed-rc5-retrieval-comparison.json",
+      "sha256": "330823bb84257de2988b8cc9982d9e283b58141a0d3708d756cab816a2edd5ed",
+      "bytes": 1541,
+      "round_trip_verified": true
+    }
+  ]
+}

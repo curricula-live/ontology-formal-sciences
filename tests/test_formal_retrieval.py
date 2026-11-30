@@ -24,3 +24,15 @@ def test_normalizes_automaton_abbreviations_as_specialized_candidate_evidence():
 def test_incidental_signature_words_alone_are_insufficient():
     assert not candidate("Graph path length", "Property", name="count",
                          module="Nat.Basic", signature="Graph → Path → Length", group="theorem")
+
+
+def test_documented_step_bound_survives_unnamed_native_arguments():
+    hits = candidate("Fuel-bounded register machine execution", "Implementation", name="RegisterMachine.exec",
+                     module="Programs.RegisterMachine", signature="List Instruction → Nat → Option Bool",
+                     documentation="Returns a verdict when the machine halts within t steps.")
+    assert hits["concept"][1]["fields"]["documentation"] == ["bound", "fuel", "machine"]
+
+
+def test_turing_abbreviation_does_not_expand_in_lambda_term_names():
+    assert not candidate("Turing machine", "Model", name="Lambda.Term.openRecTm",
+                         module="Lambda.Syntax", signature="Nat → Term → Term")
