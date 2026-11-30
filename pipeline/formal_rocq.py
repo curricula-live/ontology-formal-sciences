@@ -61,7 +61,7 @@ def native_probe(checkout, image, modules, declarations):
             outputs = {}
             for number, name in enumerate(group):
                 prefix = f"/project/{stage.name}/{number}"
-                commands.append(f'Redirect "{prefix}-type" Check {name}.')
+                commands.append(f'Redirect "{prefix}-type" Check @{name}.')
                 if declarations[name][0] in {"theorem", "axiom"}:
                     commands.append(f'Redirect "{prefix}-assumptions" Print Assumptions {name}.')
                 outputs[name] = number
@@ -132,7 +132,8 @@ def extract(checkout, output, prefixes, repository=None, commit=None, *, batch_s
     dest.mkdir(parents=True, exist_ok=True)
     snapshots = RawSnapshots(DraftStore(repository, commit), dest, SOURCE) if repository else None
     record = {"source": SOURCE, "revision": revision, "toolchain": pin["checker"], "modules": modules,
-              "eligible": sorted(modules), "selected": selected, "missing_compiled_artifact": sorted(set(selected) - available),
+              "eligible": sorted(modules), "selected": selected,
+              "missing_compiled_artifact": sorted(set(selected).difference(available)),
               "context": {SOURCE: {"revision": revision, "modules": sorted(modules)}}, "batches": []}
     for offset in range(0, len(available), batch_size):
         group = available[offset:offset + batch_size]
