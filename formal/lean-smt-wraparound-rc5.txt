@@ -1,0 +1,71 @@
+pipeline/lean/SMTAdditionalProofs.lean:6:77: error: unsolved goals
+x : BitVec 4
+h : x = 15#4
+a✝ : ¬x + 1#4 = 0#4
+⊢ x = 15#4 → ¬x + 1#4 = 0#4 → 15#4 * (x + 1#4 - 0#4) = 1#4 * (15#4 - x)
+
+x : BitVec 4
+h : x = 15#4
+a✝ : ¬x + 1#4 = 0#4
+⊢ x = 15#4 → ¬x + 1#4 = 0#4 → (x + 1#4 = 0#4) = (15#4 = x)
+
+x : BitVec 4
+h : x = 15#4
+a✝ : ¬x + 1#4 = 0#4
+⊢ x = 15#4 → ¬x + 1#4 = 0#4 → 1#4 * (15#4 - x) = 15#4 * (x - 15#4)
+
+x : BitVec 4
+h : x = 15#4
+a✝ : ¬x + 1#4 = 0#4
+⊢ x = 15#4 → ¬x + 1#4 = 0#4 → (15#4 = x) = (x = 15#4)
+[smt.solve] ✅️ ✅️
+  [smt.solve] result: unsat
+  [smt.solve] proof:
+      (
+      (declare-const x (_ BitVec 4))
+      (define @t1 () (= x #b1111))
+      (define @t2 () (bvadd x #b0001))
+      (define @t3 () (= @t2 #b0000))
+      (define @t4 () (not @t3))
+      (define @t5 () (bvmul #b0001 (bvsub #b1111 x)))
+      (define @t6 () (= #b1111 x))
+      (assume @p1 @t1)
+      (assume @p2 @t4)
+      (step @p3 :rule bv_poly_norm :args ((= @t5 (bvmul #b1111 (bvsub x #b1111)))))
+      (step @p4 :rule bv_poly_norm_eq :premises (@p3) :args ((= @t6 @t1)))
+      (step @p5 :rule cong :premises (@p4) :args ((not @t6)))
+      (step @p6 :rule bv_poly_norm :args ((= (bvmul #b1111 (bvsub @t2 #b0000)) @t5)))
+      (step @p7 :rule bv_poly_norm_eq :premises (@p6) :args ((= @t3 @t6)))
+      (step @p8 :rule cong :premises (@p7) :args (@t4))
+      (step @p9 :rule trans :premises (@p8 @p5))
+      (step @p10 :rule eq_resolve :premises (@p2 @p9))
+      (step @p11 false :rule chain_resolution :premises (@p10 @p1) :args ((@list false) (@list @t1)))
+      )
+      
+  [smt.solve] unsat-core:
+      [(= x #b1111), (not (= (bvadd x #b0001) #b0000))]
+[smt.solve] ✅️ ✅️
+  [smt.solve] result: unsat
+  [smt.solve] proof:
+      (
+      (declare-const U Type)
+      (declare-const a U)
+      (declare-const p (-> U Bool))
+      (define @t1 () (@var "x" U))
+      (define @t2 () (forall (@list @t1) (p @t1)))
+      (define @t3 () (p a))
+      (assume @p1 @t2)
+      (assume @p2 (not @t3))
+      (assume-push @p10 @t2)
+      (step @p4 :rule instantiate :premises (@p1) :args ((@list a)))
+      (step-pop @p11 :rule scope :premises (@p4))
+      (step @p5 :rule process_scope :premises (@p11) :args (@t3))
+      (step @p7 :rule implies_elim :premises (@p5))
+      (step @p8 :rule reordering :premises (@p7) :args ((or @t3 (not @t2))))
+      (step @p9 false :rule chain_resolution :premises (@p8 @p2 @p1) :args ((@list true false) (@list @t3 @t2)))
+      )
+      
+  [smt.solve] unsat-core:
+      [(forall ((x U)) (p x)), (not (p a))]
+'rc5SmtBitVectorWrap' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+'rc5SmtUniversalInstantiation' depends on axioms: [propext, Classical.choice, Quot.sound]

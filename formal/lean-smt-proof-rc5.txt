@@ -1,0 +1,49 @@
+[smt.solve] ✅️ ✅️
+  [smt.solve] result: unsat
+  [smt.solve] proof:
+      (
+      (declare-const y (_ BitVec 32))
+      (declare-const x (_ BitVec 32))
+      (define @t1 () (bvand y x))
+      (define @t2 () (bvand x y))
+      (define @t3 () (= @t2 @t1))
+      (define @t4 () (not @t3))
+      (assume @p1 @t4)
+      (step @p2 :rule evaluate :args ((not true)))
+      (step @p3 :rule eq-refl :args (@t2))
+      (step @p4 :rule aci_norm :args ((= @t1 @t2)))
+      (step @p5 :rule refl :args (@t2))
+      (step @p6 :rule cong :premises (@p5 @p4) :args (@t3))
+      (step @p7 :rule trans :premises (@p6 @p3))
+      (step @p8 :rule cong :premises (@p7) :args (@t4))
+      (step @p9 :rule trans :premises (@p8 @p2))
+      (step @p10 false :rule eq_resolve :premises (@p1 @p9))
+      )
+      
+  [smt.solve] unsat-core:
+      [(not (= (bvand x y) (bvand y x)))]
+[smt.solve] ✅️ ✅️
+  [smt.solve] result: unsat
+  [smt.solve] proof:
+      (
+      (declare-const U Type)
+      (declare-const a U)
+      (declare-const p (-> U Bool))
+      (define @t1 () (@var "x" U))
+      (define @t2 () (forall (@list @t1) (p @t1)))
+      (define @t3 () (p a))
+      (assume @p1 @t2)
+      (assume @p2 (not @t3))
+      (assume-push @p10 @t2)
+      (step @p4 :rule instantiate :premises (@p1) :args ((@list a)))
+      (step-pop @p11 :rule scope :premises (@p4))
+      (step @p5 :rule process_scope :premises (@p11) :args (@t3))
+      (step @p7 :rule implies_elim :premises (@p5))
+      (step @p8 :rule reordering :premises (@p7) :args ((or @t3 (not @t2))))
+      (step @p9 false :rule chain_resolution :premises (@p8 @p2 @p1) :args ((@list true false) (@list @t3 @t2)))
+      )
+      
+  [smt.solve] unsat-core:
+      [(forall ((x U)) (p x)), (not (p a))]
+'rc5SmtBitwiseCommutativity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'rc5SmtUniversalInstantiation' depends on axioms: [propext, Classical.choice, Quot.sound]
