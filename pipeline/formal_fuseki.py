@@ -5,6 +5,7 @@ import json
 import shutil
 from pathlib import Path
 import socket
+from statistics import median, quantiles
 import tempfile
 from time import monotonic
 from urllib.request import Request, urlopen
@@ -85,7 +86,8 @@ QUESTIONS = {
           }
         } ORDER BY ?predicate ?dependency LIMIT 20""",
 }
-MINIMUM_ROWS = {"declaration_to_concept": 2, "relevant_theorems": 3, "fourier_walsh_expansion_and_parseval": 2}
+MINIMUM_ROWS = {"declaration_to_concept": 2, "relevant_theorems": 3, "fourier_walsh_expansion_and_parseval": 2,
+                "leftover_hash_premises": 2}
 PILOT_QUESTIONS = {
     "proof_reconstruction_witness": """
         SELECT ?theorem ?statement WHERE {
@@ -210,6 +212,50 @@ BOOLEAN_FOURIER_WALSH = """
       }
       FILTER(CONTAINS(?statement, "BooleanAnalysis.fourierCoeff"))
     }"""
+SELECTED_EXPANSION = {
+    "boolean-circuit-sat-np-completeness": ("circuit_satisfiability_classification", """
+        SELECT ?theorem ?statement WHERE {
+          GRAPH g:formal-alignments {
+            c:boolean-circuit-sat-np-completeness v:hasFormalCorrectnessResult ?theorem
+          }
+          GRAPH g:formal-asserted {
+            ?theorem v:formalVerificationStatus "compiled-theorem-with-body" ; v:formalStatementText ?statement
+          }
+          FILTER(CONTAINS(?statement, "NPComplete") && CONTAINS(?statement, "dagCktSatLang"))
+        }"""),
+    "leftover-hash-lemma": ("leftover_hash_premises", """
+        SELECT ?premise ?theorem WHERE {
+          GRAPH g:asserted { c:leftover-hash-lemma v:requiresPremise ?premise }
+          GRAPH g:formal-alignments { c:leftover-hash-lemma v:hasFormalCorrectnessResult ?theorem }
+          GRAPH g:formal-asserted {
+            ?theorem v:formalVerificationStatus "compiled-theorem-with-body" ; v:formalStatementText ?statement
+          }
+          FILTER(CONTAINS(?statement, "IsUniversal") && CONTAINS(?statement, "HasMinEntropy"))
+        } ORDER BY ?premise"""),
+    "boolean-cube-kkl-influence-bound": ("kkl_influence_bound", """
+        SELECT ?theorem ?statement WHERE {
+          GRAPH g:formal-alignments { c:boolean-cube-kkl-influence-bound v:hasFormalCorrectnessResult ?theorem }
+          GRAPH g:formal-asserted {
+            ?theorem v:formalVerificationStatus "compiled-theorem-with-body" ; v:formalStatementText ?statement
+          }
+          FILTER(CONTAINS(?statement, "cubeVariance") && CONTAINS(?statement, "influence"))
+        }"""),
+    "square-root-sum-polynomial-time-question": ("open_square_root_sum", """
+        SELECT ?theorem ?statement WHERE {
+          GRAPH g:formal-alignments { c:square-root-sum-polynomial-time-question v:hasRelatedFormalDeclaration ?theorem }
+          GRAPH g:formal-asserted {
+            ?theorem v:formalMathematicalStatus "source-reported-open" ;
+                     v:formalVerificationStatus "direct-admitted-dependency" ; v:formalStatementText ?statement
+          }
+          FILTER(CONTAINS(?statement, "IsPolyTime") && CONTAINS(?statement, "squareRootSum"))
+        }"""),
+    "many-one-reduction": ("cross_foundation_many_one_reduction", """
+        SELECT DISTINCT ?system ?statement WHERE {
+          GRAPH g:formal-alignments { c:many-one-reduction v:hasAlternativeFormalization ?declaration }
+          GRAPH g:formal-asserted { ?declaration v:formalDeclaredIn ?module ; v:formalStatementText ?statement }
+          GRAPH g:formal-provenance { ?module dct:isPartOf/v:formalProofSystem ?system }
+        } ORDER BY ?system"""),
+}
 
 
 def load_file(server, path):
@@ -223,7 +269,7 @@ def load_file(server, path):
     return {"bytes": size, "seconds": round(monotonic() - started, 3)}
 
 
-def rehearse(jar, corpus, package, concepts=()):
+def rehearse(jar, corpus, package, concepts=(), repetitions=1):
     verify(package)
     root = generation_path(corpus)
     manifest = read(root / "manifest.json")
@@ -255,6 +301,7 @@ def rehearse(jar, corpus, package, concepts=()):
             questions = questions | {"complexity_conjecture_and_admission": OPEN_COMPLEXITY_STATEMENT}
         if {"fourier-walsh-expansion", "fourier-walsh-parseval-identity"} <= set(concepts):
             questions = questions | {"fourier_walsh_expansion_and_parseval": BOOLEAN_FOURIER_WALSH}
+        questions = questions | dict(SELECTED_EXPANSION[item] for item in concepts if item in SELECTED_EXPANSION)
         # Load Metamath after measuring the prepared Lean answers.
         paths.sort(key=lambda item: ("metamath-set-mm/" in item["path"], item["path"]))
     with tempfile.TemporaryDirectory(prefix="formal-tdb2-") as temp:
@@ -286,13 +333,14 @@ def rehearse(jar, corpus, package, concepts=()):
                 counts = query(server, "SELECT ?g (COUNT(*) AS ?size) WHERE { GRAPH ?g { ?s ?p ?o } } GROUP BY ?g")
                 counts = {r["g"]["value"]: int(r["size"]["value"]) for r in counts["results"]["bindings"]}
                 count_seconds = round(monotonic() - started, 3)
-                results = {}
+                results, answers = {}, {}
                 for label, sparql in questions.items():
                     started = monotonic()
                     rows = query(server, PREFIXES + sparql)["results"]["bindings"]
                     if len(rows) < MINIMUM_ROWS.get(label, 1):
                         raise ValueError(f"Insufficient query results for {label}")
                     results[label] = {"rows": len(rows), "seconds": round(monotonic() - started, 3)}
+                    answers[label] = sorted(json.dumps(row, sort_keys=True) for row in rows)
                     if label == "cross_foundation_product":
                         systems = {row["system"]["value"] for row in rows}
                         if systems != {"Lean 4", "Metamath"} or not before or {
@@ -300,6 +348,23 @@ def rehearse(jar, corpus, package, concepts=()):
                             raise ValueError("Cross-foundation data did not extend the existing Lean answer")
                         results[label]["before_rows"] = len(before)
                         results[label]["systems"] = sorted(systems)
+                    if label == "cross_foundation_many_one_reduction":
+                        systems = {row["system"]["value"] for row in rows}
+                        if systems != {"Lean 4", "Rocq"}:
+                            raise ValueError("Missing Lean or Rocq many-one reduction scope")
+                        results[label]["systems"] = sorted(systems)
+                if repetitions > 1:
+                    timings = {label: [] for label in questions}
+                    for _ in range(repetitions):
+                        for label, sparql in questions.items():
+                            started = monotonic()
+                            rows = query(server, PREFIXES + sparql)["results"]["bindings"]
+                            timings[label].append(monotonic() - started)
+                            if sorted(json.dumps(row, sort_keys=True) for row in rows) != answers[label]:
+                                raise ValueError(f"Repeated query changed its answers: {label}")
+                    for label, elapsed in timings.items():
+                        results[label].update(warm_samples=len(elapsed), warm_median_ms=round(median(elapsed) * 1000, 3),
+                                              warm_p95_ms=round(quantiles(elapsed, n=20, method="inclusive")[-1] * 1000, 3))
                 proc_status = Path(f"/proc/{process.pid}/status")
                 peak_rss = next((int(line.split()[1]) for line in proc_status.read_text().splitlines()
                                  if line.startswith("VmHWM:")), None) if proc_status.is_file() else None
@@ -309,7 +374,8 @@ def rehearse(jar, corpus, package, concepts=()):
                 process, server = start(port, jar.resolve(), directory, log)
                 restart_seconds = round(monotonic() - started, 3)
                 for label, sparql in questions.items():
-                    if len(query(server, PREFIXES + sparql)["results"]["bindings"]) != results[label]["rows"]:
+                    rows = query(server, PREFIXES + sparql)["results"]["bindings"]
+                    if sorted(json.dumps(row, sort_keys=True) for row in rows) != answers[label]:
                         raise ValueError(f"TDB2 query output changed across restart: {label}")
         except Exception as exc:
             tail = "\n".join(log_path.read_text(errors="replace").splitlines()[-12:])
@@ -330,7 +396,10 @@ if __name__ == "__main__":
     parser.add_argument("--package", type=Path, default=ROOT / "dist")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--concept", action="append", default=[], help="Run the selected cross-system profile")
+    parser.add_argument("--repetitions", type=int, default=1, help="Recheck each answer and measure warm requests")
     args = parser.parse_args()
-    report = rehearse(args.jar, args.corpus, args.package, args.concept)
+    if args.repetitions < 1:
+        parser.error("The repetition count must be positive")
+    report = rehearse(args.jar, args.corpus, args.package, args.concept, args.repetitions)
     write(args.output, report)
     print(json.dumps(report, indent=2))

@@ -5,7 +5,7 @@ on:
     branches: [feat/formal-sciences]
     paths:
       - '.github/workflows/formal-combine.yml'
-      - 'formal/rc4-secondary-inputs.json'
+      - 'formal/rc5-secondary-inputs.json'
 
 permissions:
   contents: write
@@ -15,6 +15,8 @@ concurrency:
 defaults:
   run:
     shell: bash
+env:
+  SECONDARY_PLAN: formal/rc5-secondary-inputs.json
 jobs:
   qualify:
     if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
@@ -38,7 +40,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          seed="$(jq -r .commit formal/rc4-secondary-inputs.json)"
+          seed="$(jq -r .commit "$SECONDARY_PLAN")"
           [[ "$seed" =~ ^[a-f0-9]{40}$ ]]
           checkpoint="$RUNNER_TEMP/secondary-checkpoint"
           mkdir -p "$checkpoint" "$RUNNER_TEMP/secondary-raw"
@@ -48,7 +50,7 @@ jobs:
           test "$(git -C "$checkpoint" rev-parse HEAD)" = "$seed"
           (cd "$checkpoint" && sha256sum -c SHA256SUMS)
           for source in lean-smt metamath-set-mm tcslib; do
-            test "$(jq -r --arg source "$source" '.archives[$source]' formal/rc4-secondary-inputs.json)" = \
+            test "$(jq -r --arg source "$source" '.archives[$source]' "$SECONDARY_PLAN")" = \
               "$(sha256sum "$checkpoint/$source.tar.gz" | cut -d' ' -f1)"
             tar -xzf "$checkpoint/$source.tar.gz" -C "$RUNNER_TEMP/secondary-raw"
             python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$checkpoint/$source.tar.gz" \
@@ -61,7 +63,7 @@ jobs:
             fi
           done
           python -m pipeline.formal_restore_primary "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
-            formal/rc4-secondary-inputs.json "$RUNNER_TEMP/secondary-raw" --secondary \
+            "$SECONDARY_PLAN" "$RUNNER_TEMP/secondary-raw" --secondary \
             | tee "$RUNNER_TEMP/secondary-restore.json"
       - name: Rebuild the combined corpus and reconcile all primary sources
         run: |
@@ -72,6 +74,7 @@ jobs:
           import os
           from pathlib import Path
           from pipeline.common import write
+          from pipeline.curate.formal_semantics import EVIDENCE, seal
           from pipeline.formal_partitions import generation_path
 
           prior = {s["source"]: s for s in json.loads(Path("formal/corpus-manifest-v12.json").read_text())["sources"]}
@@ -107,6 +110,12 @@ jobs:
               raise ValueError(f"Reviewed declaration sources are unavailable: {decisions}")
           print("Navigation decisions:", decisions)
           print("Reviewed concepts:", manifest["navigation"]["reviewed_concepts"])
+          resealed = work / "semantic-fingerprint-validation.json"
+          seal(work / "formal-corpus", resealed)
+          published = json.loads(EVIDENCE.read_text())["declarations"]
+          observed = json.loads(resealed.read_text())["declarations"]
+          assert observed == [dict(row, url=row["url"].split("#L", 1)[0]) for row in published]
+          print("Validated reviewed native declaration fingerprints:", len(observed))
           PY
           # The restored raw batches are already durable. Release local disk before archive round-trip validation.
           rm -r "$RUNNER_TEMP/primary-raw" "$RUNNER_TEMP/secondary-raw"
@@ -114,33 +123,55 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python -m pipeline.formal_artifacts pack "$RUNNER_TEMP/formal-corpus" "$RUNNER_TEMP/formal-archives" \
-            | tee "$RUNNER_TEMP/combined-archive.json"
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from pipeline.common import write
+          from pipeline.formal_archive_parts import pack_parts, restore_parts, selected_parts
+          from pipeline.formal_offsite import DraftStore
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          parts = work / "formal-archives"
+          index = pack_parts(work / "formal-corpus", parts)
+          generation = index["generation"]
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          for part in index["parts"]:
+              print(json.dumps(store.put(parts / part["filename"])), flush=True)
+          index_path = parts / f"{generation}-parts.json"
+          receipt = store.put(index_path)
+          print(json.dumps(receipt), flush=True)
+          write(work / "combined-archive.json", {
+              "generation": generation, "index": receipt,
+              "part_count": len(index["parts"]), "bytes": sum(part["bytes"] for part in index["parts"]),
+              "largest_part": max(part["bytes"] for part in index["parts"]),
+          })
+          stages = work / "selective-download"
+          stages.mkdir()
+          store.get(receipt["sha256"], index_path.name, stages / index_path.name)
+          source = ["tcslib"]
+          for part in selected_parts(index, source):
+              store.get(part["sha256"], part["filename"], stages / part["filename"])
+          selected = restore_parts(stages / index_path.name, stages, work / "selected-restore", sources=source)
+          write(work / "combined-selective-restore.json", selected)
+          print(json.dumps({"selective_restore": selected}))
+          PY
           generation="$(jq -r .generation "$RUNNER_TEMP/combined-archive.json")"
-          archive="$RUNNER_TEMP/formal-archives/$generation.tar"
-          if (( $(stat -c '%s' "$archive") >= 2147483648 )); then
-            split -b 1073741824 -d "$archive" "$archive.part-"
-            sha256sum "$archive".part-* | sed 's@ /[^ ]*/@ @' > "$RUNNER_TEMP/combined-archive-parts.sha256"
-            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
-              "$archive".part-* "$RUNNER_TEMP/combined-archive-parts.sha256" >> "$GITHUB_STEP_SUMMARY"
-          else
-            python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$archive" >> "$GITHUB_STEP_SUMMARY"
-          fi
           cp "$RUNNER_TEMP/formal-corpus/$generation/manifest.json" "$RUNNER_TEMP/combined-corpus-manifest.json"
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/combined-archive.json" \
             "$RUNNER_TEMP/combined-corpus-manifest.json" "$RUNNER_TEMP/primary-restore.json" \
             "$RUNNER_TEMP/primary-reconciliation.json" "$RUNNER_TEMP/secondary-restore.json" \
+            "$RUNNER_TEMP/combined-selective-restore.json" "$RUNNER_TEMP/semantic-fingerprint-validation.json" \
             | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Validate each RDF shard and restore the archive into a fresh directory
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           generation="$(jq -r .generation "$RUNNER_TEMP/combined-archive.json")"
-          digest="$(jq -r .archive_sha256 "$RUNNER_TEMP/combined-archive.json")"
           python -m pipeline.formal_library check "$RUNNER_TEMP/formal-corpus" | tee "$RUNNER_TEMP/combined-check.json"
-          python -m pipeline.formal_artifacts restore "$RUNNER_TEMP/formal-archives/$generation.tar" \
-            "$RUNNER_TEMP/formal-restored" --generation "$generation" --sha256 "$digest" \
-            | tee "$RUNNER_TEMP/combined-restore.json"
+          python -m pipeline.formal_archive_parts restore "$RUNNER_TEMP/formal-archives/$generation-parts.json" \
+            "$RUNNER_TEMP/formal-archives" "$RUNNER_TEMP/formal-restored" | tee "$RUNNER_TEMP/combined-restore.json"
+          diff <(jq -S . "$RUNNER_TEMP/combined-check.json") <(jq -S 'del(.generation)' "$RUNNER_TEMP/combined-restore.json")
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
             "$RUNNER_TEMP/combined-check.json" "$RUNNER_TEMP/combined-restore.json" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Generate and retain comprehensive semantic discovery queues
@@ -174,23 +205,24 @@ jobs:
           concepts=(cartesian-product metamath-implication-syllogism hash-map-insertion hash-table-key-value-map
                     smt-additive-strict-bound-reconstruction smt-lean-goal-normalization
                     smt-integer-polynomial-evaluation-preservation word-ram-fuel-bounded-execution causal-consistency)
-          if jq -e '.kruskal_native == true' formal/rc4-secondary-inputs.json >/dev/null; then
+          if jq -e '.kruskal_native == true' "$SECONDARY_PLAN" >/dev/null; then
             concepts+=(kruskal-s-algorithm)
           fi
-          if jq -e '.coding_native == true' formal/rc4-secondary-inputs.json >/dev/null; then
+          if jq -e '.coding_native == true' "$SECONDARY_PLAN" >/dev/null; then
             concepts+=(singleton-bound)
           fi
-          if jq -e '.native_profiles | any(.source == "formal-conjectures")' formal/rc4-secondary-inputs.json >/dev/null; then
+          if jq -e '.native_profiles | any(.source == "formal-conjectures")' "$SECONDARY_PLAN" >/dev/null; then
             concepts+=(p-versus-np-separation-conjecture)
           fi
           if jq -e '.native_profiles | any(.filename == "tcslib-boolean-native-extraction.json")' \
-              formal/rc4-secondary-inputs.json >/dev/null; then
+              "$SECONDARY_PLAN" >/dev/null; then
             concepts+=(fourier-walsh-expansion fourier-walsh-parseval-identity)
           fi
+          while read -r concept; do concepts+=("$concept"); done < <(jq -r '.additional_benchmark_concepts[]' "$SECONDARY_PLAN")
           options=()
           for concept in "${concepts[@]}"; do options+=(--concept "$concept"); done
           python -m pipeline.formal_fuseki "$jar" "$RUNNER_TEMP/formal-restored" \
-            "${options[@]}" --output "$RUNNER_TEMP/combined-fuseki.json"
+            "${options[@]}" --repetitions 10 --output "$RUNNER_TEMP/combined-fuseki.json"
           cat "$RUNNER_TEMP/combined-fuseki.json"
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
             "$RUNNER_TEMP/combined-fuseki.json" | tee -a "$GITHUB_STEP_SUMMARY"

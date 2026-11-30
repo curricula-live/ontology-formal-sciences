@@ -1,0 +1,73 @@
+{
+  "archives": {
+    "lean-smt": "ac13e50c5a1e4a5190bc5db33cb4cf0a9771456d4a2b0a32f852739573868768",
+    "metamath-set-mm": "de7906cfc9e079ae4f82a8b8ab3a72cdab74d468a990054885e95da0869ab638",
+    "tcslib": "3d56911f48162cd2f8fc68fd08317ad25aee050c3d89f49bd47105d52d28c24f"
+  },
+  "coding_native": true,
+  "commit": "830c426dbd40e75ccb7941b693b917b55559d6ea",
+  "kruskal_native": true,
+  "native_profiles": [
+    {
+      "filename": "lean-smt-native-extraction.json",
+      "mode": "append",
+      "sha256": "3b200d5f96bd43de68983b4b7e5ac485e1d19db8e02537fbd1cfad07515690a9",
+      "source": "lean-smt"
+    },
+    {
+      "filename": "formal-conjectures-native-extraction.json",
+      "mode": "add",
+      "sha256": "82a88c59cbb1a83441e446f192ab3587ce18cdac2da8340630c13b16674205cf",
+      "source": "formal-conjectures"
+    },
+    {
+      "filename": "tcslib-codes-native-extraction.json",
+      "mode": "append",
+      "sha256": "9fc525c01e65b6744c3e7847b6e806dfbab2e0722a257223151abfcc1f5d5a67",
+      "source": "tcslib"
+    },
+    {
+      "filename": "tcslib-boolean-native-extraction.json",
+      "mode": "append",
+      "sha256": "e6934d2ad89a3be588c30af8a9c9b03ea8724975b245ac261172825545b31cf3",
+      "source": "tcslib"
+    },
+    {
+      "source": "tcslib",
+      "mode": "append",
+      "filename": "tcslib-information-native-extraction.json",
+      "sha256": "ddf12bfc26f9b3e6f039cefc278d630846e35b42af05111bc0222393360303dd"
+    },
+    {
+      "source": "tcslib",
+      "mode": "append",
+      "filename": "tcslib-boolean-native-extraction.json",
+      "sha256": "fa919b38976e05be3002af7bf80d7f94962d784a543eda47bc78136264e9e996"
+    },
+    {
+      "source": "tcslib",
+      "mode": "append",
+      "filename": "tcslib-computation-native-extraction.json",
+      "sha256": "efde7c2d47979bd25c467affece9b39fdb01ec78e90589c89cdc9eead707729d"
+    },
+    {
+      "source": "formal-conjectures",
+      "mode": "append",
+      "filename": "conjectures-native-extraction.json",
+      "sha256": "f27ef7d3ce3ba50346ac41f797f5a0a3616524d25f217390b42b57f6a71980f8"
+    },
+    {
+      "source": "rocq-undecidability",
+      "mode": "add",
+      "filename": "rocq-pilot-native-extraction.json",
+      "sha256": "7b21246a9956ad10a5cf1a537d7b2f89258af5af566b22639b7d0db9a136e15e"
+    }
+  ],
+  "additional_benchmark_concepts": [
+    "leftover-hash-lemma",
+    "boolean-cube-kkl-influence-bound",
+    "boolean-circuit-sat-np-completeness",
+    "square-root-sum-polynomial-time-question",
+    "many-one-reduction"
+  ]
+}
