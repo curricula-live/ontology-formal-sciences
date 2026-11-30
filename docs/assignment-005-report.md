@@ -1,6 +1,6 @@
 # Assignment 005 implementation report
 
-Assignment 005 added 81 canonical concepts and a broader Rocq source and improved computer science witness retrieval. The canonical ontology and individual added sources have verified evidence below. The combined build with broad Rocq is qualifying at `0690601`. [Hosted qualification](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46515551996)
+Assignment 005 qualified **918,654 formal declarations**, **50,453,374 RDF statements** and **3,203 canonical concepts**. The combined corpus resolves **469 reviewed formal alignments across 353 concepts**. It includes the complete five primary Lean inventories, the inherited Metamath and Lean-SMT sources, and the expanded TCSlib, Formal Conjectures and Rocq inventories. [Hosted qualification](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46515551996) · [Machine-readable results](../formal/rc5-final-validation.json)
 
 ## Computer science retrieval
 
@@ -25,7 +25,7 @@ The earlier eight computer science cases were used to diagnose the ranker and se
 
 ## Scientific knowledge and source coverage
 
-The canonical package grew from **3,122 to 3,203 concepts**. The 81 additions include 63 in computer science, 17 in mathematics and one in logic. The assignment added 126 reviewed formal alignments and 43 explicitly reviewed scientific relationships. The 45 alignment decisions beyond the primary witness for each new concept touch 38 existing and new concepts. Review used native types, documentation and source bodies where a definition’s signature alone left its meaning unclear. The ledger preserves the exact declaration, source revision, signature fingerprint and rationale. [Decision ledger](../formal/semantic-expansion.json) · [Native evidence](../formal/semantic-evidence.json) · [Classification and review](../reviews/quality/semantic-expansion/coverage.json)
+The canonical package grew from **3,122 to 3,203 concepts**. The 81 additions include 63 in computer science, 17 in mathematics and one in logic. The assignment added 126 reviewed formal alignments and 43 explicitly reviewed scientific relationships. The 45 alignment decisions beyond the primary witness for each new concept touch 28 existing concepts and ten newly created concepts. Review used native types, documentation and source bodies where a definition’s signature alone left its meaning unclear. The ledger preserves the exact declaration, source revision, signature fingerprint and rationale. [Decision ledger](../formal/semantic-expansion.json) · [Native evidence](../formal/semantic-evidence.json) · [Classification and review](../reviews/quality/semantic-expansion/coverage.json)
 
 - **Computing.** New neighborhoods cover machine models and reductions, infinitary automata, SKI and typing preservation, oracle-query algorithms, monadic weakest-precondition soundness, pseudo-consensus, information-theoretic privacy and PAC sample complexity. Examples bind the comparison-query merge-sort evaluation to ordinary list merge sort and bind the pseudo-consensus counterexample to its one-fault premise. [Typed review queue](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46464460618) · [Reviewed changes](https://github.com/curricula-live/ontology-formal-sciences/commit/13f15c1)
 - **TCSlib.** The native additions cover the finite-source leftover hash lemma, coding volume and distance bounds, the KKL and Friedgut junta results, circuit value evaluation, circuit satisfiability, Tseitin gate constraints and depth or fan-out bounds for circuit transforms. The 14 overlapping names in the upstream graph theory chapters had separately compiled observations. The reviewed selection preserves one stable catalog identity per name and records each scoped alternative with its native module and checksum. Published Word RAM observations were retained when extension profiles overlapped. [Information source](../formal/rc5-tcslib-information.json) · [Boolean source](../formal/rc5-tcslib-boolean.json) · [Computation source](../formal/rc5-tcslib-computation.json) · [Observation audit](../formal/rc5-tcslib-observation-audit.json)
@@ -35,9 +35,28 @@ The canonical package grew from **3,122 to 3,203 concepts**. The 81 additions in
 
 The canonical package passed **150 tests**, conformed to SHACL and rebuilt byte for byte in a clean checkout. The broad Rocq run processed 640 of 700 tracked source modules and imported 13,881 of 14,483 exported global observations. The 602 failed native probes are recorded in the source inventory. The standalone RDF check parsed 202,532 statements. The two Lean-SMT extension proofs also replayed byte for byte on a fresh runner using restored compiled dependencies. [Canonical checks](../formal/rc5-semantic-validation.json) · [Rocq native checks](../formal/rc5-rocq-broad.json) · [Lean-SMT restore-only replay](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46518436884)
 
+| Native source | Modules processed / inventoried | Observations | Imported | Excluded | Failed probes |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Lean Core | 1,920 / 1,920 | 161,700 | 161,700 | 0 | 0 |
+| Lean Std | 499 / 499 | 50,852 | 50,852 | 0 | 0 |
+| Mathlib | 8,713 / 8,713 | 592,212 | 592,057 | 155 | 0 |
+| CSLib | 307 / 307 | 16,891 | 16,891 | 0 | 0 |
+| Batteries | 187 / 187 | 9,023 | 9,023 | 0 | 0 |
+| Lean-SMT | 130 / 159 | 5,453 | 5,453 | 0 | 0 |
+| Metamath set.mm | 1 / 1 | 51,546 | 51,546 | 0 | 0 |
+| TCSlib | 229 / 1,014 | 16,786 | 16,754 | 32 | 0 |
+| Formal Conjectures | 73 / 2,188 | 497 | 497 | 0 | 0 |
+| Rocq Undecidability | 640 / 700 | 14,483 | 13,881 | 0 | 602 |
+
+The five complete primary Lean sources contribute 830,523 imported declarations. The project appended the broader Rocq batches to the pilot and preserved its already reviewed module observations. Rocq reported 8,544 theorems closed under the global context and 209 with global assumptions in the broader extraction. [Final inventory and native pins](../formal/rc5-final-validation.json) · [Rocq receipt](../formal/rc5-rocq-broad.json)
+
 ## Corpus validation, access and performance
 
-While the combined qualification runs, the verified fallback corpus remains the exact Assignment 004 generation. Its source-partitioned archives passed full reconstruction and independent retrieval of TCSlib plus metadata. [Fallback qualification](../formal/rc5-partition-validation.json)
+The workflow rebuilt the combined corpus from restored native batch bytes and reconciled all five primary inventories. It checked the full RDF, compressed and logical hashes, catalog integrity and every module’s declaration accounting. It independently resealed 357 native witness records and matched all 469 reviewed links. The discovery export contains 174,076 candidate declarations, 18,285 declaration families and 149,708 revision-owned dependency leads. It ranked candidates for 261 computer science concepts and 528 mathematics concepts. The queues and review cohorts were retained by checksum. [Qualification and queue receipts](../formal/rc5-final-validation.json)
+
+The draft release holds 15 verified tar parts totaling 1,975,255,040 bytes. The largest part is 956,774,400 bytes. The archive index SHA-256 is `32616f1753774543bae6adb202ae6dc9c78520fb4de1da41c75e454369bd1462`. GitHub verified each part by independently downloading it during upload. A separate TCSlib-only retrieval restored two parts, including the metadata. The complete archive reconstructed generation `b48fba25cd30777f713149938bfdd524fba614950e2dba89716a97203295ab90` with matching counts. [Archive index and receipts](../formal/rc5-final-validation.json) · [Unpublished checkpoint store](https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71)
+
+Fuseki 5.6.0 loaded 22 concept-selected files and stored 5,881,256 RDF statements. The HTTP load requests totaled 67.732 seconds. All 15 competency queries passed, including Lean–Rocq many-one reduction, Lean–Metamath products, circuit satisfiability, Kruskal, coding, Boolean influence, explicit assumptions and source-reported open problems. Across ten warm requests per query, the median per query ranged from 4.337 to 5.655 ms. The highest per-query p95 was 10.269 ms. The TDB2 store used 2,677,463,090 bytes and reopened in 1.246 seconds with identical answers. Peak Java resident memory was 3,823,680 KiB. [Fuseki measurements and workload](../formal/rc5-final-validation.json)
 
 Given the archive index and its checksum-verified parts, a repository checkout can restore the generation and plan the shards for a reviewed concept.
 
@@ -64,6 +83,7 @@ The production compatibility check was blocked by the workspace’s HTTP CONNECT
 | Information, coding, algorithms and mathematics decisions | [`16a4d9e`](https://github.com/curricula-live/ontology-formal-sciences/commit/16a4d9e) · [`13f15c1`](https://github.com/curricula-live/ontology-formal-sciences/commit/13f15c1) |
 | Boolean influence, conjecture and circuit complexity decisions | [`ecfd0bf`](https://github.com/curricula-live/ontology-formal-sciences/commit/ecfd0bf) · [`c69b835`](https://github.com/curricula-live/ontology-formal-sciences/commit/c69b835) |
 | Rocq native proofs and Lean–Rocq navigation | [`0a806dd`](https://github.com/curricula-live/ontology-formal-sciences/commit/0a806dd) · [`b06f4db`](https://github.com/curricula-live/ontology-formal-sciences/commit/b06f4db) |
-| Combined input and qualification workflow | [`5313318`](https://github.com/curricula-live/ontology-formal-sciences/commit/5313318) |
+| Expanded combined inputs and qualification | [`0690601`](https://github.com/curricula-live/ontology-formal-sciences/commit/0690601) · [`6da1ada`](https://github.com/curricula-live/ontology-formal-sciences/commit/6da1ada) |
+| Durable Lean-SMT runtime and replay | [`dbb7baa`](https://github.com/curricula-live/ontology-formal-sciences/commit/dbb7baa) · [`459c719`](https://github.com/curricula-live/ontology-formal-sciences/commit/459c719) |
 
 Remaining work includes formal source coverage outside the selected profiles, retrieval errors on general sorting and complexity terminology, the original Mathlib archive discrepancy and deployment compatibility under production access. [Development handoff](development-handoff.md)

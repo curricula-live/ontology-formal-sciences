@@ -4,7 +4,7 @@
 
 Use the `feat/formal-sciences` branch of `curricula-live/ontology-formal-sciences`. Assignment 005 began from `6d5d464`. The expanded assembly and proof-checking inputs are pinned by `06906014f93d7f54b38527347f5dfa034321a4a8`. The signed-in GitHub Actions runner can read the repository’s unpublished checkpoint release. The maintained branch also contains this handoff and the final receipts. [Feature branch](https://github.com/curricula-live/ontology-formal-sciences/tree/feat/formal-sciences) · [Assembly commit](https://github.com/curricula-live/ontology-formal-sciences/commit/06906014f93d7f54b38527347f5dfa034321a4a8) · [Draft checkpoints](https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71)
 
-The canonical package validates with **3,203 concepts** and **150 passing regression tests**. The most recent fully archived and benchmarked corpus at this checkpoint is the Assignment 004 generation with **888,111 declarations** and **49,085,553 RDF statements**. The broader Rocq source independently validated **13,881 declarations across 640 modules** and is included in the running combined qualification. [Prior corpus receipt](../formal/rc4-final-validation.json) · [Rocq native evidence](../formal/rc5-rocq-broad.json)
+The latest qualified generation is `b48fba25cd30777f713149938bfdd524fba614950e2dba89716a97203295ab90`. It contains **918,654 declarations**, **50,453,374 RDF statements**, **174,076 candidate declarations** and **469 reviewed alignments across 353 concepts**. The canonical package validates with **3,203 concepts** and **150 passing regression tests**. [Qualification receipt](../formal/rc5-final-validation.json) · [Receipt commit](https://github.com/curricula-live/ontology-formal-sciences/commit/6da1ada)
 
 The canonical build preserves all 3,122 earlier concept identifiers and 14,481 asserted triples on those concepts. It adds 81 concepts, 126 reviewed formal alignments, and 43 scoped scientific relationships. The package checksum is `57269f00045e7840659ce529448da78bbe3fc6400df4de8053a9dbe9a7b26da2` for `dist/manifest.json`. [Additive preservation evidence](../formal/rc5-semantic-validation.json)
 
@@ -21,7 +21,7 @@ The canonical build preserves all 3,122 earlier concept identifiers and 14,481 a
 
 ## Restore the qualified files
 
-The verified fallback partition index for generation `37d90cd2b5807f5a78448ae6a217d6d62f26d8c00d7f5fadbc00243b9e9700a9` has SHA-256 `86d16f1c7d5c711f76c14596709c6424ecf8a0b5eb50976c1db1f759555d31bc`. The broader Rocq build archive has SHA-256 `c17dafb746763d730b3a55121aa28993f0aaeca928f1e8c26829867f88e115c4` and its native batch manifest has SHA-256 `db2ae31804373150982b371533c7249d89ad64802a1ccb42a218eb73ae15b869`. The exact TCSlib, Formal Conjectures, Lean-SMT and Metamath seed and extraction hashes are pinned in the combined plan. [Partition receipt](../formal/rc5-partition-validation.json) · [Native plan](../formal/rc5-secondary-inputs.json)
+The Assignment 005 archive index has SHA-256 `32616f1753774543bae6adb202ae6dc9c78520fb4de1da41c75e454369bd1462`. It lists 15 tar parts totaling 1,975,255,040 bytes. TCSlib and the required metadata also restored independently from two parts. The broader Rocq build archive has SHA-256 `c17dafb746763d730b3a55121aa28993f0aaeca928f1e8c26829867f88e115c4` and its native batch manifest has SHA-256 `db2ae31804373150982b371533c7249d89ad64802a1ccb42a218eb73ae15b869`. The exact TCSlib, Formal Conjectures, Lean-SMT and Metamath seed and extraction hashes are pinned in the combined plan. [Current archive and discovery receipts](../formal/rc5-final-validation.json) · [Native plan](../formal/rc5-secondary-inputs.json) · [Assignment 004 fallback index](../formal/rc5-partition-validation.json)
 
 The draft release uses filenames of the form `<sha256>-<original-name>`. The helper below uses the signed-in GitHub CLI and verifies downloads before restoring them. It reads the exact index and parts from the committed qualification receipt. The source-only case uses the group `tcslib` with the required metadata and leaves the full-generation pointer untouched.
 
@@ -134,11 +134,28 @@ python -m pipeline.formal_review_neighborhoods "work/rc5-full/$generation" \
 python -m pipeline.formal_select plan work/rc5-full --concept many-one-reduction
 ```
 
-Use the published [qualification workflow](../.github/workflows/formal-combine.yml) to reproduce the pinned Fuseki 5.6.0 workload and its concept list. It measures load timings, memory, TDB2 size, repeated SPARQL requests, and answer equality after reopening the store. Run `python -m pipeline.formal_fuseki --help` for the local consumer CLI. The operational API endpoint returned a proxy 403 in this environment, so the verified interface is the package, shard plan and local HTTP SPARQL workload. [Curricula package contract](contract-v1.md)
+To replay the measured Fuseki 5.6.0 workload locally, use the same concepts and jar digest.
+
+```sh
+mkdir -p work/fuseki
+curl -fL https://archive.apache.org/dist/jena/binaries/apache-jena-fuseki-5.6.0.tar.gz \
+  -o work/fuseki/engine.tar.gz
+tar -xzf work/fuseki/engine.tar.gz -C work/fuseki
+jar="$PWD/work/fuseki/apache-jena-fuseki-5.6.0/fuseki-server.jar"
+printf '%s  %s\n' "$(jq -r .fuseki.engine_jar_sha256 formal/rc5-final-validation.json)" "$jar" | sha256sum -c
+args=()
+while IFS= read -r concept; do args+=(--concept "$concept"); done \
+  < <(jq -r '.benchmark_concepts[]' formal/rc5-final-validation.json)
+JAVA_TOOL_OPTIONS='-Xmx4g -XX:ActiveProcessorCount=4' \
+  python -m pipeline.formal_fuseki "$jar" work/rc5-full "${args[@]}" \
+  --repetitions 10 --output work/fuseki/replay.json
+```
+
+The operational API endpoint returned a proxy 403 in this environment. The verified interfaces are the RDF package, checksum-gated shard plan and local HTTP SPARQL workload. [Curricula package contract](contract-v1.md)
 
 ## Workflows and remaining risks
 
-The expanded complete-primary assembly and qualification is running at commit `0690601`. The earlier run assembled the pilot corpus and resolved 469 reviewed links, then detected five legacy upstream URLs. `59e4a60` repaired those links, and `0690601` moved the extra evidence check after artifact preservation. The broader Rocq workflow completed with a checksum-verified build, 40 native batch checkpoints and an independently checked native corpus. [Current qualification](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46515551996) · [Rocq qualification](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46469081329)
+The combined qualification, broader Rocq extraction and restore-only Lean-SMT replay completed successfully. The earlier pilot corpus run reached the typed evidence check and identified five legacy source paths. `59e4a60` corrected those paths, and `0690601` moved the additional evidence check after archive retention. The Rocq workflow preserved 40 native batch checkpoints. At handoff, all three qualification workflows had finished. [Combined qualification](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46515551996) · [Rocq qualification](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46469081329) · [Lean-SMT replay](https://github.com/curricula-live/ontology-formal-sciences/actions/runs/46518436884)
 
 - **Mathlib inventory.** The five historical declaration identifiers require the original Assignment 003 archive or raw files. All 13 batch module sets matched and five raw batch hashes were identical. The discrepancy is localized to Computability, RingTheory and Algebra and agrees with fewer private/generated theorem observations. [Historical evidence](../formal/rc5-historical-reconciliation.json)
 - **Rocq completeness.** The completed source extraction covers 640 processed modules from 700 tracked source modules, with 602 failed declaration probes accounted for separately. Some source-indexed locales and parameterized syntax abbreviations lack a directly checkable global type. The adapter exports statements and assumption reports. It does not expose complete native proof bodies, and assumption names without a resolved module remain external references. [Verified source evidence](../formal/rc5-rocq-broad.json)
