@@ -1,0 +1,12 @@
+{
+  "computability": ["Cslib.Computability.URM.*", "Cslib.Computability.Machines.*", "Mathlib.Computability.Reduce"],
+  "automata": ["Cslib.Computability.Automata.Acceptors.*", "Cslib.Computability.Automata.EpsilonNA.*", "Cslib.Computability.Languages.Congruences.*"],
+  "programming-languages": ["Cslib.Languages.LambdaCalculus.*", "Cslib.Languages.CombinatoryLogic.*"],
+  "algorithms": ["Cslib.Algorithms.Lean.*", "Std.Data.Iterators.Combinators.*", "Std.Data.ExtDHashMap.*"],
+  "verification": ["Std.Tactic.BVDecide.LRAT.*", "Std.Sat.AIG.*", "Std.Do.WP.*"],
+  "distributed-systems": ["Cslib.Computability.Distributed.FLP.*", "Cslib.Computability.Distributed.Consistency.*"],
+  "cryptographic-foundations": ["Cslib.Crypto.Protocols.PerfectSecrecy.*", "Cslib.Crypto.Protocols.SecretSharing.*"],
+  "learning-theory": ["Cslib.MachineLearning.PACLearning.*"],
+  "graph-theory": ["Mathlib.Combinatorics.SimpleGraph.Connectivity.*", "Mathlib.Combinatorics.SimpleGraph.Matching*"],
+  "mathematics": ["Mathlib.Analysis.Convex.Function*", "Mathlib.Topology.MetricSpace.Equicontinuity"]
+}
