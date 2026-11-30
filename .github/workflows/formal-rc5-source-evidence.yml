@@ -32,11 +32,12 @@ jobs:
           python - <<'PY'
           import os
           from pathlib import Path
+          import subprocess
           from pipeline.common import read, write
           from pipeline.formal import SOURCES
           from pipeline.formal_offsite import DraftStore
           from pipeline.formal_partitions import encoded
-          from pipeline.formal_restore_primary import restore_batches
+          from pipeline.formal_restore_primary import add_native_profiles, restore_batches
 
           work = Path(os.environ["RUNNER_TEMP"])
           profile = os.environ["PROFILE"]
@@ -57,9 +58,23 @@ jobs:
           assert record["source"] == source
           assert record["revision"] == read(SOURCES)["sources"][source]["revision"]
           print(encoded({"filename": filename, "sha256": expected, "source": source}), flush=True)
-          dest = work / "raw" / source
-          dest.mkdir(parents=True)
-          restore_batches(store, dest, record)
+          raw = work / "raw"
+          if profile == "rocq-pilot":
+              dest = raw / source
+              dest.mkdir(parents=True)
+              restore_batches(store, dest, record)
+          else:
+              # Preserve already published Word RAM and other scoped Lean observations.
+              raw.mkdir()
+              baseline = read(Path("formal/rc4-secondary-inputs.json"))
+              archive = work / "tcslib.tar.gz"
+              store.get(baseline["archives"][source], archive.name, archive)
+              subprocess.run(["tar", "-xzf", archive, "-C", raw], check=True)
+              plan = work / "source-profiles.json"
+              entries = [entry for entry in baseline["native_profiles"] if entry["source"] == source]
+              entries.append({"source": source, "mode": "append", "sha256": expected, "filename": filename})
+              write(plan, {"native_profiles": entries})
+              print(encoded({"restored_profiles": add_native_profiles(store, plan, raw)}))
           write(work / "source.json", {"source": source})
           PY
       - name: Validate the corpus and retain reviewable signatures
