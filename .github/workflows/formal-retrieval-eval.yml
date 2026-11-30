@@ -58,7 +58,7 @@ jobs:
           python -m pipeline.formal_retrieval_eval "$RUNNER_TEMP/corpus" "$RUNNER_TEMP/baseline" \
             "$RUNNER_TEMP/hybrid" "$RUNNER_TEMP/evaluation" --salt "$GITHUB_SHA" \
             --exclude formal/discovery-cohort-rc4.json --exclude formal/discovery-cohort-rc4-holdout.json \
-            --exclude formal/rc5-retrieval-v1.json
+            --exclude formal/rc5-retrieval-v1.json --exclude formal/rc5-retrieval-v2.json
       - name: Preserve queues and evaluation evidence
         env:
           GH_TOKEN: ${{ github.token }}

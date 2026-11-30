@@ -12,7 +12,7 @@ NORMAL_FORMS = {
     "execution": "execute", "executing": "execute", "executable": "execute",
     "languages": "language", "machines": "machine", "partially": "partial",
     "recursion": "recursive", "reducible": "reduce", "reduces": "reduce",
-    "reduction": "reduce", "reductions": "reduce", "sorting": "sort", "sorted": "sort",
+    "reduction": "reduce", "reductions": "reduce", "sorting": "sort", "sorted": "sort", "sorts": "sort",
     "soundness": "sound", "terminates": "terminate", "termination": "terminate",
     "topo": "topological", "verification": "verify", "verified": "verify",
     "β": "beta", "λ": "lambda",
@@ -59,6 +59,13 @@ def role_score(roles, group, leaf):
 class HybridRetrieval:
     def __init__(self, concepts, variants):
         self.roles = {cid: frozenset(concept["roles"]) for cid, concept in concepts.items()}
+        for cid, labels in variants.items():
+            if self.roles[cid]:
+                continue
+            if any("algorithm" in words or "sorting" in words for words, _ in labels):
+                self.roles[cid] = frozenset({"Algorithm"})
+            elif any(words and words[-1] in {"machine", "automaton", "automata"} for words, _ in labels):
+                self.roles[cid] = frozenset({"Model"})
         self.index = defaultdict(list)
         queries = set()
         for cid, labels in variants.items():
@@ -128,8 +135,9 @@ class HybridRetrieval:
                     value -= 4
                 if roles & STRUCTURAL and kind == "abbreviation" and len(leaf) == 1 and len(normalized_leaf) > 1:
                     value -= 4
-                if roles & EXECUTABLE and not match & leaf_terms and group != "algorithm-or-implementation":
-                    value -= 3
+                if (roles & EXECUTABLE and not match & leaf_terms and group != "algorithm-or-implementation"
+                        and not doc_text.startswith(" " + " ".join(phrase) + " ")):
+                    continue
                 key = (-value, -len(match), phrase)
                 if value >= 6 and (cid not in evidence or key < evidence[cid][0]):
                     evidence[cid] = (key, {"strategy": "multi-field", "terms": sorted(match), "fields": fields})

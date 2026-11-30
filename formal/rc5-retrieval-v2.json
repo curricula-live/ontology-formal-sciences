@@ -1,0 +1,285 @@
+{
+  "workflow_run": 46460774629,
+  "job_id": 141996064524,
+  "algorithm_commit": "c9ae2ea",
+  "generation": "37d90cd2b5807f5a78448ae6a217d6d62f26d8c00d7f5fadbc00243b9e9700a9",
+  "cohort": {
+    "computer-science/ambiguous": [
+      "opencs-c19544",
+      "opencs-c3934",
+      "opencs-c38593",
+      "opencs-c13850",
+      "opencs-c20208"
+    ],
+    "computer-science/multiple-reviewed": [
+      "nerode-right-congruence",
+      "hash-table-key-value-map",
+      "concept-class-shattering",
+      "buchi-intersection-construction",
+      "tree-based-ordered-map"
+    ],
+    "computer-science/reviewed": [
+      "np-versus-conp-separation-conjecture",
+      "causal-consistency-implies-basic-eventual-consistency",
+      "causal-visibility",
+      "sorting-comparator-transitivity",
+      "omega-regular-finite-union-normal-form"
+    ],
+    "computer-science/unreviewed": [
+      "opencs-c34946",
+      "opencs-c9022",
+      "opencs-c7866",
+      "opencs-c45506",
+      "opencs-c26158"
+    ],
+    "mathematics/ambiguous": [
+      "mathmoddb-q6821158",
+      "mathmoddb-q6821153",
+      "mathmoddb-q6821156",
+      "mathmoddb-q6822174",
+      "mathmoddb-q6821441"
+    ],
+    "mathematics/reviewed": [
+      "polynomial-ring",
+      "compactness-topology",
+      "fourier-walsh-coefficient",
+      "set-difference",
+      "complete-lattice"
+    ],
+    "mathematics/unreviewed": [
+      "ontomath-pro-e2170",
+      "linear-least-squares-problem",
+      "square-free-polynomial",
+      "ontomath-pro-e636",
+      "ontomath-pro-e225"
+    ]
+  },
+  "comparison": {
+    "baseline": {
+      "computer-science": {
+        "queries": 20,
+        "ranked": 1,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 1,
+        "reviewed_target_at_3": 1,
+        "reviewed_target_at_8": 1
+      },
+      "mathematics": {
+        "queries": 15,
+        "ranked": 4,
+        "with_reviewed_target": 5,
+        "reviewed_target_at_1": 1,
+        "reviewed_target_at_3": 1,
+        "reviewed_target_at_8": 1
+      }
+    },
+    "hybrid": {
+      "computer-science": {
+        "queries": 20,
+        "ranked": 7,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 2,
+        "reviewed_target_at_3": 4,
+        "reviewed_target_at_8": 5
+      },
+      "mathematics": {
+        "queries": 15,
+        "ranked": 6,
+        "with_reviewed_target": 5,
+        "reviewed_target_at_1": 1,
+        "reviewed_target_at_3": 1,
+        "reviewed_target_at_8": 1
+      }
+    },
+    "previous_holdout_retest": {
+      "computer-science": {
+        "queries": 8,
+        "ranked": 7,
+        "with_reviewed_target": 5,
+        "reviewed_target_at_1": 3,
+        "reviewed_target_at_3": 4,
+        "reviewed_target_at_8": 4
+      },
+      "mathematics": {
+        "queries": 8,
+        "ranked": 8,
+        "with_reviewed_target": 6,
+        "reviewed_target_at_1": 0,
+        "reviewed_target_at_3": 0,
+        "reviewed_target_at_8": 2
+      }
+    }
+  },
+  "hybrid_first_rank_review": [
+    {
+      "concept": "nerode-right-congruence",
+      "area": "computer-science/multiple-reviewed",
+      "name": "Cslib.Automata.DA.FinAcc.StateCongruence",
+      "fingerprint": "0fa9424bcfa88d657052497904386ea9c8e3c4b30f46b34304ec37f4cfcef682",
+      "statement": "{α : Type} → {State : Type u_1} → Cslib.Automata.DA.FinAcc State α → Language.RightCongruence α",
+      "verdict": "scoped"
+    },
+    {
+      "concept": "hash-table-key-value-map",
+      "area": "computer-science/multiple-reviewed",
+      "name": "Std.DHashMap",
+      "fingerprint": "318a3bd7bda4891c99c5cd2777c95c771755cd99b0042b679849ab0afbdc2a0a",
+      "statement": "(α : Type u) → (α → Type v) → [BEq α] → [Hashable α] → Type (max u v)",
+      "verdict": "scoped"
+    },
+    {
+      "concept": "concept-class-shattering",
+      "area": "computer-science/multiple-reviewed",
+      "name": "Cslib.MachineLearning.PACLearning.ConceptClass",
+      "fingerprint": "d8a3508657549aaddab4a6e6e1bedb6a157e83c3fa7f4da64f673038809e1caf",
+      "statement": "Type u_1 → Type u_2 → Type (max u_1 u_2)",
+      "verdict": "rejected"
+    },
+    {
+      "concept": "tree-based-ordered-map",
+      "area": "computer-science/multiple-reviewed",
+      "name": "Std.DTreeMap.Internal.Impl.Ordered",
+      "fingerprint": "eed366b8d3af6dcfedb92f166950b879f823470adb4e047d0dc62ab2c4c361e5",
+      "statement": "{α : Type u} → {β : α → Type v} → [Ord α] → Std.DTreeMap.Internal.Impl α β → Prop",
+      "verdict": "rejected"
+    },
+    {
+      "concept": "causal-consistency-implies-basic-eventual-consistency",
+      "area": "computer-science/reviewed",
+      "name": "Cslib.DistributedConsistency.causalConsistency_imp_basicEventualConsistency",
+      "fingerprint": "ca6b9935e61fe333f7dc020a9ed921569d19f3255be88a8c363c2ee34c259679",
+      "statement": "∀ {Event : Type u_1} {Operation : Type u_2} {Value : Type u_3} {Session : Type u_4}\n  {d : Cslib.DistributedConsistency.ReplicatedDataType Event Operation Value}\n  {a : Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session},\n  a.CausalConsistency d → a.BasicEventualConsistency d",
+      "verdict": "direct"
+    },
+    {
+      "concept": "causal-visibility",
+      "area": "computer-science/reviewed",
+      "name": "Cslib.DistributedConsistency.AbstractExecution.CausalVisibility",
+      "fingerprint": "cdbd7ea7c85aa94592d9485cf499d8f9f9bde4f61cadd085f140da6a6437b4f7",
+      "statement": "{Event : Type u_1} →\n  {Operation : Type u_2} →\n    {Value : Type u_3} →\n      {Session : Type u_4} → Cslib.DistributedConsistency.AbstractExecution Event Operation Value Session → Prop",
+      "verdict": "direct"
+    },
+    {
+      "concept": "omega-regular-finite-union-normal-form",
+      "area": "computer-science/reviewed",
+      "name": "Cslib.Automata.NA.Buchi.language_eq_fin_iSup_hmul_omegaPow",
+      "fingerprint": "1afed2c691be28430419df13515cff03c99691a69230b03bce2400cb45f112e3",
+      "statement": "∀ {Symbol : Type u_1} {State : Type} [inst : Inhabited Symbol] [Finite State]\n  (na : Cslib.Automata.NA.Buchi State Symbol),\n  Cslib.Automata.ωAcceptor.language na = ⨆ s ∈ na.start, ⨆ t ∈ na.accept, na.pairLang s t * (na.pairLang t t)^ω",
+      "verdict": "direct"
+    },
+    {
+      "concept": "polynomial-ring",
+      "area": "mathematics/reviewed",
+      "name": "Algebra.IsAlgebraic.rank_fractionRing_mvPolynomial",
+      "fingerprint": "bc69563f62ef4c0236eac66716bd93546e825b0b97ed4f8d9d4c915f1f2f979d",
+      "statement": "∀ {R : Type u_1} {S : Type u_2} [inst : CommRing R] [inst_1 : CommRing S] [inst_2 : Algebra R S]\n  [alg : Algebra.IsAlgebraic R S] [inst_3 : IsDomain S] [inst_4 : FaithfulSMul R S] (σ : Type u),\n  Module.rank (FractionRing (MvPolynomial σ R)) (FractionRing (MvPolynomial σ S)) =\n    Cardinal.lift.{u, u_2} (Module.rank R S)",
+      "verdict": "rejected"
+    },
+    {
+      "concept": "fourier-walsh-coefficient",
+      "area": "mathematics/reviewed",
+      "name": "BooleanAnalysis.fourierCoeff",
+      "fingerprint": "98d255b74d9ba5a390807afe700192e4e5795419db2c9b70bea3bc29b641152d",
+      "statement": "{n : ℕ} → BooleanAnalysis.BooleanFunc n → Finset (Fin n) → ℝ",
+      "verdict": "direct"
+    },
+    {
+      "concept": "set-difference",
+      "area": "mathematics/reviewed",
+      "name": "SDiff",
+      "fingerprint": "bf84d51b4b48517a8f18e7b93ebadaf6ec1d7c2b2cd74389e691fdbf61aa1dfd",
+      "statement": "Type u → Type u",
+      "verdict": "scoped"
+    },
+    {
+      "concept": "complete-lattice",
+      "area": "mathematics/reviewed",
+      "name": "Lean.Order.CompleteLattice",
+      "fingerprint": "0a1aff78a6afa7108cf0be5ada991a62693f5dfa522dbf7d79f73abe2bc8f05b",
+      "statement": "Sort u → Sort (max 1 u)",
+      "verdict": "direct"
+    },
+    {
+      "concept": "square-free-polynomial",
+      "area": "mathematics/unreviewed",
+      "name": "Polynomial.Separable.squarefree",
+      "fingerprint": "6eeac54294d839a647c6754cb15c95058f3457745b74f6c1b26d5d07c2c59bf2",
+      "statement": "∀ {R : Type u} [inst : CommSemiring R] {p : Polynomial R}, p.Separable → Squarefree p",
+      "verdict": "scoped"
+    },
+    {
+      "concept": "ontomath-pro-e225",
+      "area": "mathematics/unreviewed",
+      "name": "precomp_extClass_surjective_of_projective_X₂",
+      "fingerprint": "9e8669d0663b95346dbe9a263ceb939c451c744222bc9d1cc8ae1600c7e20a5d",
+      "statement": "∀ {R : Type u} [inst : Ring R] [inst_1 : Small.{v, u} R] (M : ModuleCat R)\n  {S : CategoryTheory.ShortComplex (ModuleCat R)} (h : S.ShortExact) (n : ℕ) [CategoryTheory.Projective S.X₂],\n  Function.Surjective ⇑(h.extClass.precomp M ⋯)",
+      "verdict": "rejected"
+    }
+  ],
+  "draft_receipts": [
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813467911,
+      "asset_name": "59151c74b20e44b185a4562e1bdf3eb4aae59fd1da49e766674ad7a48510d841-canonical-candidates.jsonl.gz",
+      "sha256": "59151c74b20e44b185a4562e1bdf3eb4aae59fd1da49e766674ad7a48510d841",
+      "bytes": 470808,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813468048,
+      "asset_name": "f2c804ca401540fc6ec17ed33233f9c7fa72417a5d961f96b76840f8fc01ae69-declaration-families.jsonl.gz",
+      "sha256": "f2c804ca401540fc6ec17ed33233f9c7fa72417a5d961f96b76840f8fc01ae69",
+      "bytes": 9838795,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813468191,
+      "asset_name": "9baa6b3f83289125314d2435a9a00c9db9c0cfa361e0b19f2fd99bad98bde432-discovery.json",
+      "sha256": "9baa6b3f83289125314d2435a9a00c9db9c0cfa361e0b19f2fd99bad98bde432",
+      "bytes": 2364,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813468300,
+      "asset_name": "ea3a64c0d9bcd21caac54bf7cf84d6b817e425fe0e819dbc72c0985cdad1185a-rc5-baseline-evidence.json",
+      "sha256": "ea3a64c0d9bcd21caac54bf7cf84d6b817e425fe0e819dbc72c0985cdad1185a",
+      "bytes": 31417,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813468428,
+      "asset_name": "2814751eac9fdbffced589f59f508366d2a37b9664e1374b26b1fc77f326306c-rc5-held-out-cohort.json",
+      "sha256": "2814751eac9fdbffced589f59f508366d2a37b9664e1374b26b1fc77f326306c",
+      "bytes": 1495,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813468595,
+      "asset_name": "19875b82551868db061fa5540cbcaa163c9faab492513ff4c7bc5f0ea70001d6-rc5-hybrid-evidence.json",
+      "sha256": "19875b82551868db061fa5540cbcaa163c9faab492513ff4c7bc5f0ea70001d6",
+      "bytes": 83428,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813468693,
+      "asset_name": "406c6362e01e79e46a7717e7fc7475f20775b25ecd2bb7728ac6993b600c8196-rc5-previous-holdout-retest.json",
+      "sha256": "406c6362e01e79e46a7717e7fc7475f20775b25ecd2bb7728ac6993b600c8196",
+      "bytes": 124506,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813468804,
+      "asset_name": "3cf8513c83f2bbb754b9374d05255e6115df2ebda7387610d1d90440fc07d6d1-rc5-retrieval-comparison.json",
+      "sha256": "3cf8513c83f2bbb754b9374d05255e6115df2ebda7387610d1d90440fc07d6d1",
+      "bytes": 1539,
+      "round_trip_verified": true
+    }
+  ]
+}
