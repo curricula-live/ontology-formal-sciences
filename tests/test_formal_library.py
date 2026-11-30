@@ -36,22 +36,28 @@ def test_resolution_prefers_origin_module_and_revision():
 
 
 def test_conflicting_instance_references_resolve_to_the_observed_module():
-    from pipeline.formal_partitions import OBSERVATION_POLICY
+    from pipeline.formal_partitions import OBSERVATION_POLICY, observation_scopes
 
     row = read(OBSERVATION_POLICY)["decisions"][0]
     owner = row["source"], row["revision"]
     name, retained, alternate = row["name"], row["retained_module"], row["excluded_module"]
-    context = {retained: owner, alternate: owner}
+    other = alternate + ".Alternate"
+    context = {retained: owner, alternate: owner, other: owner}
     names = {name: retained}
-    excluded = {(*owner, name): alternate}
+    scopes = observation_scopes([row, dict(row, excluded_module=other)])
+    assert set(scopes[(*owner, name)]) == {retained, alternate, other}
+    excluded = {(*owner, name): {alternate, other}}
     local = resolver(owner, context, {}, {alternate}, names, {owner: names}, excluded=excluded)
     imported = resolver(owner, context, {name: alternate}, set(), names, {owner: names}, excluded=excluded)
     original = resolver(owner, context, {name: retained}, set(), names, {owner: names}, excluded=excluded)
+    other_import = resolver(owner, context, {name: other}, {alternate}, names, {owner: names}, excluded=excluded)
     assert imported(name) == local(name)
     assert imported(name)[1] == "excluded-conflicting-observation"
     assert "/excluded-declaration/" in str(imported(name)[0])
     assert original(name)[1] == "imported"
     assert imported(name)[0] != original(name)[0]
+    assert other_import(name)[1] == "excluded-conflicting-observation"
+    assert imported(name)[0] != other_import(name)[0]
 
 
 def materialize_gcd(tmp_path):

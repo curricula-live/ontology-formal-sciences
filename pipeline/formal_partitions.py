@@ -125,6 +125,21 @@ def auxiliary_signature(row):
                                 if key not in {"module", "package_metadata"}}))
 
 
+def observation_scopes(observations):
+    by_name = defaultdict(dict)
+    retained = {}
+    for row in observations:
+        key = row["source"], row["revision"], row["name"]
+        canonical = row["retained_module"], row["retained_sha256"]
+        alternate = row["excluded_module"]
+        if (retained.setdefault(key, canonical) != canonical or alternate == canonical[0] or
+                alternate in by_name[key]):
+            raise ValueError(f"Inconsistent distinct observation decision: {key}")
+        by_name[key][canonical[0]] = ("retained", row)
+        by_name[key][alternate] = ("excluded", row)
+    return by_name
+
+
 def index_run(db, path, report, collisions=None):
     source, rev = report["source"], report["revision"]
     selected = set(report["selected"])
@@ -167,9 +182,9 @@ def index_run(db, path, report, collisions=None):
                 raise ValueError(f"Unexpected record in {module}")
             fingerprint = digest_text(row["elaborated_type"])
             name = row["name"]
-            decision = collisions.get((source, rev, name))
-            if decision and module in {decision["retained_module"], decision["excluded_module"]}:
-                side = "retained" if module == decision["retained_module"] else "excluded"
+            scoped = collisions.get((source, rev, name), {}).get(module)
+            if scoped:
+                side, decision = scoped
                 observed = digest_text(encoded(row))
                 if observed != decision[side + "_sha256"]:
                     raise ValueError(f"Reviewed distinct declaration observation changed: {name} in {module}")
@@ -375,20 +390,23 @@ def excluded_observation_iri(owner, module, name):
 def resolver(run_key, context, env_names, planned, local_names, published, aliases=frozenset(),
              excluded=None):
     excluded = excluded or {}
-    local_exclusions = {name: module for (source, revision, name), module in excluded.items()
-                        if (source, revision) == run_key and module in planned}
+    local_exclusions = {name: planned.intersection(modules) for (source, revision, name), modules in excluded.items()
+                        if (source, revision) == run_key}
 
     @cache
     def resolve(name):
         module = env_names.get(name)
         owner = context.get(module)
         if module is None:
-            module = local_exclusions.get(name)
+            alternatives = local_exclusions.get(name, set())
+            if len(alternatives) > 1:
+                raise ValueError(f"Ambiguous native observation without an environment owner: {name}")
+            module = next(iter(alternatives), None)
             if module is None and (local_names.get(name) in planned or name in aliases):
                 module = local_names[name]
             if module is not None:
                 owner = run_key
-        if owner and excluded.get((*owner, name)) == module:
+        if owner and module in excluded.get((*owner, name), ()):
             return (excluded_observation_iri(owner, module, name), "excluded-conflicting-observation",
                     module_iri(*owner, module))
         if owner is not None and name in published.get(owner, ()):
@@ -657,10 +675,9 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
         stage = Path(temp) / "generation"
         stage.mkdir()
         observations = read(OBSERVATION_POLICY)["decisions"]
-        collisions = {(r["source"], r["revision"], r["name"]): r for r in observations}
-        if len(collisions) != len(observations):
-            raise ValueError("Duplicate distinct observation decision")
-        excluded = {key: row["excluded_module"] for key, row in collisions.items()}
+        collisions = observation_scopes(observations)
+        excluded = {key: frozenset(module for module, (side, _) in scopes.items() if side == "excluded")
+                    for key, scopes in collisions.items()}
         with closing(sqlite3.connect(stage / "catalog.sqlite3")) as db:
             create_catalog(db)
             inventories = {key: index_run(db, *record, collisions) for key, record in runs.items()}
