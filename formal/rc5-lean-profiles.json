@@ -1,0 +1,22 @@
+{
+  "tcslib-computation": {
+    "source": "tcslib",
+    "modules": ["TCSlib.ComputationalModels", "TCSlib.Programs.*", "TCSlib.Complexity.CircuitComplexity", "TCSlib.Complexity.CircuitComplexity.*", "TCSlib.GraphTheory.Core.*", "TCSlib.GraphTheory.KargerMinCut*"],
+    "batch_size": 10
+  },
+  "tcslib-information": {
+    "source": "tcslib",
+    "modules": ["TCSlib.InformationTheory", "TCSlib.InformationTheory.*", "TCSlib.ErrorCorrectingCodes.*"],
+    "batch_size": 10
+  },
+  "tcslib-boolean": {
+    "source": "tcslib",
+    "modules": ["TCSlib.BooleanAnalysis.Basic", "TCSlib.BooleanAnalysis.DecisionTree", "TCSlib.BooleanAnalysis.BLR", "TCSlib.BooleanAnalysis.BLR.*", "TCSlib.BooleanAnalysis.Hypercontractivity.Cube.*", "TCSlib.BooleanAnalysis.Hypercontractivity.Applications.*"],
+    "batch_size": 10
+  },
+  "conjectures": {
+    "source": "formal-conjectures",
+    "modules": ["FormalConjectures.Millennium.*", "FormalConjectures.HilbertProblems.*", "FormalConjectures.Wikipedia.*Ramsey*", "FormalConjectures.Wikipedia.*Arboricity*", "FormalConjectures.Wikipedia.SquareRootSum", "FormalConjectures.WrittenOnTheWallII.GraphConjecture*"],
+    "batch_size": 24
+  }
+}

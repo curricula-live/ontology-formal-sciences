@@ -1,0 +1,141 @@
+name: Checkpoint expanded Lean source inventories
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-native-expansion.yml'
+      - 'formal/rc5-lean-profiles.json'
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  expand:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [tcslib-computation, tcslib-information, tcslib-boolean, conjectures]
+    env:
+      PROFILE: ${{ matrix.profile }}
+      LEAN_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Restore the pinned toolchain, sources and dependency cache
+        run: |
+          package="$(jq -r --arg profile "$PROFILE" '.[$profile].source' formal/rc5-lean-profiles.json)"
+          package_info="$(jq -c --arg package "$package" '.sources[$package]' formal/sources.json)"
+          revision="$(jq -r .revision <<< "$package_info")"
+          repository="$(jq -r .repository <<< "$package_info")"
+          version="$(jq -r .toolchain_version <<< "$package_info")"
+          case "$version" in
+            4.25.0) sha=97bee7bda676ca54f4b1cebe323242a08323d75134fecd1ba31cee4db66abb8a ;;
+            4.33.1) sha=890afd185370f85666025b883914ab4f4b339136f8c96167b69cfb62aecaf235 ;;
+            *) exit 1 ;;
+          esac
+          stem="lean-$version-linux"
+          tarball="$RUNNER_TEMP/$stem.tar.zst"
+          curl -fL --retry 3 "https://github.com/leanprover/lean4/releases/download/v$version/$stem.tar.zst" -o "$tarball"
+          printf '%s  %s\n' "$sha" "$tarball" | sha256sum -c
+          tar -I zstd -xf "$tarball" -C "$RUNNER_TEMP"
+          rm "$tarball"
+          export PATH="$RUNNER_TEMP/$stem/bin:$PATH"
+          printf '%s\n' "$RUNNER_TEMP/$stem/bin" >> "$GITHUB_PATH"
+          printf 'PACKAGE=%s\n' "$package" >> "$GITHUB_ENV"
+          checkout="$RUNNER_TEMP/$package"
+          mkdir -p "$checkout"
+          git -C "$checkout" init -q
+          git -C "$checkout" fetch --depth=1 "$repository.git" "$revision"
+          git -C "$checkout" checkout --quiet --detach FETCH_HEAD
+          python -m pipeline.formal_lake_lock "$checkout"
+          python -m pipeline.formal_expansion "$PROFILE" "$checkout" > "$RUNNER_TEMP/modules.txt"
+          if [[ "$package" == tcslib ]]; then
+            widgets="$checkout/.lake/packages/proofwidgets"
+            git -C "$widgets" fetch --depth=1 origin refs/tags/v0.0.77:refs/tags/v0.0.77
+            test "$(git -C "$widgets" rev-parse v0.0.77)" = "$(git -C "$widgets" rev-parse HEAD)"
+          fi
+          cd "$checkout"
+          lake exe cache get
+      - name: Reuse the earlier compiled artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          import subprocess
+          from pipeline.common import read
+          from pipeline.formal_offsite import DraftStore
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          source = os.environ["PACKAGE"]
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          if source == "tcslib":
+              report = read(Path("formal/tcslib-native-rc4.json"))
+              assets = [r for p in report["profiles"].values() for r in p["draft_receipts"]]
+              assets.extend(read(Path("formal/rc4-final-validation.json"))["draft_receipts"])
+          else:
+              assets = read(Path("formal/formal-conjectures-native-validation-rc4.json"))["draft_receipts"]
+          for receipt in assets:
+              if not receipt["asset_name"].endswith("-compiled.tar.gz"):
+                  continue
+              digest = receipt["sha256"]
+              filename = receipt["asset_name"].removeprefix(digest + "-")
+              if not filename.startswith(("tcslib", "conjectures")):
+                  continue
+              path = work / filename
+              store.get(digest, filename, path)
+              subprocess.run(["tar", "-xzf", path, "-C", work / source, ".lake/build/lib/lean"],
+                             env={k: v for k, v in os.environ.items() if k != "GH_TOKEN"}, check=True)
+              path.unlink()
+          PY
+      - name: Compile missing modules and preserve the results
+        run: |
+          cd "$RUNNER_TEMP/$PACKAGE"
+          targets=()
+          while IFS= read -r module; do
+            path="${module//./\/}"
+            if [[ ! -s ".lake/build/lib/lean/$path.olean" ]]; then targets+=("+$module:olean"); fi
+          done < "$RUNNER_TEMP/modules.txt"
+          if (( ${#targets[@]} )); then
+            if ! lake --no-cache build "${targets[@]}"; then
+              printf '%s\n' 'Some modules failed. Extraction will retain the actual artifact states.'
+            fi
+          fi
+          tar -czf "$RUNNER_TEMP/$PROFILE-compiled.tar.gz" \
+            .lake/build/lib/lean lake-manifest.json lean-toolchain LICENSE
+      - name: Checkpoint the native profile and retain auditable coverage in the draft store
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/$PROFILE-compiled.tar.gz"
+          checkout="$RUNNER_TEMP/$PACKAGE"
+          raw="$RUNNER_TEMP/raw"
+          options=()
+          while IFS= read -r module; do options+=(--module "$module"); done < "$RUNNER_TEMP/modules.txt"
+          size="$(jq -r --arg profile "$PROFILE" '.[$profile].batch_size' formal/rc5-lean-profiles.json)"
+          python -m pipeline.formal_library extract --source "$PACKAGE" --lean "$(command -v lean)" \
+            --checkout "$checkout" --available --split-failed --batch-size "$size" "${options[@]}" \
+            --output "$raw" --checkpoint-repository "$GITHUB_REPOSITORY" --checkpoint-commit "$GITHUB_SHA"
+          marker="$raw/$PACKAGE/extraction.json"
+          jq -e '.batches | any(.returncode == 0)' "$marker" >/dev/null
+          cp "$marker" "$RUNNER_TEMP/$PROFILE-native-extraction.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/$PROFILE-native-extraction.json"
+          python -m pipeline.formal_library build --raw "$raw" --output "$RUNNER_TEMP/corpus"
+          python -m pipeline.formal_library check "$RUNNER_TEMP/corpus" | tee "$RUNNER_TEMP/$PROFILE-validation.json"
+          python -m pipeline.formal_expansion "$PROFILE" "$checkout" --report "$marker" \
+            --evidence "$RUNNER_TEMP/$PROFILE-review.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/$PROFILE-validation.json" "$RUNNER_TEMP/$PROFILE-review.json"
+          jq -c '.review[]' "$RUNNER_TEMP/$PROFILE-review.json"
