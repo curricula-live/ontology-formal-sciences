@@ -1,0 +1,33 @@
+{
+  "axiom_inspections": [
+    "'rc5SmtBitwiseCommutativity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'rc5SmtUniversalInstantiation' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "cases": [
+    {
+      "kernel": "accepted",
+      "name": "rc5SmtBitwiseCommutativity",
+      "solver": "unsat",
+      "theory": "fixed-width bit vectors"
+    },
+    {
+      "kernel": "accepted",
+      "name": "rc5SmtUniversalInstantiation",
+      "solver": "unsat",
+      "theory": "quantifiers"
+    }
+  ],
+  "cvc5": "1.3.2",
+  "fixture_sha256": "446aa38ad6dbaccdc976c3e6a37191015e7aa95344f6e213e0f340e7aeb21218",
+  "lean_smt_profile": "upstream no_mathlib",
+  "lean_smt_revision": "c11ac54de44b5e0218ac01239d70c7bd9950ef87",
+  "lean_toolchain": "4.36.0",
+  "reconstruction_limit": {
+    "case": "4-bit addition wrapping from 15 to 0 under an input equality",
+    "lean": "reconstruction left unsolved goals, including polynomial and equality normalization subgoals",
+    "solver": "unsat",
+    "transcript_sha256": "b4a0e09fccb99dfe85ff09e73e8a3019181a6ae2af1ec910b90685870c79b7cb"
+  },
+  "transcript_sha256": "71624dfb608c09eb0e83a36e5ae976439f2b7314550fe390a5288c58342fa3ad",
+  "wrapper_revision": "8744fd2b77e226858177cd41de600b7ff6041fa9"
+}
