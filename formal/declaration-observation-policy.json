@@ -19,6 +19,236 @@
       "retained_sha256": "f628fa5883e62e0639ba258875064eee9f224f7bd8d93b0626a069138f214ffb",
       "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
       "source": "mathlib4"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.IndependentSetsCliques",
+      "excluded_sha256": "0d51e80ba49f854769d417003a848ce4781ab0f4123bb10e00f3687d4b67a527",
+      "name": "SimpleGraph.DegreeMajorised",
+      "reason": "Retain the chapter that introduces degree majorization. The chapter-four copy introduces explicit adjacency decidability.",
+      "retained_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "retained_sha256": "4760a148e27fbc99870d859b846acad5a18c9f43d1277838bec098e530a5b590",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.IndependentSetsCliques",
+      "excluded_sha256": "9bd881bd5e650255cfd96c78b51e96e4f522a6cf4a8ed50f051a82627fc5ec3a",
+      "name": "SimpleGraph.IsCovering",
+      "reason": "Retain the vertex-cover definition from the matchings and coverings chapter.",
+      "retained_module": "TCSlib.GraphTheory.Core.Matchings",
+      "retained_sha256": "963e94d993a82b1d0a517e4f666d4ce9cfcb0ee40d8d5643e6596ddab019afc3",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.Trees",
+      "excluded_sha256": "541a19c733c6003a706237e48c89690a48efde608b1c061315f4789f03c3292a",
+      "name": "SimpleGraph.IsCutVertex",
+      "reason": "Retain the connectivity chapter predicate requiring an initially connected graph. The Trees observation uses increase in component count.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "a984b2c391f307a5e075a9f2bed57db1e0c52735c5d079d180c30c53e8b08526",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.DirectedGraphs",
+      "excluded_sha256": "dd78375b993d08793d78da0dc8b990b476e07088fa0aa2e727d31d2a764fb43d",
+      "name": "SimpleGraph.IsEdgeCut",
+      "reason": "Retain the connectivity chapter's edge-cut predicate. The other chapters compile their own chapter-local predicates.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "0f352cdfc423591c78a963c276d472cd80ed971decb0b79f1c45f4191bc78a9d",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.Matchings",
+      "excluded_sha256": "47ae97dbf10e39735d3b49d8efef8b14bf6c842244e9c0541606d29f14ae1987",
+      "name": "SimpleGraph.IsEdgeCut",
+      "reason": "Retain the connectivity chapter's edge-cut predicate. The other chapters compile their own chapter-local predicates.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "0f352cdfc423591c78a963c276d472cd80ed971decb0b79f1c45f4191bc78a9d",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.VertexColourings",
+      "excluded_sha256": "1c18c31146cdbf5cb7db534bb86a2faec9422efd3d375b58a60386f133055969",
+      "name": "SimpleGraph.IsEdgeCut",
+      "reason": "Retain the connectivity chapter's edge-cut predicate. The other chapters compile their own chapter-local predicates.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "0f352cdfc423591c78a963c276d472cd80ed971decb0b79f1c45f4191bc78a9d",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "excluded_sha256": "2f5f832887e70bfd0907bbccf5ca7f43e06433626c50dfe4a9bfc000585f6894",
+      "name": "SimpleGraph.IsVertexCut",
+      "reason": "Retain the connectivity chapter's proper-subset predicate. Chapter-local versions have different disconnected-graph conventions or premises.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "f382aee4120b3ea289b0c4b58664cafe4857fea5f244b8a809a28fdb61c7a222",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.IndependentSetsCliques",
+      "excluded_sha256": "3077d50ad38388bcb073cb1bc9f4a18f3092f866e9328a970e9638d0659d0705",
+      "name": "SimpleGraph.IsVertexCut",
+      "reason": "Retain the connectivity chapter's proper-subset predicate. Chapter-local versions have different disconnected-graph conventions or premises.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "f382aee4120b3ea289b0c4b58664cafe4857fea5f244b8a809a28fdb61c7a222",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.PlanarGraphs",
+      "excluded_sha256": "34b2707cfc41f57e0008e6333dfd4a3d08c29dfb23181855f05b91701e1fa046",
+      "name": "SimpleGraph.IsVertexCut",
+      "reason": "Retain the connectivity chapter's proper-subset predicate. Chapter-local versions have different disconnected-graph conventions or premises.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "f382aee4120b3ea289b0c4b58664cafe4857fea5f244b8a809a28fdb61c7a222",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.VertexColourings",
+      "excluded_sha256": "6f587cea697eb849372f84678362200747438554996df96a7cac780aac3a42bf",
+      "name": "SimpleGraph.IsVertexCut",
+      "reason": "Retain the connectivity chapter's proper-subset predicate. Chapter-local versions have different disconnected-graph conventions or premises.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "f382aee4120b3ea289b0c4b58664cafe4857fea5f244b8a809a28fdb61c7a222",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.IndependentSetsCliques",
+      "excluded_sha256": "bc7546b841cc2c694083743629acaad9d9a109e8105cfa6832bdc9400120f6e2",
+      "name": "SimpleGraph.degreeSequence",
+      "reason": "Retain the ascending sequence defined using natural cardinalities in its originating chapter.",
+      "retained_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "retained_sha256": "0c2bb6ae28a7cfdfba92da750cd0333763182d6ef67894340cbcf3f827b3a0f9",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.Matchings",
+      "excluded_sha256": "43478ca8a406c235225d0f31437545343e8f6efdce5039966b1335214b557732",
+      "name": "SimpleGraph.edgeConnectivity",
+      "reason": "Retain the connectivity chapter's infimum over its own edge-cut predicate. Other versions refer to independently compiled cuts.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "82ae98b746e705d186f37782c66eba79519b8adb5206b36baaaa9b33ce6bf519",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.VertexColourings",
+      "excluded_sha256": "f098f07f2bcc10bb730a1e506ae9471cbdf3d7b1567c37c69883b6a05d994f77",
+      "name": "SimpleGraph.edgeConnectivity",
+      "reason": "Retain the connectivity chapter's infimum over its own edge-cut predicate. Other versions refer to independently compiled cuts.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "82ae98b746e705d186f37782c66eba79519b8adb5206b36baaaa9b33ce6bf519",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.IndependentSetsCliques",
+      "excluded_sha256": "8727f42e08ce02963f2b6c8dddb0e98ab538fbc69bff6fcbe8b29561112d9e57",
+      "name": "SimpleGraph.join",
+      "reason": "Retain the chapter introducing the join as the sum of the graph and all cross edges.",
+      "retained_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "retained_sha256": "3ad35efc8ab655b1f3ce90d43476fc6c57f80af590d106b712a55902b28e4595",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.VertexColourings",
+      "excluded_sha256": "20ca80a4e45adcb05be580bf75958223a68b7476697a5c13aecafac0dc656c2f",
+      "name": "SimpleGraph.join",
+      "reason": "Retain the chapter introducing the join as the sum of the graph and all cross edges.",
+      "retained_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "retained_sha256": "3ad35efc8ab655b1f3ce90d43476fc6c57f80af590d106b712a55902b28e4595",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "excluded_sha256": "4fd7e400d3c6869ba36ec70cd49ab42de15849ff66ea28fecd33180d6fd5f805",
+      "name": "SimpleGraph.numComponents",
+      "reason": "Retain the component-count definition used by the Trees chapter. The EulerHamilton observation is a separate local definition.",
+      "retained_module": "TCSlib.GraphTheory.Core.Trees",
+      "retained_sha256": "a154cdf8e96be3a99e45cbf431a39a9afdf20402c1cfc244a3db50bb1102430a",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "excluded_sha256": "30996067b4c366d4e29db3c3eee055d83b20c407522fdd998e58e8b7d3617850",
+      "name": "SimpleGraph.petersenGraph",
+      "reason": "Retain the explicit Kneser construction from PlanarGraphs. The EulerHamilton observation has a different carrier and source placeholder.",
+      "retained_module": "TCSlib.GraphTheory.Core.PlanarGraphs",
+      "retained_sha256": "722c593dc419c32656ee354fdb856120f539ee9b154a9ddd72fdef8024e7298a",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.Matchings",
+      "excluded_sha256": "9960360d5391154efedb6dc8ca2fa1b3c13f4cfeb67c0b651eab89d33bf20999",
+      "name": "SimpleGraph.petersenGraph",
+      "reason": "Retain the explicit Kneser construction from PlanarGraphs. The EulerHamilton observation has a different carrier and source placeholder.",
+      "retained_module": "TCSlib.GraphTheory.Core.PlanarGraphs",
+      "retained_sha256": "722c593dc419c32656ee354fdb856120f539ee9b154a9ddd72fdef8024e7298a",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.Matchings",
+      "excluded_sha256": "a9ba5504ee05e390d9c743af4f13465806aaa9b9cc3a10dde2765c641a36ed7e",
+      "name": "SimpleGraph.petersenGraph._proof_1",
+      "reason": "Follow the selected parent Petersen graph constructor. The generated proof statement has a different binder shape in Matchings.",
+      "retained_module": "TCSlib.GraphTheory.Core.PlanarGraphs",
+      "retained_sha256": "2c439b0e37faf727ad371053daf89d7f4280e84abba2847eec20e670017a662e",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.Matchings",
+      "excluded_sha256": "75961370e992fdc3c202090336a5844654342df8bc563095b9b0dc3ae765180f",
+      "name": "SimpleGraph.petersenGraph._proof_2",
+      "reason": "Follow the selected parent Petersen graph constructor. The generated proof statement has a different binder shape in Matchings.",
+      "retained_module": "TCSlib.GraphTheory.Core.PlanarGraphs",
+      "retained_sha256": "dbc547a55c4161bda0921dad0f86685edd836003ad0306891efd24f145c85550",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.EdgeColourings",
+      "excluded_sha256": "2851d79e9cd5d8a6e68365926704076926b4caa78f72fc51f5b98b83056d22f8",
+      "name": "SimpleGraph.subdivide",
+      "reason": "Retain the version parameterized by an unordered vertex pair. EdgeColourings uses an adjacency proof and decidable equality.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "a7764cd952bb353ad0dad69556d599654faa6b10dc6a4499aba6f6df2d735904",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.EulerHamilton",
+      "excluded_sha256": "b9ebaced22e342f2870e023d57661817652b4c68c36a0ce625680dd9b933320a",
+      "name": "SimpleGraph.vertexConnectivity",
+      "reason": "Retain the connectivity chapter definition and its case distinction when no vertex cut exists.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "67148f7aa163f6bd4d2c95d12faed618873a987dfb049a36ab0394a44cdebcb7",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
+    },
+    {
+      "excluded_module": "TCSlib.GraphTheory.Core.PlanarGraphs",
+      "excluded_sha256": "4d05abd842c833d34bc6955d5a22a2c135ef53e8c5bc2f1f5ec22ad321852807",
+      "name": "SimpleGraph.vertexConnectivity",
+      "reason": "Retain the connectivity chapter definition and its case distinction when no vertex cut exists.",
+      "retained_module": "TCSlib.GraphTheory.Core.Connectivity",
+      "retained_sha256": "67148f7aa163f6bd4d2c95d12faed618873a987dfb049a36ab0394a44cdebcb7",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib"
     }
   ],
   "profile": "pinned-distinct-observations/v1"

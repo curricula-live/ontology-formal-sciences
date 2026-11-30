@@ -476,7 +476,7 @@ def write_run(output, path, report, inventory, published, registry, excluded):
                         stats["dependencies"]["formalModuleImports"] += 1
                 elif kind == "formal_declaration":
                     name = row["name"]
-                    if excluded.get((*key, name)) == row["module"]:
+                    if row["module"] in excluded.get((*key, name), ()):
                         alt = excluded_observation_iri(key, row["module"], name)
                         if alt not in external:
                             emit(rdf, alt, RDF.type, V.ExternalFormalReference)
