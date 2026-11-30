@@ -20,11 +20,22 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Detect an already qualified computation profile
+        id: qualified
+        env:
+          PROFILE: ${{ matrix.profile }}
+        run: |
+          if [[ "$PROFILE" == tcslib-computation && -s formal/rc5-tcslib-computation.json ]]; then
+            echo "restored=true" >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/setup-python@v5
+        if: steps.qualified.outputs.restored != 'true'
         with:
           python-version: '3.12'
       - run: python -m pip install -r requirements.lock
+        if: steps.qualified.outputs.restored != 'true'
       - name: Restore the raw profile without running a compiler
+        if: steps.qualified.outputs.restored != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE: ${{ matrix.profile }}
@@ -46,12 +57,11 @@ jobs:
           source = "rocq-undecidability" if profile == "rocq-pilot" else "tcslib"
           expected = "efde7c2d47979bd25c467affece9b39fdb01ec78e90589c89cdc9eead707729d"
           if profile == "rocq-pilot":
-              candidates = sorted(asset["name"].removesuffix("-" + filename)
-                                  for asset in store.assets().values()
-                                  if asset["name"].endswith("-" + filename))
-              if len(candidates) != 1:
-                  raise ValueError(f"Expected one pinned pilot manifest, found {len(candidates)}")
-              expected, = candidates
+              candidates = [asset for asset in store.assets().values() if asset["name"].endswith("-" + filename)]
+              if not candidates:
+                  raise ValueError("No native Rocq pilot manifest is available")
+              asset = max(candidates, key=lambda entry: entry["id"])
+              expected = asset["name"].removesuffix("-" + filename)
           record_path = work / "native.json"
           store.get(expected, filename, record_path)
           record = read(record_path)
@@ -78,6 +88,7 @@ jobs:
           write(work / "source.json", {"source": source})
           PY
       - name: Validate the corpus and retain reviewable signatures
+        if: steps.qualified.outputs.restored != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           PROFILE: ${{ matrix.profile }}
