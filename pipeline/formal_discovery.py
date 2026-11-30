@@ -14,6 +14,7 @@ from rdflib import Dataset, Graph, OWL, RDF, SKOS, Literal
 from pipeline.common import C, V, checksum, read, write
 from pipeline.formal_partitions import (CANONICAL, CANONICAL_MAPPINGS, Compressed, candidate_group,
                                        encoded, generation_path)
+from pipeline.formal_retrieval import HybridRetrieval
 
 STOP = frozenset("a an and by for in is of on or the to with that this its each be are".split())
 GENERATED = re.compile(r"^(inst[A-Z]|mk$|rec(On)?$|casesOn$|noConfusion|injEq$|match_|_aux|coe$|«)")
@@ -116,7 +117,7 @@ def connect_families(root, groups):
                             family["links"].append({"from": row["name"], "to_name": name, "basis": basis})
 
 
-def search(corpus, output, per_concept=8):
+def search(corpus, output, per_concept=8, *, method="hybrid"):
     root = generation_path(corpus)
     out = Path(output)
     out.mkdir(parents=True, exist_ok=True)
@@ -126,7 +127,7 @@ def search(corpus, output, per_concept=8):
     external.parse(CANONICAL_MAPPINGS, format="trig")
     for subject, _, obj, _ in external.quads():
         mappings[subject].add(str(obj))
-    concepts, label_index = {}, defaultdict(list)
+    concepts, label_index, variants = {}, defaultdict(list), {}
     for subject in graph.subjects(RDF.type, SKOS.Concept):
         cid = str(subject).removeprefix(str(C))
         labels = {variant for pred in (SKOS.prefLabel, SKOS.altLabel)
@@ -145,10 +146,12 @@ def search(corpus, output, per_concept=8):
                              external=sorted(mappings[subject]), context=context,
                              retired=(subject, OWL.deprecated, Literal(True)) in graph)
         if not concepts[cid]["retired"]:
+            variants[cid] = labels
             for alias, qualifier in sorted(labels):
                 if alias:
                     label_index[alias[0]].append((alias, qualifier, cid))
 
+    retriever = HybridRetrieval(concepts, variants) if method == "hybrid" else None
     hits, contextual, hit_counts, groups = defaultdict(list), defaultdict(list), Counter(), {}
     scanned, excluded, eligible = Counter(), Counter(), Counter()
     with closing(sqlite3.connect(root.joinpath("catalog.sqlite3").as_uri() + "?mode=ro", uri=True)) as db:
@@ -165,14 +168,15 @@ def search(corpus, output, per_concept=8):
             ORDER BY source,revision,module,name
         """):
             scanned[s] += 1
-            if private or internal or artifact(module, name):
+            basename = name.rsplit(".", 1)[-1]
+            legacy_artifact = artifact(module, name)
+            if private or internal or GENERATED.search(basename) or (legacy_artifact and retriever is None):
                 excluded[s] += 1
                 continue
             group = candidate_group(module, name, kind, statement, structure, cls)
             if group is None:
                 continue
             eligible[s] += 1
-            basename = name.rsplit(".", 1)[-1]
             qualified, leaf = tokens(name), tokens(basename)
             conversion = bool(CONVERSION.match(basename))
             doc_words = tokens(doc[:240]) if doc else ()
@@ -180,7 +184,7 @@ def search(corpus, output, per_concept=8):
             match, indirect = {}, {}
             signature = None
             owner_terms = None
-            for tok in set(qualified) | set(doc_words):
+            for tok in (set(qualified) | set(doc_words)) if not legacy_artifact else ():
                 for alias, qualifier, cid in label_index.get(tok, ()):
                     if signature is None:
                         signature = set(tokens(statement[:500]))
@@ -196,6 +200,15 @@ def search(corpus, output, per_concept=8):
                                  set(concepts[cid]["roles"]), group, conversion=conversion)
                     if rank >= 6:
                         match[cid] = max(rank, match.get(cid, 0))
+            paths = {}
+            if retriever is not None:
+                for cid, (rank, signals) in retriever.rank(
+                    name=qualified, leaf=leaf, module=tokens(module), documentation=tokens(doc[:1600]) if doc else (),
+                    signature=tokens(statement[:700]), group=group,
+                ).items():
+                    if rank >= match.get(cid, 0):
+                        match[cid] = rank
+                        paths[cid] = signals
             identity = dict(source=s, revision=rev, name=name, module=module, fingerprint=fp, kind=kind)
             for cid, rank in match.items():
                 state = decisions.get((cid, s, rev, name), "unreviewed")
@@ -203,7 +216,10 @@ def search(corpus, output, per_concept=8):
                     continue
                 hit_counts[cid] += 1
                 pool = hits[cid]
-                pool.append((-rank, s, name, dict(identity, review_state=state)))
+                witness = dict(identity, review_state=state)
+                if retriever is not None:
+                    witness["retrieval_evidence"] = paths.get(cid, {"strategy": "lexical"})
+                pool.append((-rank, s, name, witness))
                 pool.sort(key=lambda row: row[:3])
                 del pool[per_concept:]
             for cid, signals in indirect.items():
@@ -247,7 +263,7 @@ def search(corpus, output, per_concept=8):
             families.line(encoded(dict(family, canonical_hints=sorted(matched), state=state,
                                        source=source, revision=revision, module=module, namespace=namespace)))
     metrics = {"generation": root.name, "canonical_sha256": checksum(CANONICAL),
-               "per_concept": per_concept, "declarations_scanned": dict(scanned),
+               "per_concept": per_concept, "retrieval_method": method, "declarations_scanned": dict(scanned),
                "artifact_or_private": dict(excluded), "public_groupable": dict(eligible),
                "canonical_candidates": matches.info(out), "family_candidates": families.info(out),
                "formal_dependency_hints": sum(len(family["links"]) for family in groups.values()
@@ -262,5 +278,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("corpus", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument("--method", choices=("baseline", "hybrid"), default="hybrid")
     args = parser.parse_args()
-    print(encoded(search(args.corpus.absolute(), args.output)))
+    print(encoded(search(args.corpus.absolute(), args.output, method=args.method)))

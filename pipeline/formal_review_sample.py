@@ -10,7 +10,7 @@ from pipeline.common import checksum, read, write
 from pipeline.formal_partitions import generation_path
 
 
-def sample(profile, sources):
+def sample(profile, sources, *, limit=3):
     cohort = read(profile)["cohort"]
     ids = [concept for concepts in cohort.values() for concept in concepts]
     if len(ids) != len(set(ids)):
@@ -53,7 +53,7 @@ def sample(profile, sources):
                 ranked = sorted(witnesses.values(), key=lambda x: (-x["score"], x["source"], x["name"]))
                 row = catalogs[0][1][cid]
                 cases.append(dict(concept=cid, stratum=stratum, label=row["label"], scheme=row["scheme"],
-                                  candidates=ranked[:3]))
+                                  candidates=ranked[:limit]))
     return {"profile_sha256": checksum(profile), "generations": [metrics["generation"] for metrics, _, _ in catalogs],
             "canonical_sha256": catalogs[0][0]["canonical_sha256"], "cases": cases}
 
