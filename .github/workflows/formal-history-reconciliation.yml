@@ -1,0 +1,63 @@
+name: Compare the historical Mathlib inventory against retained extraction metadata
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-history-reconciliation.yml'
+permissions:
+  contents: write
+jobs:
+  reconcile:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Reconcile the recorded raw batches and check draft inventory
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          from pipeline.common import read, write
+          from pipeline.formal_offsite import DraftStore
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          assets = store.assets()
+          historical = read(Path("formal/run-v12.json"))["archive"]
+          original_asset = historical["archive_sha256"] + "-" + historical["generation"] + ".tar"
+          planned = read(Path("formal/native-inputs-v12.json"))["sources"]["mathlib4"]
+          expected = {tuple(row["modules"]): row for row in planned["batches"] if not row["returncode"]}
+          manifests = [item for name, item in assets.items() if name.endswith("-mathlib4-extraction.json")]
+          sets = []
+          for manifest in sorted(manifests, key=lambda item: item["id"]):
+              path = work / "native.json"
+              store.retrieve(manifest, manifest["name"].removesuffix("-mathlib4-extraction.json"), path)
+              observed = read(path)
+              batches = {tuple(row["modules"]): row for row in observed["batches"] if not row["returncode"]}
+              if observed["revision"] != planned["revision"] or set(batches) != set(expected):
+                  continue
+              sets.append({"asset": manifest["name"], "matched_module_batches": len(batches),
+                           "byte_identical_batches": sum(row["sha256"] == expected[key]["sha256"]
+                                                        for key, row in batches.items())})
+          counts = {}
+          for source in ("mathlib4", "rocq-undecidability"):
+              counts[source] = sum(f"-raw-{source}-" in name for name in assets)
+          report = {"original_archive": original_asset, "original_archive_in_draft": original_asset in assets,
+                    "recorded_mathlib_batches": len(expected), "replay_manifests": sets,
+                    "source_batch_asset_counts": counts, "draft_only": store.release["draft"]}
+          result = work / "rc5-historical-reconciliation.json"
+          write(result, report)
+          print(json.dumps(report))
+          print(json.dumps(store.put(result)))
+          PY
