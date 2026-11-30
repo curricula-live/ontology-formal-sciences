@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "5dc223ad4f073adb31b91e1b07753822cdd65e22bf94d329b6919a6ebe076544",
+  "decisions_sha256": "18a9086dbdbe6a0855c53bc01e7df50db9d39750593505417cc47e06620b4227",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -2682,6 +2682,196 @@
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
     },
     {
+      "fingerprint": "989cd3079d272b7d73c0e6d85c0d5f68286783a4b74addc8db7d437bcc3c2000",
+      "kind": "definition",
+      "module": "TCSlib.Complexity.CircuitComplexity.CircuitEval",
+      "name": "BoolCircuit.CVAL",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "Language Bool",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/CircuitEval.lean"
+    },
+    {
+      "fingerprint": "061a123d0661915f280c04f0ba27d855e570454920b6365cb444e658ab7ca28a",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.CircuitEval",
+      "name": "BoolCircuit.CVALPrefix_mem_P",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "BoolCircuit.CVALPrefix ∈ Complexity.P",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/CircuitEval.lean"
+    },
+    {
+      "fingerprint": "d221a70b07ea21a23b14aa5c798e9e647af4891456ad271ca0ed7aea8a451ec0",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.CircuitEvalRun",
+      "name": "BoolCircuit.CircuitEval.evalTM_computes",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ (exact : Bool) (z : List Bool),\n  (BoolCircuit.CircuitEval.evalTM exact).ComputesInTime z [BoolCircuit.CircuitEval.verdict exact z]\n    (12 * (z.length + 1) ^ 2)",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/CircuitEvalRun.lean"
+    },
+    {
+      "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
+      "kind": "inductive",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGCircuit",
+      "name": "BoolCircuit.DAGCircuit",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "ℕ → Type",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGCircuit.lean"
+    },
+    {
+      "fingerprint": "db09c9ecabeb22cb72b0a952f81015131a441a350bb1e28c91651e79e9d602e0",
+      "kind": "definition",
+      "module": "TCSlib.Complexity.CircuitComplexity.FanOut",
+      "name": "BoolCircuit.DAGCircuit.HasFanoutTwo",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → BoolCircuit.DAGCircuit n → Prop",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/FanOut.lean"
+    },
+    {
+      "fingerprint": "db09c9ecabeb22cb72b0a952f81015131a441a350bb1e28c91651e79e9d602e0",
+      "kind": "definition",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGCircuit",
+      "name": "BoolCircuit.DAGCircuit.IsFaninTwo",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → BoolCircuit.DAGCircuit n → Prop",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGCircuit.lean"
+    },
+    {
+      "fingerprint": "db09c9ecabeb22cb72b0a952f81015131a441a350bb1e28c91651e79e9d602e0",
+      "kind": "definition",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGCircuitSat",
+      "name": "BoolCircuit.DAGCircuit.Satisfiable",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → BoolCircuit.DAGCircuit n → Prop",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGCircuitSat.lean"
+    },
+    {
+      "fingerprint": "a2d21e43b0bad5faf53897405ff0dca73ef5b38f7bb5aded1ddf67f4ae0cf97c",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGFanin",
+      "name": "BoolCircuit.DAGCircuit.binarize_depth_le",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (C : BoolCircuit.DAGCircuit n) (hwf : C.IsWellFormed),\n  (C.binarize hwf).depth ≤ (Nat.clog 2 C.size + 1) * C.depth",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGFanin.lean"
+    },
+    {
+      "fingerprint": "f64324b1bc669b08d6c3a98709d3b97a23921ce45777ddc1b2e8f1c503f869e0",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGCircuitSatLang",
+      "name": "BoolCircuit.DAGCircuit.decode_encode",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (C : BoolCircuit.DAGCircuit n), BoolCircuit.DAGCircuit.decode C.encode = some ⟨n, C⟩",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGCircuitSatLang.lean"
+    },
+    {
+      "fingerprint": "3b473ff4d0752e09ebefec6da637b085656760f2a8d26473bfbe00f0a9d442de",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGCircuitSatLang",
+      "name": "BoolCircuit.DAGCircuit.encode_of_decode",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {w : List Bool} {C : (n : ℕ) × BoolCircuit.DAGCircuit n}, BoolCircuit.DAGCircuit.decode w = some C → C.snd.encode = w",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGCircuitSatLang.lean"
+    },
+    {
+      "fingerprint": "448a6122022b2a53904265a244ce8348bf2859b1699be858e8d0c19281783304",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGCircuitSat",
+      "name": "BoolCircuit.DAGCircuit.eval_tseitinGates_values",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (C : BoolCircuit.DAGCircuit n),\n  (∀ g ∈ C.gates, g.args.length ≤ 2) →\n    ∀ (x : Fin n → Bool),\n      Std.Sat.CNF.eval (fun v => (C.values x).getD v false) (BoolCircuit.tseitinGates n C.gates) = true",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGCircuitSat.lean"
+    },
+    {
+      "fingerprint": "21a94149567d62fef5c5255ad4524947ce96f66a4096930a1933b69b73f0d745",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.FanOut",
+      "name": "BoolCircuit.DAGCircuit.exists_fanoutTwo",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (C : BoolCircuit.DAGCircuit n),\n  C.IsFaninTwo →\n    ∃ C', C'.IsFaninTwo ∧ C'.HasFanoutTwo ∧ (∀ (x : Fin n → Bool), C'.eval x = C.eval x) ∧ C'.size ≤ 3 * C.size",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/FanOut.lean"
+    },
+    {
+      "fingerprint": "15a2e4fd2fef629ccdbd001703b2b90c93c022ea1463aef5ea8cecee76494d35",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.FormulaFanOut",
+      "name": "BoolCircuit.DAGCircuit.exists_treeCircuit_of_fanout_le_one",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (C : BoolCircuit.DAGCircuit n),\n  C.IsFaninTwo →\n    (∀ (v : ℕ), n ≤ v → C.fanout v ≤ 1) →\n      ∃ t,\n        (∀ (x : Fin n → Bool), t.eval x = C.eval x) ∧\n          t.maxFanin ≤ 2 ∧ t.size ≤ 3 * C.gates.length + 1 ∧ t.size ≤ 4 * C.size",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/FormulaFanOut.lean"
+    },
+    {
+      "fingerprint": "607a7f0fc320c82270b79a4f4752b70c2069b90e4b90585daa24dc4c92840435",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGTransform",
+      "name": "BoolCircuit.DAGCircuit.rewrite_eval",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (C : BoolCircuit.DAGCircuit n) {c : ℕ} {Q : BoolCircuit.GateKind → ℕ → Prop} {P : BoolCircuit.DAGGate → Prop}\n  (emit : BoolCircuit.DAGGate → List BoolCircuit.DAGGate → List BoolCircuit.DAGGate × ℕ)\n  (hemit : BoolCircuit.GadgetCorrect n c Q P emit) (hnot : ∀ g ∈ C.gates, Q g.kind g.args.length) (x : Fin n → Bool),\n  (C.rewrite emit hemit hnot).eval x = C.eval x",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGTransform.lean"
+    },
+    {
+      "fingerprint": "14eedb9e283ca381ff2d0b196356c2cbb3747ea2e5480d7e880cb59fea47c42d",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.TreeNCAC",
+      "name": "BoolCircuit.TreeACLevel_subset_NCLevel_succ",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ (i : ℕ), BoolCircuit.TreeACLevel i ⊆ BoolCircuit.TreeNCLevel (i + 1)",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/TreeNCAC.lean"
+    },
+    {
+      "fingerprint": "36008ba223653c11a9e4d3aa7df33eb796b17759b74cfcc510998fe4513367b5",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.CircuitSatNPHard",
+      "name": "BoolCircuit.dagCktSatLang_NPComplete",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "Complexity.NPComplete BoolCircuit.dagCktSatLang",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/CircuitSatNPHard.lean"
+    },
+    {
+      "fingerprint": "f8a56f089c134ae1e2a4bc1ccc86c13e04afa86bd994326da9b8d8217523b8e9",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.CircuitSatNPHard",
+      "name": "BoolCircuit.dagCktSatLang_NPHard",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "Complexity.NPHard BoolCircuit.dagCktSatLang",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/CircuitSatNPHard.lean"
+    },
+    {
+      "fingerprint": "610332b09a26cba4b80819f6f8549c87cdd50048ed852cd8d117c32e81d9ec37",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.CircuitEvalNP",
+      "name": "BoolCircuit.dagCktSatLang_mem_NP",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "BoolCircuit.dagCktSatLang ∈ Complexity.NP",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/CircuitEvalNP.lean"
+    },
+    {
+      "fingerprint": "e6612af099211b8b7f6ad6804a95328ffb668841b82e941d2e68595adc34f1ef",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.DAGHardFunctions",
+      "name": "BoolCircuit.exists_hard_function_dag",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ (n : ℕ), 1 < n → ∃ f, ∀ (C : BoolCircuit.DAGCircuit n), C.IsFaninTwo → C.size ≤ 2 ^ n / (10 * n) → ∃ x, C.eval x ≠ f x",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/DAGHardFunctions.lean"
+    },
+    {
       "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
       "kind": "abbreviation",
       "module": "TCSlib.BooleanAnalysis.Basic",
@@ -2780,6 +2970,16 @@
       "source": "tcslib",
       "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n) (x : BooleanAnalysis.BoolCube n),\n  f x = ∑ S, BooleanAnalysis.fourierCoeff f S * BooleanAnalysis.chiS S x",
       "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Basic.lean"
+    },
+    {
+      "fingerprint": "d2147b352e56d37a859e5677e59e0eff57eeea15e4fb211396793174039fca0e",
+      "kind": "theorem",
+      "module": "TCSlib.Complexity.CircuitComplexity.CircuitSatNPHard",
+      "name": "Complexity.SAT3_NPHard_viaCircuits",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "Complexity.NPHard Complexity.SAT3",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/Complexity/CircuitComplexity/CircuitSatNPHard.lean"
     },
     {
       "fingerprint": "102dd7657a26da727d0d81dc4cc8c63a9c54fb64d732d5b8af6636fb03b586ef",
@@ -3273,6 +3473,7 @@
     "835d49c38950a44963bf5ec14c7aa9007c9a21b95da822df440fd8176d3817ef",
     "84a9f0ce0da356900c049666d36da6c356baecc7a7356e7edc655cea00911cc5",
     "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
+    "93c56615108ad771bacd769296103597a9c34a322a72a47086a200922b28da27",
     "bc98b2d191b1d7a47fd2341a9f0c896116211fd5f8de6915e00ff01f20327511",
     "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
   ]

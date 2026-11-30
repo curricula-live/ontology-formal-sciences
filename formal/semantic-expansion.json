@@ -1719,6 +1719,86 @@
       ],
       "role": "property",
       "state": "reviewed"
+    },
+    {
+      "concept": "np-completeness",
+      "rationale": "Encoded circuit satisfiability is a fully scoped worked instance.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.dagCktSatLang_NPComplete"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "cook-levin-theorem",
+      "rationale": "Supplies the NP-hardness component by the circuit route.",
+      "ref": [
+        "tcslib",
+        "Complexity.SAT3_NPHard_viaCircuits"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-circuit-sat-np-completeness",
+      "rationale": "The native membership theorem supplies the verification side of completeness.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.dagCktSatLang_mem_NP"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-circuit-sat-np-completeness",
+      "rationale": "The native hardness theorem supplies reduction from every language in NP.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.dagCktSatLang_NPHard"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-circuit-binary-description-round-trip",
+      "rationale": "Re-encoding a successful decode retrieves the exact input description.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.encode_of_decode"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "tseitin-transformation",
+      "rationale": "Gives the satisfying extension for gate clauses in the fan-in-two circuit encoding.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.eval_tseitinGates_values"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "circuit-depth",
+      "rationale": "The effect on depth is bounded in terms of size and previous depth.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.binarize_depth_le"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "shannon-circuit-counting-bound",
+      "rationale": "A concrete fan-in-two DAG lower bound for all arities greater than one.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.exists_hard_function_dag"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -4726,6 +4806,244 @@
         "ERH.extended_riemann_hypothesis"
       ],
       "role": "Problem"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A Boolean circuit with fixed input arity and one output, whose gate arguments are referenced by vertex indices in an acyclic representation.",
+      "domain": "computer-science",
+      "id": "boolean-directed-acyclic-circuit",
+      "label": "Boolean circuit as a directed acyclic graph",
+      "parent": "computational-complexity-theory",
+      "rationale": "The native representation includes an ordered list of gates and an output index.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A well-formed Boolean circuit in which each gate reads at most two vertices.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-fanin-two",
+      "label": "Fan-in-two Boolean circuit",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The predicate combines the bound on gate arguments with well-formedness.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.IsFaninTwo"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A Boolean circuit in which each vertex is read by at most two gates.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-fanout-two",
+      "label": "Fan-out-two Boolean circuit",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The source's fan-out counts gates that read the specified vertex.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.HasFanoutTwo"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "Decide whether some Boolean assignment to a circuit's inputs makes its output true.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-satisfiability",
+      "label": "Boolean circuit satisfiability",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The native predicate quantifies over all assignments for the specified arity.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.Satisfiable"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The binary language of encoded circuit and input pairs for which the represented circuit outputs true.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-value-language",
+      "label": "Boolean circuit value language",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The native language uses fan-in-two DAG circuit descriptions and the given encoding.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.CVAL"
+      ],
+      "role": "Formalism"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The native circuit evaluation machine computes the verdict for every encoded input of length n in at most 12(n+1)² steps.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-evaluator-quadratic-time",
+      "label": "Quadratic time bound for the native Boolean circuit value machine",
+      "parent": "boolean-circuit-value-language",
+      "rationale": "The proof quantifies over both settings of the evaluator's exact-input flag.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.CircuitEval.evalTM_computes"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The variant of the circuit value language whose pair supplies a prefix of input bits belongs to the deterministic polynomial-time class.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-prefix-value-in-p",
+      "label": "Prefix circuit value language is in P",
+      "parent": "boolean-circuit-value-language",
+      "rationale": "The compiler checked the membership proof for the prefix variant specifically.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.CVALPrefix_mem_P"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The language of encodings of satisfiable fan-in-two Boolean DAG circuits is NP-complete under the native polynomial-time reduction model.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-sat-np-completeness",
+      "label": "NP-completeness of encoded Boolean circuit satisfiability",
+      "parent": "boolean-circuit-satisfiability",
+      "rationale": "The conclusion concerns the exact binary language implemented by the TCSlib encoding.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.dagCktSatLang_NPComplete"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Building circuit satisfiability instances and mapping their gate constraints to three-literal clauses yields NP-hardness for the encoded 3-SAT language.",
+      "domain": "computer-science",
+      "id": "three-sat-hardness-via-circuit-satisfiability",
+      "label": "NP-hardness of 3-SAT via Boolean circuits",
+      "parent": "cook-levin-theorem",
+      "rationale": "The observed declaration concludes NP-hardness. The route via circuits is recorded in its native documentation.",
+      "ref": [
+        "tcslib",
+        "Complexity.SAT3_NPHard_viaCircuits"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A gate-by-gate replacement of circuit fragments preserves the circuit's output on every assignment when the replacing gadget is correct and each original gate meets its input-side condition.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-gadget-rewriting-correctness",
+      "label": "Evaluation preservation by Boolean circuit gadget rewriting",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The signature exposes both the gadget-correctness assumption and the condition on all source gates.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.rewrite_eval"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For a well-formed Boolean DAG circuit the binarized depth is at most the original depth times one plus the ceiling of the base-two logarithm of the original size.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-binarization-depth",
+      "label": "Depth overhead of circuit binarization",
+      "parent": "circuit-depth",
+      "rationale": "The theorem states the cost of the native binarization operation on well-formed circuits.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.binarize_depth_le"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A fan-in-two Boolean circuit can be replaced by a circuit with both fan-in and fan-out at most two, the same evaluated output on every input, and at most triple the native size.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-fanout-reduction",
+      "label": "Fan-out two with at most triple the circuit size",
+      "parent": "boolean-circuit-fanout-two",
+      "rationale": "The statement provides one circuit witnessing all four conclusions.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.exists_fanoutTwo"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A fan-in-two circuit with gate vertices of fan-out at most one has an equivalent fan-in-two tree circuit of size at most four times the native DAG size.",
+      "domain": "computer-science",
+      "id": "fanout-one-circuit-as-formula",
+      "label": "Formula representation of fan-out-one Boolean circuits",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The constraints on fan-out apply to non-input vertices. The theorem also bounds formula size by three times the gate-list length plus one.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.exists_treeCircuit_of_fanout_le_one"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Decoding the encoding of any circuit gives back its arity and circuit data.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-binary-description-round-trip",
+      "label": "Decoder round trip for binary Boolean circuit descriptions",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The decoder result is an option containing an arity-indexed circuit.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.decode_encode"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If each gate has at most two arguments, extending an input assignment by its evaluated vertex values satisfies the generated CNF gate clauses.",
+      "domain": "computer-science",
+      "id": "boolean-circuit-tseitin-gate-clauses",
+      "label": "Circuit evaluations satisfy their Tseitin gate clauses",
+      "parent": "boolean-directed-acyclic-circuit",
+      "rationale": "The theorem concerns satisfaction of the gate constraints under the explicit extension.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.eval_tseitinGates_values"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For every arity n greater than one, some Boolean function disagrees on an input with every fan-in-two DAG circuit of size at most floor(2ⁿ/(10n)).",
+      "domain": "computer-science",
+      "id": "shannon-dag-circuit-size-lower-bound",
+      "label": "Shannon lower bound for fan-in-two Boolean DAG circuits",
+      "parent": "shannon-circuit-counting-bound",
+      "rationale": "The result supplies one hard function per arity against every circuit within the size limit.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.exists_hard_function_dag"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Within the source's tree-circuit complexity hierarchy, every language at unbounded-fan-in level ACᶦ belongs to bounded-fan-in level NCⁱ⁺¹.",
+      "domain": "computer-science",
+      "id": "tree-ac-to-nc-depth-inclusion",
+      "label": "Tree circuit AC-to-NC level inclusion",
+      "parent": "computational-complexity-theory",
+      "rationale": "The exact theorem is about TreeACLevel and TreeNCLevel, with one additional exponent level.",
+      "ref": [
+        "tcslib",
+        "BoolCircuit.TreeACLevel_subset_NCLevel_succ"
+      ],
+      "role": "Result"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -6312,6 +6630,90 @@
         "extended-riemann-hypothesis-number-fields",
         "skos:related",
         "ontomath-pro-e1543"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.binarize_depth_le"
+      ],
+      "scope": "The operation whose depth is bounded is the native replacement of high fan-in by binary gates.",
+      "statement": [
+        "boolean-circuit-binarization-depth",
+        "skos:related",
+        "boolean-circuit-fanin-two"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.exists_fanoutTwo"
+      ],
+      "scope": "The original Boolean circuit has fan-in at most two.",
+      "statement": [
+        "boolean-circuit-fanout-reduction",
+        "requiresPremise",
+        "boolean-circuit-fanin-two"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.exists_treeCircuit_of_fanout_le_one"
+      ],
+      "scope": "The native theorem uses a fan-in-two DAG and a separate fan-out-one condition on gate vertices.",
+      "statement": [
+        "fanout-one-circuit-as-formula",
+        "requiresPremise",
+        "boolean-circuit-fanin-two"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BoolCircuit.dagCktSatLang_NPComplete"
+      ],
+      "scope": "The verified result classifies the language of encoded satisfiable circuits.",
+      "statement": [
+        "boolean-circuit-sat-np-completeness",
+        "skos:related",
+        "np-completeness"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BoolCircuit.DAGCircuit.eval_tseitinGates_values"
+      ],
+      "scope": "The explicit assignment to input and gate variables proves the satisfaction clause.",
+      "statement": [
+        "boolean-circuit-tseitin-gate-clauses",
+        "skos:related",
+        "tseitin-transformation"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "Complexity.SAT3_NPHard_viaCircuits"
+      ],
+      "scope": "The native proof builds on circuit satisfiability hardness and a gate-clause reduction to 3-SAT.",
+      "statement": [
+        "three-sat-hardness-via-circuit-satisfiability",
+        "skos:related",
+        "boolean-circuit-sat-np-completeness"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BoolCircuit.CVALPrefix_mem_P"
+      ],
+      "scope": "The verified statement places the prefix value language in the native deterministic polynomial time class.",
+      "statement": [
+        "boolean-circuit-prefix-value-in-p",
+        "skos:related",
+        "polynomial-time"
       ]
     }
   ]
