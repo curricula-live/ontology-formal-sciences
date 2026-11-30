@@ -20,3 +20,8 @@ TCSlib declarations derive from the pinned Apache-2.0 TCSlib checkout.
 Complexity conjecture statements derive from Google DeepMind and the Formal
 Conjectures contributors under Apache-2.0. The pinned source annotations and
 Lean admission checks provide separate evidence for the recorded statuses.
+
+Rocq declarations and assumption reports from the Coq Library of
+Undecidability derive from the pinned MPL-2.0 source. The archive containing
+these records includes the upstream license as `MPL-2.0.txt`. The manifest
+and source module IRIs identify the corresponding upstream source and revision.

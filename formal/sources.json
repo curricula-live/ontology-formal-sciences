@@ -97,6 +97,18 @@
       "status": "native-verified-set-mm",
       "system": "Metamath"
     },
+    "rocq-undecidability": {
+      "checker": "The Rocq Prover 9.2 (OCaml 4.14.2)",
+      "foundation": "Rocq Calculus of Inductive Constructions",
+      "image": "rocq/rocq-prover@sha256:33926fb3757b2b560c3844157bd64173a26b6d338a256be1ae5eec8df2019025",
+      "license": "MPL-2.0",
+      "license_url": "https://www.mozilla.org/MPL/2.0/",
+      "redistribution": "MPL-2.0 notice and upstream corresponding source link",
+      "repository": "https://github.com/uds-psl/coq-library-undecidability",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "status": "native-global-exports-and-assumption-inspection",
+      "system": "Rocq"
+    },
     "tcslib": {
       "foundation": "Lean dependent type theory",
       "license": "Apache-2.0",

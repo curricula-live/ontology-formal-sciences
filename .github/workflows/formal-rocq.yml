@@ -1,0 +1,120 @@
+name: Capture native Rocq computability declarations
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-rocq.yml'
+      - 'pipeline/formal_rocq.py'
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  extract:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 140
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Restore the pinned proof assistant and surviving compilation
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/undecidability"
+          data="$RUNNER_TEMP/rocq-input"
+          mkdir -p "$checkout" "$data"
+          git -C "$checkout" init -q
+          git -C "$checkout" fetch --depth=1 https://github.com/uds-psl/coq-library-undecidability.git c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c
+          git -C "$checkout" checkout --quiet --detach FETCH_HEAD
+          git -C "$data" init -q
+          git -C "$data" fetch --depth=1 "https://github.com/$GITHUB_REPOSITORY.git" 6f9e96c2b16b0af4f0e0d38946f7ea4e70d5211f
+          git -C "$data" checkout --quiet --detach FETCH_HEAD
+          (cd "$data" && sha256sum -c SHA256SUMS)
+          cmp "$checkout/LICENSE" "$data/MPL-2.0.txt"
+          tar -xzf "$data/rocq-pilot-compiled.tar.gz" -C "$checkout"
+          find "$checkout/theories" -type f \( -name '*.vo' -o -name '*.glob' -o -name '*.vos' -o -name '*.vok' \) -exec touch {} +
+          image="$(jq -r '.sources["rocq-undecidability"].image' formal/sources.json)"
+          docker pull "$image"
+          docker run --rm --network none --pull never "$image" rocq --version
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$data/rocq-pilot-compiled.tar.gz"
+      - name: Verify the native extraction and checkpoint the computability pilot
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/undecidability"
+          raw="$RUNNER_TEMP/rocq-pilot-raw"
+          python -m pipeline.formal_rocq "$checkout" "$raw" \
+            --prefix Undecidability.Synthetic. --prefix Undecidability.PCP. --prefix Undecidability.TM.SBTM \
+            --prefix Undecidability.StringRewriting. --repository "$GITHUB_REPOSITORY" --commit "$GITHUB_SHA"
+          cp "$raw/rocq-undecidability/extraction.json" "$RUNNER_TEMP/rocq-pilot-native-extraction.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/rocq-pilot-native-extraction.json"
+          python -m pipeline.formal_library build --raw "$raw" --output "$RUNNER_TEMP/rocq-pilot-corpus"
+          python -m pipeline.formal_library check "$RUNNER_TEMP/rocq-pilot-corpus"
+      - name: Attempt the full pinned library build and retain available compiled modules
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          checkout="$RUNNER_TEMP/undecidability"
+          image="$(jq -r '.sources["rocq-undecidability"].image' formal/sources.json)"
+          if ! timeout 35m docker run --rm --network none --pull never --user "$(id -u):$(id -g)" \
+            -v "$checkout:/project" -w /project "$image" /bin/bash -c 'make -j3 -k all' 2>&1 | tee "$RUNNER_TEMP/rocq-build.log"; then
+            printf '%s\n' 'The full compile encountered a failure or time limit. Qualification will account for available artifacts.'
+          fi
+          (
+            cd "$checkout"
+            find theories -type f \( -name '*.vo' -o -name '*.glob' -o -name '*.vos' -o -name '*.vok' \) -print0 \
+              | sort -z | tar --null -T - -czf "$RUNNER_TEMP/rocq-compiled.tar.gz"
+          )
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/rocq-compiled.tar.gz" "$RUNNER_TEMP/rocq-build.log"
+      - name: Checkpoint the broader native inventory and audit the selected proof assumptions
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          raw="$RUNNER_TEMP/rocq-full-raw"
+          python -m pipeline.formal_rocq "$RUNNER_TEMP/undecidability" "$raw" \
+            --repository "$GITHUB_REPOSITORY" --commit "$GITHUB_SHA"
+          marker="$raw/rocq-undecidability/extraction.json"
+          cp "$marker" "$RUNNER_TEMP/rocq-native-extraction.json"
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/rocq-native-extraction.json"
+          python -m pipeline.formal_library build --raw "$raw" --output "$RUNNER_TEMP/rocq-corpus"
+          python -m pipeline.formal_library check "$RUNNER_TEMP/rocq-corpus" | tee "$RUNNER_TEMP/rocq-validation.json"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline.common import read, write
+          from pipeline.formal import digest_text
+          from pipeline.formal_partitions import batches, encoded, rows, verify_status
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          marker = work / "rocq-native-extraction.json"
+          report = read(marker)
+          original = work / "rocq-full-raw/rocq-undecidability/extraction.json"
+          candidates = []
+          for path, _ in batches(original, report):
+              for row in rows(path):
+                  if row["record_type"] != "formal_declaration":
+                      continue
+                  name = row["name"]
+                  if not name.startswith(("Undecidability.Synthetic", "Undecidability.PCP.PCP",
+                                          "Undecidability.TM.SBTM_undec", "Undecidability.StringRewriting.SR")):
+                      continue
+                  if row["kind"] not in {"theorem", "definition"} or len(row["elaborated_type"]) > 850:
+                      continue
+                  candidates.append({"name": name, "module": row["module"], "kind": row["kind"],
+                                     "statement": row["elaborated_type"], "fingerprint": digest_text(row["elaborated_type"]),
+                                     "verification": verify_status(row), "axioms": row["transitive_axioms"]})
+          write(work / "rocq-computability-evidence.json", candidates)
+          for row in candidates:
+              print(encoded(row))
+          PY
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/rocq-validation.json" "$RUNNER_TEMP/rocq-computability-evidence.json"

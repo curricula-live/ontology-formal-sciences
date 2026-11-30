@@ -256,6 +256,13 @@ def verify_status(row):
         if row["explicit_axiom"]:
             return "metamath-axiomatic-entry"
         return "metamath-proof-verified" if row["native_proof_verified"] else "metamath-proof-unverified"
+    if row.get("formal_system") == "Rocq":
+        if row["explicit_axiom"]:
+            return "rocq-explicit-axiom"
+        if row["kind"] != "theorem":
+            return "rocq-compiled-declaration"
+        return ("rocq-compiled-theorem-with-global-assumptions" if row["transitive_axioms"] else
+                "rocq-compiled-theorem-closed-under-global-context")
     if row["explicit_axiom"]:
         return "explicit-axiom"
     if row["direct_admission"]:
@@ -301,6 +308,9 @@ def write_declaration(row, rdf, text, module, resolve, external, stats, *, mathe
         proof = row["native_proof_sha256"]
         row["body_fingerprint"] = "metamath-proof-sha256:" + proof if proof else None
         emit(rdf, version, V.formalProofSystem, Literal("Metamath"))
+    elif row.get("formal_system") == "Rocq":
+        row["body_fingerprint"] = None
+        emit(rdf, version, V.formalProofSystem, Literal("Rocq"))
     else:
         row["body_fingerprint"] = ("lean-expr-hash64:" + row["body_hash64"]
                                    if row["body_available"] else None)
@@ -618,6 +628,8 @@ def build(raw_roots, output, *, require_complete=False, rebuild=False):
     licenses = [("NOTICE.md", NOTICE), ("Apache-2.0.txt", APACHE)]
     if any(source == "metamath-set-mm" for source, _ in runs):
         licenses.append(("CC0-1.0.txt", ROOT / "formal/metamath-CC0-1.0.txt"))
+    if any(source == "rocq-undecidability" for source, _ in runs):
+        licenses.append(("MPL-2.0.txt", ROOT / "formal/rocq-undecidability-MPL-2.0.txt"))
     inputs = [
         [key, {field: report[field] for field in ("toolchain", "modules", "context",
                                                 "selected", "missing_compiled_artifact")},
