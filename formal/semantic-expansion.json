@@ -1799,6 +1799,76 @@
       ],
       "role": "alternative",
       "state": "reviewed"
+    },
+    {
+      "concept": "many-one-reduction",
+      "rationale": "Mathlib quantifies over a translating function with a separate computability witness on primcodable input and output types.",
+      "ref": [
+        "mathlib4",
+        "ManyOneReducible"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "many-one-reduction",
+      "rationale": "The synthetic Rocq variant uses an existential map of types satisfying pointwise equivalence. The function term supplies the translation in this setting.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Definitions.reduces"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "many-one-reduction",
+      "rationale": "The witness predicate makes the pointwise equivalence under precomposition explicit for a supplied map.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Definitions.reduction"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "computably-enumerable-set",
+      "rationale": "A synthetic formulation that lists the positive instances of a predicate using an optional-valued function from natural numbers.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Definitions.enumerable"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "post-correspondence-problem",
+      "rationale": "The result classifies the native Post correspondence predicate under the library's synthetic undecidability criterion.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.PCP.PCP_undec.PCP_undec"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "halting-problem",
+      "rationale": "The specialization to the pinned library's single-tape binary Turing machine is synthetically undecidable.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.TM.SBTM_undec.SBTM_HALT_undec"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "synthetic-boolean-decidability",
+      "rationale": "Synthetic Boolean decidability always gives a native Boolean-sequence semidecider.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.SemiDecidabilityFacts.decidable_semi_decidable"
+      ],
+      "role": "property",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -5044,6 +5114,104 @@
         "BoolCircuit.TreeACLevel_subset_NCLevel_succ"
       ],
       "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A predicate on a type is decidable when some Boolean-valued function reflects it pointwise.",
+      "domain": "computer-science",
+      "id": "synthetic-boolean-decidability",
+      "label": "Synthetic Boolean decidability",
+      "parent": "computability-theory",
+      "rationale": "The Rocq predicate quantifies over a Boolean-valued function whose true outputs characterize the positive instances.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Definitions.decidable"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A predicate has a semidecider if each input has a Boolean sequence with a true entry exactly when the predicate holds.",
+      "domain": "computer-science",
+      "id": "synthetic-semidecidability",
+      "label": "Synthetic semidecidability by Boolean sequences",
+      "parent": "computability-theory",
+      "rationale": "The native existential ranges over functions from input values to Boolean sequences indexed by natural numbers.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Definitions.semi_decidable"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A predicate is enumerable if a sequence indexed by natural numbers produces some instance exactly for the values satisfying the predicate, allowing empty entries.",
+      "domain": "computer-science",
+      "id": "synthetic-enumerability",
+      "label": "Synthetic enumerability by an optional-valued sequence",
+      "parent": "computably-enumerable-set",
+      "rationale": "Every positive instance appears as a Some result of at least one index.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Definitions.enumerable"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The Rocq library's synthetic undecidability property holds when decidability of a predicate would imply enumerability of the complement of single-tape binary machine halting.",
+      "domain": "computer-science",
+      "id": "synthetic-undecidability-via-halting",
+      "label": "Synthetic undecidability relative to machine halting",
+      "parent": "computability-theory",
+      "rationale": "The property is stated as an implication into co-enumerability of the fixed reference halting problem.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Undecidability.undecidable"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If a synthetically undecidable predicate many-one reduces to a second predicate in the same setting, the second predicate is synthetically undecidable.",
+      "domain": "computer-science",
+      "id": "synthetic-undecidability-transport-by-reduction",
+      "label": "Transport of synthetic undecidability by many-one reduction",
+      "parent": "synthetic-undecidability-via-halting",
+      "rationale": "Rocq reports that this theorem is closed under the global context.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Undecidability.undecidability_from_reducibility"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The particular single-tape binary machine halting predicate satisfies the library's synthetic undecidability property.",
+      "domain": "computer-science",
+      "id": "synthetic-single-tape-binary-halting-undecidability",
+      "label": "Synthetic undecidability of single-tape binary machine halting",
+      "parent": "halting-problem",
+      "rationale": "The native theorem uses SBTM_HALT as its reference predicate and is closed under the global context.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.TM.SBTM_undec.SBTM_HALT_undec"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "The library's Post correspondence predicate satisfies synthetic undecidability relative to single-tape binary machine halting.",
+      "domain": "computer-science",
+      "id": "post-correspondence-synthetic-undecidability",
+      "label": "Synthetic undecidability of the Post correspondence problem",
+      "parent": "post-correspondence-problem",
+      "rationale": "The native Rocq theorem is closed under the global context and uses the source's synthetic formulation.",
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.PCP.PCP_undec.PCP_undec"
+      ],
+      "role": "Result"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -6714,6 +6882,54 @@
         "boolean-circuit-prefix-value-in-p",
         "skos:related",
         "polynomial-time"
+      ]
+    },
+    {
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Undecidability.undecidability_from_reducibility"
+      ],
+      "scope": "The transport follows the direction from the known undecidable predicate to the target.",
+      "statement": [
+        "synthetic-undecidability-transport-by-reduction",
+        "requiresPremise",
+        "many-one-reduction"
+      ]
+    },
+    {
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.Undecidability.undecidability_from_reducibility"
+      ],
+      "scope": "The property must already hold for the source predicate.",
+      "statement": [
+        "synthetic-undecidability-transport-by-reduction",
+        "requiresPremise",
+        "synthetic-undecidability-via-halting"
+      ]
+    },
+    {
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.PCP.PCP_undec.PCP_undec"
+      ],
+      "scope": "The native result uses synthetic undecidability relative to the reference machine-halting predicate.",
+      "statement": [
+        "post-correspondence-synthetic-undecidability",
+        "skos:related",
+        "synthetic-single-tape-binary-halting-undecidability"
+      ]
+    },
+    {
+      "ref": [
+        "rocq-undecidability",
+        "Undecidability.Synthetic.SemiDecidabilityFacts.decidable_semi_decidable"
+      ],
+      "scope": "The formally proved implication runs from the Boolean decider to existence of a Boolean-sequence semidecider.",
+      "statement": [
+        "synthetic-boolean-decidability",
+        "skos:related",
+        "synthetic-semidecidability"
       ]
     }
   ]

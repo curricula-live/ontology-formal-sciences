@@ -1,0 +1,35 @@
+{
+  "workflow_run": 46469978694,
+  "job_id": 142028899021,
+  "native_compilation_workflow_run": 46469081329,
+  "generation": "cdb9989675cbde48fd36c13d38b37979235544520e6f6c1f05ea041536e814b0",
+  "inventoried_source_modules": 700,
+  "processed_modules": 26,
+  "discovered_native_globals": 374,
+  "imported_declarations": 359,
+  "failed_global_probes": 15,
+  "checkpoint_manifest": {
+    "filename": "rocq-pilot-native-extraction.json",
+    "sha256": "7b21246a9956ad10a5cf1a537d7b2f89258af5af566b22639b7d0db9a136e15e",
+    "source": "rocq-undecidability"
+  },
+  "draft_receipts": [
+    {
+      "asset_id": 813634585,
+      "asset_name": "7d82d582cb2288a23b2a5561dc2cc66c4149c86468db5952bdf8fe121ffa0e21-rocq-pilot-typed-review.json",
+      "bytes": 72049,
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "round_trip_verified": true,
+      "sha256": "7d82d582cb2288a23b2a5561dc2cc66c4149c86468db5952bdf8fe121ffa0e21"
+    },
+    {
+      "asset_id": 813634695,
+      "asset_name": "c54db9460ad91c4622bd943b1cc91e92217141028c19e2b2c2162a6625f1bbc5-rocq-pilot-check.json",
+      "bytes": 83,
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "round_trip_verified": true,
+      "sha256": "c54db9460ad91c4622bd943b1cc91e92217141028c19e2b2c2162a6625f1bbc5"
+    }
+  ],
+  "status_scope": "Native declaration types came from Rocq Check and proof assumption reports from Print Assumptions. Local declarations or syntax abbreviations that cannot be referenced as global constants are tracked individually in the module inventory."
+}

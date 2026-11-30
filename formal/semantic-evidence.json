@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "18a9086dbdbe6a0855c53bc01e7df50db9d39750593505417cc47e06620b4227",
+  "decisions_sha256": "d35d2daef265f841b803f9656b533c5952df19d89c8ef6b697e1d98fa86afd22",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -1972,6 +1972,16 @@
       "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Data/List/Sort.lean"
     },
     {
+      "fingerprint": "4b017d7057e3996cbfc221a1ffc3cb6dda8268a2d0b0185bf1d9c9adfd432ce1",
+      "kind": "definition",
+      "module": "Mathlib.Computability.Reduce",
+      "name": "ManyOneReducible",
+      "revision": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+      "source": "mathlib4",
+      "statement": "{α : Type u_1} → {β : Type u_2} → [Primcodable α] → [Primcodable β] → (α → Prop) → (β → Prop) → Prop",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/Mathlib/Computability/Reduce.lean"
+    },
+    {
       "fingerprint": "557319b5d495066cff0098a7b84660c21705afeaa3ec13f14049773ff7192a6a",
       "kind": "inductive",
       "module": "Mathlib.MeasureTheory.MeasurableSpace.Defs",
@@ -2680,6 +2690,106 @@
       "source": "metamath-set-mm",
       "statement": "Hypothesis wph: wff ph\nHypothesis wps: wff ps\nHypothesis wch: wff ch\nHypothesis syl.1: |- ( ph -> ps )\nHypothesis syl.2: |- ( ps -> ch )\n|- ( ph -> ch )",
       "url": "https://github.com/metamath/set.mm/blob/4ff0bac046478ecb1a9996939c08efcd7d272534/set.mm"
+    },
+    {
+      "fingerprint": "3848dd8ee72378d627ba06c05f391a5ff02cdd30fd762535f8c6d76975b3b324",
+      "kind": "theorem",
+      "module": "Undecidability.PCP.PCP_undec",
+      "name": "Undecidability.PCP.PCP_undec.PCP_undec",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "Undecidability.undecidable PCP.PCP",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/PCP/PCP_undec.v"
+    },
+    {
+      "fingerprint": "355394f6e078acfd3760bdd5cf3f87b60b91d5464b38d31172e1d09b903afbf2",
+      "kind": "definition",
+      "module": "Undecidability.Synthetic.Definitions",
+      "name": "Undecidability.Synthetic.Definitions.decidable",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall X : Type, (X -> Prop) -> Prop",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/Definitions.v"
+    },
+    {
+      "fingerprint": "355394f6e078acfd3760bdd5cf3f87b60b91d5464b38d31172e1d09b903afbf2",
+      "kind": "definition",
+      "module": "Undecidability.Synthetic.Definitions",
+      "name": "Undecidability.Synthetic.Definitions.enumerable",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall X : Type, (X -> Prop) -> Prop",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/Definitions.v"
+    },
+    {
+      "fingerprint": "a9fa8922a5266b259ce0fa3413e5b417200348d60e6688a43d7be4597f320501",
+      "kind": "definition",
+      "module": "Undecidability.Synthetic.Definitions",
+      "name": "Undecidability.Synthetic.Definitions.reduces",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall X Y : Type, (X -> Prop) -> (Y -> Prop) -> Prop",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/Definitions.v"
+    },
+    {
+      "fingerprint": "ac11aa654d9e2cf2ff5feee1a34697e3f09462662d98823a3b49c177b3e6b8b9",
+      "kind": "definition",
+      "module": "Undecidability.Synthetic.Definitions",
+      "name": "Undecidability.Synthetic.Definitions.reduction",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall X Y : Type, (X -> Y) -> (X -> Prop) -> (Y -> Prop) -> Prop",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/Definitions.v"
+    },
+    {
+      "fingerprint": "355394f6e078acfd3760bdd5cf3f87b60b91d5464b38d31172e1d09b903afbf2",
+      "kind": "definition",
+      "module": "Undecidability.Synthetic.Definitions",
+      "name": "Undecidability.Synthetic.Definitions.semi_decidable",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall X : Type, (X -> Prop) -> Prop",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/Definitions.v"
+    },
+    {
+      "fingerprint": "61778dea2c1ed058b69b7aefc71ca61f83144f2cb6475495f1c145629797eec4",
+      "kind": "theorem",
+      "module": "Undecidability.Synthetic.SemiDecidabilityFacts",
+      "name": "Undecidability.Synthetic.SemiDecidabilityFacts.decidable_semi_decidable",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall (X : Type) (p : X -> Prop), Definitions.decidable p -> Definitions.semi_decidable p",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/SemiDecidabilityFacts.v"
+    },
+    {
+      "fingerprint": "a86be37eb5abc6b1a5937c1226a974ef35e75bca561890d6c765127f7c04399b",
+      "kind": "theorem",
+      "module": "Undecidability.Synthetic.Undecidability",
+      "name": "Undecidability.Synthetic.Undecidability.undecidability_from_reducibility",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall (X : Type) (p : X -> Prop) (Y : Type) (q : Y -> Prop),\n       Undecidability.undecidable p -> Definitions.reduces p q -> Undecidability.undecidable q",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/Undecidability.v"
+    },
+    {
+      "fingerprint": "355394f6e078acfd3760bdd5cf3f87b60b91d5464b38d31172e1d09b903afbf2",
+      "kind": "definition",
+      "module": "Undecidability.Synthetic.Undecidability",
+      "name": "Undecidability.Synthetic.Undecidability.undecidable",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "forall X : Type, (X -> Prop) -> Prop",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/Synthetic/Undecidability.v"
+    },
+    {
+      "fingerprint": "bac52d9522ee286ea37ae2950bd739894d58162bceccff56ff5a1bb4bc48f2f0",
+      "kind": "theorem",
+      "module": "Undecidability.TM.SBTM_undec",
+      "name": "Undecidability.TM.SBTM_undec.SBTM_HALT_undec",
+      "revision": "c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c",
+      "source": "rocq-undecidability",
+      "statement": "Undecidability.undecidable SBTM.SBTM_HALT",
+      "url": "https://github.com/uds-psl/coq-library-undecidability/blob/c7257b736763d7b2bc3bd25ac47d5fb7ce749c9c/theories/TM/SBTM_undec.v"
     },
     {
       "fingerprint": "989cd3079d272b7d73c0e6d85c0d5f68286783a4b74addc8db7d437bcc3c2000",
@@ -3475,6 +3585,7 @@
     "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
     "93c56615108ad771bacd769296103597a9c34a322a72a47086a200922b28da27",
     "bc98b2d191b1d7a47fd2341a9f0c896116211fd5f8de6915e00ff01f20327511",
+    "cdb9989675cbde48fd36c13d38b37979235544520e6f6c1f05ea041536e814b0",
     "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
   ]
 }
