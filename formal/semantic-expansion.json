@@ -1699,6 +1699,26 @@
       ],
       "role": "property",
       "state": "reviewed"
+    },
+    {
+      "concept": "boolean-coordinate-influence",
+      "rationale": "Ordinary coordinate influence bounds noisy influence with the indicated correlation-dependent exponent.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.stableInfluence_le"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "boolean-input-decision-tree",
+      "rationale": "The explicit complete decision tree construction has the bounded remaining depth.",
+      "ref": [
+        "tcslib",
+        "DecisionTree.buildFull_depth"
+      ],
+      "role": "property",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -4496,6 +4516,216 @@
         "Metric.equicontinuousAt_of_continuity_modulus"
       ],
       "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A function on the cube is a junta on a coordinate set J if agreement of two inputs on J implies equality of their outputs.",
+      "domain": "mathematics",
+      "id": "boolean-cube-junta",
+      "label": "Junta on the Boolean cube",
+      "parent": "real-valued-boolean-cube-function",
+      "rationale": "The native predicate applies to real-valued functions on the Boolean cube.",
+      "ref": [
+        "tcslib",
+        "KKL.IsJunta"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For a sign-valued function on at least two bits, some coordinate has influence at least the variance of the function times log(n)/(30n).",
+      "domain": "mathematics",
+      "id": "boolean-cube-kkl-influence-bound",
+      "label": "KKL lower bound on some coordinate influence",
+      "parent": "boolean-coordinate-influence",
+      "rationale": "This is the native explicit constant bound, including constant functions.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.exists_influence_ge_kkl_bound"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For sign-valued cube functions and 0 < epsilon ≤ 1, a junta differs on probability at most epsilon and uses at most exp(C I/epsilon) coordinates, with I the total influence and C an absolute constant.",
+      "domain": "mathematics",
+      "id": "friedgut-junta-approximation",
+      "label": "Friedgut junta approximation",
+      "parent": "boolean-cube-junta",
+      "rationale": "The same coordinate set also captures almost all low-degree Fourier weight in the stated form.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.friedgut_junta"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Every sign-valued cube function admits a sign-valued junta on a chosen coordinate set J whose disagreement probability is at most half the sum of squared Fourier coefficients on sets not contained in J.",
+      "domain": "mathematics",
+      "id": "fourier-omission-junta-rounding",
+      "label": "Boolean junta rounding by omitted Fourier weight",
+      "parent": "boolean-cube-junta",
+      "rationale": "The theorem provides a Boolean-valued approximant and its probability of disagreement.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.exists_boolean_junta_of_fourier_omission"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A mean-zero sign-valued function on a positive number of bits has total coordinate influence at least one.",
+      "domain": "mathematics",
+      "id": "balanced-boolean-total-influence-bound",
+      "label": "Total influence lower bound for balanced Boolean functions",
+      "parent": "boolean-coordinate-influence",
+      "rationale": "The theorem requires both mean zero and sign-valued outputs.",
+      "ref": [
+        "tcslib",
+        "KKL.balanced_totalInfluence_ge_one"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For a sign-valued cube function and correlation ρ in [0,1], a coordinate's stable influence is bounded by its ordinary influence raised to 2/(1+ρ).",
+      "domain": "mathematics",
+      "id": "boolean-stable-influence-power-bound",
+      "label": "Power bound on stable coordinate influence",
+      "parent": "boolean-coordinate-influence",
+      "rationale": "The noise-correlation parameter and exponent appear explicitly in the signature.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.stableInfluence_le"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "On a one-bit cube, noise averaging at correlation ρ in [0,1] does not increase the uniform Lp norm for p ≥ 1.",
+      "domain": "mathematics",
+      "id": "one-bit-noise-lp-contraction",
+      "label": "One-bit noise operator Lp contraction",
+      "parent": "real-valued-boolean-cube-function",
+      "rationale": "The native inequality is stated for real-valued functions on one bit.",
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.noise_Lp_contraction_one_bit"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A full decision tree over n input bits started at level k ≤ n has depth at most n−k.",
+      "domain": "computer-science",
+      "id": "full-boolean-decision-tree-depth-bound",
+      "label": "Depth bound for the full Boolean decision tree",
+      "parent": "boolean-input-decision-tree",
+      "rationale": "The bound applies to the explicit construction from any partially determined assignment.",
+      "ref": [
+        "tcslib",
+        "DecisionTree.buildFull_depth"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "related",
+      "definition": "Whether every finite simple graph of maximum degree Δ can have its edges partitioned into at most ceiling((Δ+1)/2) linear forests.",
+      "domain": "mathematics",
+      "id": "linear-arboricity-conjecture",
+      "label": "Linear arboricity conjecture",
+      "parent": "graph-theory",
+      "rationale": "The native integer upper bound is floor((Δ+2)/2). The pinned source labels the problem open and supplies an admitted statement.",
+      "ref": [
+        "formal-conjectures",
+        "LinearArboricityConjecture.linear_arboricity_conjecture"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "Determine the least vertex count at which two-coloring the edges of a complete graph forces a monochromatic clique of size five.",
+      "domain": "mathematics",
+      "id": "ramsey-number-five-five-problem",
+      "label": "Determining the Ramsey number R(5,5)",
+      "parent": "graph-theory",
+      "rationale": "The native statement equates the classical Ramsey number to an answer placeholder. The pinned source labels the problem open and supplies an admitted statement.",
+      "ref": [
+        "formal-conjectures",
+        "RamseyNumbers.ramsey_number_five_five"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "For a connected nontrivial finite simple graph, does vertex connectivity at least the largest induced-tree order minus two imply existence of a Hamiltonian path?",
+      "domain": "mathematics",
+      "id": "induced-tree-connectivity-hamiltonian-path-conjecture",
+      "label": "Induced tree size and Hamiltonian path conjecture",
+      "parent": "graph-theory",
+      "rationale": "The native proposition supplies connectedness, the tree-size inequality, and a Hamiltonian walk witnessing the path. The pinned source labels the problem open and supplies an admitted statement.",
+      "ref": [
+        "formal-conjectures",
+        "WrittenOnTheWallII.GraphConjecture199.conjecture199"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "For a nontrivial connected finite simple graph, is its largest induced forest at least the ceiling of half the sum of its path-cover number, largest induced bipartite subgraph order, and one?",
+      "domain": "mathematics",
+      "id": "path-cover-induced-forest-conjecture",
+      "label": "Path cover and induced forest size conjecture",
+      "parent": "graph-theory",
+      "rationale": "The signature retains the finite nontrivial connected graph premises and both quantities in the asserted lower bound. The pinned source labels the problem open and supplies an admitted statement.",
+      "ref": [
+        "formal-conjectures",
+        "WrittenOnTheWallII.GraphConjecture40.conjecture40"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "Can an exact comparison between the sum of square roots of a list of natural numbers and a natural-number threshold be decided in polynomial time?",
+      "domain": "computer-science",
+      "id": "square-root-sum-polynomial-time-question",
+      "label": "Polynomial-time square-root sum question",
+      "parent": "computational-complexity-theory",
+      "rationale": "The native question is IsPolyTime for the uncurried decision predicate on the list and threshold. The pinned source labels the problem open and supplies an admitted statement.",
+      "ref": [
+        "formal-conjectures",
+        "PolyTime.isPolyTime_squareRootSum"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "Can exact comparison of the sums of square roots of two lists of natural numbers be decided in polynomial time?",
+      "domain": "computer-science",
+      "id": "two-sided-square-root-sum-polynomial-time-question",
+      "label": "Polynomial-time comparison of two square-root sums",
+      "parent": "computational-complexity-theory",
+      "rationale": "The native formulation accepts two lists without an equal-length constraint. The pinned source labels the problem open and supplies an admitted statement.",
+      "ref": [
+        "formal-conjectures",
+        "PolyTime.isPolyTime_squareRootSumTwoSided"
+      ],
+      "role": "Problem"
+    },
+    {
+      "alignment": "related",
+      "definition": "Whether the zeros of the Dedekind zeta function of each number field in the open critical strip all have real part one half.",
+      "domain": "mathematics",
+      "id": "extended-riemann-hypothesis-number-fields",
+      "label": "Extended Riemann hypothesis for number fields",
+      "parent": "number-theory",
+      "rationale": "The native predicate uses an analytic continuation of the Dedekind series. The pinned source labels the problem open and supplies an admitted statement.",
+      "ref": [
+        "formal-conjectures",
+        "ERH.extended_riemann_hypothesis"
+      ],
+      "role": "Problem"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -5974,6 +6204,114 @@
         "concavity-under-affine-precomposition",
         "requiresPremise",
         "concavity-on-set"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.exists_influence_ge_kkl_bound"
+      ],
+      "scope": "The conclusion is a variance-dependent lower bound on at least one coordinate influence.",
+      "statement": [
+        "boolean-cube-kkl-influence-bound",
+        "skos:related",
+        "boolean-coordinate-influence"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.friedgut_junta"
+      ],
+      "scope": "The proof establishes a sign-valued junta whose size bound depends on total influence.",
+      "statement": [
+        "friedgut-junta-approximation",
+        "skos:related",
+        "boolean-cube-junta"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.friedgut_junta"
+      ],
+      "scope": "The same coordinate set bounds the squared Walsh mass outside its low-degree subsets.",
+      "statement": [
+        "friedgut-junta-approximation",
+        "skos:related",
+        "fourier-walsh-coefficient"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "BooleanAnalysis.Hypercontractivity.exists_boolean_junta_of_fourier_omission"
+      ],
+      "scope": "The probability bound uses precisely the omitted squared coefficients.",
+      "statement": [
+        "fourier-omission-junta-rounding",
+        "skos:related",
+        "fourier-walsh-coefficient"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "DecisionTree.buildFull_depth"
+      ],
+      "scope": "The full tree gives a concrete bounded-depth construction used when studying query complexity.",
+      "statement": [
+        "full-boolean-decision-tree-depth-bound",
+        "skos:related",
+        "boolean-function-decision-tree-complexity"
+      ]
+    },
+    {
+      "ref": [
+        "formal-conjectures",
+        "WrittenOnTheWallII.GraphConjecture199.conjecture199"
+      ],
+      "scope": "The conjecture explicitly quantifies over connected graphs.",
+      "statement": [
+        "induced-tree-connectivity-hamiltonian-path-conjecture",
+        "skos:related",
+        "simple-graph-connectivity"
+      ]
+    },
+    {
+      "ref": [
+        "formal-conjectures",
+        "PolyTime.isPolyTime_squareRootSum"
+      ],
+      "scope": "The question is whether the decision predicate belongs to polynomial time in the source's coding model.",
+      "statement": [
+        "square-root-sum-polynomial-time-question",
+        "skos:related",
+        "polynomial-time"
+      ]
+    },
+    {
+      "ref": [
+        "formal-conjectures",
+        "PolyTime.isPolyTime_squareRootSumTwoSided"
+      ],
+      "scope": "The input compares two exact sums in the second variant. No reduction between the versions is asserted.",
+      "statement": [
+        "two-sided-square-root-sum-polynomial-time-question",
+        "skos:related",
+        "square-root-sum-polynomial-time-question"
+      ]
+    },
+    {
+      "ref": [
+        "formal-conjectures",
+        "ERH.extended_riemann_hypothesis"
+      ],
+      "scope": "The Dedekind zeta analogue generalizes the number-field setting of the Riemann zeta zero question.",
+      "statement": [
+        "extended-riemann-hypothesis-number-fields",
+        "skos:related",
+        "ontomath-pro-e1543"
       ]
     }
   ]

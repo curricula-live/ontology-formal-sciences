@@ -1,5 +1,5 @@
 {
-  "decisions_sha256": "0bc37806d76c49f9823557fce9235778c75d1c1efe059b63fb423972e7d446f5",
+  "decisions_sha256": "5dc223ad4f073adb31b91e1b07753822cdd65e22bf94d329b6919a6ebe076544",
   "declarations": [
     {
       "fingerprint": "232a660cf8e71fbdbf3174ddfeae08fc328ed4086bc8964b0880c33b8fc62bc9",
@@ -1100,6 +1100,76 @@
       "source": "formal-conjectures",
       "statement": "ComplexityTheory.P ≠ ComplexityTheory.NP",
       "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/PvsNP.lean#L45"
+    },
+    {
+      "fingerprint": "f329bdf1d8213beb829386ad1ad05589344cd83853e3daa07adc0c69d22c1d01",
+      "kind": "theorem",
+      "module": "FormalConjectures.Millennium.RiemannHypothesis",
+      "name": "ERH.extended_riemann_hypothesis",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "∀ (K : Type u_1) [inst : Field K] [inst_1 : NumberField K], ERH.ExtendedRiemannHypothesis K",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Millennium/RiemannHypothesis.lean#L124"
+    },
+    {
+      "fingerprint": "51f09f205aadc026feae8a6c35fdbf23fd2b8fdf78a299332ffa61984f70f361",
+      "kind": "theorem",
+      "module": "FormalConjectures.Wikipedia.LinearArboricityConjecture",
+      "name": "LinearArboricityConjecture.linear_arboricity_conjecture",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "∀ {V : Type} [inst : Fintype V] (G : SimpleGraph V) [inst_1 : DecidableRel G.Adj],\n  LinearArboricityConjecture.linearArboricity G ≤ (G.maxDegree + 2) / 2",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/LinearArboricityConjecture.lean#L77"
+    },
+    {
+      "fingerprint": "d293df0be740f639834f5e231ea158afd8fd929765fd68cb745d522cf8164e7a",
+      "kind": "theorem",
+      "module": "FormalConjectures.Wikipedia.SquareRootSum",
+      "name": "PolyTime.isPolyTime_squareRootSum",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "ComplexityTheory.IsPolyTime (Function.uncurry PolyTime.squareRootSum)",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/SquareRootSum.lean#L65"
+    },
+    {
+      "fingerprint": "4b7ee8ab1712a693ec2dd889589340a36cb39f07699f5a111dba27758590f391",
+      "kind": "theorem",
+      "module": "FormalConjectures.Wikipedia.SquareRootSum",
+      "name": "PolyTime.isPolyTime_squareRootSumTwoSided",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "ComplexityTheory.IsPolyTime (Function.uncurry PolyTime.squareRootSumTwoSided)",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/SquareRootSum.lean#L85"
+    },
+    {
+      "fingerprint": "c1014eca7d9273f023eadbf7b567a08209adda9dace337673a5f6f1bac44166a",
+      "kind": "theorem",
+      "module": "FormalConjectures.Wikipedia.RamseyNumbers",
+      "name": "RamseyNumbers.ramsey_number_five_five",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "SimpleGraph.classicalRamsey 5 5 = RamseyNumbers.ramsey_number_five_five.answer",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/Wikipedia/RamseyNumbers.lean#L98"
+    },
+    {
+      "fingerprint": "70955dbbc9030a2b78a29a0bf636b384de5921948cc6a8b41bcf9b74c03798aa",
+      "kind": "theorem",
+      "module": "FormalConjectures.WrittenOnTheWallII.GraphConjecture199",
+      "name": "WrittenOnTheWallII.GraphConjecture199.conjecture199",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [Nontrivial α] (G : SimpleGraph α),\n  G.Connected → G.largestInducedTreeSize - 2 ≤ G.vertexConnectivity → ∃ a b p, p.IsHamiltonian",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/WrittenOnTheWallII/GraphConjecture199.lean#L51"
+    },
+    {
+      "fingerprint": "8364adf980b83674f02604330430cb447bed606baf172cb0fad99861ce221c1f",
+      "kind": "theorem",
+      "module": "FormalConjectures.WrittenOnTheWallII.GraphConjecture40",
+      "name": "WrittenOnTheWallII.GraphConjecture40.conjecture40",
+      "revision": "7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc",
+      "source": "formal-conjectures",
+      "statement": "∀ {α : Type u_1} [inst : Fintype α] [inst_1 : DecidableEq α] [Nontrivial α] (G : SimpleGraph α),\n  G.Connected → 1 < Fintype.card α → ⌈(↑G.pathCoverNumber + G.b + 1) / 2⌉ ≤ ↑G.largestInducedForestSize",
+      "url": "https://github.com/google-deepmind/formal-conjectures/blob/7efc6d1bc4e8a3ade51d63269ac108058fd6f3cc/FormalConjectures/WrittenOnTheWallII/GraphConjecture40.lean#L44"
     },
     {
       "fingerprint": "d6a27c8104f9b3640cdb892b69c42e23534f60abe7282ebcb54b2024fe911c4b",
@@ -2622,6 +2692,56 @@
       "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Basic.lean"
     },
     {
+      "fingerprint": "57bdf846dd8df2f7882bc4e1ecf5157502db90f1c884f8fefa2b630b4dfaea3f",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Hypercontractivity.Applications.KKL.Rounding",
+      "name": "BooleanAnalysis.Hypercontractivity.exists_boolean_junta_of_fourier_omission",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n),\n  BooleanAnalysis.isPmOne f →\n    ∀ (J : Finset (Fin n)),\n      ∃ h,\n        BooleanAnalysis.isPmOne h ∧\n          KKL.IsJunta h J ∧\n            BooleanAnalysis.ThresholdFunctions.disagreementProbability f h ≤\n              1 / 2 * ∑ S, if S ⊆ J then 0 else BooleanAnalysis.fourierCoeff f S ^ 2",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Hypercontractivity/Applications/KKL/Rounding.lean"
+    },
+    {
+      "fingerprint": "5d4274315b90a6255fa3b2a4ef345f9570b8b517e52bcef9aef55fdbebfe8a39",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Hypercontractivity.Applications.KKL",
+      "name": "BooleanAnalysis.Hypercontractivity.exists_influence_ge_kkl_bound",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n),\n  BooleanAnalysis.isPmOne f →\n    2 ≤ n →\n      ∃ i, BooleanAnalysis.Hypercontractivity.cubeVariance f * (Real.log ↑n / (30 * ↑n)) ≤ BooleanAnalysis.influence i f",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Hypercontractivity/Applications/KKL.lean"
+    },
+    {
+      "fingerprint": "beac16c96fb61d1bedd1d4b0c068dfb4aa14f15b950962e3da90c65005ec51cb",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Hypercontractivity.Applications.KKL.Junta",
+      "name": "BooleanAnalysis.Hypercontractivity.friedgut_junta",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∃ C,\n  0 < C ∧\n    ∀ (n : ℕ) (f : BooleanAnalysis.BooleanFunc n),\n      BooleanAnalysis.isPmOne f →\n        ∀ ε ∈ Set.Ioc 0 1,\n          ∃ J h,\n            ↑J.card ≤ Real.exp (C * BooleanAnalysis.totalInfluence f / ε) ∧\n              (∑ S,\n                    if S ⊆ J ∧ ↑S.card ≤ BooleanAnalysis.totalInfluence f / ε then 0\n                    else BooleanAnalysis.fourierCoeff f S ^ 2) ≤\n                  2 * ε ∧\n                BooleanAnalysis.isPmOne h ∧ KKL.IsJunta h J ∧ BooleanAnalysis.ThresholdFunctions.IsClose f h ε",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Hypercontractivity/Applications/KKL/Junta.lean"
+    },
+    {
+      "fingerprint": "8ab71e5b493789961ca08ed54f144014521600ac258dd84e6cc09d0cf996305b",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Hypercontractivity.Cube.General.Tensorization",
+      "name": "BooleanAnalysis.Hypercontractivity.noise_Lp_contraction_one_bit",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ (q : ℝ),\n  1 ≤ q →\n    ∀ (ρ : ℝ),\n      0 ≤ ρ →\n        ρ ≤ 1 →\n          ∀ (g : BooleanAnalysis.BooleanFunc 1),\n            (BooleanAnalysis.expect fun x => |BooleanAnalysis.noiseOp ρ g x| ^ q) ^ (1 / q) ≤\n              (BooleanAnalysis.expect fun x => |g x| ^ q) ^ (1 / q)",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Hypercontractivity/Cube/General/Tensorization.lean"
+    },
+    {
+      "fingerprint": "923773bb535d169b5dd58b1d95955b868ec0be91ec9024ece79497d0cc6d167a",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Hypercontractivity.Applications.Influence",
+      "name": "BooleanAnalysis.Hypercontractivity.stableInfluence_le",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n),\n  BooleanAnalysis.isPmOne f →\n    ∀ (i : Fin n), ∀ ρ ∈ Set.Icc 0 1, KKL.noisyInfluence ρ i f ≤ BooleanAnalysis.influence i f ^ (2 / (1 + ρ))",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Hypercontractivity/Applications/Influence.lean"
+    },
+    {
       "fingerprint": "98d255b74d9ba5a390807afe700192e4e5795419db2c9b70bea3bc29b641152d",
       "kind": "definition",
       "module": "TCSlib.BooleanAnalysis.Basic",
@@ -2669,6 +2789,16 @@
       "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
       "source": "tcslib",
       "statement": "ℕ → Type",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/DecisionTree.lean"
+    },
+    {
+      "fingerprint": "c81a4b9ed293e70d68aa55e6600c0378d8cd0d4b5e8ce0d0860d4080c0f2b3a0",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.DecisionTree",
+      "name": "DecisionTree.buildFull_depth",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : (Fin n → Bool) → Bool), ∀ k ≤ n, ∀ (acc : Fin n → Bool), (DecisionTree.buildFull f k acc).depth ≤ n - k",
       "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/DecisionTree.lean"
     },
     {
@@ -2870,6 +3000,26 @@
       "source": "tcslib",
       "statement": "{α : Type u_1} →\n  [inst : Fintype α] → [inst_1 : DecidableEq α] → [Field α] → {n : ℕ} → ErrorCorrectingCodes.Codeword n α → ℕ",
       "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/Basic.lean"
+    },
+    {
+      "fingerprint": "a10b48df508659d4a21a7c8f71b718e454c5d45ce031363dad8eeb5edd552f64",
+      "kind": "definition",
+      "module": "TCSlib.BooleanAnalysis.Hypercontractivity.Applications.KKL.Basic",
+      "name": "KKL.IsJunta",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "{n : ℕ} → BooleanAnalysis.BooleanFunc n → Finset (Fin n) → Prop",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Hypercontractivity/Applications/KKL/Basic.lean"
+    },
+    {
+      "fingerprint": "c1a6998344833e275ff033334b40a6e0fe80f3cc3baac042fae7232b9dfdd0c3",
+      "kind": "theorem",
+      "module": "TCSlib.BooleanAnalysis.Hypercontractivity.Applications.KKL.Elementary",
+      "name": "KKL.balanced_totalInfluence_ge_one",
+      "revision": "0fbb65f2072e5cea340e1f69e0bdcd57cd56945b",
+      "source": "tcslib",
+      "statement": "∀ {n : ℕ} (f : BooleanAnalysis.BooleanFunc n),\n  BooleanAnalysis.isPmOne f → BooleanAnalysis.expect f = 0 → 0 < n → BooleanAnalysis.totalInfluence f ≥ 1",
+      "url": "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/BooleanAnalysis/Hypercontractivity/Applications/KKL/Elementary.lean"
     },
     {
       "fingerprint": "ed5d98d4f44183c5fb7c722b480c226c0a691950e04c1224d6534f2911662b02",
@@ -3115,10 +3265,12 @@
   "generation": "d659555453df834d1220f69374e87e2d8840859ed6b6e177c71224c2de6cc04d",
   "supplemental_generations": [
     "0276872bf6c4beb6723669f2d403b88e2aa02b9bbef9f57292522084ed40846d",
+    "039fe5e7a362a8de58504873511eae7ec05512432616c40dfc87bc6c22e2ed19",
     "47423c182b0ed641a4ff8ccd49f9cee9f0310bc07a4972a23c20888ce8b306a3",
     "49bf4c1696aef0ab3061606254338ada77678482bc82c71dbfd824d9977c9492",
     "6512e8a346f91f7793cfb797471dd9ec344820bbfc492a829cd6079e4dd67406",
     "756e98a483bc378728e240ec2c7ad92e461dc3252e315f4e09316ab6aaaf0356",
+    "835d49c38950a44963bf5ec14c7aa9007c9a21b95da822df440fd8176d3817ef",
     "84a9f0ce0da356900c049666d36da6c356baecc7a7356e7edc655cea00911cc5",
     "8faf38c484097e3c487e1aab0c3d27378a67e8c898d98ae86d0e5064798f3d60",
     "bc98b2d191b1d7a47fd2341a9f0c896116211fd5f8de6915e00ff01f20327511",

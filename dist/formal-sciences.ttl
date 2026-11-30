@@ -215,6 +215,12 @@
 <https://curricula.live/id/formal-sciences/concept/bagging-resampled-ensemble> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/bagging-resampled-ensemble> <http://www.w3.org/2004/02/skos/core#prefLabel> "Bootstrap-aggregated predictor"@en .
 <https://curricula.live/id/formal-sciences/concept/bagging-resampled-ensemble> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/bootstrap-resampling> .
+<https://curricula.live/id/formal-sciences/concept/balanced-boolean-total-influence-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/balanced-boolean-total-influence-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> .
+<https://curricula.live/id/formal-sciences/concept/balanced-boolean-total-influence-bound> <http://www.w3.org/2004/02/skos/core#definition> "A mean-zero sign-valued function on a positive number of bits has total coordinate influence at least one."@en .
+<https://curricula.live/id/formal-sciences/concept/balanced-boolean-total-influence-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/balanced-boolean-total-influence-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Total influence lower bound for balanced Boolean functions"@en .
+<https://curricula.live/id/formal-sciences/concept/balanced-boolean-total-influence-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/base-semiring-algebra> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/base-semiring-algebra> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/linear-algebra> .
 <https://curricula.live/id/formal-sciences/concept/base-semiring-algebra> <http://www.w3.org/2004/02/skos/core#definition> "A semiring equipped with a base-semiring homomorphism whose image is central and whose multiplication induces scalar multiplication."@en .
@@ -434,6 +440,19 @@
 <https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <http://www.w3.org/2004/02/skos/core#prefLabel> "Coordinate influence on the Boolean cube"@en .
 <https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> <http://www.w3.org/2004/02/skos/core#definition> "A function on the cube is a junta on a coordinate set J if agreement of two inputs on J implies equality of their outputs."@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> <http://www.w3.org/2004/02/skos/core#prefLabel> "Junta on the Boolean cube"@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-kkl-influence-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-kkl-influence-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-kkl-influence-bound> <http://www.w3.org/2004/02/skos/core#definition> "For a sign-valued function on at least two bits, some coordinate has influence at least the variance of the function times log(n)/(30n)."@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-kkl-influence-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-kkl-influence-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "KKL lower bound on some coordinate influence"@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-kkl-influence-bound> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> .
+<https://curricula.live/id/formal-sciences/concept/boolean-cube-kkl-influence-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
 <https://curricula.live/id/formal-sciences/concept/boolean-double-negation-law> <http://www.w3.org/2004/02/skos/core#definition> "Applying Boolean negation twice returns the original truth value."@en .
@@ -496,6 +515,12 @@
 <https://curricula.live/id/formal-sciences/concept/boolean-satisfiability> <http://www.w3.org/2004/02/skos/core#prefLabel> "Boolean satisfiability"@en .
 <https://curricula.live/id/formal-sciences/concept/boolean-satisfiability> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/np-completeness> .
 <https://curricula.live/id/formal-sciences/concept/boolean-satisfiability> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/np-completeness> .
+<https://curricula.live/id/formal-sciences/concept/boolean-stable-influence-power-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/boolean-stable-influence-power-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-coordinate-influence> .
+<https://curricula.live/id/formal-sciences/concept/boolean-stable-influence-power-bound> <http://www.w3.org/2004/02/skos/core#definition> "For a sign-valued cube function and correlation ρ in [0,1], a coordinate's stable influence is bounded by its ordinary influence raised to 2/(1+ρ)."@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-stable-influence-power-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/boolean-stable-influence-power-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Power bound on stable coordinate influence"@en .
+<https://curricula.live/id/formal-sciences/concept/boolean-stable-influence-power-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/boolean-truth-value> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/boolean-truth-value> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/propositional-logic> .
 <https://curricula.live/id/formal-sciences/concept/boolean-truth-value> <http://www.w3.org/2004/02/skos/core#definition> "One of the two values true and false in Boolean semantics."@en .
@@ -1602,6 +1627,13 @@
 <https://curricula.live/id/formal-sciences/concept/extended-gcd-modular-inverse> <https://curricula.live/id/formal-sciences/vocab/invokesAlgorithm> <https://curricula.live/id/formal-sciences/concept/opencs-c41652> .
 <https://curricula.live/id/formal-sciences/concept/extended-gcd-modular-inverse> <https://curricula.live/id/formal-sciences/vocab/requiresAssumption> <https://curricula.live/id/formal-sciences/concept/coprime-residue-modulus> .
 <https://curricula.live/id/formal-sciences/concept/extended-gcd-modular-inverse> <https://curricula.live/id/formal-sciences/vocab/solves> <https://curricula.live/id/formal-sciences/concept/linear-congruence-inversion> .
+<https://curricula.live/id/formal-sciences/concept/extended-riemann-hypothesis-number-fields> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/extended-riemann-hypothesis-number-fields> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/number-theory> .
+<https://curricula.live/id/formal-sciences/concept/extended-riemann-hypothesis-number-fields> <http://www.w3.org/2004/02/skos/core#definition> "Whether the zeros of the Dedekind zeta function of each number field in the open critical strip all have real part one half."@en .
+<https://curricula.live/id/formal-sciences/concept/extended-riemann-hypothesis-number-fields> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/extended-riemann-hypothesis-number-fields> <http://www.w3.org/2004/02/skos/core#prefLabel> "Extended Riemann hypothesis for number fields"@en .
+<https://curricula.live/id/formal-sciences/concept/extended-riemann-hypothesis-number-fields> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e1543> .
+<https://curricula.live/id/formal-sciences/concept/extended-riemann-hypothesis-number-fields> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
 <https://curricula.live/id/formal-sciences/concept/factor-analysis> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/factor-analysis> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/multivariate-statistics> .
 <https://curricula.live/id/formal-sciences/concept/factor-analysis> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
@@ -1882,6 +1914,13 @@
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fourier–Motzkin elimination"@en .
 <https://curricula.live/id/formal-sciences/concept/fourier-motzkin-elimination> <https://curricula.live/id/formal-sciences/vocab/solves> <https://curricula.live/id/formal-sciences/concept/linear-rational-conjunction-feasibility> .
+<https://curricula.live/id/formal-sciences/concept/fourier-omission-junta-rounding> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/fourier-omission-junta-rounding> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> .
+<https://curricula.live/id/formal-sciences/concept/fourier-omission-junta-rounding> <http://www.w3.org/2004/02/skos/core#definition> "Every sign-valued cube function admits a sign-valued junta on a chosen coordinate set J whose disagreement probability is at most half the sum of squared Fourier coefficients on sets not contained in J."@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-omission-junta-rounding> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/fourier-omission-junta-rounding> <http://www.w3.org/2004/02/skos/core#prefLabel> "Boolean junta rounding by omitted Fourier weight"@en .
+<https://curricula.live/id/formal-sciences/concept/fourier-omission-junta-rounding> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> .
+<https://curricula.live/id/formal-sciences/concept/fourier-omission-junta-rounding> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2975> .
 <https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> <http://www.w3.org/2004/02/skos/core#definition> "The inner product of a real-valued Boolean-cube function with the Walsh character indexed by a subset of coordinates."@en .
@@ -1912,11 +1951,26 @@
 <https://curricula.live/id/formal-sciences/concept/free-variable> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/predicate-logic> .
 <https://curricula.live/id/formal-sciences/concept/free-variable> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/free-variable> <http://www.w3.org/2004/02/skos/core#prefLabel> "Free variable"@en .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <http://www.w3.org/2004/02/skos/core#definition> "For sign-valued cube functions and 0 < epsilon ≤ 1, a junta differs on probability at most epsilon and uses at most exp(C I/epsilon) coordinates, with I the total influence and C an absolute constant."@en .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Friedgut junta approximation"@en .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/boolean-cube-junta> .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/fourier-walsh-coefficient> .
+<https://curricula.live/id/formal-sciences/concept/friedgut-junta-approximation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/full-adder-circuit> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/full-adder-circuit> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-architecture> .
 <https://curricula.live/id/formal-sciences/concept/full-adder-circuit> <http://www.w3.org/2004/02/skos/core#definition> "A combinational circuit that adds two input bits and a carry-in bit, producing a sum bit and a carry-out bit."@en .
 <https://curricula.live/id/formal-sciences/concept/full-adder-circuit> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/full-adder-circuit> <http://www.w3.org/2004/02/skos/core#prefLabel> "Full-adder circuit"@en .
+<https://curricula.live/id/formal-sciences/concept/full-boolean-decision-tree-depth-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/full-boolean-decision-tree-depth-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/boolean-input-decision-tree> .
+<https://curricula.live/id/formal-sciences/concept/full-boolean-decision-tree-depth-bound> <http://www.w3.org/2004/02/skos/core#definition> "A full decision tree over n input bits started at level k ≤ n has depth at most n−k."@en .
+<https://curricula.live/id/formal-sciences/concept/full-boolean-decision-tree-depth-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/full-boolean-decision-tree-depth-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Depth bound for the full Boolean decision tree"@en .
+<https://curricula.live/id/formal-sciences/concept/full-boolean-decision-tree-depth-bound> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/boolean-function-decision-tree-complexity> .
+<https://curricula.live/id/formal-sciences/concept/full-boolean-decision-tree-depth-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/full-conditional-distribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/full-conditional-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/bayesian-statistics> .
 <https://curricula.live/id/formal-sciences/concept/full-conditional-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/conditional-distribution> .
@@ -2267,6 +2321,13 @@
 <https://curricula.live/id/formal-sciences/concept/indexed-min-priority-queue> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/indexed-min-priority-queue> <http://www.w3.org/2004/02/skos/core#prefLabel> "Indexed minimum priority queue"@en .
 <https://curricula.live/id/formal-sciences/concept/indexed-min-priority-queue> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/binary-heap> .
+<https://curricula.live/id/formal-sciences/concept/induced-tree-connectivity-hamiltonian-path-conjecture> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/induced-tree-connectivity-hamiltonian-path-conjecture> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/induced-tree-connectivity-hamiltonian-path-conjecture> <http://www.w3.org/2004/02/skos/core#definition> "For a connected nontrivial finite simple graph, does vertex connectivity at least the largest induced-tree order minus two imply existence of a Hamiltonian path?"@en .
+<https://curricula.live/id/formal-sciences/concept/induced-tree-connectivity-hamiltonian-path-conjecture> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/induced-tree-connectivity-hamiltonian-path-conjecture> <http://www.w3.org/2004/02/skos/core#prefLabel> "Induced tree size and Hamiltonian path conjecture"@en .
+<https://curricula.live/id/formal-sciences/concept/induced-tree-connectivity-hamiltonian-path-conjecture> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> .
+<https://curricula.live/id/formal-sciences/concept/induced-tree-connectivity-hamiltonian-path-conjecture> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
 <https://curricula.live/id/formal-sciences/concept/inductive-eliminator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/inductive-eliminator> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/inductive-type> .
 <https://curricula.live/id/formal-sciences/concept/inductive-eliminator> <http://www.w3.org/2004/02/skos/core#definition> "An operation defining a result on values of an inductive type by supplying a case for each constructor and recursion or induction hypotheses where provided."@en .
@@ -2552,6 +2613,12 @@
 <https://curricula.live/id/formal-sciences/concept/linear-algebra> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/linear-algebra> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/linear-algebra> <http://www.w3.org/2004/02/skos/core#prefLabel> "Linear algebra"@en .
+<https://curricula.live/id/formal-sciences/concept/linear-arboricity-conjecture> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/linear-arboricity-conjecture> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/linear-arboricity-conjecture> <http://www.w3.org/2004/02/skos/core#definition> "Whether every finite simple graph of maximum degree Δ can have its edges partitioned into at most ceiling((Δ+1)/2) linear forests."@en .
+<https://curricula.live/id/formal-sciences/concept/linear-arboricity-conjecture> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/linear-arboricity-conjecture> <http://www.w3.org/2004/02/skos/core#prefLabel> "Linear arboricity conjecture"@en .
+<https://curricula.live/id/formal-sciences/concept/linear-arboricity-conjecture> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
 <https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c35138> .
 <https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/2004/02/skos/core#definition> "For a linear code over a finite field with minimum distance d, every nonzero codeword has weight at least d and some codeword has weight exactly d."@en .
@@ -3946,6 +4013,12 @@
 <https://curricula.live/id/formal-sciences/concept/omega-regular-union-closure> <http://www.w3.org/2004/02/skos/core#prefLabel> "Union closure of omega-regular languages"@en .
 <https://curricula.live/id/formal-sciences/concept/omega-regular-union-closure> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/omega-regular-union-closure> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/omega-regular-language> .
+<https://curricula.live/id/formal-sciences/concept/one-bit-noise-lp-contraction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/one-bit-noise-lp-contraction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/real-valued-boolean-cube-function> .
+<https://curricula.live/id/formal-sciences/concept/one-bit-noise-lp-contraction> <http://www.w3.org/2004/02/skos/core#definition> "On a one-bit cube, noise averaging at correlation ρ in [0,1] does not increase the uniform Lp norm for p ≥ 1."@en .
+<https://curricula.live/id/formal-sciences/concept/one-bit-noise-lp-contraction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/one-bit-noise-lp-contraction> <http://www.w3.org/2004/02/skos/core#prefLabel> "One-bit noise operator Lp contraction"@en .
+<https://curricula.live/id/formal-sciences/concept/one-bit-noise-lp-contraction> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-consensus> .
 <https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/2004/02/skos/core#definition> "A one-fault-tolerant pseudo-consensus algorithm for at least two processes admits an execution with zero faulty processes in which no process terminates."@en .
@@ -11556,6 +11629,12 @@
 <https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <http://www.w3.org/2004/02/skos/core#prefLabel> "Preservation of partial recursive evaluation by translation to SKI"@en .
 <https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/path-cover-induced-forest-conjecture> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/path-cover-induced-forest-conjecture> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/path-cover-induced-forest-conjecture> <http://www.w3.org/2004/02/skos/core#definition> "For a nontrivial connected finite simple graph, is its largest induced forest at least the ceiling of half the sum of its path-cover number, largest induced bipartite subgraph order, and one?"@en .
+<https://curricula.live/id/formal-sciences/concept/path-cover-induced-forest-conjecture> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/path-cover-induced-forest-conjecture> <http://www.w3.org/2004/02/skos/core#prefLabel> "Path cover and induced forest size conjecture"@en .
+<https://curricula.live/id/formal-sciences/concept/path-cover-induced-forest-conjecture> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
 <https://curricula.live/id/formal-sciences/concept/path-graph-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/path-graph-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
 <https://curricula.live/id/formal-sciences/concept/path-graph-theory> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -11974,6 +12053,12 @@
 <https://curricula.live/id/formal-sciences/concept/raft-tla-specification> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/raft-tla-specification> <http://www.w3.org/2004/02/skos/core#prefLabel> "Raft TLA+ specification"@en .
 <https://curricula.live/id/formal-sciences/concept/raft-tla-specification> <https://curricula.live/id/formal-sciences/vocab/represents> <https://curricula.live/id/formal-sciences/concept/raft-consensus> .
+<https://curricula.live/id/formal-sciences/concept/ramsey-number-five-five-problem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ramsey-number-five-five-problem> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/ramsey-number-five-five-problem> <http://www.w3.org/2004/02/skos/core#definition> "Determine the least vertex count at which two-coloring the edges of a complete graph forces a monochromatic clique of size five."@en .
+<https://curricula.live/id/formal-sciences/concept/ramsey-number-five-five-problem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/ramsey-number-five-five-problem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Determining the Ramsey number R(5,5)"@en .
+<https://curricula.live/id/formal-sciences/concept/ramsey-number-five-five-problem> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
 <https://curricula.live/id/formal-sciences/concept/random-variable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/random-variable> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/probability-theory> .
 <https://curricula.live/id/formal-sciences/concept/random-variable> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
@@ -12694,6 +12779,13 @@
 <https://curricula.live/id/formal-sciences/concept/square-root-balanced-truncation> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/cholesky-factorization> .
 <https://curricula.live/id/formal-sciences/concept/square-root-balanced-truncation> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/mathmoddb-q6674141> .
 <https://curricula.live/id/formal-sciences/concept/square-root-balanced-truncation> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/singular-value-decomposition> .
+<https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computational-complexity-theory> .
+<https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#definition> "Can an exact comparison between the sum of square roots of a list of natural numbers and a natural-number threshold be decided in polynomial time?"@en .
+<https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#prefLabel> "Polynomial-time square-root sum question"@en .
+<https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/polynomial-time> .
+<https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
 <https://curricula.live/id/formal-sciences/concept/stable-infiniteness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/stable-infiniteness> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/satisfiability-modulo-theories> .
 <https://curricula.live/id/formal-sciences/concept/stable-infiniteness> <http://www.w3.org/2004/02/skos/core#definition> "Every satisfiable quantifier-free formula over the theory has an infinite model satisfying that theory."@en .
@@ -14443,6 +14535,13 @@
 <https://curricula.live/id/formal-sciences/concept/two-satisfiability> <http://www.w3.org/2004/02/skos/core#definition> "The decision problem of whether a conjunction of clauses with at most two literals per clause admits a satisfying assignment."@en .
 <https://curricula.live/id/formal-sciences/concept/two-satisfiability> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/two-satisfiability> <http://www.w3.org/2004/02/skos/core#prefLabel> "2-satisfiability"@en .
+<https://curricula.live/id/formal-sciences/concept/two-sided-square-root-sum-polynomial-time-question> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/two-sided-square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computational-complexity-theory> .
+<https://curricula.live/id/formal-sciences/concept/two-sided-square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#definition> "Can exact comparison of the sums of square roots of two lists of natural numbers be decided in polynomial time?"@en .
+<https://curricula.live/id/formal-sciences/concept/two-sided-square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/two-sided-square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#prefLabel> "Polynomial-time comparison of two square-root sums"@en .
+<https://curricula.live/id/formal-sciences/concept/two-sided-square-root-sum-polynomial-time-question> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/square-root-sum-polynomial-time-question> .
+<https://curricula.live/id/formal-sciences/concept/two-sided-square-root-sum-polynomial-time-question> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
 <https://curricula.live/id/formal-sciences/concept/two-way-automaton-complement-construction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/two-way-automaton-complement-construction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
 <https://curricula.live/id/formal-sciences/concept/two-way-automaton-complement-construction> <http://www.w3.org/2004/02/skos/core#definition> "Construction of a one-way nondeterministic automaton for checking rejection certificates of a two-way nondeterministic automaton."@en .
