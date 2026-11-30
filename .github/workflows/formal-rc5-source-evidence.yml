@@ -83,12 +83,17 @@ jobs:
           source = read(work / "source.json")["source"]
           marker = work / "raw" / source / "extraction.json"
           if profile == "rocq-pilot":
+              native = [r for path, _ in batches(marker, read(marker)) for r in rows(path)]
+              failures = [r for r in native if r["record_type"] == "declaration_failure"]
+              for failure in failures[:3]:
+                  print(encoded(failure))
+              if not any(r["record_type"] == "formal_declaration" for r in native):
+                  raise ValueError("Rocq native probes returned no declarations")
               selected = ("Undecidability.Synthetic.", "Undecidability.PCP.PCP", "Undecidability.TM.SBTM_undec")
               items = [{"source": source, "name": r["name"], "module": r["module"], "kind": r["kind"],
                         "statement": r["elaborated_type"], "fingerprint": digest_text(r["elaborated_type"]),
                         "verification": verify_status(r), "axioms": r["transitive_axioms"]}
-                       for path, _ in batches(marker, read(marker)) for r in rows(path)
-                       if r["record_type"] == "formal_declaration" and r["name"].startswith(selected)
+                       for r in native if r["record_type"] == "formal_declaration" and r["name"].startswith(selected)
                        and len(r["elaborated_type"]) <= 1100]
           else:
               items = [dict(row, source=source) for row in evidence(work, marker)["review"]]
