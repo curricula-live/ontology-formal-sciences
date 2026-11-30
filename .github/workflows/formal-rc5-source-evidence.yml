@@ -1,0 +1,102 @@
+name: Qualify preserved source batches and expose review evidence
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-rc5-source-evidence.yml'
+permissions:
+  contents: write
+jobs:
+  source:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [rocq-pilot, tcslib-computation]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Restore the raw profile without running a compiler
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE: ${{ matrix.profile }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline.common import read, write
+          from pipeline.formal import SOURCES
+          from pipeline.formal_offsite import DraftStore
+          from pipeline.formal_partitions import encoded
+          from pipeline.formal_restore_primary import restore_batches
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          profile = os.environ["PROFILE"]
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          filename = profile + "-native-extraction.json"
+          source = "rocq-undecidability" if profile == "rocq-pilot" else "tcslib"
+          expected = "efde7c2d47979bd25c467affece9b39fdb01ec78e90589c89cdc9eead707729d"
+          if profile == "rocq-pilot":
+              candidates = sorted(asset["name"].removesuffix("-" + filename)
+                                  for asset in store.assets().values()
+                                  if asset["name"].endswith("-" + filename))
+              if len(candidates) != 1:
+                  raise ValueError(f"Expected one pinned pilot manifest, found {len(candidates)}")
+              expected, = candidates
+          record_path = work / "native.json"
+          store.get(expected, filename, record_path)
+          record = read(record_path)
+          assert record["source"] == source
+          assert record["revision"] == read(SOURCES)["sources"][source]["revision"]
+          print(encoded({"filename": filename, "sha256": expected, "source": source}), flush=True)
+          dest = work / "raw" / source
+          dest.mkdir(parents=True)
+          restore_batches(store, dest, record)
+          write(work / "source.json", {"source": source})
+          PY
+      - name: Validate the corpus and retain reviewable signatures
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PROFILE: ${{ matrix.profile }}
+        run: |
+          python -m pipeline.formal_library build --raw "$RUNNER_TEMP/raw" --output "$RUNNER_TEMP/corpus"
+          python -m pipeline.formal_library check "$RUNNER_TEMP/corpus" | tee "$RUNNER_TEMP/$PROFILE-check.json"
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline.common import read, write
+          from pipeline.formal import digest_text
+          from pipeline.formal_expansion import evidence
+          from pipeline.formal_offsite import DraftStore
+          from pipeline.formal_partitions import batches, encoded, rows, verify_status
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          profile = os.environ["PROFILE"]
+          source = read(work / "source.json")["source"]
+          marker = work / "raw" / source / "extraction.json"
+          if profile == "rocq-pilot":
+              selected = ("Undecidability.Synthetic.", "Undecidability.PCP.PCP", "Undecidability.TM.SBTM_undec")
+              items = [{"source": source, "name": r["name"], "module": r["module"], "kind": r["kind"],
+                        "statement": r["elaborated_type"], "fingerprint": digest_text(r["elaborated_type"]),
+                        "verification": verify_status(r), "axioms": r["transitive_axioms"]}
+                       for path, _ in batches(marker, read(marker)) for r in rows(path)
+                       if r["record_type"] == "formal_declaration" and r["name"].startswith(selected)
+                       and len(r["elaborated_type"]) <= 1100]
+          else:
+              items = [dict(row, source=source) for row in evidence(work, marker)["review"]]
+          output = work / f"{profile}-typed-review.json"
+          write(output, items)
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          for path in (output, work / f"{profile}-check.json"):
+              print(encoded(store.put(path)))
+          for row in items:
+              print(encoded(row))
+          PY
