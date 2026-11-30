@@ -225,7 +225,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -304,7 +304,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -383,7 +383,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -557,6 +557,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.isUniversal_affine",
+            "identifier_or_digest": [
+              "7d8236881f175506ed98c5ba3dc1156bb1d2fdd66e78a774f916d87b262cd5bd"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/UniversalHashing.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/f3f0d80faba140098d41acb18449ad2b139b7f85129edd17c14777319f0f5cde",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The theorem covers scalar affine maps over a finite field and a pair of field elements for the seed."
+        ],
+        "subject": {
+          "definitions": [
+            "With both coefficients uniform over a finite field, the maps x ↦ ax + b form a universal hash family."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family",
+          "labels": [
+            "Universality of affine finite-field hashing"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/opencs-c40696"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.isUniversal_affine",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/lean-core/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Array.binSearchContains",
             "identifier_or_digest": [
               "6f26bec3eafc105a05f75502d19336af06e073e31aa101819e140da9f980af5b"
@@ -578,7 +657,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -657,7 +736,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -793,7 +872,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -872,7 +951,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1067,7 +1146,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1146,7 +1225,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1284,7 +1363,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1363,7 +1442,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1442,7 +1521,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1521,7 +1600,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1600,7 +1679,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1679,7 +1758,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1758,7 +1837,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1837,7 +1916,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1916,7 +1995,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -1995,7 +2074,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2074,7 +2153,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2153,7 +2232,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2232,7 +2311,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2311,7 +2390,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2390,7 +2469,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2469,7 +2548,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2548,7 +2627,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2627,7 +2706,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2706,7 +2785,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2785,7 +2864,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2864,7 +2943,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -2922,6 +3001,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.statDist_uniform_le_sqrt",
+            "identifier_or_digest": [
+              "bea422c2983209b9f044b8fd0048fb8ed85e0def615e14e61d26f7a218f0f322"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/StatisticalDistance.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/754b2c1e520ca5afb1b70e0902712cc0b0ddb489bed21aee6f3f5cb31a741317",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The result bounds the half-L1 distance using the squared mass sum on the original type."
+        ],
+        "subject": {
+          "definitions": [
+            "On a nonempty finite type of size n, statistical distance to uniform is at most one half times the square root of n times the collision probability minus one."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform",
+          "labels": [
+            "Collision-probability upper bound for distance to uniform"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.statDist_uniform_le_sqrt",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/CompactSpace",
             "identifier_or_digest": [
               "21527aaca99a5096348b3a9736eb9dbd45c713d4f062e60d028110f3f3061182"
@@ -2943,7 +3101,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3199,7 +3357,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3335,7 +3493,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3414,7 +3572,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3493,7 +3651,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3572,7 +3730,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3651,7 +3809,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3730,7 +3888,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -3914,6 +4072,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.hamming_ball%27_disjoint",
+            "identifier_or_digest": [
+              "8a9d95797c3fd2ca250cd3da496a70c5a7bb5d87a87ad2b4e78712f90977c517"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/HammingBound.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/fc678b9603a5828d8d5eee11b8cb7b0d022219fa95260a0defce953111839559",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The theorem explicitly requires membership, distinct centers and positive distance."
+        ],
+        "subject": {
+          "definitions": [
+            "If a code has positive minimum distance d, the Hamming balls of radius floor((d−1)/2) around distinct codewords are disjoint."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls",
+          "labels": [
+            "Disjoint decoding balls below half the code distance"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.hamming_ball%27_disjoint",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.hamming_ball_size_asymptotic_upper_bound",
+            "identifier_or_digest": [
+              "50211f03f1d736c76dad49a629f23fc330cad3fb7f706a0d5d9bccb70d37aae7"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/Entropy.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/08f82af5b106bc7291a17b42692193196dc23c5ba84d20f69c3fb8237bb76dbc",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The theorem gives the finite-length upper bound under the stated range, despite the source name."
+        ],
+        "subject": {
+          "definitions": [
+            "For q the size of a nontrivial finite field and 0 < p ≤ 1−1/q, a length-n Hamming ball of radius floor(np) has at most q to the power n times the q-ary entropy of p words."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume",
+          "labels": [
+            "Entropy upper bound for q-ary Hamming ball volume"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/hamming-ball-volume"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.hamming_ball_size_asymptotic_upper_bound",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword",
             "identifier_or_digest": [
               "1826bb35363753e6567aa3ae3da09427261b959178817a5a8689efde367f4aa6"
@@ -3935,7 +4251,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4014,7 +4330,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4093,7 +4409,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4151,6 +4467,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.FinDist",
+            "identifier_or_digest": [
+              "3fffe5e539a0883b496d31d67a99398f0282bdcac1f514c7b56d279f98a03b8c"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/FinDist.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/8661996f429ca2a5b06ba6ef012cfa4e82b97b65378106579c138963944ae2c9",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The native structure stores a probability mass function and the normalization and nonnegativity proofs."
+        ],
+        "subject": {
+          "definitions": [
+            "A probability distribution on a finite type, given by nonnegative real weights with total mass one."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution",
+          "labels": [
+            "Finite source distribution"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/information-theory"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Model"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Model"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.FinDist",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.exists_listDecodable_code",
+            "identifier_or_digest": [
+              "53ae7ab7df60a050299a2b8f7de54540a4b686f368ef2ad6ee1db2d4a563d2f8"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/ListDecoding.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/53c3b654dab8cb5c05173bec1866c092047057242e16034bc36316a75fb869b8",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The theorem uses a uniform ball-size upper bound V, 0 ≤ p ≤ 1 and 1 ≤ L < M ≤ qⁿ."
+        ],
+        "subject": {
+          "definitions": [
+            "If the counting upper bound on size-M codebooks with some radius-floor(pn) ball containing more than L words is smaller than the total number of such codebooks, a size-M code with at most L words in each such ball exists."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence",
+          "labels": [
+            "Finite counting bound for list-decodable codes"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/opencs-c18626"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.exists_listDecodable_code",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Language.IsRegular.iff_finite_monoid",
             "identifier_or_digest": [
               "4fc593bfe147753373ca9da393606a92ab546f505f7547a47f804eb1fc7d9d62"
@@ -4172,7 +4646,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4251,7 +4725,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4330,7 +4804,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4409,7 +4883,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4488,7 +4962,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4567,7 +5041,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4646,7 +5120,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4725,7 +5199,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4804,7 +5278,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4862,6 +5336,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.FinDist.IsFlatSource",
+            "identifier_or_digest": [
+              "270a659cbbd9541983ef95d748abe2d510e3f36a76eb684f6ed89901c16506cf"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/Entropy.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/d3290db101a8c0db69f0081f26315c45e9211b7dc31026f9ede764f66391ba10",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The compiled predicate gives the uniform distribution on the stated cardinality of support."
+        ],
+        "subject": {
+          "definitions": [
+            "A finite source with parameter k whose law is uniform on some support of size 2 to the power k."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/flat-information-source",
+          "labels": [
+            "Flat information source"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Model"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/flat-information-source",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Model"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.FinDist.IsFlatSource",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/BooleanAnalysis.fourierCoeff",
             "identifier_or_digest": [
               "98d255b74d9ba5a390807afe700192e4e5795419db2c9b70bea3bc29b641152d"
@@ -4883,7 +5436,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -4962,7 +5515,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5041,7 +5594,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5099,6 +5652,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.gv_bound",
+            "identifier_or_digest": [
+              "c51df3897312ab5f3244140fa0dd64c49a2900b86fc7bbc2a87ea42b9b496eed"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/GilbertVarshamov.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/48e7327193c6a0bf917cb95d9e0540255586a24921757c84dd1bfa1769dc79ec",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The statement counts the admissible matrices and concludes that at least one exists."
+        ],
+        "subject": {
+          "definitions": [
+            "For a field of size q and a generator matrix with n rows and k columns, the formal bound ensures a matrix mapping each nonzero message to weight at least d when k is at most n minus the ceiling base-q logarithm of the radius-(d−1) ball volume minus one, using natural-number subtraction."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound",
+          "labels": [
+            "Gilbert–Varshamov generator-matrix bound"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/opencs-c35138"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.gv_bound",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.hamming_ball_size",
+            "identifier_or_digest": [
+              "cfa34036ee4f5415cc2abf9272975944427ba6873953a95b00d43875e51531e2"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/HammingBound.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/59e157e872932c8961af8729a226735b3587fa54a1a63685a9a436174e61a4b4",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The exact volume holds for every center in the word space."
+        ],
+        "subject": {
+          "definitions": [
+            "For words of length n over a finite field of size q, a Hamming ball of radius ℓ has cardinality equal to the sum of binomial(n,i) times (q−1) to the power i for i from zero through ℓ."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/hamming-ball-volume",
+          "labels": [
+            "Volume of a q-ary Hamming ball"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/hamming-ball-volume",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.hamming_ball_size",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.hamming_bound",
             "identifier_or_digest": [
               "4b14e94e0561f6fc05d67b5d712a91cbd805176e0920ea6136ff78a9f6761210"
@@ -5120,7 +5831,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5199,7 +5910,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5278,7 +5989,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5357,7 +6068,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5436,7 +6147,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5515,7 +6226,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5594,7 +6305,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5673,7 +6384,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5752,7 +6463,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -5831,7 +6542,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6028,7 +6739,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6107,7 +6818,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6186,7 +6897,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6265,7 +6976,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6344,7 +7055,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6423,7 +7134,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6502,7 +7213,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6560,6 +7271,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.leftover_hash",
+            "identifier_or_digest": [
+              "68d0daf761fc4b59eb96a4aae414530bfaed0885e06a4add890008471ac680ff"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/LeftoverHash.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/926d47ddf6f40e1eeaa90be6b6cfaf514bafeba9863553e9440d1787488a466d",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The native result bounds the joint law, with nonempty seed and output types."
+        ],
+        "subject": {
+          "definitions": [
+            "For a universal hash family into a finite output type B and a source of min-entropy at least k, the seed–output pair has statistical distance at most one half times the square root of |B| times 2 raised to −k from uniform."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma",
+          "labels": [
+            "Leftover hash lemma for finite sources"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/opencs-c40696"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.leftover_hash",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.Linear_Code_dist_eq_min_weight",
+            "identifier_or_digest": [
+              "4961684fd972a04d16d6b103bdd7e27e3c8615385418da920bbd28e416f7e2b8"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/ErrorCorrectingCodes/LinearCodes.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/a76016525db39257f7a920a83a4be9b1a629f8eedbad525ea7701c3d01465d74",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The quantified lower bound and exact attainment depend on the native code-distance predicate."
+        ],
+        "subject": {
+          "definitions": [
+            "For a linear code over a finite field with minimum distance d, every nonzero codeword has weight at least d and some codeword has weight exactly d."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight",
+          "labels": [
+            "Linear code minimum distance equals minimum nonzero weight"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/opencs-c35138"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Result"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Result"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/ErrorCorrectingCodes.Codeword.Linear_Code_dist_eq_min_weight",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/LinearIndependent",
             "identifier_or_digest": [
               "4c67d1a9afc19104b85502375794e21da0c0c92bf7248239f5096ed2d9f8cefa"
@@ -6581,7 +7450,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6660,7 +7529,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6739,7 +7608,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6818,7 +7687,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6897,7 +7766,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -6976,7 +7845,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7055,7 +7924,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7134,7 +8003,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7192,6 +8061,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.FinDist.HasMinEntropy",
+            "identifier_or_digest": [
+              "30ed418039ea82e0a2417c24d667f77947ce939ac26987c3e606323538af56a3"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/FinDist.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/85e492b63f9aaaa61d9cfdf3cb65338d5f83df58909690a56c4fd3993e235f26",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The predicate expresses a threshold on every outcome rather than storing a numerical entropy."
+        ],
+        "subject": {
+          "definitions": [
+            "A finite source has min-entropy at least k when each outcome has probability at most 2 raised to the power −k."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/min-entropy-threshold",
+          "labels": [
+            "Min-entropy threshold of a finite source"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Property"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/min-entropy-threshold",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Property"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.FinDist.HasMinEntropy",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/lean-std/revision/611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9/declaration/Std.Do.Triple",
             "identifier_or_digest": [
               "332f63c722c86f90655096d09d22016095e491da21cb37c66129df3660ebbf91"
@@ -7213,7 +8161,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7292,7 +8240,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7371,7 +8319,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7507,7 +8455,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7586,7 +8534,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7665,7 +8613,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7744,7 +8692,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7880,7 +8828,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -7959,7 +8907,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8038,7 +8986,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8117,7 +9065,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8196,7 +9144,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8275,7 +9223,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8594,7 +9542,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8673,7 +9621,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8752,7 +9700,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8831,7 +9779,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8910,7 +9858,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -8989,7 +9937,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9068,7 +10016,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9147,7 +10095,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9342,7 +10290,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9478,7 +10426,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9557,7 +10505,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9636,7 +10584,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9715,7 +10663,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9794,7 +10742,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9873,7 +10821,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -9952,7 +10900,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10031,7 +10979,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10110,7 +11058,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10189,7 +11137,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10268,7 +11216,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10347,7 +11295,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10426,7 +11374,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10505,7 +11453,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10563,6 +11511,85 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.hashPair",
+            "identifier_or_digest": [
+              "14caefa039fbce8de993cc44621a034ea752b014b59bea8daa823c1c86b3a186"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/LeftoverHash.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/da2271c6a4805424c5de408182ea2c313aa3637a18a67553c6cb362cd86cc08d",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The construction maps the product of the uniform seed and input laws into the seed–output space."
+        ],
+        "subject": {
+          "definitions": [
+            "The joint law of a uniform seed and the value obtained by applying the corresponding hash function to an independent finite source sample."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution",
+          "labels": [
+            "Joint distribution of hash seed and output"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/opencs-c40696"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Model"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Model"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.hashPair",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/mathlib4/revision/fc4f59e577feb1a4956671bc04ac18aaaf8cd842/declaration/Semigroup",
             "identifier_or_digest": [
               "722fc93c8b66874d34ab021bf1532aa24eca87c9bb32a742da9b7fdb72ec734d"
@@ -10584,7 +11611,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10663,7 +11690,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10742,7 +11769,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10821,7 +11848,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10900,7 +11927,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -10979,7 +12006,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11058,7 +12085,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11137,7 +12164,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11216,7 +12243,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11295,7 +12322,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11374,7 +12401,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11453,7 +12480,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11532,7 +12559,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11611,7 +12638,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11690,7 +12717,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11769,7 +12796,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -11848,7 +12875,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/logic/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12043,7 +13070,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12122,7 +13149,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12201,7 +13228,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12259,6 +13286,164 @@
               "Lean declaration at pinned revision"
             ],
             "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.EpsClose",
+            "identifier_or_digest": [
+              "49cb82b49e6a1f4ebfeb061188f3febffc1b58e97eb84ab6e37c22c5424e3cf6"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/Extractors.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/6a878ed91c7c3b1ab1d7ac329823447ee2f74e107e03fe94f443af8d729bb3af",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The compiled predicate ranges over Boolean tests on the common domain."
+        ],
+        "subject": {
+          "definitions": [
+            "Two finite distributions are epsilon-close if the absolute difference between the expectations of every Boolean-valued test is at most epsilon."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources",
+          "labels": [
+            "Test-based statistical closeness of finite sources"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Property"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Property"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.EpsClose",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.statDist",
+            "identifier_or_digest": [
+              "4442f3511980f63ed9c74200365b66db8059d6c50ba6e160a2d7f141d244625e"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [
+              "https://github.com/Shilun-Allan-Li/tcslib/blob/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/TCSlib/InformationTheory/StatisticalDistance.lean"
+            ],
+            "source_resource": [
+              "https://curricula.live/id/formal-sciences/source/tcslib"
+            ]
+          },
+          {
+            "evidence_type": [],
+            "extraction_level": [],
+            "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
+            "identifier_or_digest": [
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
+            ],
+            "native_terms": {
+              "22-rdf-syntax-ns#object": [],
+              "22-rdf-syntax-ns#predicate": [],
+              "22-rdf-syntax-ns#subject": []
+            },
+            "source_link": [],
+            "source_resource": []
+          }
+        ],
+        "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+        "id": "https://curricula.live/id/formal-sciences/assertion/af46bf71ec1241889bdaa7a163185a3d1df533a0dbad5164a390dee18314dcd7",
+        "previous_interpretations": [],
+        "review_scopes": [
+          "The definition is the half-L1 distance of the two mass functions."
+        ],
+        "subject": {
+          "definitions": [
+            "The sum of the absolute differences of the probability masses, divided by two, for distributions on the same finite type."
+          ],
+          "iri": "https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources",
+          "labels": [
+            "Statistical distance of finite sources"
+          ],
+          "parents": [
+            "https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution"
+          ],
+          "roles": [
+            "https://curricula.live/id/formal-sciences/vocab/Formalism"
+          ],
+          "scheme": "computer-science"
+        },
+        "triple": [
+          "https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources",
+          "https://curricula.live/id/formal-sciences/vocab/hasScientificRole",
+          "https://curricula.live/id/formal-sciences/vocab/Formalism"
+        ],
+        "witnesses": [
+          "https://curricula.live/id/formal-sciences/formal/tcslib/revision/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/declaration/TCSlib.InformationTheory.statDist",
+          "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json"
+        ]
+      },
+      {
+        "assessment": {
+          "correction_or_followup": null,
+          "evidence_checked": [],
+          "reason": null,
+          "reviewer": null,
+          "verdict": "unassessed"
+        },
+        "citations": [],
+        "evidence": [
+          {
+            "evidence_type": [
+              "Lean declaration at pinned revision"
+            ],
+            "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.LambdaCalculus.LocallyNameless.Stlc.FullBeta.preservation",
             "identifier_or_digest": [
               "906e58acf9d09a42f31d900a17a3fa3397292aa9153b2bd7fc871e858d6f2107"
@@ -12280,7 +13465,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12359,7 +13544,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12438,7 +13623,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12517,7 +13702,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12596,7 +13781,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12675,7 +13860,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12754,7 +13939,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12833,7 +14018,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12912,7 +14097,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -12991,7 +14176,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13070,7 +14255,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13149,7 +14334,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13228,7 +14413,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13307,7 +14492,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13386,7 +14571,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13465,7 +14650,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13544,7 +14729,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13623,7 +14808,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13702,7 +14887,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/mathematics/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13781,7 +14966,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13860,7 +15045,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -13939,7 +15124,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -14018,7 +15203,7 @@
             "extraction_level": [],
             "id": "https://curricula.live/id/formal-sciences/module/computer-science/formal/semantic-expansion.json",
             "identifier_or_digest": [
-              "a610aa86d87207fd339a12c02c19a152ca13521cae98c8f00cafd43821f19a49"
+              "460260d4b147a1c89b47a49b6e67bb29ecaebca7075ceff7dc3c5e1291ddc22d"
             ],
             "native_terms": {
               "22-rdf-syntax-ns#object": [],
@@ -14065,7 +15250,7 @@
     "scientific_statements_without_citation": []
   },
   "evidence_note": "A stored rationale records the producer judgment. Compare RDF terms, source snapshot and actual scientific scope before completing an assessment.",
-  "manifest_sha256": "2428a6e5c7b498f329f72f3a7baf77539e893f610a359da7b4c20c4d655d8e6a",
+  "manifest_sha256": "8db2f21f7988c370295f00141c56f627f14c587542a8221984b1cfce8e8d4630",
   "method": "Largest-remainder allocation proportional to stratum size, followed by hash ranking without replacement. Zero allocations are recorded. Census and targeted cases are separate and cannot estimate an overall error rate.",
   "representative": {
     "alignments": {
@@ -14624,7 +15809,7 @@
       ]
     },
     "concepts": {
-      "population": 3122,
+      "population": 3137,
       "sample": [
         {
           "assessment": {
@@ -15649,7 +16834,7 @@
       ],
       "strata": [
         {
-          "population": 339,
+          "population": 354,
           "selected": 4,
           "stratum": [
             "computer-science",
@@ -15763,7 +16948,7 @@
       ]
     },
     "scientific_relations": {
-      "population": 775,
+      "population": 781,
       "sample": [
         {
           "assessment": {
@@ -16015,6 +17200,91 @@
           ],
           "witnesses": [
             "https://curricula.live/id/formal-sciences/formal/batteries/revision/b4b25a3886a16daacaf6615c2eea7170a6e8f458/declaration/Array.heapSort_sorted"
+          ]
+        },
+        {
+          "assessment": {
+            "correction_or_followup": null,
+            "evidence_checked": [],
+            "reason": null,
+            "reviewer": null,
+            "verdict": "unassessed"
+          },
+          "citations": [
+            "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+          ],
+          "evidence": [
+            {
+              "evidence_type": [
+                "Lean declaration at pinned revision"
+              ],
+              "extraction_level": [],
+              "id": "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.%CF%89Language.IsRegular.inf",
+              "identifier_or_digest": [
+                "85fe2f0bcff9d2bb411e3b50c3f2dd1a3262a83622689f637c0cc9a1944a91c1"
+              ],
+              "native_terms": {
+                "22-rdf-syntax-ns#object": [],
+                "22-rdf-syntax-ns#predicate": [],
+                "22-rdf-syntax-ns#subject": []
+              },
+              "source_link": [
+                "https://github.com/leanprover/cslib/blob/22b39634cb3dc80d829683ad1f65c5680b722309/Cslib/Computability/Languages/OmegaRegularLanguage.lean"
+              ],
+              "source_resource": [
+                "https://curricula.live/id/formal-sciences/source/cslib"
+              ]
+            }
+          ],
+          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
+          "id": "https://curricula.live/id/formal-sciences/assertion/a6e004b892b511b9f021b606c0c999f0f78398e5b9fcd4fd6da72a72e6cc23a3",
+          "object": {
+            "definitions": [
+              "An infinite-word language accepted by a nondeterministic Büchi automaton with a finite state set."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/omega-regular-language",
+            "labels": [
+              "Omega-regular language"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/automata-theory"
+            ],
+            "roles": [
+              "https://curricula.live/id/formal-sciences/vocab/Property"
+            ],
+            "scheme": "computer-science"
+          },
+          "previous_interpretations": [],
+          "review_scopes": [
+            "Both input languages must satisfy omega-regularity for the intersection guarantee."
+          ],
+          "stratum": [
+            "computer-science",
+            "formal-results-and-conditions"
+          ],
+          "subject": {
+            "definitions": [
+              "The intersection of two omega-regular languages is omega-regular."
+            ],
+            "iri": "https://curricula.live/id/formal-sciences/concept/omega-regular-intersection-closure",
+            "labels": [
+              "Intersection closure of omega-regular languages"
+            ],
+            "parents": [
+              "https://curricula.live/id/formal-sciences/concept/automata-theory"
+            ],
+            "roles": [
+              "https://curricula.live/id/formal-sciences/vocab/Result"
+            ],
+            "scheme": "computer-science"
+          },
+          "triple": [
+            "https://curricula.live/id/formal-sciences/concept/omega-regular-intersection-closure",
+            "https://curricula.live/id/formal-sciences/vocab/requiresPremise",
+            "https://curricula.live/id/formal-sciences/concept/omega-regular-language"
+          ],
+          "witnesses": [
+            "https://curricula.live/id/formal-sciences/formal/cslib/revision/22b39634cb3dc80d829683ad1f65c5680b722309/declaration/Cslib.%CF%89Language.IsRegular.inf"
           ]
         },
         {
@@ -17158,83 +18428,6 @@
           ],
           "witnesses": [
             "https://curricula.live/id/formal-sciences/relation-evidence/primary-passage/3fdd23d454df99a4b292a1ee93cd8674d14e35dae01c71cb5b946e03c25aedde"
-          ]
-        },
-        {
-          "assessment": {
-            "correction_or_followup": null,
-            "evidence_checked": [],
-            "reason": null,
-            "reviewer": null,
-            "verdict": "unassessed"
-          },
-          "citations": [
-            "https://algs4.cs.princeton.edu/44sp/"
-          ],
-          "evidence": [
-            {
-              "evidence_type": [],
-              "extraction_level": [],
-              "id": "https://curricula.live/id/formal-sciences/module/computer-science/links/scientific-methods.ttl",
-              "identifier_or_digest": [
-                "01023717bf64915609a9ad718fdd4bfa745710d374d901be4f25b2e07a9778b7"
-              ],
-              "native_terms": {
-                "22-rdf-syntax-ns#object": [],
-                "22-rdf-syntax-ns#predicate": [],
-                "22-rdf-syntax-ns#subject": []
-              },
-              "source_link": [],
-              "source_resource": []
-            }
-          ],
-          "graph": "https://curricula.live/id/formal-sciences/graph/asserted",
-          "id": "https://curricula.live/id/formal-sciences/assertion/368c96f603cc53ea81b51e1d7b720c6f3759acec95a26ee53dab580aa5de4679",
-          "object": {
-            "definitions": [
-              "A shortest-path update that compares the current distance estimate with the estimate obtained by extending a path across one edge."
-            ],
-            "iri": "https://curricula.live/id/formal-sciences/concept/edge-relaxation",
-            "labels": [
-              "Edge relaxation"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/algorithms"
-            ],
-            "roles": [],
-            "scheme": "computer-science"
-          },
-          "previous_interpretations": [],
-          "review_scopes": [],
-          "stratum": [
-            "computer-science",
-            "methods-and-dependencies"
-          ],
-          "subject": {
-            "definitions": [
-              "A shortest-path algorithm that repeatedly settles an unsettled vertex of minimum tentative distance. Its standard correctness guarantee assumes nonnegative edge weights."
-            ],
-            "iri": "https://curricula.live/id/formal-sciences/concept/dijkstra-s-algorithm",
-            "labels": [
-              "Dijkstra's algorithm"
-            ],
-            "parents": [
-              "https://curricula.live/id/formal-sciences/concept/algorithms",
-              "https://curricula.live/id/formal-sciences/concept/graph-algorithm"
-            ],
-            "roles": [
-              "https://curricula.live/id/formal-sciences/vocab/Algorithm",
-              "https://curricula.live/id/formal-sciences/vocab/Method"
-            ],
-            "scheme": "computer-science"
-          },
-          "triple": [
-            "https://curricula.live/id/formal-sciences/concept/dijkstra-s-algorithm",
-            "https://curricula.live/id/formal-sciences/vocab/uses",
-            "https://curricula.live/id/formal-sciences/concept/edge-relaxation"
-          ],
-          "witnesses": [
-            "https://curricula.live/id/formal-sciences/module/computer-science/links/scientific-methods.ttl"
           ]
         },
         {
@@ -19560,8 +20753,8 @@
       ],
       "strata": [
         {
-          "population": 56,
-          "selected": 3,
+          "population": 62,
+          "selected": 4,
           "stratum": [
             "computer-science",
             "formal-results-and-conditions"
@@ -19569,7 +20762,7 @@
         },
         {
           "population": 237,
-          "selected": 15,
+          "selected": 14,
           "stratum": [
             "computer-science",
             "methods-and-dependencies"

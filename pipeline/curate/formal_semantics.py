@@ -28,6 +28,15 @@ def decision_references(ledger):
             for row in ledger[section]}
 
 
+def source_location(pin, source, revision, module):
+    if pin["system"] == "Rocq":
+        relative = "theories/" + module.removeprefix("Undecidability.").replace(".", "/") + ".v"
+    else:
+        prefix = "src/" if source in {"lean-core", "lean-std"} else ""
+        relative = pin.get("source_file", prefix + module.replace(".", "/") + ".lean")
+    return f"{pin['repository']}/blob/{revision}/{relative}"
+
+
 def seal(corpus, destination=EVIDENCE, supplements=()):
     from pipeline.formal_partitions import generation_path
 
@@ -51,11 +60,9 @@ def seal(corpus, destination=EVIDENCE, supplements=()):
             if len(records) != 1:
                 raise ValueError(f"Conflicting pinned catalogs for {source}/{name}")
             module, kind, statement, fingerprint = records.pop()
-            prefix = "src/" if source in {"lean-core", "lean-std"} else ""
-            relative = pin.get("source_file", prefix + module.replace(".", "/") + ".lean")
             declarations.append(dict(source=source, revision=revision, name=name, module=module,
                                      kind=kind, statement=statement, fingerprint=fingerprint,
-                                     url=f"{pin['repository']}/blob/{revision}/{relative}"))
+                                     url=source_location(pin, source, revision, module)))
     write(destination, {"generation": generation.name, "supplemental_generations": [p.name for p in extra],
                         "decisions_sha256": checksum(DECISIONS),
                         "declarations": declarations})
@@ -98,12 +105,12 @@ def formal_alignments():
         }
 
 
-def witness(provenance, row):
+def witness(provenance, row, systems):
     identifier = URIRef(revision_id(row["source"], row["revision"], row["name"]))
     provenance.add((identifier, RDF.type, PROV.Entity))
     provenance.add((identifier, PROV.hadPrimarySource, URIRef(row["url"])))
     provenance.add((identifier, DCTERMS.isPartOf, URIRef(BASE + "source/" + row["source"])))
-    system = "Metamath" if row["source"] == "metamath-set-mm" else "Lean"
+    system = systems[row["source"]]
     provenance.add((identifier, DCTERMS.type, Literal(f"{system} declaration at pinned revision")))
     provenance.add((identifier, DCTERMS.identifier, Literal(row["fingerprint"])))
     return identifier
@@ -111,6 +118,7 @@ def witness(provenance, row):
 
 def apply(graph, provenance):
     ledger, evidence = load()
+    systems = {source: pin["system"].removesuffix(" 4") for source, pin in read(SOURCES)["sources"].items()}
     alignments = list(formal_alignments())
     roles, disciplines = [], Counter()
     labels = {label_key(label) for predicate in (SKOS.prefLabel, SKOS.altLabel)
@@ -134,7 +142,7 @@ def apply(graph, provenance):
         provenance.add((module, RDF.type, PROV.Entity))
         provenance.add((module, DCTERMS.identifier, Literal(checksum(DECISIONS))))
         provenance.add((subject, PROV.wasDerivedFrom, module))
-        provenance.add((subject, PROV.wasDerivedFrom, witness(provenance, evidence[tuple(row["ref"])])))
+        provenance.add((subject, PROV.wasDerivedFrom, witness(provenance, evidence[tuple(row["ref"])], systems)))
         roles.append({"subject": row["id"], "roles": [row["role"]], "definition": row["definition"],
                       "rationale": row["rationale"]})
         disciplines[row["domain"]] += 1
@@ -147,7 +155,7 @@ def apply(graph, provenance):
         graph.add(triple)
         statement = archive(provenance, triple)
         source = evidence[tuple(row["ref"])]
-        provenance.add((statement, PROV.wasDerivedFrom, witness(provenance, source)))
+        provenance.add((statement, PROV.wasDerivedFrom, witness(provenance, source, systems)))
         provenance.add((statement, DCTERMS.source, URIRef(source["url"])))
         provenance.add((statement, DCTERMS.description, Literal(row["scope"], lang="en")))
     active = {row["id"] for row in ledger["concepts"]}

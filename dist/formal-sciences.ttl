@@ -106,6 +106,12 @@
 <https://curricula.live/id/formal-sciences/concept/affine-space> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/geometry> .
 <https://curricula.live/id/formal-sciences/concept/affine-space> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/affine-space> <http://www.w3.org/2004/02/skos/core#prefLabel> "Affine space"@en .
+<https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c40696> .
+<https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family> <http://www.w3.org/2004/02/skos/core#definition> "With both coefficients uniform over a finite field, the maps x ↦ ax + b form a universal hash family."@en .
+<https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family> <http://www.w3.org/2004/02/skos/core#prefLabel> "Universality of affine finite-field hashing"@en .
+<https://curricula.live/id/formal-sciences/concept/affine-universal-hash-family> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/agglomerative-linkage> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/agglomerative-linkage> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/machine-learning> .
 <https://curricula.live/id/formal-sciences/concept/agglomerative-linkage> <http://www.w3.org/2004/02/skos/core#definition> "A rule giving the dissimilarity between two clusters during bottom-up hierarchical clustering."@en .
@@ -716,6 +722,12 @@
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <http://www.w3.org/2004/02/skos/core#prefLabel> "Coinduction"@en .
 <https://curricula.live/id/formal-sciences/concept/coinduction> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/greatest-fixed-point> .
+<https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> .
+<https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform> <http://www.w3.org/2004/02/skos/core#definition> "On a nonempty finite type of size n, statistical distance to uniform is at most one half times the square root of n times the collision probability minus one."@en .
+<https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform> <http://www.w3.org/2004/02/skos/core#prefLabel> "Collision-probability upper bound for distance to uniform"@en .
+<https://curricula.live/id/formal-sciences/concept/collision-probability-distance-to-uniform> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/combinatorics> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/combinatorics> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/combinatorics> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -1317,6 +1329,13 @@
 <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> <http://www.w3.org/2004/02/skos/core#prefLabel> "Discrete mathematics"@en .
+<https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> .
+<https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> <http://www.w3.org/2004/02/skos/core#definition> "If a code has positive minimum distance d, the Hamming balls of radius floor((d−1)/2) around distinct codewords are disjoint."@en .
+<https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> <http://www.w3.org/2004/02/skos/core#prefLabel> "Disjoint decoding balls below half the code distance"@en .
+<https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> .
 <https://curricula.live/id/formal-sciences/concept/disjoint-set-data-structure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/disjoint-set-data-structure> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/data-structures> .
 <https://curricula.live/id/formal-sciences/concept/disjoint-set-data-structure> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -1435,6 +1454,12 @@
 <https://curricula.live/id/formal-sciences/concept/entropy-coding> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/entropy-coding> <http://www.w3.org/2004/02/skos/core#prefLabel> "Entropy coding"@en .
 <https://curricula.live/id/formal-sciences/concept/entropy-coding> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/shannon-entropy> .
+<https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> .
+<https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#definition> "For q the size of a nontrivial finite field and 0 < p ≤ 1−1/q, a length-n Hamming ball of radius floor(np) has at most q to the power n times the q-ary entropy of p words."@en .
+<https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#prefLabel> "Entropy upper bound for q-ary Hamming ball volume"@en .
+<https://curricula.live/id/formal-sciences/concept/entropy-upper-bound-for-hamming-ball-volume> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/2004/02/skos/core#altLabel> "Epsilon-NFA"@en .
 <https://curricula.live/id/formal-sciences/concept/epsilon-nondeterministic-automaton> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c30272> .
@@ -1597,6 +1622,19 @@
 <https://curricula.live/id/formal-sciences/concept/finite-field> <http://www.w3.org/2004/02/skos/core#definition> "A field with finitely many elements, necessarily a prime-power number of elements."@en .
 <https://curricula.live/id/formal-sciences/concept/finite-field> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/finite-field> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite field"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/information-theory> .
+<https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> <http://www.w3.org/2004/02/skos/core#definition> "A probability distribution on a finite type, given by nonnegative real weights with total mass one."@en .
+<https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite source distribution"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
+<https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
+<https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence> <http://www.w3.org/2004/02/skos/core#definition> "If the counting upper bound on size-M codebooks with some radius-floor(pn) ball containing more than L words is smaller than the total number of such codebooks, a size-M code with at most L words in each such ball exists."@en .
+<https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence> <http://www.w3.org/2004/02/skos/core#prefLabel> "Finite counting bound for list-decodable codes"@en .
+<https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> .
+<https://curricula.live/id/formal-sciences/concept/finite-list-decodable-code-existence> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/finite-monoid-recognition-theorem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/finite-monoid-recognition-theorem> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
 <https://curricula.live/id/formal-sciences/concept/finite-monoid-recognition-theorem> <http://www.w3.org/2004/02/skos/core#definition> "A finite-word language is regular exactly when it is the inverse image of a subset under a homomorphism into a finite monoid."@en .
@@ -1736,6 +1774,13 @@
 <https://curricula.live/id/formal-sciences/concept/fixed-point> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematical-analysis> .
 <https://curricula.live/id/formal-sciences/concept/fixed-point> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/fixed-point> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fixed point (mathematics)"@en .
+<https://curricula.live/id/formal-sciences/concept/flat-information-source> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/flat-information-source> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> .
+<https://curricula.live/id/formal-sciences/concept/flat-information-source> <http://www.w3.org/2004/02/skos/core#definition> "A finite source with parameter k whose law is uniform on some support of size 2 to the power k."@en .
+<https://curricula.live/id/formal-sciences/concept/flat-information-source> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/flat-information-source> <http://www.w3.org/2004/02/skos/core#prefLabel> "Flat information source"@en .
+<https://curricula.live/id/formal-sciences/concept/flat-information-source> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> .
+<https://curricula.live/id/formal-sciences/concept/flat-information-source> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
 <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/numerical-analysis> .
 <https://curricula.live/id/formal-sciences/concept/floor-unit-interval> <http://www.w3.org/2004/02/skos/core#definition> "For real x, the floor of x is at most x and x is strictly below floor(x)+1."@en .
@@ -1895,6 +1940,13 @@
 <https://curricula.live/id/formal-sciences/concept/gibbs-sampling> <http://www.w3.org/2004/02/skos/core#prefLabel> "Gibbs sampling"@en .
 <https://curricula.live/id/formal-sciences/concept/gibbs-sampling> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/full-conditional-distribution> .
 <https://curricula.live/id/formal-sciences/concept/gibbs-sampling> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/markov-chain> .
+<https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c35138> .
+<https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound> <http://www.w3.org/2004/02/skos/core#definition> "For a field of size q and a generator matrix with n rows and k columns, the formal bound ensures a matrix mapping each nonzero message to weight at least d when k is at most n minus the ceiling base-q logarithm of the radius-(d−1) ball volume minus one, using natural-number subtraction."@en .
+<https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Gilbert–Varshamov generator-matrix bound"@en .
+<https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> .
+<https://curricula.live/id/formal-sciences/concept/gilbert-varshamov-linear-generator-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/go-sha256-implementation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/go-sha256-implementation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/cryptography> .
 <https://curricula.live/id/formal-sciences/concept/go-sha256-implementation> <http://www.w3.org/2004/02/skos/core#definition> "The Go standard-library implementation of the SHA-256 digest specification."@en .
@@ -1971,12 +2023,19 @@
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computability-theory> .
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/halting-problem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Halting problem"@en .
+<https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> .
+<https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#definition> "For words of length n over a finite field of size q, a Hamming ball of radius ℓ has cardinality equal to the sum of binomial(n,i) times (q−1) to the power i for i from zero through ℓ."@en .
+<https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> <http://www.w3.org/2004/02/skos/core#prefLabel> "Volume of a q-ary Hamming ball"@en .
+<https://curricula.live/id/formal-sciences/concept/hamming-ball-volume> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#definition> "The size of a block code is bounded by the volume of the ambient space divided by the volume of a Hamming ball of radius floor of one half of the minimum distance minus one half."@en .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Hamming sphere-packing bound for codes"@en .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/codeword-hamming-ball> .
+<https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/disjoint-codeword-decoding-balls> .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/hamming-sphere-packing-bound> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> .
 <https://curricula.live/id/formal-sciences/concept/hash-congruence-for-key-comparison> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
@@ -2417,6 +2476,16 @@
 <https://curricula.live/id/formal-sciences/concept/least-squares> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
 <https://curricula.live/id/formal-sciences/concept/least-squares> <http://www.w3.org/2004/02/skos/core#prefLabel> "Least squares"@en .
 <https://curricula.live/id/formal-sciences/concept/least-squares> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/orthogonal-projection> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c40696> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <http://www.w3.org/2004/02/skos/core#definition> "For a universal hash family into a finite output type B and a source of min-entropy at least k, the seed–output pair has statistical distance at most one half times the square root of |B| times 2 raised to −k from uniform."@en .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <http://www.w3.org/2004/02/skos/core#prefLabel> "Leftover hash lemma for finite sources"@en .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> .
+<https://curricula.live/id/formal-sciences/concept/leftover-hash-lemma> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/opencs-c40696> .
 <https://curricula.live/id/formal-sciences/concept/lexical-scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/lexical-scope> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/programming-languages> .
 <https://curricula.live/id/formal-sciences/concept/lexical-scope> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -2430,6 +2499,14 @@
 <https://curricula.live/id/formal-sciences/concept/linear-algebra> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/linear-algebra> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/linear-algebra> <http://www.w3.org/2004/02/skos/core#prefLabel> "Linear algebra"@en .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c35138> .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/2004/02/skos/core#definition> "For a linear code over a finite field with minimum distance d, every nonzero codeword has weight at least d and some codeword has weight exactly d."@en .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <http://www.w3.org/2004/02/skos/core#prefLabel> "Linear code minimum distance equals minimum nonzero weight"@en .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/code-minimum-hamming-distance> .
+<https://curricula.live/id/formal-sciences/concept/linear-code-minimum-weight> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/opencs-c35138> .
 <https://curricula.live/id/formal-sciences/concept/linear-congruence-inversion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/linear-congruence-inversion> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
 <https://curricula.live/id/formal-sciences/concept/linear-congruence-inversion> <http://www.w3.org/2004/02/skos/core#definition> "For a residue coprime to a modulus greater than one, find the residue whose product with it is one modulo the modulus."@en .
@@ -3268,6 +3345,12 @@
 <https://curricula.live/id/formal-sciences/concept/metric-space> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematical-analysis> .
 <https://curricula.live/id/formal-sciences/concept/metric-space> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/metric-space> <http://www.w3.org/2004/02/skos/core#prefLabel> "Metric space"@en .
+<https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> .
+<https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> <http://www.w3.org/2004/02/skos/core#definition> "A finite source has min-entropy at least k when each outcome has probability at most 2 raised to the power −k."@en .
+<https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> <http://www.w3.org/2004/02/skos/core#prefLabel> "Min-entropy threshold of a finite source"@en .
+<https://curricula.live/id/formal-sciences/concept/min-entropy-threshold> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/minimum-spanning-tree-problem> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/minimum-spanning-tree-problem> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
 <https://curricula.live/id/formal-sciences/concept/minimum-spanning-tree-problem> <http://www.w3.org/2004/02/skos/core#definition> "Find a spanning tree of minimum total weight in a connected, weighted, undirected graph."@en .
@@ -12148,6 +12231,12 @@
 <https://curricula.live/id/formal-sciences/concept/scc-decomposition-problem> <http://www.w3.org/2004/02/skos/core#definition> "Partition the vertices of a directed graph into maximal sets of mutually reachable vertices."@en .
 <https://curricula.live/id/formal-sciences/concept/scc-decomposition-problem> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/scc-decomposition-problem> <http://www.w3.org/2004/02/skos/core#prefLabel> "Strongly connected component decomposition problem"@en .
+<https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c40696> .
+<https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution> <http://www.w3.org/2004/02/skos/core#definition> "The joint law of a uniform seed and the value obtained by applying the corresponding hash function to an independent finite source sample."@en .
+<https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Joint distribution of hash seed and output"@en .
+<https://curricula.live/id/formal-sciences/concept/seed-and-hash-output-distribution> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
 <https://curricula.live/id/formal-sciences/concept/semantic-entailment> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/semantic-entailment> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/formal-semantics> .
 <https://curricula.live/id/formal-sciences/concept/semantic-entailment> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
@@ -12522,6 +12611,18 @@
 <https://curricula.live/id/formal-sciences/concept/stationary-distribution> <http://www.w3.org/2004/02/skos/core#definition> "A probability distribution invariant under a Markov transition kernel."@en .
 <https://curricula.live/id/formal-sciences/concept/stationary-distribution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
 <https://curricula.live/id/formal-sciences/concept/stationary-distribution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Stationary distribution"@en .
+<https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> .
+<https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources> <http://www.w3.org/2004/02/skos/core#definition> "Two finite distributions are epsilon-close if the absolute difference between the expectations of every Boolean-valued test is at most epsilon."@en .
+<https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources> <http://www.w3.org/2004/02/skos/core#prefLabel> "Test-based statistical closeness of finite sources"@en .
+<https://curricula.live/id/formal-sciences/concept/statistical-closeness-of-finite-sources> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/finite-information-source-distribution> .
+<https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> <http://www.w3.org/2004/02/skos/core#definition> "The sum of the absolute differences of the probability masses, divided by two, for distributions on the same finite type."@en .
+<https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> <http://www.w3.org/2004/02/skos/core#prefLabel> "Statistical distance of finite sources"@en .
+<https://curricula.live/id/formal-sciences/concept/statistical-distance-finite-sources> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Formalism> .
 <https://curricula.live/id/formal-sciences/concept/statistical-estimation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/statistical-estimation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/statistics> .
 <https://curricula.live/id/formal-sciences/concept/statistical-estimation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .

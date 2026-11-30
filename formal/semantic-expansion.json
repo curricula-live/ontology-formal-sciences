@@ -1419,6 +1419,66 @@
       ],
       "role": "correctness",
       "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c40696",
+      "rationale": "This specializes universal hashing to a finite seed family with collision fraction at most 1 divided by output cardinality for distinct inputs.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.IsUniversal"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "min-entropy-threshold",
+      "rationale": "A flat source of cardinality 2 to the power k satisfies the native min-entropy threshold at k.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.FinDist.IsFlatSource.isSource"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "statistical-closeness-of-finite-sources",
+      "rationale": "The deterministic-test distance bounds compose additively across two consecutive pairs.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.EpsClose.trans"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "statistical-closeness-of-finite-sources",
+      "rationale": "Test-based epsilon-closeness is symmetric at the same epsilon.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.EpsClose.symm"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "seed-and-hash-output-distribution",
+      "rationale": "Under the universal family premise, the joint law's collision probability has an upper bound in terms of input collision and output cardinality.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.collision_hashPair_le"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "hamming-sphere-packing-bound",
+      "rationale": "Disjoint balls are the packing step used to count the occupied finite word space.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball'_disjoint"
+      ],
+      "role": "related",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -3628,6 +3688,216 @@
         "ErrorCorrectingCodes.Codeword.hamming_bound"
       ],
       "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A probability distribution on a finite type, given by nonnegative real weights with total mass one.",
+      "domain": "computer-science",
+      "id": "finite-information-source-distribution",
+      "label": "Finite source distribution",
+      "parent": "information-theory",
+      "rationale": "The native structure stores a probability mass function and the normalization and nonnegativity proofs.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.FinDist"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A finite source has min-entropy at least k when each outcome has probability at most 2 raised to the power −k.",
+      "domain": "computer-science",
+      "id": "min-entropy-threshold",
+      "label": "Min-entropy threshold of a finite source",
+      "parent": "finite-information-source-distribution",
+      "rationale": "The predicate expresses a threshold on every outcome rather than storing a numerical entropy.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.FinDist.HasMinEntropy"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A finite source with parameter k whose law is uniform on some support of size 2 to the power k.",
+      "domain": "computer-science",
+      "id": "flat-information-source",
+      "label": "Flat information source",
+      "parent": "finite-information-source-distribution",
+      "rationale": "The compiled predicate gives the uniform distribution on the stated cardinality of support.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.FinDist.IsFlatSource"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The sum of the absolute differences of the probability masses, divided by two, for distributions on the same finite type.",
+      "domain": "computer-science",
+      "id": "statistical-distance-finite-sources",
+      "label": "Statistical distance of finite sources",
+      "parent": "finite-information-source-distribution",
+      "rationale": "The definition is the half-L1 distance of the two mass functions.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.statDist"
+      ],
+      "role": "Formalism"
+    },
+    {
+      "alignment": "definition",
+      "definition": "Two finite distributions are epsilon-close if the absolute difference between the expectations of every Boolean-valued test is at most epsilon.",
+      "domain": "computer-science",
+      "id": "statistical-closeness-of-finite-sources",
+      "label": "Test-based statistical closeness of finite sources",
+      "parent": "finite-information-source-distribution",
+      "rationale": "The compiled predicate ranges over Boolean tests on the common domain.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.EpsClose"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "With both coefficients uniform over a finite field, the maps x ↦ ax + b form a universal hash family.",
+      "domain": "computer-science",
+      "id": "affine-universal-hash-family",
+      "label": "Universality of affine finite-field hashing",
+      "parent": "opencs-c40696",
+      "rationale": "The theorem covers scalar affine maps over a finite field and a pair of field elements for the seed.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.isUniversal_affine"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The joint law of a uniform seed and the value obtained by applying the corresponding hash function to an independent finite source sample.",
+      "domain": "computer-science",
+      "id": "seed-and-hash-output-distribution",
+      "label": "Joint distribution of hash seed and output",
+      "parent": "opencs-c40696",
+      "rationale": "The construction maps the product of the uniform seed and input laws into the seed–output space.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.hashPair"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For a universal hash family into a finite output type B and a source of min-entropy at least k, the seed–output pair has statistical distance at most one half times the square root of |B| times 2 raised to −k from uniform.",
+      "domain": "computer-science",
+      "id": "leftover-hash-lemma",
+      "label": "Leftover hash lemma for finite sources",
+      "parent": "opencs-c40696",
+      "rationale": "The native result bounds the joint law, with nonempty seed and output types.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.leftover_hash"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "On a nonempty finite type of size n, statistical distance to uniform is at most one half times the square root of n times the collision probability minus one.",
+      "domain": "computer-science",
+      "id": "collision-probability-distance-to-uniform",
+      "label": "Collision-probability upper bound for distance to uniform",
+      "parent": "statistical-distance-finite-sources",
+      "rationale": "The result bounds the half-L1 distance using the squared mass sum on the original type.",
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.statDist_uniform_le_sqrt"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For a linear code over a finite field with minimum distance d, every nonzero codeword has weight at least d and some codeword has weight exactly d.",
+      "domain": "computer-science",
+      "id": "linear-code-minimum-weight",
+      "label": "Linear code minimum distance equals minimum nonzero weight",
+      "parent": "opencs-c35138",
+      "rationale": "The quantified lower bound and exact attainment depend on the native code-distance predicate.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.Linear_Code_dist_eq_min_weight"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For words of length n over a finite field of size q, a Hamming ball of radius ℓ has cardinality equal to the sum of binomial(n,i) times (q−1) to the power i for i from zero through ℓ.",
+      "domain": "computer-science",
+      "id": "hamming-ball-volume",
+      "label": "Volume of a q-ary Hamming ball",
+      "parent": "codeword-hamming-ball",
+      "rationale": "The exact volume holds for every center in the word space.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball_size"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If a code has positive minimum distance d, the Hamming balls of radius floor((d−1)/2) around distinct codewords are disjoint.",
+      "domain": "computer-science",
+      "id": "disjoint-codeword-decoding-balls",
+      "label": "Disjoint decoding balls below half the code distance",
+      "parent": "codeword-hamming-ball",
+      "rationale": "The theorem explicitly requires membership, distinct centers and positive distance.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball'_disjoint"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For a field of size q and a generator matrix with n rows and k columns, the formal bound ensures a matrix mapping each nonzero message to weight at least d when k is at most n minus the ceiling base-q logarithm of the radius-(d−1) ball volume minus one, using natural-number subtraction.",
+      "domain": "computer-science",
+      "id": "gilbert-varshamov-linear-generator-bound",
+      "label": "Gilbert–Varshamov generator-matrix bound",
+      "parent": "opencs-c35138",
+      "rationale": "The statement counts the admissible matrices and concludes that at least one exists.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.gv_bound"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If the counting upper bound on size-M codebooks with some radius-floor(pn) ball containing more than L words is smaller than the total number of such codebooks, a size-M code with at most L words in each such ball exists.",
+      "domain": "computer-science",
+      "id": "finite-list-decodable-code-existence",
+      "label": "Finite counting bound for list-decodable codes",
+      "parent": "opencs-c18626",
+      "rationale": "The theorem uses a uniform ball-size upper bound V, 0 ≤ p ≤ 1 and 1 ≤ L < M ≤ qⁿ.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.exists_listDecodable_code"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For q the size of a nontrivial finite field and 0 < p ≤ 1−1/q, a length-n Hamming ball of radius floor(np) has at most q to the power n times the q-ary entropy of p words.",
+      "domain": "computer-science",
+      "id": "entropy-upper-bound-for-hamming-ball-volume",
+      "label": "Entropy upper bound for q-ary Hamming ball volume",
+      "parent": "hamming-ball-volume",
+      "rationale": "The theorem gives the finite-length upper bound under the stated range, despite the source name.",
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball_size_asymptotic_upper_bound"
+      ],
+      "role": "Result"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -4830,6 +5100,138 @@
         "hamming-sphere-packing-bound",
         "skos:related",
         "codeword-hamming-ball"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.FinDist.IsFlatSource.isSource"
+      ],
+      "scope": "A flat source supported uniformly on 2 to the power k points has min-entropy at least k.",
+      "statement": [
+        "flat-information-source",
+        "hasProperty",
+        "min-entropy-threshold"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.leftover_hash"
+      ],
+      "scope": "The source must satisfy the threshold at the same k used in the bound.",
+      "statement": [
+        "leftover-hash-lemma",
+        "requiresPremise",
+        "min-entropy-threshold"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.leftover_hash"
+      ],
+      "scope": "The theorem requires a universal family for the seed-dependent map.",
+      "statement": [
+        "leftover-hash-lemma",
+        "requiresPremise",
+        "opencs-c40696"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.leftover_hash"
+      ],
+      "scope": "The distribution of the pair consisting of the seed and output is the quantity being compared to uniform.",
+      "statement": [
+        "leftover-hash-lemma",
+        "skos:related",
+        "seed-and-hash-output-distribution"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "TCSlib.InformationTheory.leftover_hash"
+      ],
+      "scope": "The bound is expressed in half-L1 statistical distance on the product of the seed and output types.",
+      "statement": [
+        "leftover-hash-lemma",
+        "skos:related",
+        "statistical-distance-finite-sources"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.Linear_Code_dist_eq_min_weight"
+      ],
+      "scope": "The native result assumes that the code is the image of a generator matrix.",
+      "statement": [
+        "linear-code-minimum-weight",
+        "requiresPremise",
+        "opencs-c35138"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.Linear_Code_dist_eq_min_weight"
+      ],
+      "scope": "The distance predicate provides the particular d for the equal minimum weight.",
+      "statement": [
+        "linear-code-minimum-weight",
+        "requiresPremise",
+        "code-minimum-hamming-distance"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball'_disjoint"
+      ],
+      "scope": "The ball radius is defined from the positive minimum distance.",
+      "statement": [
+        "disjoint-codeword-decoding-balls",
+        "requiresPremise",
+        "code-minimum-hamming-distance"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.hamming_ball'_disjoint"
+      ],
+      "scope": "The counting proof starts from pairwise disjoint decoding balls at radius floor((d−1)/2).",
+      "statement": [
+        "hamming-sphere-packing-bound",
+        "skos:related",
+        "disjoint-codeword-decoding-balls"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.gv_bound"
+      ],
+      "scope": "The lower bound uses the exact cardinality of the radius-(d−1) Hamming ball about zero.",
+      "statement": [
+        "gilbert-varshamov-linear-generator-bound",
+        "skos:related",
+        "hamming-ball-volume"
+      ]
+    },
+    {
+      "ref": [
+        "tcslib",
+        "ErrorCorrectingCodes.Codeword.exists_listDecodable_code"
+      ],
+      "scope": "An upper bound on the size of every radius-floor(pn) ball enters the counting inequality.",
+      "statement": [
+        "finite-list-decodable-code-existence",
+        "skos:related",
+        "hamming-ball-volume"
       ]
     }
   ]
