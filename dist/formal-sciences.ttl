@@ -512,6 +512,13 @@
 <https://curricula.live/id/formal-sciences/concept/bootstrap-resampling> <http://www.w3.org/2004/02/skos/core#definition> "Sample with replacement from the observed data, usually retaining the original sample size."@en .
 <https://curricula.live/id/formal-sciences/concept/bootstrap-resampling> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
 <https://curricula.live/id/formal-sciences/concept/bootstrap-resampling> <http://www.w3.org/2004/02/skos/core#prefLabel> "Bootstrap resampling"@en .
+<https://curricula.live/id/formal-sciences/concept/bounded-polymorphism-reduction-preservation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/bounded-polymorphism-reduction-preservation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/lambda-calculus> .
+<https://curricula.live/id/formal-sciences/concept/bounded-polymorphism-reduction-preservation> <http://www.w3.org/2004/02/skos/core#definition> "One reduction step preserves the type of a System F-sub term in the same typing environment."@en .
+<https://curricula.live/id/formal-sciences/concept/bounded-polymorphism-reduction-preservation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/bounded-polymorphism-reduction-preservation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Typing preservation for reduction in System F-sub"@en .
+<https://curricula.live/id/formal-sciences/concept/bounded-polymorphism-reduction-preservation> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/stlc-full-beta-preservation> .
+<https://curricula.live/id/formal-sciences/concept/bounded-polymorphism-reduction-preservation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/branch-prediction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/branch-prediction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-architecture> .
 <https://curricula.live/id/formal-sciences/concept/branch-prediction> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -665,6 +672,19 @@
 <https://curricula.live/id/formal-sciences/concept/cholesky-factorization> <http://www.w3.org/2004/02/skos/core#definition> "A factorization of a positive definite Hermitian matrix as a triangular matrix times its conjugate transpose, with positive diagonal entries."@en .
 <https://curricula.live/id/formal-sciences/concept/cholesky-factorization> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/cholesky-factorization> <http://www.w3.org/2004/02/skos/core#prefLabel> "Cholesky factorization"@en .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-independence-from-distribution-equality> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-independence-from-distribution-equality> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-independence-from-distribution-equality> <http://www.w3.org/2004/02/skos/core#definition> "If fixed-message ciphertext distributions agree, their joint mass with the message factors into message and ciphertext marginal masses for every message distribution."@en .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-independence-from-distribution-equality> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-independence-from-distribution-equality> <http://www.w3.org/2004/02/skos/core#prefLabel> "Ciphertext and message independence from equal ciphertext laws"@en .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-independence-from-distribution-equality> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-independence-from-distribution-equality> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/cryptography> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> <http://www.w3.org/2004/02/skos/core#definition> "A statistical secrecy condition in which encrypting any two fixed messages gives identical ciphertext distributions."@en .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Message-independent ciphertext distributions"@en .
+<https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/circuit-depth-size-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/circuit-depth-size-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computational-complexity-theory> .
 <https://curricula.live/id/formal-sciences/concept/circuit-depth-size-bound> <http://www.w3.org/2004/02/skos/core#definition> "For the formal circuit model, depth is at most the number of gates counted by circuit size."@en .
@@ -743,6 +763,13 @@
 <https://curricula.live/id/formal-sciences/concept/compactness-topology> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/topology> .
 <https://curricula.live/id/formal-sciences/concept/compactness-topology> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/compactness-topology> <http://www.w3.org/2004/02/skos/core#prefLabel> "Compactness (topology)"@en .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-merge-sort-evaluation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-merge-sort-evaluation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-merge-sort-evaluation> <http://www.w3.org/2004/02/skos/core#definition> "Running comparison-query merge sort against an oracle yields the same list as ordinary merge sort using the oracle's comparison."@en .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-merge-sort-evaluation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-merge-sort-evaluation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Evaluation correctness of comparison-query merge sort"@en .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-merge-sort-evaluation> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/opencs-c32507> .
+<https://curricula.live/id/formal-sciences/concept/comparison-query-merge-sort-evaluation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c42615> .
 <https://curricula.live/id/formal-sciences/concept/comparison-query-sorting> <http://www.w3.org/2004/02/skos/core#definition> "Sorting modeled as a computation that learns the order of input elements through queries to a comparison oracle."@en .
@@ -858,6 +885,19 @@
 <https://curricula.live/id/formal-sciences/concept/computer-science> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/computer-science> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/computer-science> <http://www.w3.org/2004/02/skos/core#prefLabel> "Computer Science"@en .
+<https://curricula.live/id/formal-sciences/concept/concavity-on-set> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/concavity-on-set> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/mathematical-analysis> .
+<https://curricula.live/id/formal-sciences/concept/concavity-on-set> <http://www.w3.org/2004/02/skos/core#definition> "A function lies on or above each convex combination of its values when evaluated at the corresponding combination of points in its convex domain."@en .
+<https://curricula.live/id/formal-sciences/concept/concavity-on-set> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/concavity-on-set> <http://www.w3.org/2004/02/skos/core#prefLabel> "Concavity of a function on a convex set"@en .
+<https://curricula.live/id/formal-sciences/concept/concavity-on-set> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
+<https://curricula.live/id/formal-sciences/concept/concavity-under-affine-precomposition> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/concavity-under-affine-precomposition> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/concavity-on-set> .
+<https://curricula.live/id/formal-sciences/concept/concavity-under-affine-precomposition> <http://www.w3.org/2004/02/skos/core#definition> "Precomposing a concave function with an affine map yields a concave function on the preimage of the original domain."@en .
+<https://curricula.live/id/formal-sciences/concept/concavity-under-affine-precomposition> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/concavity-under-affine-precomposition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Concavity under affine precomposition"@en .
+<https://curricula.live/id/formal-sciences/concept/concavity-under-affine-precomposition> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/concavity-under-affine-precomposition> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/concavity-on-set> .
 <https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/machine-learning> .
 <https://curricula.live/id/formal-sciences/concept/concept-class-shattering> <http://www.w3.org/2004/02/skos/core#definition> "A binary concept class shatters a set of instances if it realizes every labeling of that set."@en .
@@ -1583,6 +1623,12 @@
 <https://curricula.live/id/formal-sciences/concept/factorization-of-clauses> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/factorization-of-clauses> <http://www.w3.org/2004/02/skos/core#prefLabel> "Clause factoring"@en .
 <https://curricula.live/id/formal-sciences/concept/factorization-of-clauses> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/most-general-unifier> .
+<https://curricula.live/id/formal-sciences/concept/fault-tolerant-pseudo-consensus> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/fault-tolerant-pseudo-consensus> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-consensus> .
+<https://curricula.live/id/formal-sciences/concept/fault-tolerant-pseudo-consensus> <http://www.w3.org/2004/02/skos/core#definition> "The conjunction of consensus safety and pseudo-termination against the specified number of faults."@en .
+<https://curricula.live/id/formal-sciences/concept/fault-tolerant-pseudo-consensus> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/fault-tolerant-pseudo-consensus> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fault-tolerant pseudo-consensus"@en .
+<https://curricula.live/id/formal-sciences/concept/fault-tolerant-pseudo-consensus> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/fibonacci-recurrence> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/fibonacci-recurrence> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/combinatorics> .
 <https://curricula.live/id/formal-sciences/concept/fibonacci-recurrence> <http://www.w3.org/2004/02/skos/core#definition> "The sequence begins with zero and one. For indices n at least one, the term at n plus one is the sum of the terms at n and n minus one."@en .
@@ -2255,6 +2301,13 @@
 <https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Infinite execution of a labeled transition system"@en .
 <https://curricula.live/id/formal-sciences/concept/infinite-transition-system-execution> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/labeled-transition-system> .
+<https://curricula.live/id/formal-sciences/concept/infinite-word-acceptor> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/infinite-word-acceptor> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/infinite-word-acceptor> <http://www.w3.org/2004/02/skos/core#definition> "A machine interface that determines acceptance for infinite sequences over a given symbol type."@en .
+<https://curricula.live/id/formal-sciences/concept/infinite-word-acceptor> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/infinite-word-acceptor> <http://www.w3.org/2004/02/skos/core#prefLabel> "Infinite-word acceptor"@en .
+<https://curricula.live/id/formal-sciences/concept/infinite-word-acceptor> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/omega-regular-language> .
+<https://curricula.live/id/formal-sciences/concept/infinite-word-acceptor> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
 <https://curricula.live/id/formal-sciences/concept/information-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/information-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/information-theory> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -3470,6 +3523,12 @@
 <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <http://www.w3.org/2004/02/skos/core#prefLabel> "Monadic list merge sort"@en .
 <https://curricula.live/id/formal-sciences/concept/monadic-list-merge-sort> <https://curricula.live/id/formal-sciences/vocab/implementsAlgorithm> <https://curricula.live/id/formal-sciences/concept/opencs-c32507> .
+<https://curricula.live/id/formal-sciences/concept/monadic-weakest-precondition-soundness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/monadic-weakest-precondition-soundness> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/weakest-precondition> .
+<https://curricula.live/id/formal-sciences/concept/monadic-weakest-precondition-soundness> <http://www.w3.org/2004/02/skos/core#definition> "A postcondition justified by the weakest-precondition interface is witnessed by the underlying monadic ensures predicate."@en .
+<https://curricula.live/id/formal-sciences/concept/monadic-weakest-precondition-soundness> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
+<https://curricula.live/id/formal-sciences/concept/monadic-weakest-precondition-soundness> <http://www.w3.org/2004/02/skos/core#prefLabel> "Soundness of monadic weakest-precondition specifications"@en .
+<https://curricula.live/id/formal-sciences/concept/monadic-weakest-precondition-soundness> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/monoid-homomorphism-kernel> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/monoid-homomorphism-kernel> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algebra> .
 <https://curricula.live/id/formal-sciences/concept/monoid-homomorphism-kernel> <http://www.w3.org/2004/02/skos/core#definition> "The subgroup of a group consisting of elements the given group homomorphism sends to the identity."@en .
@@ -3733,6 +3792,13 @@
 <https://curricula.live/id/formal-sciences/concept/noetherian-module> <http://www.w3.org/2004/02/skos/core#prefLabel> "Noetherian module"@en .
 <https://curricula.live/id/formal-sciences/concept/noetherian-module> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/noetherian-module> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2361> .
+<https://curricula.live/id/formal-sciences/concept/nondeterministic-multitape-turing-machine> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/nondeterministic-multitape-turing-machine> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c40477> .
+<https://curricula.live/id/formal-sciences/concept/nondeterministic-multitape-turing-machine> <http://www.w3.org/2004/02/skos/core#definition> "A nondeterministic machine with k work tapes, where the alphabet has an extra blank symbol and computation may branch."@en .
+<https://curricula.live/id/formal-sciences/concept/nondeterministic-multitape-turing-machine> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/nondeterministic-multitape-turing-machine> <http://www.w3.org/2004/02/skos/core#prefLabel> "Multitape nondeterministic Turing machine"@en .
+<https://curricula.live/id/formal-sciences/concept/nondeterministic-multitape-turing-machine> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/opencs-c42063> .
+<https://curricula.live/id/formal-sciences/concept/nondeterministic-multitape-turing-machine> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
 <https://curricula.live/id/formal-sciences/concept/nondeterministic-pushdown-automaton> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/nondeterministic-pushdown-automaton> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
 <https://curricula.live/id/formal-sciences/concept/nondeterministic-pushdown-automaton> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/pushdown-automaton> .
@@ -3880,6 +3946,20 @@
 <https://curricula.live/id/formal-sciences/concept/omega-regular-union-closure> <http://www.w3.org/2004/02/skos/core#prefLabel> "Union closure of omega-regular languages"@en .
 <https://curricula.live/id/formal-sciences/concept/omega-regular-union-closure> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/omega-regular-union-closure> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/omega-regular-language> .
+<https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/distributed-consensus> .
+<https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/2004/02/skos/core#definition> "A one-fault-tolerant pseudo-consensus algorithm for at least two processes admits an execution with zero faulty processes in which no process terminates."@en .
+<https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fault-free nontermination under one-fault pseudo-consensus"@en .
+<https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/one-fault-pseudo-consensus-nontermination> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/fault-tolerant-pseudo-consensus> .
+<https://curricula.live/id/formal-sciences/concept/one-time-pad-uniform-ciphertext-law> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/one-time-pad-uniform-ciphertext-law> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/cryptography> .
+<https://curricula.live/id/formal-sciences/concept/one-time-pad-uniform-ciphertext-law> <http://www.w3.org/2004/02/skos/core#definition> "For each bit-vector length and fixed message, masking by a uniform key yields the uniform ciphertext law on bit vectors of that length."@en .
+<https://curricula.live/id/formal-sciences/concept/one-time-pad-uniform-ciphertext-law> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/one-time-pad-uniform-ciphertext-law> <http://www.w3.org/2004/02/skos/core#prefLabel> "Fixed-message ciphertext uniformity of the one-time pad"@en .
+<https://curricula.live/id/formal-sciences/concept/one-time-pad-uniform-ciphertext-law> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/ciphertext-indistinguishability-perfect-secrecy> .
+<https://curricula.live/id/formal-sciences/concept/one-time-pad-uniform-ciphertext-law> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e1000> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e1000> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algebra> .
 <https://curricula.live/id/formal-sciences/concept/ontomath-pro-e1000> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -11422,6 +11502,25 @@
 <https://curricula.live/id/formal-sciences/concept/p-versus-np-separation-conjecture> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/p-versus-np-separation-conjecture> <http://www.w3.org/2004/02/skos/core#prefLabel> "P versus NP separation conjecture"@en .
 <https://curricula.live/id/formal-sciences/concept/p-versus-np-separation-conjecture> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Problem> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-confidence-monotonicity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-confidence-monotonicity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c7936> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-confidence-monotonicity> <http://www.w3.org/2004/02/skos/core#definition> "In the native learnable class and distribution family, increasing the allowed failure probability cannot increase sample complexity at fixed error tolerance."@en .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-confidence-monotonicity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-confidence-monotonicity> <http://www.w3.org/2004/02/skos/core#prefLabel> "PAC sample complexity monotonicity in the failure tolerance"@en .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-confidence-monotonicity> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-error-monotonicity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-error-monotonicity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c7936> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-error-monotonicity> <http://www.w3.org/2004/02/skos/core#definition> "In the native learnable class and distribution family, increasing the allowed error cannot increase sample complexity at fixed failure tolerance."@en .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-error-monotonicity> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-error-monotonicity> <http://www.w3.org/2004/02/skos/core#prefLabel> "PAC sample complexity monotonicity in the error tolerance"@en .
+<https://curricula.live/id/formal-sciences/concept/pac-sample-complexity-error-monotonicity> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/pac-version-space-family> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/pac-version-space-family> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/supervised-learning> .
+<https://curricula.live/id/formal-sciences/concept/pac-version-space-family> <http://www.w3.org/2004/02/skos/core#definition> "The family of subclasses formed by the hypotheses consistent with each labeled sample, over all sample sizes."@en .
+<https://curricula.live/id/formal-sciences/concept/pac-version-space-family> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/pac-version-space-family> <http://www.w3.org/2004/02/skos/core#prefLabel> "Family of version spaces of a concept class"@en .
+<https://curricula.live/id/formal-sciences/concept/pac-version-space-family> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/supervised-learning> .
+<https://curricula.live/id/formal-sciences/concept/pac-version-space-family> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
 <https://curricula.live/id/formal-sciences/concept/packet-switching> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/packet-switching> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computer-networks> .
 <https://curricula.live/id/formal-sciences/concept/packet-switching> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
@@ -11451,6 +11550,12 @@
 <https://curricula.live/id/formal-sciences/concept/partial-order> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/discrete-mathematics> .
 <https://curricula.live/id/formal-sciences/concept/partial-order> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/partial-order> <http://www.w3.org/2004/02/skos/core#prefLabel> "Partial order"@en .
+<https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computability-theory> .
+<https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <http://www.w3.org/2004/02/skos/core#definition> "For every partial recursive function code, its translation to SKI computes the same partial function as the evaluator of the source code."@en .
+<https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <http://www.w3.org/2004/02/skos/core#prefLabel> "Preservation of partial recursive evaluation by translation to SKI"@en .
+<https://curricula.live/id/formal-sciences/concept/partial-recursive-code-to-ski-correctness> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/path-graph-theory> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/path-graph-theory> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
 <https://curricula.live/id/formal-sciences/concept/path-graph-theory> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -11473,6 +11578,12 @@
 <https://curricula.live/id/formal-sciences/concept/perceptron-binary-training> <http://www.w3.org/2004/02/skos/core#prefLabel> "Binary perceptron training procedure"@en .
 <https://curricula.live/id/formal-sciences/concept/perceptron-binary-training> <https://curricula.live/id/formal-sciences/vocab/appliesToModel> <https://curricula.live/id/formal-sciences/concept/opencs-c25201> .
 <https://curricula.live/id/formal-sciences/concept/perceptron-binary-training> <https://curricula.live/id/formal-sciences/vocab/computes> <https://curricula.live/id/formal-sciences/concept/binary-hypothesis-classifier> .
+<https://curricula.live/id/formal-sciences/concept/perfect-privacy-for-secret-sharing-coalitions> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/perfect-privacy-for-secret-sharing-coalitions> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/cryptography> .
+<https://curricula.live/id/formal-sciences/concept/perfect-privacy-for-secret-sharing-coalitions> <http://www.w3.org/2004/02/skos/core#definition> "An unauthorized coalition's view preserves the prior law of the secret when conditioned on an observed view with positive probability."@en .
+<https://curricula.live/id/formal-sciences/concept/perfect-privacy-for-secret-sharing-coalitions> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/perfect-privacy-for-secret-sharing-coalitions> <http://www.w3.org/2004/02/skos/core#prefLabel> "Perfect privacy of unauthorized secret-sharing coalitions"@en .
+<https://curricula.live/id/formal-sciences/concept/perfect-privacy-for-secret-sharing-coalitions> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/permutation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/permutation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/combinatorics> .
 <https://curricula.live/id/formal-sciences/concept/permutation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
@@ -11482,6 +11593,12 @@
 <https://curricula.live/id/formal-sciences/concept/pointer-aliasing> <http://www.w3.org/2004/02/skos/core#definition> "The possibility that two memory references overlap or refer to the same storage."@en .
 <https://curricula.live/id/formal-sciences/concept/pointer-aliasing> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/pointer-aliasing> <http://www.w3.org/2004/02/skos/core#prefLabel> "Pointer aliasing"@en .
+<https://curricula.live/id/formal-sciences/concept/pointwise-equicontinuity-modulus-criterion> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/pointwise-equicontinuity-modulus-criterion> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/continuity> .
+<https://curricula.live/id/formal-sciences/concept/pointwise-equicontinuity-modulus-criterion> <http://www.w3.org/2004/02/skos/core#definition> "A family of maps to a pseudometric space is equicontinuous at a point if all local distance increments are bounded by the same real function tending to zero at that point."@en .
+<https://curricula.live/id/formal-sciences/concept/pointwise-equicontinuity-modulus-criterion> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/pointwise-equicontinuity-modulus-criterion> <http://www.w3.org/2004/02/skos/core#prefLabel> "Common-modulus criterion for equicontinuity at a point"@en .
+<https://curricula.live/id/formal-sciences/concept/pointwise-equicontinuity-modulus-criterion> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/poisson-distribution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/poisson-distribution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/probability-distributions> .
 <https://curricula.live/id/formal-sciences/concept/poisson-distribution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/statistics> .
@@ -12378,6 +12495,20 @@
 <https://curricula.live/id/formal-sciences/concept/sigma-algebra-of-subsets> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/sigma-algebra-of-subsets> <http://www.w3.org/2004/02/skos/core#prefLabel> "Measurable space"@en .
 <https://curricula.live/id/formal-sciences/concept/sigma-algebra-of-subsets> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Structure> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-leaf-removal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-leaf-removal> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-leaf-removal> <http://www.w3.org/2004/02/skos/core#definition> "Removing a vertex of degree one from a connected simple graph preserves connectivity of the induced graph on the remaining vertices."@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-leaf-removal> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-leaf-removal> <http://www.w3.org/2004/02/skos/core#prefLabel> "Connectivity preservation after removing a degree-one vertex"@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-leaf-removal> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-leaf-removal> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-nonbridge-removal> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-nonbridge-removal> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-nonbridge-removal> <http://www.w3.org/2004/02/skos/core#definition> "Deleting one edge that is not a bridge from a connected simple graph preserves connectivity."@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-nonbridge-removal> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-nonbridge-removal> <http://www.w3.org/2004/02/skos/core#prefLabel> "Connectivity preservation after deleting a non-bridge edge"@en .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-nonbridge-removal> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity-after-nonbridge-removal> <https://curricula.live/id/formal-sciences/vocab/requiresPremise> <https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> .
 <https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-theory> .
 <https://curricula.live/id/formal-sciences/concept/simple-graph-connectivity> <http://www.w3.org/2004/02/skos/core#definition> "The property of a nonempty simple graph in which every pair of vertices is joined by a walk."@en .
@@ -12425,6 +12556,12 @@
 <https://curricula.live/id/formal-sciences/concept/simply-typed-lambda-calculus> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/strong-normalization> .
 <https://curricula.live/id/formal-sciences/concept/simply-typed-lambda-calculus> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/beta-reduction> .
 <https://curricula.live/id/formal-sciences/concept/simply-typed-lambda-calculus> <https://curricula.live/id/formal-sciences/vocab/uses> <https://curricula.live/id/formal-sciences/concept/typing-context> .
+<https://curricula.live/id/formal-sciences/concept/single-start-conversion-for-epsilon-automata> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/single-start-conversion-for-epsilon-automata> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automata-theory> .
+<https://curricula.live/id/formal-sciences/concept/single-start-conversion-for-epsilon-automata> <http://www.w3.org/2004/02/skos/core#definition> "Replacing a finite-word epsilon automaton by its single-start construction preserves its accepted language."@en .
+<https://curricula.live/id/formal-sciences/concept/single-start-conversion-for-epsilon-automata> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/single-start-conversion-for-epsilon-automata> <http://www.w3.org/2004/02/skos/core#prefLabel> "Language preservation of the single-start epsilon-automaton conversion"@en .
+<https://curricula.live/id/formal-sciences/concept/single-start-conversion-for-epsilon-automata> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/opencs-c18626> .
 <https://curricula.live/id/formal-sciences/concept/singleton-bound> <http://www.w3.org/2004/02/skos/core#definition> "The cardinality of a block code of length n, minimum distance d, and alphabet size q is at most q raised to n minus d plus one."@en .
@@ -12436,6 +12573,18 @@
 <https://curricula.live/id/formal-sciences/concept/singular-value-decomposition> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/linear-algebra> .
 <https://curricula.live/id/formal-sciences/concept/singular-value-decomposition> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/mathematics> .
 <https://curricula.live/id/formal-sciences/concept/singular-value-decomposition> <http://www.w3.org/2004/02/skos/core#prefLabel> "Singular value decomposition"@en .
+<https://curricula.live/id/formal-sciences/concept/ski-bracket-abstraction-elimination> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ski-bracket-abstraction-elimination> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/lambda-calculus> .
+<https://curricula.live/id/formal-sciences/concept/ski-bracket-abstraction-elimination> <http://www.w3.org/2004/02/skos/core#definition> "Applying the eliminated SKI term to the last argument reduces in zero or more steps to evaluating the original expression with that argument appended."@en .
+<https://curricula.live/id/formal-sciences/concept/ski-bracket-abstraction-elimination> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ski-bracket-abstraction-elimination> <http://www.w3.org/2004/02/skos/core#prefLabel> "Correctness of one-variable elimination in SKI bracket abstraction"@en .
+<https://curricula.live/id/formal-sciences/concept/ski-bracket-abstraction-elimination> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
+<https://curricula.live/id/formal-sciences/concept/ski-parallel-sequential-closure> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/ski-parallel-sequential-closure> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/lambda-calculus> .
+<https://curricula.live/id/formal-sciences/concept/ski-parallel-sequential-closure> <http://www.w3.org/2004/02/skos/core#definition> "Ordinary and parallel reduction in SKI combinatory logic have the same reflexive-transitive closure."@en .
+<https://curricula.live/id/formal-sciences/concept/ski-parallel-sequential-closure> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/ski-parallel-sequential-closure> <http://www.w3.org/2004/02/skos/core#prefLabel> "Coincidence of parallel and ordinary SKI multistep reduction"@en .
+<https://curricula.live/id/formal-sciences/concept/ski-parallel-sequential-closure> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/skolemization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/skolemization> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/automated-reasoning> .
 <https://curricula.live/id/formal-sciences/concept/skolemization> <http://www.w3.org/2004/02/skos/core#definition> "Eliminate existential quantifiers in a first-order formula by fresh Skolem functions of the relevant universal variables. The resulting sentence is equisatisfiable in an expanded signature."@en .
@@ -14180,6 +14329,12 @@
 <https://curricula.live/id/formal-sciences/concept/three-satisfiability> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/three-satisfiability> <http://www.w3.org/2004/02/skos/core#prefLabel> "3-satisfiability"@en .
 <https://curricula.live/id/formal-sciences/concept/three-satisfiability> <https://curricula.live/id/formal-sciences/vocab/hasProperty> <https://curricula.live/id/formal-sciences/concept/np-completeness> .
+<https://curricula.live/id/formal-sciences/concept/time-cost-tracking-monad> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/time-cost-tracking-monad> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
+<https://curricula.live/id/formal-sciences/concept/time-cost-tracking-monad> <http://www.w3.org/2004/02/skos/core#definition> "A computation type that pairs a returned value with an accumulated cost in a chosen cost type."@en .
+<https://curricula.live/id/formal-sciences/concept/time-cost-tracking-monad> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/time-cost-tracking-monad> <http://www.w3.org/2004/02/skos/core#prefLabel> "Time-cost tracking monad"@en .
+<https://curricula.live/id/formal-sciences/concept/time-cost-tracking-monad> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Model> .
 <https://curricula.live/id/formal-sciences/concept/topological-sorting> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/topological-sorting> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
 <https://curricula.live/id/formal-sciences/concept/topological-sorting> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/graph-algorithm> .
@@ -14459,6 +14614,12 @@
 <https://curricula.live/id/formal-sciences/concept/universe-hierarchy> <http://www.w3.org/2004/02/skos/core#definition> "A stratification of types into universes where the type of a universe belongs to a higher universe."@en .
 <https://curricula.live/id/formal-sciences/concept/universe-hierarchy> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/logic> .
 <https://curricula.live/id/formal-sciences/concept/universe-hierarchy> <http://www.w3.org/2004/02/skos/core#prefLabel> "Type universe hierarchy"@en .
+<https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/computability-theory> .
+<https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> <http://www.w3.org/2004/02/skos/core#definition> "The reflexive-transitive closure of execution steps for a fixed unlimited register machine program."@en .
+<https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> <http://www.w3.org/2004/02/skos/core#prefLabel> "Multistep execution of an unlimited register machine"@en .
+<https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Formalism> .
 <https://curricula.live/id/formal-sciences/concept/unused-side-effect-free-llvm-instruction> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/unused-side-effect-free-llvm-instruction> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/programming-languages> .
 <https://curricula.live/id/formal-sciences/concept/unused-side-effect-free-llvm-instruction> <http://www.w3.org/2004/02/skos/core#definition> "An unused LLVM instruction with no observable side effect and for which removal preserves the program's semantics."@en .
@@ -14469,6 +14630,13 @@
 <https://curricula.live/id/formal-sciences/concept/unweighted-shortest-paths> <http://www.w3.org/2004/02/skos/core#definition> "Find paths with a minimum number of edges from a source vertex to each reachable vertex."@en .
 <https://curricula.live/id/formal-sciences/concept/unweighted-shortest-paths> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/unweighted-shortest-paths> <http://www.w3.org/2004/02/skos/core#prefLabel> "Single-source unweighted shortest path problem"@en .
+<https://curricula.live/id/formal-sciences/concept/urm-standard-form-register-preservation> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/urm-standard-form-register-preservation> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> .
+<https://curricula.live/id/formal-sciences/concept/urm-standard-form-register-preservation> <http://www.w3.org/2004/02/skos/core#definition> "When the original and standardized program both reach a result on the given input, their resulting register files agree."@en .
+<https://curricula.live/id/formal-sciences/concept/urm-standard-form-register-preservation> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/urm-standard-form-register-preservation> <http://www.w3.org/2004/02/skos/core#prefLabel> "Register preservation under URM standardization"@en .
+<https://curricula.live/id/formal-sciences/concept/urm-standard-form-register-preservation> <http://www.w3.org/2004/02/skos/core#related> <https://curricula.live/id/formal-sciences/concept/unlimited-register-machine-multistep-execution> .
+<https://curricula.live/id/formal-sciences/concept/urm-standard-form-register-preservation> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Result> .
 <https://curricula.live/id/formal-sciences/concept/vandermonde-convolution> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/vandermonde-convolution> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/combinatorics> .
 <https://curricula.live/id/formal-sciences/concept/vandermonde-convolution> <http://www.w3.org/2004/02/skos/core#definition> "For nonnegative integer m, n and k, choose(m+n,k) equals the sum of choose(m,i) choose(n,j) over nonnegative i+j=k, with binomial coefficients zero when the lower argument exceeds the upper argument."@en .
@@ -14550,6 +14718,12 @@
 <https://curricula.live/id/formal-sciences/concept/word-ram-machine> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
 <https://curricula.live/id/formal-sciences/concept/word-ram-machine> <http://www.w3.org/2004/02/skos/core#prefLabel> "Word RAM machine"@en .
 <https://curricula.live/id/formal-sciences/concept/word-ram-machine> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Formalism> .
+<https://curricula.live/id/formal-sciences/concept/worst-case-oracle-query-lower-bound> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
+<https://curricula.live/id/formal-sciences/concept/worst-case-oracle-query-lower-bound> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/algorithms> .
+<https://curricula.live/id/formal-sciences/concept/worst-case-oracle-query-lower-bound> <http://www.w3.org/2004/02/skos/core#definition> "For each size parameter n, there is an input of size at most n and an oracle under which the number of queries reaches the claimed lower bound."@en .
+<https://curricula.live/id/formal-sciences/concept/worst-case-oracle-query-lower-bound> <http://www.w3.org/2004/02/skos/core#inScheme> <https://curricula.live/id/formal-sciences/scheme/computer-science> .
+<https://curricula.live/id/formal-sciences/concept/worst-case-oracle-query-lower-bound> <http://www.w3.org/2004/02/skos/core#prefLabel> "Worst-case oracle-query lower bound"@en .
+<https://curricula.live/id/formal-sciences/concept/worst-case-oracle-query-lower-bound> <https://curricula.live/id/formal-sciences/vocab/hasScientificRole> <https://curricula.live/id/formal-sciences/vocab/Property> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2004/02/skos/core#Concept> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/2004/02/skos/core#broader> <https://curricula.live/id/formal-sciences/concept/databases> .
 <https://curricula.live/id/formal-sciences/concept/write-ahead-log> <http://www.w3.org/2004/02/skos/core#definition> "A sequence of recovery records persisted before the associated data updates are made durable."@en .

@@ -1479,6 +1479,226 @@
       ],
       "role": "related",
       "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c42063",
+      "rationale": "This native machine has k work tapes and separates core transitions from finiteness conditions.",
+      "ref": [
+        "cslib",
+        "Turing.MultiTapeTM"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c40477",
+      "rationale": "A multitape specialization with nondeterministic transitions and an explicit blank symbol.",
+      "ref": [
+        "cslib",
+        "Turing.MultiTapeNTM"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "turing-machine-tape",
+      "rationale": "The storage structure records the work tapes as well as the input tape of the multitape model.",
+      "ref": [
+        "cslib",
+        "Turing.Storage"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "turing-machine",
+      "rationale": "One native single-tape machine makes the blank symbol optional.",
+      "ref": [
+        "cslib",
+        "Cslib.Turing.SingleTapeTM"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "infinite-word-acceptor",
+      "rationale": "Its language is the collection of infinite words it accepts.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.ωAcceptor.language"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "lambda-calculus",
+      "rationale": "A scoped safety theorem for bounded polymorphism.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Fsub.Typing.preservation"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c32507",
+      "rationale": "This independently identifies the result of query-model merge sort with the Lean list operation.",
+      "ref": [
+        "cslib",
+        "Cslib.Query.eval_mergeSort"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "comparison-query-sorting",
+      "rationale": "The query-model sorting predicate talks about a comparator-respecting output permutation for each suitable oracle.",
+      "ref": [
+        "cslib",
+        "Cslib.Query.IsSort"
+      ],
+      "role": "definition",
+      "state": "reviewed"
+    },
+    {
+      "concept": "comparison-sorting-lower-bound",
+      "rationale": "The theorem specializes query lower bounds to the merge-sort implementation.",
+      "ref": [
+        "cslib",
+        "Cslib.Query.mergeSort_lowerBound"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "weakest-precondition",
+      "rationale": "A soundness specification for the standard library's monadic interface.",
+      "ref": [
+        "lean-std",
+        "Std.Do.WPSound"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "lrat-certificate-checking",
+      "rationale": "Acceptance of the certificate by the actual checker implies CNF unsatisfiability.",
+      "ref": [
+        "lean-std",
+        "Std.Tactic.BVDecide.LRAT.check_sound"
+      ],
+      "role": "correctness",
+      "state": "reviewed"
+    },
+    {
+      "concept": "flp-consensus-impossibility",
+      "rationale": "The variant uses pseudo-consensus and produces a nonterminating run with no faulty processes.",
+      "ref": [
+        "cslib",
+        "Cslib.FLP.OnePseudoConsensus.not_terminating"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "fault-tolerant-pseudo-consensus",
+      "rationale": "This exposes the limitation of the one-fault condition when at least two processes participate.",
+      "ref": [
+        "cslib",
+        "Cslib.FLP.OnePseudoConsensus.not_terminating"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "distributed-consensus",
+      "rationale": "A model-specific predicate for safety and termination under the stated fault tolerance.",
+      "ref": [
+        "cslib",
+        "Cslib.FLP.Algorithm.Consensus"
+      ],
+      "role": "alternative",
+      "state": "reviewed"
+    },
+    {
+      "concept": "causal-consistency",
+      "rationale": "The specification is interpreted in the source's event, operation, value and session model.",
+      "ref": [
+        "cslib",
+        "Cslib.DistributedConsistency.AbstractExecution"
+      ],
+      "role": "related",
+      "state": "reviewed"
+    },
+    {
+      "concept": "pac-version-space-family",
+      "rationale": "Membership is equivalent to being a version space for some labeled sample.",
+      "ref": [
+        "cslib",
+        "Cslib.MachineLearning.PACLearning.mem_versionSpaces_iff"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c7936",
+      "rationale": "Confidence-related monotonicity under the native learnability condition.",
+      "ref": [
+        "cslib",
+        "Cslib.MachineLearning.PACLearning.IsPACLearnable.sampleComplexity_antitone_δ"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "opencs-c7936",
+      "rationale": "Error-tolerance monotonicity under the native learnability condition.",
+      "ref": [
+        "cslib",
+        "Cslib.MachineLearning.PACLearning.IsPACLearnable.sampleComplexity_antitone_ε"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "simple-graph-connectivity",
+      "rationale": "Connectivity is preserved on deleting a degree-one vertex.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected.induce_compl_singleton_of_degree_eq_one"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "simple-graph-connectivity",
+      "rationale": "Connectivity is preserved by deleting an edge satisfying the non-bridge hypothesis.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected.connected_delete_edge_of_not_isBridge"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "concavity-on-set",
+      "rationale": "Linear precomposition gives a concave function on the preimage.",
+      "ref": [
+        "mathlib4",
+        "ConcaveOn.comp_linearMap"
+      ],
+      "role": "property",
+      "state": "reviewed"
+    },
+    {
+      "concept": "concavity-on-set",
+      "rationale": "Concavity yields a lower bound along the closed segment by the smaller endpoint value.",
+      "ref": [
+        "mathlib4",
+        "ConcaveOn.ge_on_segment"
+      ],
+      "role": "property",
+      "state": "reviewed"
     }
   ],
   "concepts": [
@@ -3898,6 +4118,384 @@
         "ErrorCorrectingCodes.Codeword.hamming_ball_size_asymptotic_upper_bound"
       ],
       "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A nondeterministic machine with k work tapes, where the alphabet has an extra blank symbol and computation may branch.",
+      "domain": "computer-science",
+      "id": "nondeterministic-multitape-turing-machine",
+      "label": "Multitape nondeterministic Turing machine",
+      "parent": "opencs-c40477",
+      "rationale": "The machine record leaves finiteness of the state and symbol types to computational applications.",
+      "ref": [
+        "cslib",
+        "Turing.MultiTapeNTM"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The reflexive-transitive closure of execution steps for a fixed unlimited register machine program.",
+      "domain": "computer-science",
+      "id": "unlimited-register-machine-multistep-execution",
+      "label": "Multistep execution of an unlimited register machine",
+      "parent": "computability-theory",
+      "rationale": "The relation connects initial and final register-machine states and permits zero steps.",
+      "ref": [
+        "cslib",
+        "Cslib.URM.Steps"
+      ],
+      "role": "Formalism"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "When the original and standardized program both reach a result on the given input, their resulting register files agree.",
+      "domain": "computer-science",
+      "id": "urm-standard-form-register-preservation",
+      "label": "Register preservation under URM standardization",
+      "parent": "unlimited-register-machine-multistep-execution",
+      "rationale": "The theorem assumes both native partial evaluations have a result.",
+      "ref": [
+        "cslib",
+        "Cslib.URM.evalState_toStandardForm_regs"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A machine interface that determines acceptance for infinite sequences over a given symbol type.",
+      "domain": "computer-science",
+      "id": "infinite-word-acceptor",
+      "label": "Infinite-word acceptor",
+      "parent": "automata-theory",
+      "rationale": "This type class applies across different acceptance conditions rather than imposing Büchi acceptance.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.ωAcceptor"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Replacing a finite-word epsilon automaton by its single-start construction preserves its accepted language.",
+      "domain": "computer-science",
+      "id": "single-start-conversion-for-epsilon-automata",
+      "label": "Language preservation of the single-start epsilon-automaton conversion",
+      "parent": "automata-theory",
+      "rationale": "The equation compares the languages of the input and transformed finite-word machines.",
+      "ref": [
+        "cslib",
+        "Cslib.Automata.εNA.FinAcc.toSingleStartAccept_language_eq"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "One reduction step preserves the type of a System F-sub term in the same typing environment.",
+      "domain": "computer-science",
+      "id": "bounded-polymorphism-reduction-preservation",
+      "label": "Typing preservation for reduction in System F-sub",
+      "parent": "lambda-calculus",
+      "rationale": "The locally nameless statement assumes a variable type with fresh names and decidable equality.",
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Fsub.Typing.preservation"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Ordinary and parallel reduction in SKI combinatory logic have the same reflexive-transitive closure.",
+      "domain": "computer-science",
+      "id": "ski-parallel-sequential-closure",
+      "label": "Coincidence of parallel and ordinary SKI multistep reduction",
+      "parent": "lambda-calculus",
+      "rationale": "The equality relates reachable terms, with no claim that single steps coincide.",
+      "ref": [
+        "cslib",
+        "Cslib.SKI.reflTransGen_parallelReduction_mRed"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Applying the eliminated SKI term to the last argument reduces in zero or more steps to evaluating the original expression with that argument appended.",
+      "domain": "computer-science",
+      "id": "ski-bracket-abstraction-elimination",
+      "label": "Correctness of one-variable elimination in SKI bracket abstraction",
+      "parent": "lambda-calculus",
+      "rationale": "The other free variables are supplied by a list whose length matches the remaining arity.",
+      "ref": [
+        "cslib",
+        "Cslib.SKI.Polynomial.elimVar_correct"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For every partial recursive function code, its translation to SKI computes the same partial function as the evaluator of the source code.",
+      "domain": "computer-science",
+      "id": "partial-recursive-code-to-ski-correctness",
+      "label": "Preservation of partial recursive evaluation by translation to SKI",
+      "parent": "computability-theory",
+      "rationale": "The statement connects the native partial recursive evaluator to the SKI computes relation.",
+      "ref": [
+        "cslib",
+        "Nat.Partrec.Code.toSKI_correct"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A computation type that pairs a returned value with an accumulated cost in a chosen cost type.",
+      "domain": "computer-science",
+      "id": "time-cost-tracking-monad",
+      "label": "Time-cost tracking monad",
+      "parent": "algorithms",
+      "rationale": "The native cost carrier is polymorphic, with natural numbers a typical choice.",
+      "ref": [
+        "cslib",
+        "Cslib.Algorithms.Lean.TimeM"
+      ],
+      "role": "Model"
+    },
+    {
+      "alignment": "definition",
+      "definition": "For each size parameter n, there is an input of size at most n and an oracle under which the number of queries reaches the claimed lower bound.",
+      "domain": "computer-science",
+      "id": "worst-case-oracle-query-lower-bound",
+      "label": "Worst-case oracle-query lower bound",
+      "parent": "algorithms",
+      "rationale": "The witness varies with the size parameter, and the claim concerns oracle calls.",
+      "ref": [
+        "cslib",
+        "Cslib.Query.LowerBound"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Running comparison-query merge sort against an oracle yields the same list as ordinary merge sort using the oracle's comparison.",
+      "domain": "computer-science",
+      "id": "comparison-query-merge-sort-evaluation",
+      "label": "Evaluation correctness of comparison-query merge sort",
+      "parent": "comparison-query-sorting",
+      "rationale": "The theorem equates the two program outcomes for every supplied comparison oracle.",
+      "ref": [
+        "cslib",
+        "Cslib.Query.eval_mergeSort"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A postcondition justified by the weakest-precondition interface is witnessed by the underlying monadic ensures predicate.",
+      "domain": "logic",
+      "id": "monadic-weakest-precondition-soundness",
+      "label": "Soundness of monadic weakest-precondition specifications",
+      "parent": "weakest-precondition",
+      "rationale": "The native class relates wp-provability to the operational ensures witness.",
+      "ref": [
+        "lean-std",
+        "Std.Do.WPSound"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A one-fault-tolerant pseudo-consensus algorithm for at least two processes admits an execution with zero faulty processes in which no process terminates.",
+      "domain": "computer-science",
+      "id": "one-fault-pseudo-consensus-nontermination",
+      "label": "Fault-free nontermination under one-fault pseudo-consensus",
+      "parent": "distributed-consensus",
+      "rationale": "The proof exposes an admissible run with zero faults under the native pseudo-consensus premise.",
+      "ref": [
+        "cslib",
+        "Cslib.FLP.OnePseudoConsensus.not_terminating"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The conjunction of consensus safety and pseudo-termination against the specified number of faults.",
+      "domain": "computer-science",
+      "id": "fault-tolerant-pseudo-consensus",
+      "label": "Fault-tolerant pseudo-consensus",
+      "parent": "distributed-consensus",
+      "rationale": "Native pseudo-termination is the scoped liveness premise used by the impossibility result.",
+      "ref": [
+        "cslib",
+        "Cslib.FLP.Algorithm.PseudoConsensus"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A statistical secrecy condition in which encrypting any two fixed messages gives identical ciphertext distributions.",
+      "domain": "computer-science",
+      "id": "ciphertext-indistinguishability-perfect-secrecy",
+      "label": "Message-independent ciphertext distributions",
+      "parent": "cryptography",
+      "rationale": "This is the information-theoretic equality of fixed-message ciphertext distributions.",
+      "ref": [
+        "cslib",
+        "Cslib.Crypto.Protocols.PerfectSecrecy.EncScheme.CiphertextIndist"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "definition",
+      "definition": "An unauthorized coalition's view preserves the prior law of the secret when conditioned on an observed view with positive probability.",
+      "domain": "computer-science",
+      "id": "perfect-privacy-for-secret-sharing-coalitions",
+      "label": "Perfect privacy of unauthorized secret-sharing coalitions",
+      "parent": "cryptography",
+      "rationale": "The prior-preservation property is restricted to unauthorized coalitions and possible views.",
+      "ref": [
+        "cslib",
+        "Cslib.Crypto.Protocols.SecretSharing.Scheme.PerfectlyPrivate"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "If fixed-message ciphertext distributions agree, their joint mass with the message factors into message and ciphertext marginal masses for every message distribution.",
+      "domain": "computer-science",
+      "id": "ciphertext-independence-from-distribution-equality",
+      "label": "Ciphertext and message independence from equal ciphertext laws",
+      "parent": "ciphertext-indistinguishability-perfect-secrecy",
+      "rationale": "The theorem proves a pointwise product identity for an arbitrary message PMF.",
+      "ref": [
+        "cslib",
+        "Cslib.Crypto.Protocols.PerfectSecrecy.EncScheme.indep_of_ciphertextIndist"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "For each bit-vector length and fixed message, masking by a uniform key yields the uniform ciphertext law on bit vectors of that length.",
+      "domain": "computer-science",
+      "id": "one-time-pad-uniform-ciphertext-law",
+      "label": "Fixed-message ciphertext uniformity of the one-time pad",
+      "parent": "cryptography",
+      "rationale": "The theorem quantifies over all message values in the finite native type.",
+      "ref": [
+        "cslib",
+        "Cslib.Crypto.Protocols.PerfectSecrecy.otp_ciphertextDist_eq_uniform"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "The family of subclasses formed by the hypotheses consistent with each labeled sample, over all sample sizes.",
+      "domain": "computer-science",
+      "id": "pac-version-space-family",
+      "label": "Family of version spaces of a concept class",
+      "parent": "supervised-learning",
+      "rationale": "The native concept includes all witnessing samples, not merely one given collection.",
+      "ref": [
+        "cslib",
+        "Cslib.MachineLearning.PACLearning.VersionSpaces"
+      ],
+      "role": "Structure"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "In the native learnable class and distribution family, increasing the allowed failure probability cannot increase sample complexity at fixed error tolerance.",
+      "domain": "computer-science",
+      "id": "pac-sample-complexity-confidence-monotonicity",
+      "label": "PAC sample complexity monotonicity in the failure tolerance",
+      "parent": "opencs-c7936",
+      "rationale": "The claim concerns tolerances strictly between zero and one.",
+      "ref": [
+        "cslib",
+        "Cslib.MachineLearning.PACLearning.IsPACLearnable.sampleComplexity_antitone_δ"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "In the native learnable class and distribution family, increasing the allowed error cannot increase sample complexity at fixed failure tolerance.",
+      "domain": "computer-science",
+      "id": "pac-sample-complexity-error-monotonicity",
+      "label": "PAC sample complexity monotonicity in the error tolerance",
+      "parent": "opencs-c7936",
+      "rationale": "The theorem holds for error and failure tolerances strictly between zero and one.",
+      "ref": [
+        "cslib",
+        "Cslib.MachineLearning.PACLearning.IsPACLearnable.sampleComplexity_antitone_ε"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Removing a vertex of degree one from a connected simple graph preserves connectivity of the induced graph on the remaining vertices.",
+      "domain": "mathematics",
+      "id": "simple-graph-connectivity-after-leaf-removal",
+      "label": "Connectivity preservation after removing a degree-one vertex",
+      "parent": "graph-theory",
+      "rationale": "The degree is specified using a finite neighborhood of the removed vertex.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected.induce_compl_singleton_of_degree_eq_one"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Deleting one edge that is not a bridge from a connected simple graph preserves connectivity.",
+      "domain": "mathematics",
+      "id": "simple-graph-connectivity-after-nonbridge-removal",
+      "label": "Connectivity preservation after deleting a non-bridge edge",
+      "parent": "graph-theory",
+      "rationale": "The theorem gives connectivity of the graph with the single edge deleted.",
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected.connected_delete_edge_of_not_isBridge"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "definition",
+      "definition": "A function lies on or above each convex combination of its values when evaluated at the corresponding combination of points in its convex domain.",
+      "domain": "mathematics",
+      "id": "concavity-on-set",
+      "label": "Concavity of a function on a convex set",
+      "parent": "mathematical-analysis",
+      "rationale": "The native predicate includes convexity of the set and the concavity inequality.",
+      "ref": [
+        "mathlib4",
+        "ConcaveOn"
+      ],
+      "role": "Property"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "Precomposing a concave function with an affine map yields a concave function on the preimage of the original domain.",
+      "domain": "mathematics",
+      "id": "concavity-under-affine-precomposition",
+      "label": "Concavity under affine precomposition",
+      "parent": "concavity-on-set",
+      "rationale": "The theorem works over an ordered field with the specified module and order instances.",
+      "ref": [
+        "mathlib4",
+        "ConcaveOn.comp_affineMap"
+      ],
+      "role": "Result"
+    },
+    {
+      "alignment": "correctness",
+      "definition": "A family of maps to a pseudometric space is equicontinuous at a point if all local distance increments are bounded by the same real function tending to zero at that point.",
+      "domain": "mathematics",
+      "id": "pointwise-equicontinuity-modulus-criterion",
+      "label": "Common-modulus criterion for equicontinuity at a point",
+      "parent": "continuity",
+      "rationale": "The distance bound holds eventually in the point's neighborhood filter and uniformly over the index.",
+      "ref": [
+        "mathlib4",
+        "Metric.equicontinuousAt_of_continuity_modulus"
+      ],
+      "role": "Result"
     }
   ],
   "milestone": "1.1.0-rc.4",
@@ -5232,6 +5830,150 @@
         "finite-list-decodable-code-existence",
         "skos:related",
         "hamming-ball-volume"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Turing.MultiTapeNTM"
+      ],
+      "scope": "Both model families parameterize the number of work tapes, with nondeterministic versus deterministic transitions.",
+      "statement": [
+        "nondeterministic-multitape-turing-machine",
+        "skos:related",
+        "opencs-c42063"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.URM.evalState_toStandardForm_regs"
+      ],
+      "scope": "This concerns the end states reached when both partial executions terminate.",
+      "statement": [
+        "urm-standard-form-register-preservation",
+        "skos:related",
+        "unlimited-register-machine-multistep-execution"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Automata.ωAcceptor.language"
+      ],
+      "scope": "The interface assigns an omega-language to a machine. Omega-regularity requires a suitable machine model.",
+      "statement": [
+        "infinite-word-acceptor",
+        "skos:related",
+        "omega-regular-language"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.LambdaCalculus.LocallyNameless.Fsub.Typing.preservation"
+      ],
+      "scope": "These are subject-reduction results for different calculi and reduction relations.",
+      "statement": [
+        "bounded-polymorphism-reduction-preservation",
+        "skos:related",
+        "stlc-full-beta-preservation"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Query.eval_mergeSort"
+      ],
+      "scope": "The two programs are related by agreement with the library list mergesort at every supplied comparison oracle.",
+      "statement": [
+        "comparison-query-merge-sort-evaluation",
+        "skos:related",
+        "opencs-c32507"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.FLP.OnePseudoConsensus.not_terminating"
+      ],
+      "scope": "The native premise instantiates pseudo-consensus at one permitted fault.",
+      "statement": [
+        "one-fault-pseudo-consensus-nontermination",
+        "requiresPremise",
+        "fault-tolerant-pseudo-consensus"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Crypto.Protocols.PerfectSecrecy.EncScheme.indep_of_ciphertextIndist"
+      ],
+      "scope": "The hypothesis requires all fixed-message ciphertext distributions to agree.",
+      "statement": [
+        "ciphertext-independence-from-distribution-equality",
+        "requiresPremise",
+        "ciphertext-indistinguishability-perfect-secrecy"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.Crypto.Protocols.PerfectSecrecy.otp_ciphertextDist_eq_uniform"
+      ],
+      "scope": "Both message choices yield the same uniform distribution for equal-length bit vectors.",
+      "statement": [
+        "one-time-pad-uniform-ciphertext-law",
+        "skos:related",
+        "ciphertext-indistinguishability-perfect-secrecy"
+      ]
+    },
+    {
+      "ref": [
+        "cslib",
+        "Cslib.MachineLearning.PACLearning.mem_versionSpaces_iff"
+      ],
+      "scope": "Each family member records constraints arising from some labeled sample.",
+      "statement": [
+        "pac-version-space-family",
+        "skos:related",
+        "supervised-learning"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected.induce_compl_singleton_of_degree_eq_one"
+      ],
+      "scope": "The theorem assumes the starting graph is connected.",
+      "statement": [
+        "simple-graph-connectivity-after-leaf-removal",
+        "requiresPremise",
+        "simple-graph-connectivity"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "SimpleGraph.Connected.connected_delete_edge_of_not_isBridge"
+      ],
+      "scope": "The theorem assumes connectivity before deleting the specified edge.",
+      "statement": [
+        "simple-graph-connectivity-after-nonbridge-removal",
+        "requiresPremise",
+        "simple-graph-connectivity"
+      ]
+    },
+    {
+      "ref": [
+        "mathlib4",
+        "ConcaveOn.comp_affineMap"
+      ],
+      "scope": "The conclusion on the preimage depends on concavity of the original function on the target set.",
+      "statement": [
+        "concavity-under-affine-precomposition",
+        "requiresPremise",
+        "concavity-on-set"
       ]
     }
   ]

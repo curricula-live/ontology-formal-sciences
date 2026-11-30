@@ -59,11 +59,11 @@
   },
   "domains": {
     "computer-science": {
-      "canonical_subjects": 1272,
+      "canonical_subjects": 1293,
       "direct_branches": {
         "algorithms": {
           "label": "Algorithms",
-          "members_including_branch": 278
+          "members_including_branch": 281
         },
         "artificial-intelligence": {
           "label": "Artificial intelligence",
@@ -71,15 +71,15 @@
         },
         "automata-theory": {
           "label": "Automata theory",
-          "members_including_branch": 46
+          "members_including_branch": 48
         },
         "computability-theory": {
           "label": "Computability theory",
-          "members_including_branch": 31
+          "members_including_branch": 34
         },
         "computational-complexity-theory": {
           "label": "Computational complexity theory",
-          "members_including_branch": 43
+          "members_including_branch": 45
         },
         "computer-architecture": {
           "label": "Computer architecture",
@@ -91,7 +91,7 @@
         },
         "cryptography": {
           "label": "Cryptography",
-          "members_including_branch": 11
+          "members_including_branch": 15
         },
         "data-structures": {
           "label": "Data structures",
@@ -103,11 +103,11 @@
         },
         "distributed-computing": {
           "label": "Distributed computing",
-          "members_including_branch": 45
+          "members_including_branch": 47
         },
         "foundations-of-computing": {
           "label": "Foundations of computing",
-          "members_including_branch": 86
+          "members_including_branch": 87
         },
         "information-theory": {
           "label": "Information theory",
@@ -115,7 +115,7 @@
         },
         "machine-learning": {
           "label": "Machine learning",
-          "members_including_branch": 110
+          "members_including_branch": 111
         },
         "operating-systems": {
           "label": "Operating systems",
@@ -123,7 +123,7 @@
         },
         "programming-languages": {
           "label": "Programming languages",
-          "members_including_branch": 123
+          "members_including_branch": 126
         },
         "software-engineering": {
           "label": "Software engineering",
@@ -133,29 +133,29 @@
       "minimum_same_scheme_taxonomic_depth": {
         "0": 1,
         "1": 17,
-        "2": 1165,
-        "3": 75,
-        "4": 13,
+        "2": 1174,
+        "3": 86,
+        "4": 14,
         "5": 1
       },
       "reviewed_roles": {
         "Algorithm": 9,
         "Assumption": 3,
-        "Formalism": 3,
+        "Formalism": 4,
         "Implementation": 1,
         "Method": 10,
-        "Model": 15,
+        "Model": 18,
         "Problem": 4,
-        "Property": 31,
-        "Result": 44,
-        "Structure": 17
+        "Property": 35,
+        "Result": 56,
+        "Structure": 18
       },
       "unclassified": 1142,
       "unreachable_from_owner_root": 0,
-      "with_definition": 262
+      "with_definition": 283
     },
     "logic": {
-      "canonical_subjects": 215,
+      "canonical_subjects": 216,
       "direct_branches": {
         "automated-reasoning": {
           "label": "Automated reasoning",
@@ -171,7 +171,7 @@
         },
         "formal-verification": {
           "label": "Formal verification",
-          "members_including_branch": 23
+          "members_including_branch": 24
         },
         "modal-logic": {
           "label": "Modal logic",
@@ -202,7 +202,7 @@
         "0": 1,
         "1": 10,
         "2": 141,
-        "3": 55,
+        "3": 56,
         "4": 8
       },
       "reviewed_roles": {
@@ -210,16 +210,16 @@
         "Assumption": 1,
         "Formalism": 2,
         "Method": 1,
-        "Property": 1,
+        "Property": 2,
         "Result": 8,
         "Structure": 3
       },
       "unclassified": 196,
       "unreachable_from_owner_root": 0,
-      "with_definition": 167
+      "with_definition": 168
     },
     "mathematics": {
-      "canonical_subjects": 1154,
+      "canonical_subjects": 1159,
       "direct_branches": {
         "algebra": {
           "label": "Algebra",
@@ -243,7 +243,7 @@
         },
         "graph-theory": {
           "label": "Graph theory",
-          "members_including_branch": 23
+          "members_including_branch": 25
         },
         "linear-algebra": {
           "label": "Linear algebra",
@@ -251,7 +251,7 @@
         },
         "mathematical-analysis": {
           "label": "Mathematical analysis",
-          "members_including_branch": 335
+          "members_including_branch": 338
         },
         "mathematical-foundations": {
           "label": "Mathematical foundations",
@@ -277,19 +277,19 @@
       "minimum_same_scheme_taxonomic_depth": {
         "0": 1,
         "1": 13,
-        "2": 868,
-        "3": 236,
+        "2": 871,
+        "3": 238,
         "4": 36
       },
       "reviewed_roles": {
         "Problem": 1,
-        "Property": 12,
-        "Result": 4,
+        "Property": 13,
+        "Result": 8,
         "Structure": 23
       },
       "unclassified": 1114,
       "unreachable_from_owner_root": 0,
-      "with_definition": 210
+      "with_definition": 215
     },
     "statistics": {
       "canonical_subjects": 496,
@@ -389,7 +389,7 @@
     "Connected components measure edge participation. They do not measure scientific importance, scope fidelity or overall completeness.",
     "Role counts apply only to the explicitly reviewed subset. Missing types are unresolved."
   ],
-  "manifest_sha256": "8db2f21f7988c370295f00141c56f627f14c587542a8221984b1cfce8e8d4630",
+  "manifest_sha256": "a1cffd2abb743acedcc190267d28c14847708936edf851282c501c2a5cbce037",
   "mapping_dispositions": {
     "approved_mappings": 234,
     "batch_pending_entities": 49,
@@ -454,22 +454,22 @@
     }
   },
   "scientific_connectivity_profile": {
-    "cited_relations": 781,
+    "cited_relations": 786,
     "coverage_by_scheme": {
       "computer-science": {
-        "canonical": 1272,
-        "evidence_backed_participating": 326,
-        "participating": 326
+        "canonical": 1293,
+        "evidence_backed_participating": 330,
+        "participating": 330
       },
       "logic": {
-        "canonical": 215,
+        "canonical": 216,
         "evidence_backed_participating": 152,
         "participating": 152
       },
       "mathematics": {
-        "canonical": 1154,
-        "evidence_backed_participating": 284,
-        "participating": 284
+        "canonical": 1159,
+        "evidence_backed_participating": 288,
+        "participating": 288
       },
       "statistics": {
         "canonical": 496,
@@ -478,6 +478,6 @@
       }
     },
     "cross_domain_relations": 105,
-    "relations": 781
+    "relations": 786
   }
 }
