@@ -1,0 +1,384 @@
+{
+  "workflow_run": 46464241779,
+  "job_id": 142008427636,
+  "algorithm_commit": "9590685",
+  "generation": "37d90cd2b5807f5a78448ae6a217d6d62f26d8c00d7f5fadbc00243b9e9700a9",
+  "cohort": {
+    "computer-science/ambiguous": [
+      "opencs-c31750",
+      "opencs-c38122",
+      "opencs-c10182",
+      "opencs-c1042",
+      "opencs-c34810"
+    ],
+    "computer-science/multiple-reviewed": [
+      "flp-consensus-impossibility",
+      "heap-sort",
+      "thompson-construction",
+      "finite-word-subset-determinization",
+      "nerode-minimal-dfa"
+    ],
+    "computer-science/reviewed": [
+      "basic-eventual-consistency",
+      "omega-regular-intersection-closure",
+      "lambda-calculus",
+      "omega-regular-language",
+      "replica-real-time-order"
+    ],
+    "computer-science/unreviewed": [
+      "dfa-concatenation-evaluation",
+      "page-replacement",
+      "opencs-c40973",
+      "opencs-c20382",
+      "opencs-c35693"
+    ],
+    "mathematics/ambiguous": [
+      "path-graph-theory",
+      "mathmoddb-q6822089",
+      "mathmoddb-q6674143",
+      "mathmoddb-q6684558",
+      "mathmoddb-q6821398"
+    ],
+    "mathematics/reviewed": [
+      "accessible-element-of-relation",
+      "ontomath-pro-e68",
+      "bezout-coprimality",
+      "lattice-order-theory",
+      "category-natural-transformation"
+    ],
+    "mathematics/unreviewed": [
+      "ontomath-pro-e2321",
+      "bezout-identity",
+      "ontomath-pro-e1529",
+      "function-composition",
+      "ontomath-pro-e2263"
+    ]
+  },
+  "comparison": {
+    "baseline": {
+      "computer-science": {
+        "queries": 20,
+        "ranked": 2,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 1,
+        "reviewed_target_at_3": 1,
+        "reviewed_target_at_8": 1
+      },
+      "mathematics": {
+        "queries": 15,
+        "ranked": 6,
+        "with_reviewed_target": 5,
+        "reviewed_target_at_1": 0,
+        "reviewed_target_at_3": 1,
+        "reviewed_target_at_8": 1
+      }
+    },
+    "hybrid": {
+      "computer-science": {
+        "queries": 20,
+        "ranked": 6,
+        "with_reviewed_target": 10,
+        "reviewed_target_at_1": 1,
+        "reviewed_target_at_3": 3,
+        "reviewed_target_at_8": 3
+      },
+      "mathematics": {
+        "queries": 15,
+        "ranked": 8,
+        "with_reviewed_target": 5,
+        "reviewed_target_at_1": 0,
+        "reviewed_target_at_3": 0,
+        "reviewed_target_at_8": 1
+      }
+    },
+    "previous_holdout_retest": {
+      "computer-science": {
+        "queries": 8,
+        "ranked": 7,
+        "with_reviewed_target": 5,
+        "reviewed_target_at_1": 4,
+        "reviewed_target_at_3": 4,
+        "reviewed_target_at_8": 4
+      },
+      "mathematics": {
+        "queries": 8,
+        "ranked": 8,
+        "with_reviewed_target": 6,
+        "reviewed_target_at_1": 0,
+        "reviewed_target_at_3": 0,
+        "reviewed_target_at_8": 2
+      }
+    }
+  },
+  "first_rank_review": {
+    "definition": "Useful includes a direct statement, a meaningful property, or a clearly scoped specialization. It does not imply acceptance as a canonical alignment.",
+    "baseline": [
+      {
+        "case": "basic-eventual-consistency",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency",
+        "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+        "useful": true,
+        "rationale": "native definition with visibility, circular causality, and return-value clauses"
+      },
+      {
+        "case": "omega-regular-language",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.ωLanguage.IsRegular.fin_cover_saturates",
+        "fingerprint": "f6c1af39645511aab8678d990b1ab052e6c1c2295eed4050dd79ea09902b3292",
+        "useful": true,
+        "rationale": "useful sufficient criterion using a finite saturating cover"
+      },
+      {
+        "case": "path-graph-theory",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "SimpleGraph.Path",
+        "fingerprint": "6e0a0dca428419e23b6b056847157529602ded82e01d4e5dafc71c73ff2369a1",
+        "useful": true,
+        "rationale": "native type for paths between specified vertices"
+      },
+      {
+        "case": "ontomath-pro-e68",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "Affine.Simplex.excenterWeights_empty_lt_inv_two",
+        "fingerprint": "7c3bd131fdd25b9a11755e8d4faa16a74a76aece6bde38be09a4e30ce289c90d",
+        "useful": true,
+        "rationale": "a scoped bound for the incenter's barycentric weights"
+      },
+      {
+        "case": "lattice-order-theory",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "DFinsupp.lattice",
+        "fingerprint": "98098dfea77920e3cdeb88b86ff01c270a2c7e2095772db5ca99214b0037787f",
+        "useful": true,
+        "rationale": "a concrete lattice construction on finitely supported dependent functions"
+      },
+      {
+        "case": "category-natural-transformation",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "CategoryTheory.EnrichedNatTrans",
+        "fingerprint": "546bb2ef80485c471922bc21257e157a7b72134b7797c5a77807d5f45870c3eb",
+        "useful": true,
+        "rationale": "a scoped enriched-category version"
+      },
+      {
+        "case": "ontomath-pro-e2321",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "DivisionRing.isSimpleRing",
+        "fingerprint": "3a6f4bc38f5f90768d6dbd7681b5dfcfc20fc50cac6b38cd0072c48d2b64bfee",
+        "useful": true,
+        "rationale": "a native sufficient condition for simplicity"
+      },
+      {
+        "case": "function-composition",
+        "discipline": "mathematics",
+        "source": "lean-core",
+        "declaration": "Function.comp",
+        "fingerprint": "4877eb3046d6015f378cfab001662c422b22f9f41af4e8714be3cabf319780fb",
+        "useful": true,
+        "rationale": "native composition of two functions"
+      }
+    ],
+    "hybrid": [
+      {
+        "case": "nerode-minimal-dfa",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.Automata.DA.FinAcc.IsMinimalAutomaton",
+        "fingerprint": "93b64d2b3bac4abc662fdda43e7cd26c52728ac9f14caf6291db5102a7f1ec4b",
+        "useful": true,
+        "rationale": "states the size criterion for a minimal automaton based on Nerode classes"
+      },
+      {
+        "case": "basic-eventual-consistency",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.DistributedConsistency.AbstractExecution.BasicEventualConsistency",
+        "fingerprint": "e3e52872604a2a47fd7f180d8b2cf45c3463d39983e02460b5ca7fc204af0392",
+        "useful": true,
+        "rationale": "native definition with visibility, circular causality, and return-value clauses"
+      },
+      {
+        "case": "lambda-calculus",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.LambdaCalculus.LocallyNameless.Fsub.Ty",
+        "fingerprint": "722fc93c8b66874d34ab021bf1532aa24eca87c9bb32a742da9b7fdb72ec734d",
+        "useful": true,
+        "rationale": "a scoped type grammar for the polymorphic F-sub calculus"
+      },
+      {
+        "case": "omega-regular-language",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.ωLanguage.IsRegular.eq_fin_iSup_hmul_omegaPow",
+        "fingerprint": "1654cd46e640bbd93e1b568f05200a3cbb187896001fc2eac3cc36e34d1fc323",
+        "useful": true,
+        "rationale": "a characterization by finite unions of regular prefixes and omega powers"
+      },
+      {
+        "case": "replica-real-time-order",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.DistributedConsistency.singleOrder_realTime_imp_readMyWrites",
+        "fingerprint": "4df68f11bc25fbdded30044cc4500b264bb57ce490e4cd7646516a72e82bf5b3",
+        "useful": true,
+        "rationale": "a scoped consistency consequence requiring single order and real time"
+      },
+      {
+        "case": "opencs-c20382",
+        "discipline": "computer-science",
+        "source": "cslib",
+        "declaration": "Cslib.MachineLearning.PACLearning.IsPACLearnable.sampleComplexity_antitone_δ",
+        "fingerprint": "ff1aa78a145d4bbd5738f0de193eda4c43f19587a4d5f163a59faa03c78f1aa4",
+        "useful": false,
+        "rationale": "sample complexity of a PAC class collides with computational complexity class"
+      },
+      {
+        "case": "path-graph-theory",
+        "discipline": "mathematics",
+        "source": "metamath-set-mm",
+        "declaration": "df-pths",
+        "fingerprint": "0d1d92a4fb88beaa68d0c43f3acb3d8304ce9805090921aa8a3b324d55ad66e6",
+        "useful": true,
+        "rationale": "a Metamath definition scoped to undirected graph paths"
+      },
+      {
+        "case": "accessible-element-of-relation",
+        "discipline": "mathematics",
+        "source": "cslib",
+        "declaration": "Relation.SN",
+        "fingerprint": "fab9ce2def47f5ee9c183ef0dbaf8c66ee833063c0b827847fc6d831ac378256",
+        "useful": true,
+        "rationale": "strictly related formulation using accessibility under the inverse relation"
+      },
+      {
+        "case": "ontomath-pro-e68",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "Affine.Simplex.excenterWeights_empty_lt_inv_two",
+        "fingerprint": "7c3bd131fdd25b9a11755e8d4faa16a74a76aece6bde38be09a4e30ce289c90d",
+        "useful": true,
+        "rationale": "a scoped bound for the incenter's barycentric weights"
+      },
+      {
+        "case": "lattice-order-theory",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "CategoryTheory.Limits.CompleteLattice.hasFiniteColimits_of_semilatticeSup_orderBot",
+        "fingerprint": "1eea7accd28c7a487ec4b9f69b9e2611d056741701567d0864652ed0d6805f47",
+        "useful": false,
+        "rationale": "an incidental construction of categorical colimits using a stronger premise"
+      },
+      {
+        "case": "category-natural-transformation",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "AlgebraicGeometry.Scheme.Cover.RelativeGluingData",
+        "fingerprint": "8e42c45761b5f04eb43134f30278bf252384b6b7fbc90a81172ad0557be6ee17",
+        "useful": false,
+        "rationale": "relative gluing uses natural maps and does not formalize natural transformations"
+      },
+      {
+        "case": "ontomath-pro-e2321",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "DivisionRing.isSimpleRing",
+        "fingerprint": "3a6f4bc38f5f90768d6dbd7681b5dfcfc20fc50cac6b38cd0072c48d2b64bfee",
+        "useful": true,
+        "rationale": "a native sufficient condition for simplicity"
+      },
+      {
+        "case": "function-composition",
+        "discipline": "mathematics",
+        "source": "lean-core",
+        "declaration": "Function.comp",
+        "fingerprint": "4877eb3046d6015f378cfab001662c422b22f9f41af4e8714be3cabf319780fb",
+        "useful": true,
+        "rationale": "native composition of two functions"
+      },
+      {
+        "case": "ontomath-pro-e2263",
+        "discipline": "mathematics",
+        "source": "mathlib4",
+        "declaration": "FractionalIdeal.divMod_zero_right",
+        "fingerprint": "d38381aa111c5e70944a4b36ce31b0369fcb5d94ef6e470af7146e8f89e8190f",
+        "useful": false,
+        "rationale": "zero-divisor case of ideal division does not capture a nonzero right ideal"
+      }
+    ]
+  },
+  "draft_receipts": [
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813533613,
+      "asset_name": "2cc302716fe33b698dafb77bd19c085eb38c91f3cc7e0aae8e891510d1864712-canonical-candidates.jsonl.gz",
+      "sha256": "2cc302716fe33b698dafb77bd19c085eb38c91f3cc7e0aae8e891510d1864712",
+      "bytes": 475957,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813533718,
+      "asset_name": "b9a259f1eb84513ce31a5b8d959d0f73567722811f1b4f82ed3bb18077d9885a-declaration-families.jsonl.gz",
+      "sha256": "b9a259f1eb84513ce31a5b8d959d0f73567722811f1b4f82ed3bb18077d9885a",
+      "bytes": 9841085,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813533848,
+      "asset_name": "9dfe35a34f78b7a18118deb68804a14c725a08c8a0e91013e81777b9258bc0b6-discovery.json",
+      "sha256": "9dfe35a34f78b7a18118deb68804a14c725a08c8a0e91013e81777b9258bc0b6",
+      "bytes": 2364,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813533971,
+      "asset_name": "cef4054ee44708c1d16cbb73f347d29a32bf745929f960e276fc3cf589fca788-rc5-baseline-evidence.json",
+      "sha256": "cef4054ee44708c1d16cbb73f347d29a32bf745929f960e276fc3cf589fca788",
+      "bytes": 42649,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813534062,
+      "asset_name": "f4badf9f4e2d8ef89b56c560b6175da441e405f3edaef756461ff7cd467ca1ff-rc5-held-out-cohort.json",
+      "sha256": "f4badf9f4e2d8ef89b56c560b6175da441e405f3edaef756461ff7cd467ca1ff",
+      "bytes": 1456,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813534181,
+      "asset_name": "eeaa960cac094c3dcc1f715bac3cabbe10d46d9e4d32740ee9337e093bcf45b2-rc5-hybrid-evidence.json",
+      "sha256": "eeaa960cac094c3dcc1f715bac3cabbe10d46d9e4d32740ee9337e093bcf45b2",
+      "bytes": 136270,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813534323,
+      "asset_name": "51b9bb96a4a690c9cea2c7b51cb29e781f18b8082fa6877b6b32338e6ea5e2f6-rc5-previous-holdout-retest.json",
+      "sha256": "51b9bb96a4a690c9cea2c7b51cb29e781f18b8082fa6877b6b32338e6ea5e2f6",
+      "bytes": 131021,
+      "round_trip_verified": true
+    },
+    {
+      "release": "https://github.com/curricula-live/ontology-formal-sciences/releases/tag/untagged-8b7abbc60372e7e06b71",
+      "asset_id": 813534450,
+      "asset_name": "c656788787bfb7e29b568ef43290f225ec5aea92fc2a77d2bf8fcc346412cbaf-rc5-retrieval-comparison.json",
+      "sha256": "c656788787bfb7e29b568ef43290f225ec5aea92fc2a77d2bf8fcc346412cbaf",
+      "bytes": 1539,
+      "round_trip_verified": true
+    }
+  ]
+}

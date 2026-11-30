@@ -1,0 +1,68 @@
+name: Inspect overlapping native TCSlib namespaces
+on:
+  workflow_dispatch:
+  push:
+    branches: [feat/formal-sciences]
+    paths:
+      - '.github/workflows/formal-observation-audit.yml'
+permissions:
+  contents: write
+jobs:
+  audit:
+    if: github.repository == 'curricula-live/ontology-formal-sciences' && github.ref == 'refs/heads/feat/formal-sciences'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.lock
+      - name: Restore and inspect the preserved native graph and computation observations
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          from collections import defaultdict
+          import os
+          from pathlib import Path
+          from pipeline.common import read, write
+          from pipeline.formal import digest_text
+          from pipeline.formal_offsite import DraftStore
+          from pipeline.formal_partitions import auxiliary_signature, batches, encoded, rows
+          from pipeline.formal_restore_primary import restore_batches
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          store = DraftStore(os.environ["GITHUB_REPOSITORY"], os.environ["GITHUB_SHA"])
+          manifest = work / "checkpoint.json"
+          store.get("efde7c2d47979bd25c467affece9b39fdb01ec78e90589c89cdc9eead707729d",
+                    "tcslib-computation-native-extraction.json", manifest)
+          report = read(manifest)
+          raw = work / "native/tcslib"
+          raw.mkdir(parents=True)
+          restore_batches(store, raw, report)
+          sightings = defaultdict(list)
+          for path, _ in batches(raw / "extraction.json", report):
+              for row in rows(path):
+                  if row["record_type"] == "formal_declaration":
+                      sightings[row["name"]].append({
+                          "module": row["module"], "sha256": digest_text(encoded(row)),
+                          "generated_signature": auxiliary_signature(row), "kind": row["kind"],
+                          "source_range": row["source_range"], "status": row.get("direct_admission"),
+                          "statement": row["elaborated_type"], "documentation": row.get("documentation"),
+                      })
+          found = {key: group for key, group in sightings.items()
+                   if len(group) > 1 and (not group[0]["generated_signature"] or
+                       len({row["generated_signature"] for row in group}) > 1)}
+          print(encoded({"selected_modules": len(report["selected"]),
+                         "missing_compiled_modules": report["missing_compiled_artifact"],
+                         "failed_import_batches": sum(b["returncode"] != 0 for b in report["batches"]),
+                         "distinct_collisions": len(found)}))
+          for key, group in sorted(found.items()):
+              print(encoded({"name": key, "observations": group}))
+          output = work / "tcslib-computation-collisions.json"
+          write(output, found)
+          print(encoded(store.put(output)))
+          PY
