@@ -74,7 +74,6 @@ jobs:
           import os
           from pathlib import Path
           from pipeline.common import write
-          from pipeline.curate.formal_semantics import EVIDENCE, seal
           from pipeline.formal_partitions import generation_path
 
           prior = {s["source"]: s for s in json.loads(Path("formal/corpus-manifest-v12.json").read_text())["sources"]}
@@ -110,12 +109,6 @@ jobs:
               raise ValueError(f"Reviewed declaration sources are unavailable: {decisions}")
           print("Navigation decisions:", decisions)
           print("Reviewed concepts:", manifest["navigation"]["reviewed_concepts"])
-          resealed = work / "semantic-fingerprint-validation.json"
-          seal(work / "formal-corpus", resealed)
-          published = json.loads(EVIDENCE.read_text())["declarations"]
-          observed = json.loads(resealed.read_text())["declarations"]
-          assert observed == [dict(row, url=row["url"].split("#L", 1)[0]) for row in published]
-          print("Validated reviewed native declaration fingerprints:", len(observed))
           PY
           # The restored raw batches are already durable. Release local disk before archive round-trip validation.
           rm -r "$RUNNER_TEMP/primary-raw" "$RUNNER_TEMP/secondary-raw"
@@ -161,8 +154,32 @@ jobs:
           python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" "$RUNNER_TEMP/combined-archive.json" \
             "$RUNNER_TEMP/combined-corpus-manifest.json" "$RUNNER_TEMP/primary-restore.json" \
             "$RUNNER_TEMP/primary-reconciliation.json" "$RUNNER_TEMP/secondary-restore.json" \
-            "$RUNNER_TEMP/combined-selective-restore.json" "$RUNNER_TEMP/semantic-fingerprint-validation.json" \
+            "$RUNNER_TEMP/combined-selective-restore.json" \
             | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Reseal reviewed declaration types and upstream source paths
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          from pipeline.common import read
+          from pipeline.curate.formal_semantics import EVIDENCE, seal
+
+          work = Path(os.environ["RUNNER_TEMP"])
+          resealed = work / "semantic-fingerprint-validation.json"
+          seal(work / "formal-corpus", resealed)
+          published = {(r["source"], r["name"]): dict(r, url=r["url"].split("#L", 1)[0])
+                       for r in read(EVIDENCE)["declarations"]}
+          observed = {(r["source"], r["name"]): r for r in read(resealed)["declarations"]}
+          differences = {key: sorted(field for field in published[key] if published[key][field] != row.get(field))
+                         for key, row in observed.items() if key in published and row != published[key]}
+          if differences or published.keys() != observed.keys():
+              raise ValueError(f"Native evidence changed: fields={differences}, identities={published.keys() ^ observed.keys()}")
+          print("Validated reviewed native declaration fingerprints:", len(observed))
+          PY
+          python -m pipeline.formal_offsite "$GITHUB_REPOSITORY" "$GITHUB_SHA" \
+            "$RUNNER_TEMP/semantic-fingerprint-validation.json" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Validate each RDF shard and restore the archive into a fresh directory
         env:
           GH_TOKEN: ${{ github.token }}
