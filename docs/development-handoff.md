@@ -233,3 +233,14 @@ benchmark receipt and operational checklist in
 Focus on durable installation, paired activation/rollback, local
 partition provisioning and isolated deployment rehearsal, not scientific
 expansion or fundamental query endpoint implementation.
+
+Iteration III provisioned two original TCSlib shard pairs from the exact
+RC5 generation, including the 991-declaration Complexity 0015 shard in
+addition to the 65-declaration Programs shard. A fresh restore of the
+metadata, navigation and TCSlib archive parts from the pinned archive
+index (SHA-256 32616f1753774543bae6adb202ae6dc9c78520fb4de1da41c75e454369bd1462)
+reproduced the provisioned native directory and provisioning JSON byte
+for byte. The complete corpus remains separately archived. Use the
+producer's LICENSE and NOTICE.md at the canonical commit for the managed
+consumer receipt's canonical_rights entries. No dist or scientific
+knowledge changes are part of this iteration.
