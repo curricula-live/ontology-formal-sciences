@@ -200,3 +200,36 @@ corpus. Full inventory search, transitive traversal, runtime paired
 activation, durable formal persistence, throughput measurement and final
 deployment qualification remain open. No production deployment, canonical
 migration or full-corpus TDB2 loading was performed.
+
+## Pre-deployment Iteration II — query and retrieval
+
+The operational Spring Boot implementation is
+[8848b12437e68546c3071fc3a07dcb3eb0bcb6eb](https://github.com/curricula-live/api.curricula.live/commit/8848b12437e68546c3071fc3a07dcb3eb0bcb6eb).
+The API's measured performance receipt and Iteration III operational
+handoff are in
+[da74a6b59de40d1b379580c07d5c6f16af95a344](https://github.com/curricula-live/api.curricula.live/commit/da74a6b59de40d1b379580c07d5c6f16af95a344).
+The actual hosted Java verify workflow
+[46636479755](https://github.com/curricula-live/api.curricula.live/actions/runs/46636479755)
+completed successfully with 32 tests, zero failures, errors or skips.
+
+Producer commit
+[54065cb4d124a52ba0ce6707dff2c526e7cb4727](https://github.com/curricula-live/ontology-formal-sciences/commit/54065cb4d124a52ba0ce6707dff2c526e7cb4727)
+adds the compact selected native RC5 fixture and offline exact lookup.
+Five focused Python tests passed. The entire original reviewed projection
+was regenerated from the restored qualified inputs and both its manifest
+and archive were byte-identical to the Iteration I fixture.
+
+The Java API now exposes eight read-only routes for formal metadata,
+evidence, summaries, detail, dependencies, reviewed search and selected
+native lookup. All 469 reviewed links were read via real HTTP. The
+selected native test shard exposes 65 original declarations, including
+the imported but non-projected WordRAM.Instr.reject dependency. The
+running application passed a 2,400-request local benchmark. The canonical
+package and all three existing contract IDs are unchanged.
+
+Start Iteration III from the exact runtime configuration, HTTP contracts,
+benchmark receipt and operational checklist in
+[docs/rdf-consumer.md](https://github.com/curricula-live/api.curricula.live/blob/da74a6b59de40d1b379580c07d5c6f16af95a344/docs/rdf-consumer.md).
+Focus on durable installation, paired activation/rollback, local
+partition provisioning and isolated deployment rehearsal, not scientific
+expansion or fundamental query endpoint implementation.
