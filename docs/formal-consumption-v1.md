@@ -115,3 +115,37 @@ to 395 distinct declarations from three formal systems, with 15,240
 dependency edges. The full native inventory is 918,654 declarations.
 No canonical artifact was changed. To reproduce the compact archive add
 `--archive work/formal-consumption-rc5.tar.gz` to the generator invocation.
+
+## Iteration II — selected native declaration lookup
+
+The complete reviewed projection was independently regenerated from the
+restored qualified RC5 source/navigation/metadata files on tower; both
+the projection manifest and the gzip tar archive were byte-identical to
+the committed Iteration I fixture (82.98 s including verification/build).
+No compiler or re-extraction was invoked.
+
+The operator tool `python -m pipeline.formal_lookup CORPUS GENERATION
+REVISION --shard MANIFEST_DECLARATION_PATH` provides exact native lookup
+within 1–8 explicitly selected verified shard pairs. It verifies the
+generation, compressed shard hashes, declaration identity/fingerprint,
+source module URL and formal system. It never interprets a selected-shard
+miss as global absence or evaluates review status.
+
+The compact test fixture `integration/formal-native-selected-rc5.tar.gz`
+contains the original qualified manifest, navigation RDF, rights files
+and one original TCSlib shard pair (65 declarations). SHA-256:
+`fc60851a06c14caddc48788a0d27e27aae06d5d40e3ac169127b7d4eb9796199`.
+It is deliberately incomplete and not a new corpus generation.
+`WordRAM.Instr.reject` is a real imported dependency of the reviewed
+`WordRAM.exec` declaration, not itself in the reviewed projection.
+The exact revision is recovered from the original shard:
+`tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.jsonl.gz`.
+A second local rehearsal resolved `BoolCircuit.CVALPrefix` from the
+TCSlib Complexity shard. Neither lookup creates a reviewed alignment.
+
+The Java runtime can separately index explicitly selected local shard
+pairs at startup, using the same generation pin. Its distinct
+`selected-local-shards-only` endpoint must never be treated as a full
+inventory search. No public request can choose a file or download a
+checkpoint. Full revision-to-shard indexing and persistent paired
+activation remain deployment-stage work.
