@@ -171,3 +171,32 @@ The combined qualification, broader Rocq extraction and restore-only Lean-SMT re
 5. **Leave historical proof identities unresolved until the bytes are available.** If the exact Assignment 003 archive reappears, verify its digest and diff the three affected Mathlib partitions by native name and statement fingerprint. Keep original identifiers and retain a review for any observation that changed ownership.
 
 The [implementation and qualification report](assignment-005-report.md) summarizes the delivered changes and links to the measured evidence.
+
+## Pre-deployment Iteration I — knowledge consumption
+
+The canonical package at producer commit
+`fabcb3662459f52c7f192c5790c7e7718a3f1ef8` was imported by the actual Java
+TDB2 consumer without changing any of its six files. The reviewed-only
+supplement is defined in [formal-consumption-v1.md](formal-consumption-v1.md).
+Producer implementation and pinned fixture: commit
+[ee17d9acd4dd388506718597e4d46f88af7e4b3c](https://github.com/curricula-live/ontology-formal-sciences/commit/ee17d9acd4dd388506718597e4d46f88af7e4b3c).
+Java adapter, fixture downloader, and CI integration:
+[1e36d1389f1a6b82d60eb2e33511bf793b3ce5ba](https://github.com/curricula-live/api.curricula.live/commit/1e36d1389f1a6b82d60eb2e33511bf793b3ce5ba).
+
+Actual local validation on tower: 14 checksummed archive parts restored
+(source groups, navigation and metadata; not the SQLite catalog), all
+469 reviewed alignments across 353 concepts resolved to 395 distinct
+revision-owned declarations; 15,240 dependency observations. The producer's
+three new pytest cases passed. Java 25 compilation and three real-fixture
+integration tests passed with no skips, including a repeat from artifacts
+downloaded directly from the pinned GitHub commits. Full hosted regression
+CI was still running when the local validation finished.
+
+The next iteration should add bounded HTTP endpoints and optional catalog
+configuration, concept-centered evidence retrieval, exact revision lookup,
+and a separate fuller-corpus retrieval path using the existing shard/catalog
+contracts. A projection miss must not be interpreted as absence from the
+corpus. Full inventory search, transitive traversal, runtime paired
+activation, durable formal persistence, throughput measurement and final
+deployment qualification remain open. No production deployment, canonical
+migration or full-corpus TDB2 loading was performed.
