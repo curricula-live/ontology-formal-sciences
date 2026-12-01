@@ -149,3 +149,30 @@ pairs at startup, using the same generation pin. Its distinct
 inventory search. No public request can choose a file or download a
 checkpoint. Full revision-to-shard indexing and persistent paired
 activation remain deployment-stage work.
+
+### Bounded native provisioning for managed installations
+
+Restore the required source group using the existing checksum-verified
+formal_archive_parts mechanism (pin the archive index independently).
+From the restored generation directory run:
+
+    python3 -m pipeline.formal_provision CORPUS GENERATION OUTPUT_NATIVE \
+      --shard tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0000-TCSlib.Programs.jsonl.gz \
+      --shard tcslib/0fbb65f2072e5cea340e1f69e0bdcd57cd56945b/0015-TCSlib.Complexity.jsonl.gz
+
+The command copies only the exact manifest, original rights, navigation and
+selected declaration/RDF pairs, checks their compressed and logical hashes,
+and emits sorted paths and identities for the operator's receipt. It rejects
+unsafe paths, missing or corrupt artifacts and over-budget scopes (eight
+pairs, 20,000 records, 64 MiB per logical file and 128 MiB total).
+Select a reviewed concept or reviewed revision via --concept/--revision with
+--projection and --projection-digest instead of guessing paths; explicit
+shards can be combined with these selectors. For a dependency outside the
+projection, select a known manifest shard and require the exact revision with
+--require-revision. A miss does not establish global absence.
+
+Iteration III reproduced the original TCSlib Programs shard and added the
+TCSlib Complexity 0015 shard: 1,056 declarations, 32,332,669 logical bytes
+including navigation, 1,453,084 compressed bytes excluding manifest and
+rights. WordRAM.Instr.reject and BoolCircuit.CVALPrefix were both found.
+No native extraction, source compilation or scientific change was required.
