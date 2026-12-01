@@ -1,0 +1,117 @@
+# Formal knowledge consumption v1
+
+The canonical ontology remains the existing six-file `curricula.rdf-release/v1`
+package; it is the source of concepts, definitions, labels, classifications,
+scientific edges and assertion provenance. The native inventory remains
+`curricula.formal-corpus/v1`, with independent source revisions, partitions and
+generation digest. Do not copy the full inventory into canonical concepts.
+
+## Initial deployment scope
+
+A separately pinned, read-only reviewed evidence supplement
+(`curricula.formal-consumption/v1`) joins these products without changing their
+IRIs or canonical release contract. Its full corpus stays in the existing
+content-addressed archive. The reviewed projection is deliberately bounded and
+is not a declaration search index. An independently supplied manifest digest
+authenticates its bytes; the exact canonical manifest and exact corpus
+generation must also be pinned. Its generation's canonical binding must match
+the asserted Turtle and source-alignments hashes of the verified canonical
+release. The original review digest remains in the binding for provenance.
+The generator verifies the original canonical package and every consumed
+corpus input, rejects unresolved reviewed targets and preserves licenses.
+
+The projection directory contains:
+
+- `manifest.json`: contract, scope, canonical manifest SHA-256, canonical
+  binding, formal corpus contract and generation, full corpus and projection
+  counts, exact artifact SHA-256 map.
+- `reviewed.json`: arrays of reviewed alignments and distinct revision-owned
+  declarations. IDs are the original source-owned stable and exact revision
+  IRIs. Each alignment has its own IRI, concept IRI, exact revision IRI,
+  predicate, role, review state, reviewed rationale and statement SHA-256.
+- `NOTICE.md` and three license texts from the pinned corpus.
+
+Declaration details retain native name, source library, formal system,
+module, native statement, declaration kind, source revision and source URL,
+range, documentation, statement/body fingerprints and verification metadata.
+A JSON null means unavailable or unsupported; false is a recorded boolean,
+not a substitute for missing metadata. The native statement contains its
+hypotheses and parameters; do not infer a normalized hypothesis set from
+its text. Distinct formalizations in different systems are reviewed
+alternatives, not assertions of logical equivalence. Conjectures retain
+source-reported mathematical status separately from native admission and
+verification. External proof references are not guaranteed by this corpus
+projection. The alignment role is intentionally not an automatic taxonomy
+of theorem claims: correctness/optimality/termination/complexity scope
+is limited to the recorded statement, reviewed rationale and canonical
+scientific relationships.
+
+Dependencies retain the original revision-owned RDF targets and predicates.
+Type, definition and proof edges are direct native observations;
+`formalUsesAxiom` reports transitive axiom observations. Reference states
+are copied from RDF (`other-pinned-source`, `outside-publication-scope`,
+`environment-only`, `unresolved-in-environment`,
+`excluded-conflicting-observation`), not guessed from a dependency name.
+An imported target can still be outside this reviewed projection.
+No transitive closure or pedagogical prerequisite is inferred. Native
+dependency-name arrays are preserved for audit, not treated as exact
+cross-source identities. Each projected declaration includes both original
+manifest shard entries (path, SHA-256, length and logical checksum) for
+later selective access.
+
+## Reproduction
+
+Restore the qualified archive using the procedure in development-handoff.md.
+All declaration source groups plus navigation and metadata are sufficient;
+the large SQLite catalog is not needed for this generator. Use the actual
+verified selection directory, not a mutable current pointer.
+
+```sh
+python -m pipeline.formal_consumer dist \
+  57269f00045e7840659ce529448da78bbe3fc6400df4de8053a9dbe9a7b26da2 \
+  work/restored/EXACT_SELECTION_DIRECTORY \
+  b48fba25cd30777f713149938bfdd524fba614950e2dba89716a97203295ab90 \
+  work/consumer
+```
+
+Choose a new empty directory. The compact fixture archive is separate from
+`dist/`. The full corpus remains in the existing draft checkpoints.
+The Java consumer requires no Python, proof assistant, SQLite, or new
+microservice at runtime. Canonical and formal availability are independent.
+
+## Consumer contract and failure behavior
+
+Use existing concept search/detail, relationship and provenance services.
+Add only bounded reviewed evidence, declaration detail and dependency
+lookup, with explicit availability: AVAILABLE, NO_REVIEWED_EVIDENCE,
+NOT_IN_PROJECTION, UNKNOWN_CONCEPT, FORMAL_UNAVAILABLE and
+INCOMPATIBLE_PUBLICATION. NOT_IN_PROJECTION never means absent from the full
+inventory. A bad formal manifest, artifact digest or generation pin rejects
+that supplement. A valid canonical publication remains usable; a missing
+canonical publication retains the existing knowledge-unavailable semantics.
+Public requests cannot activate either product or supply paths or arbitrary
+queries. Later iterations may add HTTP endpoints, wider retrieval and
+separate persistent formal stores after actual measurements.
+
+A prospective HTTP mapping is concept evidence (concept IRI plus
+offset/limit), declaration detail (revision IRI), dependencies (revision IRI
+plus offset/limit) and formal publication metadata; no whole-corpus response.
+Runtime activation coordination and durable formal storage are deferred to
+Iterations II–III. Scientific relationships remain distinct from educational
+prerequisites and curriculum placement.
+
+## Qualified RC5 consumer fixture
+
+The checked-in `integration/formal-consumption-rc5.tar.gz` (approximately
+394 KiB) is the compressed reviewed-only projection, not the corpus.
+It is intentionally small enough for immutable cross-repository CI
+fixtures; the 14 restored source/navigation/metadata archive parts stay
+outside Git. Its independently pinned manifest SHA-256 is
+`6975ef7d5a043841acf92ec1896dd15386b05fc959e38794506bdbae052430bb`.
+Archive SHA-256:
+`3062bd1df4e87610411d4cac6edd95440a94c1a642684064ad867ab36ae8214f`.
+The actual projection resolves 469 reviewed alignments across 353 concepts
+to 395 distinct declarations from three formal systems, with 15,240
+dependency edges. The full native inventory is 918,654 declarations.
+No canonical artifact was changed. To reproduce the compact archive add
+`--archive work/formal-consumption-rc5.tar.gz` to the generator invocation.
