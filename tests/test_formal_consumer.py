@@ -41,7 +41,7 @@ def test_committed_real_projection(tmp_path):
         manifest = json.load(tar.extractfile("manifest.json"))
         assert manifest["contract"] == PROFILE
         assert manifest["scope"] == "reviewed-evidence-only"
-        assert manifest["canonical_manifest_sha256"] == checksum(ROOT / "dist/manifest.json")
+        assert manifest["canonical_manifest_sha256"] == "57269f00045e7840659ce529448da78bbe3fc6400df4de8053a9dbe9a7b26da2"
         assert manifest["corpus_generation"] == read(ROOT / "formal/rc5-final-validation.json")["generation"]
         assert {m.name for m in tar.getmembers()} == {"manifest.json", *manifest["artifacts"]}
         for filename, digest in manifest["artifacts"].items():
@@ -71,3 +71,18 @@ def test_committed_real_projection(tmp_path):
     with tarfile.open(repacked, "r:gz") as tar:
         for member in tar.getmembers():
             assert tar.extractfile(member).read() == (tmp_path / member.name).read_bytes()
+
+
+def test_rc6_projection_binds_current_rights_scoped_candidate():
+    import json
+    import tarfile
+    from pipeline.common import ROOT, read
+    archive = ROOT / "integration/formal-consumption-rc6.tar.gz"
+    current = read(ROOT / "dist/manifest.json")
+    with tarfile.open(archive, "r:gz") as tar:
+        manifest = json.load(tar.extractfile("manifest.json"))
+        assert manifest["release"] == "formal-consumption-rc6"
+        assert manifest["canonical_manifest_sha256"] == checksum(ROOT / "dist/manifest.json")
+        assert manifest["canonical_binding"]["asserted_sha256"] == current["artifacts"]["formal-sciences.ttl"]
+        assert manifest["canonical_binding"]["source_alignments_sha256"] == current["artifacts"]["source-alignments.trig"]
+        assert {member.name for member in tar.getmembers()} == {"manifest.json", *manifest["artifacts"]}

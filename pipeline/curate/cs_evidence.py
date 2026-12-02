@@ -14,6 +14,7 @@ from rdflib.namespace import DCTERMS, PROV
 from pipeline.common import BASE, C, D, ROOT, V, checksum, read
 from pipeline.curate.relations import statement_for
 from pipeline.normalize import label_key
+from pipeline.publication_scope import EXCLUDED_PASSAGE_CORPORA
 
 CORPORA = ROOT / "reviews/cs-evidence/corpora.json"
 DECISIONS = ROOT / "reviews/cs-evidence/decisions.json"
@@ -141,6 +142,8 @@ def apply_reviewed_claims(graph, provenance):
     corpora, rows = review_inputs()
     sources = {}
     for key, corpus in corpora.items():
+        if key in EXCLUDED_PASSAGE_CORPORA:
+            continue
         source = sources[key] = URIRef(BASE + "source/" + key)
         provenance.add((source, RDF.type, PROV.Entity))
         provenance.add((source, DCTERMS.bibliographicCitation, Literal(corpus["attribution"])))
@@ -151,6 +154,8 @@ def apply_reviewed_claims(graph, provenance):
     counts, modes = Counter(), Counter()
     for row in rows:
         key, path = row["corpus"], row["path"]
+        if key in EXCLUDED_PASSAGE_CORPORA:
+            continue
         corpus = corpora[key]
         anchor = URIRef(file_url(corpus, path) + f"#L{row['first']}-L{row['last']}")
         evidence = URIRef(BASE + "relation-evidence/primary-passage/" + sha256(str(anchor).encode()).hexdigest())
@@ -195,7 +200,8 @@ def apply_reviewed_claims(graph, provenance):
     return {
         "corpora": {key: {"revision": corpus["revision"], "rights": corpus["rights"],
                           "passages": sum(row["corpus"] == key for row in rows)}
-                    for key, corpus in corpora.items()},
+                    for key, corpus in corpora.items() if key not in EXCLUDED_PASSAGE_CORPORA},
+        "excluded_corpora": sorted(EXCLUDED_PASSAGE_CORPORA),
         "reviewed_passages": len(rows), "decisions": dict(counts), "distinct_relations": len(facts),
         "opencs_admitted_endpoints": len(topics & native_opencs),
         "approved_judgments_by_evidence_mode": dict(modes),

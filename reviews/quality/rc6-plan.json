@@ -1,0 +1,258 @@
+{
+  "baseline": {
+    "commit": "bb65b889cf8444ef66eb17860eeefec9d513aa10",
+    "manifest_sha256": "8b3395353d73cd3b3365933abfe9d3a0bdcc20f4be0757e01115994d8f278919"
+  },
+  "rejected_mappings": [
+    "cso-finite-automaton",
+    "ontomath-pro-v02-review-e850"
+  ],
+  "rejected_projections": {
+    "ml-schema": [
+      [
+        "Run",
+        "output",
+        "Model"
+      ]
+    ],
+    "ontomath-pro": [
+      [
+        "E285",
+        "P1",
+        "E1030"
+      ]
+    ],
+    "stato": [
+      [
+        "0000077",
+        "input",
+        "0000227"
+      ]
+    ]
+  },
+  "relation_families": {
+    "formal-results-and-conditions": [
+      "hasProperty",
+      "guarantees",
+      "proves",
+      "requiresPremise",
+      "recognizesExactly"
+    ],
+    "methods-and-dependencies": [
+      "uses",
+      "invokesAlgorithm",
+      "implementsAlgorithm",
+      "executesImplementation",
+      "supportsOperation",
+      "solves",
+      "analyzes",
+      "computes",
+      "hasInputStructure",
+      "requiresAssumption"
+    ],
+    "representations-and-models": [
+      "represents",
+      "hasDiscretization",
+      "hasWeakFormulation",
+      "hasApproximation",
+      "hasModelingAssumption",
+      "appliesToModel",
+      "hasFormulationComponent",
+      "isSolutionOf"
+    ],
+    "statistical-and-evaluation-roles": [
+      "usesReferenceDistribution",
+      "estimates",
+      "producesEstimate",
+      "hasEvaluationComponent",
+      "reportsEvaluationMeasure",
+      "documentsEvaluationOutput"
+    ]
+  },
+  "review_predecessor": {
+    "commit": "c7bb08f54dc2b8909e93e1f1763a551b17eeea2c",
+    "manifest_sha256": "f4a07846eec3be96093fd0f3db7417735549dbc08729d5105a8e191ca51b00c3",
+    "packet_path": "reviews/quality/rc2/independent-review.json"
+  },
+  "sample_sizes": {
+    "alignments": 20,
+    "concepts": 32,
+    "scientific_relations": 48
+  },
+  "seed": "formal-sciences:1.0.0-rc.3:independent-review:v1",
+  "target_relations": [
+    [
+      "opencs-c24154",
+      "solves",
+      "assignment-problem",
+      "Direction from method to problem, with the problem linked separately to its input structure."
+    ],
+    [
+      "princeton-dijkstra-implementation",
+      "implementsAlgorithm",
+      "dijkstra-s-algorithm",
+      "Scope of implementation versus algorithm."
+    ],
+    [
+      "topological-sorting",
+      "requiresAssumption",
+      "directed-acyclic-graph",
+      "Condition on the input and archived former generic dependency."
+    ],
+    [
+      "stato-0000304",
+      "usesReferenceDistribution",
+      "stato-0000059",
+      "Approximate reference distribution and experimental scope."
+    ],
+    [
+      "opencs-c24725",
+      "uses",
+      "ontomath-pro-e1700",
+      "Gradient dependence, with no exact user-supplied Hessian requirement."
+    ],
+    [
+      "transition-matrix",
+      "skos:broader",
+      "matrix",
+      "The reviewed replacement classifies a mathematical carrier and archives the former uses statement."
+    ],
+    [
+      "principal-component-analysis",
+      "uses",
+      "singular-value-decomposition",
+      "Column-mean-centered inputs for the sample covariance correspondence."
+    ],
+    [
+      "opencs-c39942",
+      "solves",
+      "equal-degree-polynomial-factorization",
+      "Scoped randomized finite-field factorization."
+    ],
+    [
+      "svd-principal-component-analysis",
+      "computes",
+      "eigenvector",
+      "Covariance PCA requires mean-centered data in the SVD to eigenvector connection."
+    ],
+    [
+      "svd-principal-component-analysis",
+      "uses",
+      "singular-value-decomposition",
+      "The SVD of the centered observation matrix yields covariance PCA directions."
+    ]
+  ],
+  "withheld_target_relations": [
+    {
+      "triple": [
+        "bayes-theorem",
+        "requiresPremise",
+        "positive-bayes-conditioning-probabilities"
+      ],
+      "rationale": "Ordinary ratios versus totalized formal conditional measures.",
+      "disposition": "absent-from-rights-remediated-public-candidate"
+    },
+    {
+      "triple": [
+        "density-moment-integral",
+        "containsSymbol",
+        "scalar-multiplication"
+      ],
+      "rationale": "Expression occurrence stays outside scientific connectivity.",
+      "disposition": "absent-from-rights-remediated-public-candidate"
+    },
+    {
+      "triple": [
+        "opencs-c42922",
+        "recognizesExactly",
+        "deterministic-context-free-language"
+      ],
+      "rationale": "Acceptance convention and strict distinction from nondeterministic PDA.",
+      "disposition": "absent-from-rights-remediated-public-candidate"
+    },
+    {
+      "triple": [
+        "gradient-descent",
+        "uses",
+        "ontomath-pro-e1700"
+      ],
+      "rationale": "Vector gradient in the Euclidean differentiable case.",
+      "disposition": "absent-from-rights-remediated-public-candidate"
+    }
+  ],
+  "candidate_publication": {
+    "release": "formal-sciences-1.1.0-rc.6",
+    "manifest_sha256": "d477f0c4f2401d8ddfba21f12f29e204f172cc2a42b72b72a25b8b817b9af13d",
+    "rights_remediation": {
+      "native:openmath": {
+        "excluded_channels": [
+          "selected-formal-expressions",
+          "source-identifiers"
+        ],
+        "reason": "Temporarily excluded because the downstream terms for this derived RDF representation have not been independently cleared."
+      },
+      "native:stato": {
+        "excluded_channels": [
+          "source-axiom-projections"
+        ],
+        "reason": "Temporarily excluded because the embedded OBI predicate identifiers and projection terms have not been independently cleared; CC BY 3.0 native STATO admissions remain attributed."
+      },
+      "passage:d2l-gradient": {
+        "excluded_channels": [
+          "citations",
+          "passage-fingerprints",
+          "independent-editorial-assertions"
+        ],
+        "reason": "Temporarily excluded pending rights review of the evidence-only channel."
+      },
+      "passage:opendsa": {
+        "excluded_channels": [
+          "citations",
+          "passage-fingerprints",
+          "independent-editorial-assertions"
+        ],
+        "reason": "Temporarily excluded pending owner confirmation of the evidence-only channel."
+      },
+      "passage:openstax-conditional": {
+        "excluded_channels": [
+          "citations",
+          "passage-fingerprints",
+          "independent-editorial-assertions"
+        ],
+        "reason": "Temporarily excluded pending rights review of the evidence-only channel."
+      }
+    },
+    "withheld_dependent_claims": [
+      {
+        "declaration": "reviews/quality/rc2-corrections.json#claims",
+        "reason": "The reviewed scope correction has no independent citation and depends on the excluded OpenDSA evidence channel; the claim is withheld from this candidate.",
+        "source": "opendsa",
+        "triple": [
+          "opencs-c42922",
+          "recognizesExactly",
+          "deterministic-context-free-language"
+        ]
+      },
+      {
+        "declaration": "domains/_shared/bridges/formal-sciences.ttl",
+        "reason": "The project-authored bridge assertion had no independent citation in the candidate and was corroborated only by the excluded D2L evidence channel; it is withheld.",
+        "source": "d2l-gradient",
+        "triple": [
+          "gradient-descent",
+          "uses",
+          "ontomath-pro-e1700"
+        ]
+      },
+      {
+        "declaration": "reviews/quality/rc2-corrections.json#claims",
+        "reason": "The scoped premise currently lacks an independent public citation in the candidate and is withheld with the unresolved OpenMath-dependent material.",
+        "source": "openmath",
+        "triple": [
+          "bayes-theorem",
+          "requiresPremise",
+          "positive-bayes-conditioning-probabilities"
+        ]
+      }
+    ]
+  }
+}

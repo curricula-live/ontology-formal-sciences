@@ -36,15 +36,21 @@ def test_rc2_scientific_corrections_and_history():
         assert (statement_for(triple), RDF.type, RDF.Statement) in prov
 
     assert (C["a-star-search"], SKOS.broader, C["heuristic-search"]) in asserted
-    assert (C["gradient-descent"], V.uses, C["ontomath-pro-e1700"]) in asserted
+    assert (C["gradient-descent"], V.uses, C["ontomath-pro-e1700"]) not in asserted
+    withheld=read(ROOT/"dist/manifest.json")["rights"]["withheld_dependent_claims"]
+    assert any(row["triple"]==["gradient-descent","uses","ontomath-pro-e1700"]
+               for row in withheld)
     assert (C["knaster-tarski-fixed-point-theorem"], V.hasScientificRole, V.Result) in asserted
     for s, p, o, word in [
         ("stato-0000304", "usesReferenceDistribution", "stato-0000059", "approximate"),
         ("principal-component-analysis", "uses", "singular-value-decomposition", "mean-centered"),
-        ("opencs-c42922", "recognizesExactly", "deterministic-context-free-language", "final state"),
+        ("bayes-theorem", "requiresPremise", "positive-bayes-conditioning-probabilities", "positive"),
     ]:
         statement = statement_for((C[s], V[p], C[o]))
-        assert any(word in str(note) for note in prov.objects(statement, DCTERMS.description))
+        if s == "bayes-theorem":
+            assert (C[s], V[p], C[o]) not in asserted
+        else:
+            assert any(word in str(note) for note in prov.objects(statement, DCTERMS.description))
 
 
 def test_citation_policy_rejects_uncited_claim_and_result_ingredient():
@@ -67,8 +73,10 @@ def test_native_stato_attribution_and_projection_boundary():
     from rdflib import URIRef
     witnesses = {s for s in prov.subjects(DCTERMS.isPartOf, URIRef(BASE + "source/stato"))
                  if prov.value(s, RDF.predicate)}
-    assert witnesses
-    assert all(str(prov.value(w, p)).startswith(obo + "STATO_")
-               for w in witnesses for p in (RDF.subject, RDF.object))
+    assert not witnesses
+    rights=read(ROOT/"dist/manifest.json")["rights"]["sources"]["native:stato"]
+    assert rights["disposition"]=="verified"
+    assert "native-labels" in rights["channels"]
+    assert "source-axiom-projections" not in rights["channels"]
     notice = read(ROOT / "dist/manifest.json")["rights"]["distribution_notice"]
     assert notice["sha256"] == checksum(ROOT / notice["path"])

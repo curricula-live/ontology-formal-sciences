@@ -6,6 +6,7 @@ from pipeline.common import C, ROOT, V, read
 from pipeline.curate.relations import statement_for
 from pipeline.curate.revisions import archive, retain_module
 from pipeline.validate import RELATIONS
+from pipeline.publication_scope import WITHHELD_DEPENDENT_CLAIMS
 
 RECORD = ROOT / "reviews/quality/rc2-corrections.json"
 
@@ -32,14 +33,24 @@ def apply(graph, provenance):
         if (term, RDF.type, SKOS.Concept) not in graph:
             raise ValueError(f"Scope note has no canonical subject: {term}")
         graph.add((term, SKOS.scopeNote, Literal(scope, lang="en")))
+    withheld = []
     for s, p, o, scope, citation in record["claims"]:
         triple = C[s], V[p], C[o]
         if triple not in graph:
-            raise ValueError(f"Reviewed scope has no active statement: {triple}")
+            omission = next((entry for entry in WITHHELD_DEPENDENT_CLAIMS
+                             if entry[2] == (s, p, o)), None)
+            if omission:
+                withheld.append({"source": omission[1], "triple": list(omission[2]),
+                                 "reason": omission[3]})
+                continue
+            if not citation:
+                raise ValueError(f"Reviewed scope has no active statement: {triple}")
+            graph.add(triple)
         statement = archive(provenance, triple)
         provenance.add((statement, DCTERMS.description, Literal(scope, lang="en")))
         if citation:
             provenance.add((statement, DCTERMS.source, URIRef(citation)))
+    return withheld
 
 
 def findings(graph, provenance):

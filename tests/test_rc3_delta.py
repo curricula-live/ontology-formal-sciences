@@ -27,27 +27,28 @@ def test_covariance_pca_mean_centering_is_scoped_on_original_statements():
 def test_dpda_previous_scope_is_preserved_until_separately_approved_revision():
     graph,provenance=_graphs()
     triple=(C["opencs-c42922"],V.recognizesExactly,C["deterministic-context-free-language"])
-    assert triple in graph
-    stmt=statement_for(triple)
-    notes=[str(x) for x in provenance.objects(stmt,DCTERMS.description)]
-    assert any("final state" in x for x in notes)
+    assert triple not in graph
+    withheld=read(ROOT/"dist/manifest.json")["rights"]["withheld_dependent_claims"]
+    assert any(row["triple"]==["opencs-c42922","recognizesExactly","deterministic-context-free-language"]
+               for row in withheld)
     ledger=read(ROOT/"reviews/quality/rc3-delta.json")
     assert any("prefix-free" in issue for issue in ledger["known_limitations"])
 
-def test_evidence_only_source_rights_unresolved_and_notice_pinned():
+def test_unresolved_evidence_channels_are_excluded_and_notice_pinned():
     manifest=read(ROOT/"dist/manifest.json")
     rights=manifest["rights"]
     notice=rights["distribution_notice"]
     assert notice["sha256"]==checksum(ROOT/"NOTICE.md")
-    for source in ("passage:openstax-conditional","passage:d2l-gradient"):
-        assert rights["sources"][source]["disposition"]=="unresolved"
-        assert rights["sources"][source]["channels"]==[
-            "citations","passage-fingerprints","independent-editorial-assertions"
-        ]
-        assert source in notice["applies_to"]
+    for source in ("passage:openstax-conditional","passage:d2l-gradient","passage:opendsa"):
+        row=rights["sources"][source]
+        assert row["disposition"]=="excluded"
+        assert row["channels"]==["excluded-from-publication"]
+        assert row["exclusion"]
+    for source in ("native:openmath","native:stato"):
+        assert rights["sources"][source]["disposition"] in {"excluded","verified"}
     txt=(ROOT/"NOTICE.md").read_text(encoding="utf-8")
-    assert "CC BY-NC-SA 4.0" in txt
-    assert "CC BY-SA 4.0" in txt
+    assert "excluded from this rights-remediated candidate" in txt
+    assert "no assertions, source citations, file fingerprints or" in txt
 
 def test_consumer_accepts_previous_notice_profile():
     manifest=read(ROOT/"dist/manifest.json")

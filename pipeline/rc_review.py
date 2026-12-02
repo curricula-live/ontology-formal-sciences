@@ -13,8 +13,8 @@ from pipeline.contract import read_json
 from pipeline.curate.relations import statement_for
 from pipeline.package_check import verify
 
-PLAN = ROOT / "reviews/quality/rc3-plan.json"
-ACTIVE_PACKET = ROOT / "reviews/quality/semantic-expansion"
+PLAN = ROOT / "reviews/quality/rc6-plan.json"
+ACTIVE_PACKET = ROOT / "reviews/quality/rc6"
 
 
 def local(iri):

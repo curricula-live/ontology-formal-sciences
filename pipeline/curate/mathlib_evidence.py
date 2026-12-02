@@ -12,6 +12,7 @@ from rdflib.namespace import PROV
 from pipeline.common import BASE, C, ROOT, V, checksum, read, registry
 from pipeline.curate.relations import statement_for
 from pipeline.fetch import fetch
+from pipeline.publication_scope import WITHHELD_DEPENDENT_CLAIMS
 
 SOURCE = "mathlib4"
 LEDGER = ROOT / "reviews/formal-properties/mathlib4-declarations.json"
@@ -77,7 +78,7 @@ def apply_declarations(source, graph, provenance):
     provenance.add((source_entity, RDF.type, PROV.Entity))
     provenance.add((source_entity, DCTERMS.rights, URIRef("https://www.apache.org/licenses/LICENSE-2.0")))
     provenance.add((source_entity, DCTERMS.description, Literal(source["attribution"])))
-    contributions, decisions = set(), Counter()
+    contributions, decisions, withheld = set(), Counter(), []
     for row in rows:
         name = row["name"]
         anchor = (f"{GITHUB}/blob/{source['revision']}/{row['module']}"
@@ -106,13 +107,26 @@ def apply_declarations(source, graph, provenance):
                     raise ValueError(f"Rejected Mathlib assertion is present: {triple}")
                 continue
             if triple not in graph:
-                raise ValueError(f"Approved Mathlib assertion is missing: {triple}")
+                source_ref = f"{row['module']}#L{row['first_line']}-L{row['last_line']}"
+                omission = next((entry for entry in WITHHELD_DEPENDENT_CLAIMS
+                                 if entry[:3] == (SOURCE, source_ref, tuple(claim["triple"]))), None)
+                if omission is not None:
+                    withheld.append({"source": source_ref, "triple": list(claim["triple"]),
+                                     "reason": omission[3]})
+                    continue
+                if claim.get("seed_assertion") is not True:
+                    raise ValueError(f"Approved Mathlib assertion is missing: {triple}")
+                graph.add(triple)
             statement = statement_for(triple)
+            provenance.add((statement, RDF.type, RDF.Statement))
+            for field, value in zip((RDF.subject, RDF.predicate, RDF.object), triple):
+                provenance.add((statement, field, value))
             provenance.add((statement, DCTERMS.source, declaration))
             provenance.add((statement, PROV.wasDerivedFrom, evidence))
             provenance.add((statement, DCTERMS.description, Literal(claim["rationale"], lang="en")))
             contributions.add(triple)
     return {"reviewed_declarations": len(rows), "decisions": dict(decisions),
-            "projected_relations": len(contributions), "review_sha256": checksum(LEDGER),
+            "projected_relations": len(contributions), "withheld_dependent_claims": withheld,
+            "review_sha256": checksum(LEDGER),
             "reviewed_textual_proof_reference_occurrences":
                 sum(len(row.get("textual_proof_references", ())) for row in rows)}

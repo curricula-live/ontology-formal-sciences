@@ -352,20 +352,21 @@
     {
       "claims": [
         {
-          "rationale": "The theorem separately requires derivatives of each factor at x. Its real-valued specialization corroborates the OpenMath product rule.",
+          "rationale": "The theorem separately requires derivatives of each factor at x. This real-valued specialization establishes the derivative product rule.",
           "state": "approved",
           "triple": [
             "derivative",
             "hasProperty",
             "derivative-product-rule"
-          ]
+          ],
+          "seed_assertion": true
         }
       ],
       "first_line": 254,
       "last_line": 257,
       "module": "Mathlib/Analysis/Calculus/Deriv/Mul.lean",
       "name": "HasDerivAt.mul",
-      "rationale": "The theorem separately requires derivatives of each factor at x. Its real-valued specialization corroborates the OpenMath product rule.",
+      "rationale": "The theorem separately requires differentiability of each factor at x; its real-valued specialization states the derivative product rule.",
       "textual_proof_references": [
         "HasDerivWithinAt.mul"
       ],

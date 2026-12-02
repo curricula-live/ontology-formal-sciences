@@ -1,4 +1,86 @@
 {
   "external_material_channels": {},
-  "reference_policy": "Identifiers, independently authored scientific statements, bibliographic references and passage fingerprints are tracked separately from copied source prose, snapshots and materially derived representations. A citation alone does not assign its source licence to a statement."
+  "public_exclusions": {
+    "native:openmath": {
+      "excluded_channels": [
+        "selected-formal-expressions",
+        "source-identifiers"
+      ],
+      "reason": "Temporarily excluded because the downstream terms for this derived RDF representation have not been independently cleared."
+    },
+    "native:stato": {
+      "excluded_channels": [
+        "source-axiom-projections"
+      ],
+      "reason": "Temporarily excluded because the embedded OBI predicate identifiers and projection terms have not been independently cleared; CC BY 3.0 native STATO admissions remain attributed."
+    },
+    "passage:d2l-gradient": {
+      "excluded_channels": [
+        "citations",
+        "passage-fingerprints",
+        "independent-editorial-assertions"
+      ],
+      "reason": "Temporarily excluded pending rights review of the evidence-only channel."
+    },
+    "passage:opendsa": {
+      "excluded_channels": [
+        "citations",
+        "passage-fingerprints",
+        "independent-editorial-assertions"
+      ],
+      "reason": "Temporarily excluded pending owner confirmation of the evidence-only channel."
+    },
+    "passage:openstax-conditional": {
+      "excluded_channels": [
+        "citations",
+        "passage-fingerprints",
+        "independent-editorial-assertions"
+      ],
+      "reason": "Temporarily excluded pending rights review of the evidence-only channel."
+    }
+  },
+  "excluded_relation_profiles": [
+    "stato"
+  ],
+  "excluded_formal_property_sources": [
+    "openmath"
+  ],
+  "excluded_passage_corpora": [
+    "d2l-gradient",
+    "opendsa",
+    "openstax-conditional"
+  ],
+  "reference_policy": "Identifiers, independently authored scientific statements, bibliographic references and passage fingerprints are tracked separately from copied source prose, snapshots and materially derived representations. A citation alone does not assign its source licence to a statement.",
+  "withheld_dependent_claims": [
+    {
+      "source": "opendsa",
+      "declaration": "reviews/quality/rc2-corrections.json#claims",
+      "triple": [
+        "opencs-c42922",
+        "recognizesExactly",
+        "deterministic-context-free-language"
+      ],
+      "reason": "The reviewed scope correction has no independent citation and depends on the excluded OpenDSA evidence channel; the claim is withheld from this candidate."
+    },
+    {
+      "source": "d2l-gradient",
+      "declaration": "domains/_shared/bridges/formal-sciences.ttl",
+      "triple": [
+        "gradient-descent",
+        "uses",
+        "ontomath-pro-e1700"
+      ],
+      "reason": "The project-authored bridge assertion had no independent citation in the candidate and was corroborated only by the excluded D2L evidence channel; it is withheld."
+    },
+    {
+      "source": "openmath",
+      "declaration": "reviews/quality/rc2-corrections.json#claims",
+      "triple": [
+        "bayes-theorem",
+        "requiresPremise",
+        "positive-bayes-conditioning-probabilities"
+      ],
+      "reason": "The scoped premise currently lacks an independent public citation in the candidate and is withheld with the unresolved OpenMath-dependent material."
+    }
+  ]
 }

@@ -5,6 +5,7 @@ from rdflib.namespace import DCTERMS, PROV
 from pipeline.common import BASE, C, ROOT, V, checksum, read
 from pipeline.contract import DIGEST
 from pipeline.curate.relations import statement_for
+from pipeline.publication_scope import WITHHELD_ASSERTIONS
 
 LEDGER = ROOT / "reviews/quality/relation-revisions.json"
 MODULE_HISTORY = ROOT / "reviews/quality/formal-module-history.json"
@@ -45,6 +46,8 @@ def apply_revisions(graph, provenance):
         if row["replacement"]:
             s, p, o = row["replacement"]
             new = C[s], SKOS.broader if p == "skos:broader" else V[p], C[o]
+        if new is not None and new not in graph and any(entry[2] == new for entry in WITHHELD_ASSERTIONS):
+            new = None
         if old in seen or new == old or (new is not None and new not in graph) or not row["rationale"].strip():
             raise ValueError(f"Unresolved superseded assertion: {old}")
         # A passage can preserve its original approval and witness in provenance.

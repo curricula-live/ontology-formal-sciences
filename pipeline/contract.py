@@ -93,17 +93,44 @@ def validate_rights(rights, native_sources):
         not isinstance(notice, dict) or notice.get("path") != "NOTICE.md"
         or not isinstance(notice.get("sha256"), str) or not DIGEST.fullmatch(notice["sha256"])
         or notice.get("applies_to") not in (["native:openmath", "native:stato", "passage:opendsa"],
-            ["native:openmath", "native:stato", "passage:opendsa", "passage:openstax-conditional", "passage:d2l-gradient"])
+            ["native:openmath", "native:stato", "passage:opendsa", "passage:openstax-conditional", "passage:d2l-gradient"],
+            ["native:stato"])
     ):
         raise ValueError("Invalid separate source notice metadata")
+    exclusions = rights.get("public_exclusions")
+    if exclusions is None and (native_sources or rights.get("sources")):
+        raise ValueError("Release requires an explicit public exclusion ledger")
+    if exclusions is not None and (
+            not isinstance(exclusions, dict) or not exclusions
+            or any(not isinstance(key, str) or not isinstance(row, dict)
+                   or not isinstance(row.get("reason"), str) or not row["reason"].strip()
+                   or not isinstance(row.get("excluded_channels"), list)
+                   or not row["excluded_channels"]
+                   or any(not isinstance(channel, str) or not channel for channel in row["excluded_channels"])
+                   for key, row in exclusions.items())):
+        raise ValueError("Invalid public exclusion ledger")
+    withheld = rights.get("withheld_dependent_claims")
+    if withheld is None and exclusions is not None:
+        raise ValueError("Release requires an explicit withheld-claim ledger")
+    if withheld is not None and (not isinstance(withheld, list)
+            or any(not isinstance(row, dict)
+                   or any(not isinstance(row.get(key), str) or not row[key].strip()
+                          for key in ("source", "declaration", "reason"))
+                   or not isinstance(row.get("triple"), list) or len(row["triple"]) != 3
+                   or any(not isinstance(term, str) or not term for term in row["triple"])
+                   for row in withheld)):
+        raise ValueError("Invalid withheld dependent-claim ledger")
     families = rights.get("sources")
     if not isinstance(families, dict) or {"native:" + name for name in native_sources} - set(families):
         raise ValueError("Incomplete rights inventory")
     for family, row in families.items():
-        if (not isinstance(row, dict) or row.get("disposition") not in {"verified", "unresolved", "incompatible"}
+        if (not isinstance(row, dict) or row.get("disposition") not in {"verified", "unresolved", "incompatible", "excluded"}
                 or not isinstance(row.get("channels"), list) or not row["channels"]
                 or any(not isinstance(ch, str) or not ch for ch in row["channels"])
                 or any(not isinstance(row.get(key), str) or not row[key].strip()
                        for key in ("basis", "notice_or_source", "terms", "attribution"))
-                or row["disposition"] == "incompatible" and row["channels"] != ["reference-or-staging-only"]):
+                or row["disposition"] == "incompatible" and row["channels"] != ["reference-or-staging-only"]
+                or row["disposition"] == "excluded" and
+                   (row["channels"] != ["excluded-from-publication"]
+                    or not isinstance(row.get("exclusion"), str) or not row["exclusion"].strip())):
             raise ValueError(f"Invalid rights entry: {family}")

@@ -17,6 +17,9 @@ from pipeline.curate.identities import apply_migrations
 from pipeline.curate.roles import apply_roles, role_profile
 from pipeline.rights import inventory as rights_inventory
 from pipeline.lean_probe import apply_kernel_probe
+from pipeline.publication_scope import (EXCLUDED_FORMAL_PROPERTY_SOURCES,
+                                        EXCLUDED_RELATION_PROFILES,
+                                        remove_withheld_assertions)
 from pipeline.curate.neighborhoods import release_summaries as neighborhood_summaries
 from pipeline.parse.lean_index import release_summary as mathlib_index_summary
 from pipeline.validate import check
@@ -35,11 +38,14 @@ def build(dest=None):
     require_checkout()
     dest = Path(dest or ROOT / "dist")
     graph, prov = authored()
+    withheld_assertions = remove_withheld_assertions(graph)
     sources = registry()
     maps = reviewed(sources,graph,prov)
     admissions = verify_batches(sources, graph, prov)
-    relation_sources = apply_relations(sources, graph, maps, prov)
-    formal_properties = apply_formal_properties(sources['openmath'], graph, prov)
+    relation_sources = apply_relations(sources, graph, maps, prov,
+                                       exclude_profiles=EXCLUDED_RELATION_PROFILES)
+    formal_properties = ({} if "openmath" in EXCLUDED_FORMAL_PROPERTY_SOURCES
+                         else apply_formal_properties(sources["openmath"], graph, prov))
     primary_claims = apply_reviewed_claims(graph, prov)
     declarations = apply_declarations(sources["mathlib4"], graph, prov)
     expansion_roles, expansion = formal_semantics.apply(graph, prov)
@@ -47,8 +53,9 @@ def build(dest=None):
     migrations = apply_migrations(graph, prov)
     kernel_probe = apply_kernel_probe(graph, prov)
     apply_roles(graph, prov, expansion_roles)
-    rc2.apply(graph, prov)
+    withheld_scopes = rc2.apply(graph, prov)
     rc3.apply(graph, prov)
+    withheld_assertions.extend(remove_withheld_assertions(graph))
     roles, role_errors = role_profile(graph, prov)
     report = check(graph, prov)
     role_errors.extend(rc2.findings(graph, prov))
@@ -116,6 +123,8 @@ def build(dest=None):
                         sources=inventory,artifacts={p.name:checksum(p) for p in sorted(out.iterdir())})
         manifest["quality"] = quality(graph, maps, prov, inferred, inventory, report)
         manifest["quality"]["computer_science_evidence"] = primary_claims
+        manifest["quality"]["withheld_scope_claims"] = withheld_scopes
+        manifest["quality"]["withheld_assertions"] = withheld_assertions
         manifest["quality"]["relation_revisions"] = revisions
         manifest["quality"]["canonical_identity_migrations"] = migrations
         manifest["quality"]["lean_kernel_probe"] = kernel_probe

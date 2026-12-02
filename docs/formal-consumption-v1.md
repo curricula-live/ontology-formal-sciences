@@ -116,6 +116,22 @@ dependency edges. The full native inventory is 918,654 declarations.
 No canonical artifact was changed. To reproduce the compact archive add
 `--archive work/formal-consumption-rc5.tar.gz` to the generator invocation.
 
+
+## RC6 rights-scoped candidate (pending independent approval)
+
+The rights-remediated `formal-sciences` 1.1.0 RC6 candidate is pinned by
+`dist/manifest.json` SHA-256
+`d477f0c4f2401d8ddfba21f12f29e204f172cc2a42b72b72a25b8b817b9af13d`. Its
+review-only consumer projection is `integration/formal-consumption-rc6.tar.gz`
+(SHA-256 `033153d6caed81e16c12a0e68d69d924a2a93ab74436c92c20cfef89ba96a29e`), bound to that exact manifest and the new asserted graph.
+OpenMath derived expressions and identifiers, STATO axiom projections, and
+D2L/OpenDSA/OpenStax evidence channels are temporarily excluded; three
+dependent claims lacking retained evidence are withheld. The candidate builds
+and validates with 3,203 concepts and 14,919 asserted triples. Its RC6
+independent-review packet remains unassessed. The original RC5 artifact,
+consumer fixture and managed receipt are unchanged. No RC6 managed application
+receipt has been issued or activated.
+
 ## Iteration II — selected native declaration lookup
 
 The complete reviewed projection was independently regenerated from the

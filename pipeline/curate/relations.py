@@ -12,6 +12,7 @@ from pipeline.common import BASE, C, ROOT, V, checksum, read, registry, write
 from pipeline.curate import authored, reviewed
 from pipeline.curate import endpoints
 from pipeline.parse import ingest, staged
+from pipeline.publication_scope import EXCLUDED_RELATION_PROFILES
 
 LEDGERS = ROOT / "reviews/relations"
 
@@ -202,10 +203,12 @@ def describe_source(provenance, source_id, source):
     provenance.add((node, DCTERMS.bibliographicCitation, Literal(source["attribution"])))
 
 
-def apply_relations(catalog, canonical, mappings, provenance, review_output=None):
+def apply_relations(catalog, canonical, mappings, provenance, review_output=None, exclude_profiles=()):
     """Publish only adjudicated rows and retain counts of the other candidates."""
     report = {}
     for source_id in sorted(PROFILES):
+        if source_id in exclude_profiles:
+            continue
         path = LEDGERS / f"{source_id}.json"
         if not path.exists():
             if path.with_name(f"{source_id}-decisions.json").exists():

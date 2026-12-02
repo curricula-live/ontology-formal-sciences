@@ -71,9 +71,13 @@ def apply_kernel_probe(graph, provenance):
     provenance.add((source, PROV.hadPrimarySource, URIRef(RELEASE)))
     proof = next(row for row in record["proofs"] if row["declaration"] == "FormalSciences.booleanDeMorgan")
     target = C["logical-negation"], V.hasProperty, C["de-morgan-conjunction-law"]
-    if target not in graph:
-        raise ValueError("The reviewed Boolean property is absent")
+    # The checked kernel fixture is an independent proof source for this scoped
+    # assertion, so retain it even when a separate source projection is withheld.
+    graph.add(target)
     statement = statement_for(target)
+    provenance.add((statement, RDF.type, RDF.Statement))
+    for field, value in zip((RDF.subject, RDF.predicate, RDF.object), target):
+        provenance.add((statement, field, value))
     witness = URIRef(BASE + "relation-evidence/lean-kernel-fixture/" + proof["declaration"])
     document = URIRef("https://github.com/curricula-live/ontology-formal-sciences/blob/feat/formal-sciences/pipeline/lean/Probe.lean")
     for predicate, obj in (

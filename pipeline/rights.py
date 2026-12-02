@@ -6,6 +6,9 @@ from rdflib.namespace import DCTERMS
 
 from pipeline.common import BASE, ROOT, checksum, read
 from pipeline.curate.cs_evidence import file_url, review_inputs
+from pipeline.publication_scope import (EXCLUDED_FORMAL_PROPERTY_SOURCES,
+                                        EXCLUDED_PASSAGE_CORPORA,
+                                        EXCLUDED_RELATION_PROFILES)
 
 NATIVE = {"opencs", "ontomath-pro", "stato", "mathmoddb", "ml-schema"}
 MAPPINGS = {"cso", "opencs", "ontomath-pro", "mathmoddb", "ml-schema", "wikidata"}
@@ -57,7 +60,9 @@ def inventory(sources, provenance):
         uses[source].update(channels)
 
     corpora, passages = review_inputs()
-    expected_sources = {source for source, roles in uses.items() if roles} | set(corpora) | {"lean-kernel-fixture"}
+    expected_sources = ({source for source, roles in uses.items() if roles}
+                        | (set(corpora) - EXCLUDED_PASSAGE_CORPORA)
+                        | {"lean-kernel-fixture"})
     for entity in provenance.subjects(DCTERMS.rights):
         if str(entity).startswith(BASE + "source/"):
             if str(entity).removeprefix(BASE + "source/") not in expected_sources:
@@ -67,28 +72,56 @@ def inventory(sources, provenance):
     for source, entry in sources.items():
         channels = sorted(uses[source])
         terms = entry["license"]
+        family = f"native:{source}"
         basis = REVIEW_BASIS.get(source, "Pinned source metadata and reviewed publication channels.")
+        exclusion = policy["public_exclusions"].get(family)
+        if exclusion:
+            active = set(channels) & set(exclusion["excluded_channels"])
+            if active:
+                raise ValueError(f"Excluded public channels remain active for {family}: {sorted(active)}")
+            if source == "openmath" and channels:
+                raise ValueError(f"OpenMath public data remains after exclusion: {channels}")
         check_public_use(source, terms, channels, basis)
         status = "verified"
         if not channels:
             channels = ["reference-or-staging-only"]
             status = ("incompatible" if any(word in terms.lower() for word in ("nc-sa", "noncommercial"))
                       else "unresolved" if terms != "reference only" else "verified")
-        elif source in REVIEW_BASIS:
+        elif source == "openmath":
             status = "unresolved"
-        result[f"native:{source}"] = {
+        if exclusion and not uses[source]:
+            channels, status = ["excluded-from-publication"], "excluded"
+        elif source == "stato" and terms in COMPATIBLE_NATIVE:
+            status = "verified"
+        result[family] = {
             "terms": terms, "attribution": entry["attribution"], "notice_or_source": entry["url"],
             "revision": entry["revision"], "source_sha256": entry["sha256"], "channels": channels,
             "disposition": status, "basis": basis,
         }
+        if status == "excluded":
+            result[family]["exclusion"] = exclusion["reason"]
     for key, corpus in corpora.items():
+        family = f"passage:{key}"
+        exclusion = policy["public_exclusions"].get(family)
+        if key in EXCLUDED_PASSAGE_CORPORA:
+            if not exclusion:
+                raise ValueError(f"Missing explicit rights exclusion for {family}")
+            result[family] = {
+                "terms": corpus["rights"], "attribution": corpus["attribution"],
+                "notice_or_source": file_url(corpus, corpus["license_path"]),
+                "revision": corpus["revision"], "source_sha256": corpus["files"][corpus["license_path"]],
+                "channels": ["excluded-from-publication"], "disposition": "excluded",
+                "basis": "The pinned source and passage ledger remain in the audit repository; no related public graph assertions, citations or fingerprints are emitted.",
+                "exclusion": exclusion["reason"],
+            }
+            continue
         channels = ["citations", "passage-fingerprints", "independent-editorial-assertions"]
         if key == "opendsa":
             basis = "Repository README notice. Only independently reviewed facts, references and file fingerprints are published."
         else:
             basis = "Pinned notice and file digests. Published entries contain an editorial judgment and no upstream passage text."
         check_public_use(key, corpus["rights"], channels, basis)
-        result[f"passage:{key}"] = {
+        result[family] = {
             "terms": corpus["rights"], "attribution": corpus["attribution"],
             "notice_or_source": file_url(corpus, corpus["license_path"]),
             "revision": corpus["revision"], "source_sha256": corpus["files"][corpus["license_path"]],
@@ -102,5 +135,7 @@ def inventory(sources, provenance):
         "distribution_notice": {"path": "NOTICE.md", "sha256": checksum(ROOT / "NOTICE.md"),
                                 "applies_to": ["native:openmath", "native:stato", "passage:opendsa", "passage:openstax-conditional", "passage:d2l-gradient"]},
         "reference_policy": policy["reference_policy"],
-        "scope": "Disposition refers to the reviewed publication channel. External material retains its own terms.",
+        "public_exclusions": policy["public_exclusions"],
+        "withheld_dependent_claims": policy["withheld_dependent_claims"],
+        "scope": "Excluded source material is not emitted in the public graph. Dependent claims listed here are withheld rather than restated under a different source. Disposition refers to the reviewed publication channel; external material retains its own terms.",
     }
