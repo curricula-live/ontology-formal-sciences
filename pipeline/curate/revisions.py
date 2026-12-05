@@ -41,11 +41,18 @@ def apply_revisions(graph, provenance):
     seen = set()
     for row in rows:
         s, p, o = row["former"]
-        old = C[s], V[p], C[o]
+        old = C[s], SKOS.broader if p == "skos:broader" else V[p], C[o]
         new = None
         if row["replacement"]:
             s, p, o = row["replacement"]
             new = C[s], SKOS.broader if p == "skos:broader" else V[p], C[o]
+        if row.get("editorial_taxonomy"):
+            if (new is None or old[:2] != new[:2] or old[1] != SKOS.broader
+                    or old not in graph or new in graph
+                    or (new[2], RDF.type, SKOS.Concept) not in graph):
+                raise ValueError(f"Invalid editorial taxonomy revision: {old}")
+            graph.remove(old)
+            graph.add(new)
         if new is not None and new not in graph and any(entry[2] == new for entry in WITHHELD_ASSERTIONS):
             new = None
         if old in seen or new == old or (new is not None and new not in graph) or not row["rationale"].strip():

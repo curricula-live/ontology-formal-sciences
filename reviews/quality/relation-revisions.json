@@ -456,5 +456,29 @@
     "review_release": "1.0.0-rc.2",
     "sources": [],
     "withdraw_passage": true
+  },
+  {
+    "editorial_taxonomy": true,
+    "former": [
+      "ontomath-pro-e2114",
+      "skos:broader",
+      "number-theory"
+    ],
+    "former_modules": {
+      "mathematics/modules/batches/ontomath-pro-number-theory.ttl": "8dc4989b2724cd798f4794afeaff366078cfccb91ac6e71fb3a8690b71a47df1"
+    },
+    "rationale": "The reviewed OntoMathPro subject collection placed E2114 under Number theory for browsing. The upstream E2114 class is a subclass of E34 (Mathematical knowledge object). Number theory studies numbers and is not their general category. Use the existing Mathematics topic as the broad editorial parent, without asserting equivalence with E34.",
+    "replacement": [
+      "ontomath-pro-e2114",
+      "skos:broader",
+      "mathematics"
+    ],
+    "replacement_sources": [
+      "https://raw.githubusercontent.com/CLLKazan/OntoMathPro/ebb4083adec275e079bb6210df24cfcd11d2767c/OntoMathPro.omn#L2516-L2524",
+      "https://raw.githubusercontent.com/CLLKazan/OntoMathPro/ebb4083adec275e079bb6210df24cfcd11d2767c/OntoMathPro.omn#L26852-L26857"
+    ],
+    "sources": [
+      "https://raw.githubusercontent.com/CLLKazan/OntoMathPro/ebb4083adec275e079bb6210df24cfcd11d2767c/OntoMathPro.omn#L2516-L2524"
+    ]
   }
 ]
