@@ -22,7 +22,7 @@ def require(condition, message):
         raise ValueError(message)
 
 
-def requalify(baseline, candidate, projection, output):
+def requalify(baseline, candidate, projection, output, *, release="formal-consumption-preuniversity-pass2"):
     verify(baseline, RC6_MANIFEST)
     digest = checksum(candidate / "manifest.json")
     verify(candidate, digest)
@@ -76,7 +76,7 @@ def requalify(baseline, candidate, projection, output):
     output.mkdir()
     for name, path in payloads.items():
         shutil.copyfile(path, output / name)
-    manifest.update(release="formal-consumption-preuniversity-pass2", canonical_manifest_sha256=digest)
+    manifest.update(release=release, canonical_manifest_sha256=digest)
     binding.update({key: new_meta["artifacts"][name] for key, name in BINDING.items()})
     write(output / "manifest.json", manifest)
     return {
@@ -94,8 +94,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("baseline", "candidate", "projection", "output", "archive", "report"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--release", default="formal-consumption-preuniversity-pass2")
     args = parser.parse_args()
-    result = requalify(args.baseline, args.candidate, args.projection, args.output)
+    result = requalify(args.baseline, args.candidate, args.projection, args.output, release=args.release)
     pack(args.output, args.archive)
     result["projection_archive_sha256"] = checksum(args.archive)
     write(args.report, result)

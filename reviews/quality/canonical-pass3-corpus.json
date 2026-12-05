@@ -1,0 +1,46 @@
+{
+  "w001": {
+    "registry_sha256": "8cb5f728ccf937a80038a9950a4cc2123d3d0fb1d5098d7baf260f84d2b1f70e",
+    "registry_records": 1717,
+    "original_verified_pass1_reconciliation": 1157,
+    "inventory_only": 516,
+    "held": 44,
+    "embedded_scanned_records": {"batch-01": 0, "batch-02": 0, "batch-03": 178, "batch-04": 849, "batch-05": 7},
+    "embedded_scanned_formats": {"html": 178, "pdf": 7, "rst": 849},
+    "embedded_distinct_scanned_sha256": 1021,
+    "embedded_candidate_records": 741,
+    "parse_failures": 0
+  },
+  "tower": {
+    "archive": "Tower-Ontology-Legacy-Sources.zip",
+    "sha256": "490c248f738b5f671be183814d08539806a86f88cc5107135d9a6f426bf56f8c",
+    "members": 72,
+    "scanned": 46,
+    "formats": {"historical_curriculum_json": 2, "digcomp_jsonld": 1, "pdf": 41, "xlsx": 2},
+    "candidate_members": 36,
+    "duplicate_bytes": 2,
+    "excluded_hold_or_mixed": 6,
+    "metadata_or_unsupported": 18,
+    "parse_failures": 0
+  },
+  "paradis": {
+    "archive": "Paradis-STEM-Curricula-Originals.zip",
+    "sha256": "5dd861ca84c8efc57ad345f2e739106f450edc11519e657e5bbe6626f116823a",
+    "members": 189,
+    "scanned": 36,
+    "formats": {"pdf": 36},
+    "candidate_members": 34,
+    "other_subject_or_unclassified": 29,
+    "metadata_or_unsupported": 124,
+    "parse_failures": 0
+  },
+  "historical": {
+    "version_100_archive_sha256": "aa080941e75c21102dddd2c11efc19c499eccb135c613c9cf0b66998ff144760",
+    "version_060_archive_sha256": "352a5bbc02bb2cfae442442da7ab76e7a727cead37f33f6f75866dbaffbc6807",
+    "tower_96430f3_archive_sha256": "df6f2406c3ad0eef04a90288e593e627e16488ab7a142c2dc7078206f753bcc1",
+    "version_060_csv_terms": 1938,
+    "version_100_and_tower_csv_terms": 1995,
+    "shared_version_060_and_version_100_csv_terms": 1938,
+    "version_100_and_tower_authoritative_scientific_concepts": 1997
+  }
+}

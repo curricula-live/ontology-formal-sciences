@@ -69,7 +69,7 @@ def http_case(java, env, log, check):
                 process.wait()
 
 
-def smoke(java, bundle, rc6, logs):
+def smoke(java, bundle, rc6, logs, *, extra_checks=None):
     logs.mkdir(parents=True, exist_ok=True)
     receipt_path = bundle / "receipt.json"
     receipt = read(receipt_path)
@@ -134,10 +134,11 @@ def smoke(java, bundle, rc6, logs):
                 formal_cases[slug] = {"revision": revision, "dependency_count": deps["total"]}
             require(any(case["dependency_count"] > 0 for case in formal_cases.values()),
                     "Representative declarations have no served dependency observations")
+            additional = {} if extra_checks is None else extra_checks(base)
             return {"canonical": canonical, "projection": projection, "receipt": digest(receipt_path),
                     "baseline_topics": 4, "pass1_topics": 9, "placement_sources_checked": len(sources),
                     "placements_checked": sum(map(len, placements.values())),
-                    "number_hierarchy": "PASS", "formal_queries": formal_cases}
+                    "number_hierarchy": "PASS", "formal_queries": formal_cases} | additional
 
         result = {}
         http_case(java, good, logs / "api-matched.log", lambda base: result.update(matched(base)))

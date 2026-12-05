@@ -1,0 +1,19 @@
+PREFIX c: <https://curricula.live/id/formal-sciences/concept/>
+PREFIX graph: <https://curricula.live/id/formal-sciences/graph/>
+PREFIX v: <https://curricula.live/id/formal-sciences/vocab/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?subject ?relationship ?object ?definition WHERE {
+  GRAPH graph:asserted {
+    VALUES (?subject ?relationship) {
+      (c:gate-not v:implementsBooleanOperation)
+      (c:stack-data-structure v:supportsOperation)
+      (c:program-assignment v:canTarget)
+      (c:positional-numeral-system v:uses)
+    }
+    ?subject ?relationship ?object .
+    OPTIONAL { ?object skos:definition ?definition FILTER(lang(?definition) = "en") }
+  }
+}
+ORDER BY ?subject ?object

@@ -1,0 +1,14 @@
+PREFIX graph: <https://curricula.live/id/formal-sciences/graph/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?concept ?rule (COUNT(?premise) AS ?premises) WHERE {
+  GRAPH graph:provenance {
+    ?entry dct:type "checked-finite-boolean" ;
+           dct:subject ?concept ;
+           prov:wasGeneratedBy ?rule ;
+           prov:wasDerivedFrom ?premise .
+    ?premise dct:description ?witness .
+  }
+}
+GROUP BY ?concept ?rule
+ORDER BY ?concept

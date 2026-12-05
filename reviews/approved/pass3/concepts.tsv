@@ -1,0 +1,235 @@
+anchor	id	legacy	en	ro	definition
+programming-languages	program-literal	Literal	Literal (programming)	Literal în programare	A syntactic form that directly denotes a value in source code.
+programming-languages	program-identifier	Identifier	Identifier (programming)	Identificator în programare	A lexical name used to refer to a declared entity such as a variable, type or function.
+programming-languages	variable-declaration	Variable declaration	Variable declaration	Declararea unei variabile	A declaration that introduces a variable and may constrain its type, scope or storage duration.
+programming-languages	variable-initialization	Variable initialisation	Variable initialization	Inițializarea unei variabile	The establishment of a variable's initial value or state when the binding is created.
+program-variable	local-variable	Local variable	Local variable	Variabilă locală	A variable declared for use within a function, block or other local region of program text.
+program-variable	global-variable	Global variable	Global variable	Variabilă globală	A variable declared at a program or module scope, with visibility determined by the language's rules.
+programming-languages	block-scope		Block scope	Domeniu de vizibilitate al unui bloc	The region associated with a block within which declarations introduced by that block can be referenced.
+programming-languages	type-checking	Type checking	Type checking	Verificarea tipurilor	The process of checking whether program operations and values satisfy the language's typing rules.
+programming-languages	static-typing	Static typing	Static typing	Tipizare statică	A language discipline that checks type constraints before evaluating the relevant program operations.
+programming-languages	dynamic-typing	Dynamic typing	Dynamic typing	Tipizare dinamică	A language discipline in which values carry types and a running program can check whether an operation accepts those values.
+programming-languages	type-conversion	Type conversion	Type conversion	Conversie de tip	An operation that creates a value in a target type from a value of another type according to specified conversion rules.
+programming-languages	operator-associativity	Operator associativity	Operator associativity	Asociativitatea operatorilor	A parsing convention that determines grouping among consecutive operators of the same precedence.
+programming-languages	operator-precedence	Operator precedence	Operator precedence	Precedența operatorilor	A rule assigning priority to operators when determining the syntactic grouping of an expression.
+control-flow-iteration	postcondition-loop	Postcondition loop	Postcondition loop	Buclă cu test final	A loop that tests its continuation or exit condition after executing the body, which therefore runs at least once on normal entry.
+control-flow-iteration	count-controlled-loop	Count-controlled loop	Count-controlled loop	Buclă cu număr determinat de iterații	A loop whose repetition is controlled by a count or a prescribed progression of counter values.
+control-flow-iteration	nested-loop	Nested loop	Nested loop	Buclă imbricată	A loop occurring inside the body of another loop.
+control-flow-selection	multiway-selection	Case statement	Multiway selection	Selecție multiplă	A control construct that chooses among several alternatives based on a selector value or pattern.
+control-flow-selection	nested-selection	Nested selection	Nested selection	Selecție imbricată	A conditional selection occurring within a branch of another conditional selection.
+programming-languages	recursive-call		Recursive call	Apel recursiv	A function invocation made from the same function directly or through intervening invocations.
+programming-languages	recursion-base-case	Base case	Recursion base case	Caz de bază al recursiei	A case whose result is determined without a recursive call.
+programming-languages	recursion-recursive-case	Recursive case	Recursion recursive case	Caz recursiv	A case whose computation uses one or more recursive calls.
+programming-languages	call-stack	Call stack	Call stack	Stivă de apeluri	A runtime structure that tracks active subprogram invocations in last-in, first-out order in a conventional execution model.
+programming-languages	stack-frame	Stack frame	Stack frame	Cadru de stivă	A runtime record associated with one active invocation, typically holding its local state and return information.
+programming-languages	pass-by-value	Pass by value	Pass by value	Transmitere prin valoare	A parameter-passing convention in which the formal parameter receives a copy of the argument value, which may itself be a reference.
+programming-languages	pass-by-reference	Pass by reference	Pass by reference	Transmitere prin referință	A parameter-passing convention in which a formal parameter aliases a caller-accessible location.
+programming-languages	program-side-effect	Side effect	Side effect (programming)	Efect secundar în programare	An externally observable effect of evaluation apart from producing its result, such as a change to shared state or output.
+programming-function	pure-function	Pure function	Pure function	Funcție pură	A function whose result depends only on its inputs and whose evaluation produces no observable side effects.
+programming-function	higher-order-function	Higher-order function	Higher-order function	Funcție de ordin superior	A function that takes a function as an argument or returns a function as its result.
+programming-languages	programming-exception	Exception	Exception (programming)	Excepție în programare	A condition signalled during execution that may trigger a language-specific transfer of control.
+programming-languages	exception-handler	Exception handler	Exception handler	Tratarea unei excepții	A construct that receives eligible signalled exceptions and specifies the action to take.
+programming-languages	input-statement	Input statement	Input statement	Instrucțiune de intrare	A program statement that requests or reads data from an input stream, device or external interface.
+programming-languages	output-statement	Output statement	Output statement	Instrucțiune de ieșire	A program statement that sends a value or its representation to an output stream, device or interface.
+software-engineering	boundary-value-analysis	Boundary-value analysis	Boundary-value analysis	Analiza valorilor de frontieră	A test design technique that selects values at and near the boundaries of input partitions.
+software-engineering	equivalence-partitioning	Equivalence partitioning	Equivalence partitioning (testing)	Partiționare în clase de echivalență pentru testare	A test design technique that groups inputs by expected behavior and selects test cases from the resulting partitions.
+software-engineering	regression-testing	Regression testing	Regression testing	Testare de regresie	Testing intended to detect faults introduced into previously working behavior after a change.
+software-engineering	code-coverage	Code coverage	Code coverage	Acoperirea codului	A measure of the proportion of specified program elements executed by a set of tests.
+software-engineering	continuous-integration	Continuous integration	Continuous integration	Integrare continuă	A development practice that integrates changes frequently and verifies integrations through repeated builds and checks.
+software-engineering	continuous-delivery	Continuous delivery	Continuous delivery	Livrare continuă	A practice that keeps software in a releasable state through repeatable integration and deployment preparation.
+software-engineering	continuous-deployment	Continuous deployment	Continuous deployment	Implementare automată continuă	A release practice that automatically deploys changes passing the required checks to the target environment.
+data-structures	array-one-dimensional	One-dimensional array	One-dimensional array	Tablou unidimensional	An array in which one index specifies an element position.
+data-structures	array-two-dimensional	Two-dimensional array	Two-dimensional array	Tablou bidimensional	An array whose element positions are specified by two indices.
+data-structures	fixed-length-array	Static array	Fixed-length array	Tablou de lungime fixă	An array whose number of element positions is fixed for the duration of that array instance.
+data-structures	array-indexing	Array indexing	Array indexing	Indexarea unui tablou	The selection of an array element using an index or tuple of indices in the array's index domains.
+data-structures	list-traversal	List traversal	List traversal	Parcurgerea unei liste	The process of visiting elements of a list in order, without requiring a particular storage representation.
+data-structures	list-insertion	List insertion	List insertion	Inserare în listă	The addition of an element at a specified position in a list.
+data-structures	list-deletion	List deletion	List deletion	Ștergere din listă	The removal of a selected element from a list while preserving the relative order of remaining elements.
+data-structures	stack-adt	Stack ADT	Stack abstract data type	Tip abstract de date stivă	An abstract collection in which the most recently inserted remaining element is the next one removed.
+data-structures	stack-push	Stack push	Stack push	Adăugare în vârful stivei	The operation that adds an item as the new top element of a stack.
+data-structures	stack-pop	Stack pop	Stack pop	Eliminare din vârful stivei	The operation that removes and returns the top element of a nonempty stack.
+data-structures	stack-peek	Stack peek	Stack peek	Consultarea vârfului stivei	The operation that returns the top element of a nonempty stack without removing it.
+data-structures	queue-adt	Queue ADT	FIFO queue abstract data type	Tip abstract de date coadă FIFO	An abstract collection in which elements are removed in the order they were inserted.
+data-structures	queue-enqueue	Queue enqueue	Queue enqueue	Adăugare în coadă	The operation that adds an element at the rear of a FIFO queue.
+data-structures	queue-dequeue	Queue dequeue	Queue dequeue	Eliminare din coadă	The operation that removes and returns the element at the front of a nonempty FIFO queue.
+data-structures	deque-adt	Deque ADT	Deque abstract data type	Tip abstract de date coadă cu două capete	An abstract sequence supporting insertion and removal at both ends.
+data-structures	queue-discipline-fifo	FIFO discipline	FIFO discipline	Disciplină primul intrat, primul ieșit	An access policy under which the earliest remaining insertion is selected for removal first.
+data-structures	stack-discipline-lifo	LIFO discipline	LIFO discipline	Disciplină ultimul intrat, primul ieșit	An access policy under which the most recent remaining insertion is selected for removal first.
+data-structures	hash-function-table	Hash function	Hash function for a hash table	Funcție de dispersie pentru tabelă	A mapping used to locate candidate storage positions for keys in a hash table.
+data-structures	hash-collision	Hash collision	Hash collision	Coliziune de dispersie	The occurrence of distinct keys with the same hash value or, in a table implementation, the same initial bucket.
+data-structures	hash-bucket	Hash bucket	Hash bucket	Compartiment al tabelei de dispersie	A storage slot or group of slots addressed by a table's hash-to-index mapping.
+data-structures	hash-load-factor	Load factor	Hash-table load factor	Factor de încărcare al tabelei de dispersie	The ratio of stored entries to the number of table buckets in a specified hash table.
+data-structures	hash-rehashing	Rehashing	Rehashing	Reorganizare prin recalcularea dispersiei	The reinsertion of keys under a changed bucket mapping, for example after resizing a hash table.
+data-structures	hash-separate-chaining	Collision chaining	Separate chaining	Rezolvarea coliziunilor prin înlănțuire	A collision handling method that stores a collection of the entries associated with each bucket.
+data-structures	hash-open-addressing	Open addressing	Open addressing	Adresare deschisă	A collision handling method that stores entries inside the table and searches alternative positions using a probe sequence.
+data-structures	hash-linear-probing	Linear probing	Linear probing	Explorare liniară	A probing method that checks successive table positions, wrapping at the end, for an available location or the requested key.
+data-structures	adjacency-list	Adjacency list	Adjacency list	Listă de adiacență	A graph representation that records the incident or outgoing neighbors for each vertex.
+data-structures	adjacency-matrix	Adjacency matrix	Adjacency matrix	Matrice de adiacență	A matrix indexed by vertices whose entries record adjacency, and can encode weights under an explicit convention.
+graph-theory	graph-trail	Graph trail	Graph trail	Traseu fără muchii repetate	A walk that does not repeat an edge.
+graph-theory	graph-walk	Graph walk	Graph walk	Parcurs într-un graf	A sequence of successive edges and their connecting vertices, allowing repetitions.
+graph-theory	graph-edge-weight	Graph weight	Edge weight	Ponderea unei muchii	A value attached to an edge in a weighted graph, often interpreted as its distance, cost or capacity.
+graph-theory	graph-vertex-degree	Vertex degree	Vertex degree	Gradul unui vârf	The number of edge incidences at a vertex of an undirected graph, with each loop contributing two incidences.
+graph-theory	graph-indegree		In-degree of a vertex	Grad interior al unui vârf	The number of directed edge ends entering a specified vertex, counting each directed loop once.
+graph-theory	graph-outdegree		Out-degree of a vertex	Grad exterior al unui vârf	The number of directed edge ends leaving a specified vertex, counting each directed loop once.
+data-structures	tree-leaf	Tree leaf	Leaf of a rooted tree	Frunză a unui arbore înrădăcinat	A vertex with no children in a rooted tree, including the root of a single-vertex tree.
+data-structures	tree-node-depth		Depth of a tree vertex	Adâncimea unui vârf în arbore	The number of edges on the path from the root of a rooted tree to a specified vertex.
+data-structures	tree-height	Tree height	Height of a rooted tree	Înălțimea unui arbore înrădăcinat	The maximum vertex depth in a nonempty rooted tree, counting edges rather than vertices.
+algorithms	algorithm-precondition	Precondition	Algorithm precondition	Precondiție a algoritmului	A condition on initial inputs or state required by a specified algorithm contract.
+algorithms	algorithm-postcondition	Postcondition	Algorithm postcondition	Postcondiție a algoritmului	A condition that must hold at normal completion if the initial state satisfies the specified contract.
+algorithms	termination-variant	Termination variant	Termination variant	Variantă de terminare	A value in a well-founded order that decreases on each relevant execution step to justify termination.
+algorithms	sorting-stability	Sorting stability	Sorting stability	Stabilitatea sortării	The property of a sort that preserves the relative order of records with equal keys.
+algorithms	in-place-algorithm	In-place algorithm	In-place algorithm	Algoritm în loc	An algorithm that transforms its input storage directly while using bounded auxiliary storage under a stated convention.
+algorithms	algorithm-time-complexity	Time complexity	Time complexity	Complexitate temporală	A function or bound that expresses the number of computation steps in a specified model as input size changes.
+algorithms	algorithm-space-complexity	Space complexity	Space complexity	Complexitate spațială	A function or bound on storage used by a computation with respect to input size, under a stated accounting convention.
+databases	database-table	Database table	Database table	Tabel al unei baze de date	A named tabular database object with defined columns and stored or computed rows.
+databases	database-row	Database row	Database row	Rând al unui tabel	A record in a database table containing a value or a permitted missing-value marker for each column.
+databases	database-column	Database column	Database column	Coloană a unui tabel	A named attribute of a database table with a declared type or value domain.
+databases	database-schema	Database schema	Database schema	Schemă de bază de date	The declared organization of a database including its data structures and applicable constraints.
+databases	database-superkey	Superkey	Superkey	Supercheie	A set of attributes whose values uniquely identify each tuple in every legal instance of a relation schema.
+databases	database-candidate-key	Candidate key	Candidate key	Cheie candidat	A superkey no proper subset of which is itself a superkey.
+databases	database-primary-key	Primary key	Primary key	Cheie primară	A candidate key designated as the principal identifier for a relation or table.
+databases	database-foreign-key	Foreign key	Foreign key	Cheie străină	A set of referencing attributes constrained to match a referenced key when its values are subject to the constraint.
+databases	referential-integrity	Referential integrity	Referential integrity	Integritate referențială	The condition that references governed by foreign-key constraints resolve to allowed referenced rows, accounting for the applicable null policy.
+databases	database-functional-dependency	Functional dependency	Functional dependency	Dependență funcțională	A constraint that tuples agreeing on one attribute set must agree on another in every legal relation instance.
+databases	database-normalization	Database normalisation	Relational database normalization	Normalizarea bazelor de date relaționale	The organization of relation schemas using dependency constraints to control redundancy and modification anomalies.
+databases	first-normal-form	First normal form	First normal form	Prima formă normală	A relational schema condition usually formulated as one value from an attribute domain per tuple position, with no repeating attribute groups.
+databases	second-normal-form	Second normal form	Second normal form	A doua formă normală	A normal form requiring first normal form and full dependency of each nonprime attribute on each candidate key.
+databases	third-normal-form	Third normal form	Third normal form	A treia formă normală	A condition requiring that for every nontrivial dependency X determines A, X is a superkey or A belongs to some candidate key.
+databases	boyce-codd-normal-form	Boyce-Codd normal form	Boyce–Codd normal form	Forma normală Boyce–Codd	A condition requiring that the determinant of every nontrivial functional dependency is a superkey.
+databases	database-view	Database view	Database view	Vedere de bază de date	A named query whose result can be addressed as a logical table.
+databases	database-index	Database index	Database index	Index de bază de date	An auxiliary structure maintained to locate rows or ordered key ranges without scanning an entire table for supported queries.
+databases	database-transaction	Database transaction	Database transaction	Tranzacție de bază de date	A unit of database work with a defined commit or abort outcome and concurrency guarantees determined by the implementation.
+databases	insertion-anomaly	Insertion anomaly	Insertion anomaly	Anomalie de inserare	A design problem in which adding one fact requires unrelated information to be inserted with it.
+databases	update-anomaly	Update anomaly	Update anomaly	Anomalie de actualizare	A design problem in which duplicated representations of one fact can become inconsistent after an update.
+databases	deletion-anomaly	Deletion anomaly	Deletion anomaly	Anomalie de ștergere	A design problem in which deletion of one intended fact also removes an independently relevant fact.
+computer-networks	packet-encapsulation	Packet encapsulation	Packet encapsulation	Încapsularea pachetelor	The construction of a protocol data unit by wrapping payload data with control fields for the receiving protocol layer.
+computer-networks	packet-payload	Packet payload	Packet payload	Sarcină utilă a unui pachet	The portion of a packet carrying content for the enclosing protocol layer, apart from that layer's control fields.
+computer-networks	protocol-data-unit	Protocol data unit	Protocol data unit	Unitate de date de protocol	The data and control information exchanged according to the rules of a particular protocol layer.
+computer-networks	network-prefix	Network prefix	IP network prefix	Prefix de rețea IP	The leading bits shared by an IP address block, together with the number of prefix bits.
+computer-networks	longest-prefix-matching	Longest-prefix matching	Longest-prefix matching	Selectarea celui mai lung prefix	A route lookup rule that selects a matching address prefix with maximal prefix length before other routing policies break ties.
+computer-networks	network-latency	Network latency	Network latency	Latență de rețea	The time taken for a specified transmission or round trip across a communication path.
+computer-networks	network-jitter	Network jitter	Packet delay variation	Variația întârzierii pachetelor	Variation in packet delivery delay across a selected packet stream and observation interval.
+computer-networks	packet-loss	Packet loss	Packet loss	Pierderea pachetelor	The failure of packets sent on a communication path to arrive at the specified receiver.
+computer-networks	http-request	HTTP request	HTTP request	Cerere HTTP	An HTTP message in which a client applies a specified method to a target resource.
+computer-networks	http-response	HTTP response	HTTP response	Răspuns HTTP	An HTTP message reporting the result of a request through a status code, fields and optional content.
+computer-networks	http-method	HTTP method	HTTP method	Metodă HTTP	The request component indicating the intended semantics of an HTTP interaction.
+computer-networks	http-status-code	HTTP status code	HTTP status code	Cod de stare HTTP	A three-digit response code expressing the outcome or intermediate status of an HTTP request.
+computer-architecture	binary-digit	Bit	Binary digit	Cifră binară	A digit drawn from the alphabet containing zero and one. In a positional binary numeral its weight is a power of two.
+computer-architecture	computing-byte	Byte	Byte (eight-bit unit)	Octet	A data unit of eight bits in current Internet and commodity computing specifications.
+computer-architecture	twos-complement	Two's complement encoding	Two's complement	Complement față de doi	A fixed-width signed integer representation in which the leading bit contributes a negative power of two.
+computer-architecture	sign-magnitude	Sign-magnitude encoding	Sign–magnitude representation	Reprezentare semn și modul	A fixed-width signed integer code using a sign bit and remaining bits for the unsigned magnitude.
+computer-architecture	fixed-point-representation	Fixed-point representation	Fixed-point representation	Reprezentare în virgulă fixă	A representation in which a stored integer is interpreted using a specified constant scale.
+computer-architecture	character-encoding	Character encoding	Character encoding	Codificarea caracterelor	A convention for representing text elements as sequences of code units or bytes.
+computer-architecture	unicode-code-point	Code point	Unicode code point	Punct de cod Unicode	An integer position in the Unicode codespace from U+0000 through U+10FFFF.
+computer-architecture	utf8	UTF-8	UTF-8	UTF-8	An encoding of Unicode scalar values into one to four bytes with identifiable continuation bytes.
+computer-architecture	primary-memory	Primary memory	Primary memory	Memorie primară	Storage directly used by a processor for active program instructions or data under the computer's memory architecture.
+computer-architecture	cpu-register	Processor register	Processor register	Registru de procesor	A small storage location in a processor identified by the instruction-set architecture or internal implementation.
+computer-architecture	cache-hit		Cache hit	Acces reușit în memoria cache	A request for data that the cache can satisfy using a valid resident entry.
+computer-architecture	cache-miss		Cache miss	Acces nereușit în memoria cache	A request for data that the cache cannot satisfy from its valid resident entries.
+computer-architecture	fetch-decode-execute	Fetch-decode-execute cycle	Fetch–decode–execute cycle	Ciclu de preluare, decodificare și execuție	An instruction execution model in which a processor obtains an instruction, identifies its operation and performs the specified action.
+operating-systems	process-scheduling	Process scheduling	Process scheduling	Planificarea proceselor	The policy and mechanism for choosing which runnable work executes on available processor resources.
+operating-systems	context-switch	Context switch	Context switch	Comutare de context	The saving of execution state for one task and restoration of saved state for another.
+operating-systems	process-control-block		Process control block	Bloc de control al procesului	Operating-system metadata used to manage a process, such as its identifier, scheduling state and resource references.
+operating-systems	virtual-memory-page		Virtual memory page	Pagină de memorie virtuală	A fixed-size range of virtual addresses mapped or managed together by a paging system.
+operating-systems	page-fault	Page fault	Page fault	Eroare de pagină	A processor exception raised when a virtual-memory reference cannot be completed using the current translation and permissions.
+operating-systems	file-system		File system	Sistem de fișiere	A mechanism and data format for organizing named files, directories and associated metadata on storage.
+operating-systems	file-directory	Directory	File directory	Director de fișiere	A file-system object that associates names with entries such as files and other directories.
+cryptography	authentication	Authentication	Authentication	Autentificare	The process of establishing confidence in a claimed identity, message origin or other asserted attribute.
+cryptography	authorization	Authorisation	Authorization	Autorizare	The process of determining whether a principal may perform a requested action on a resource under an access policy.
+cryptography	least-privilege	Least privilege	Least privilege	Privilegiu minim	A design principle that grants only the permissions needed for a specified task and context.
+cryptography	security-principal	Security principal	Security principal	Principal de securitate	An identifiable entity to which a system can assign authority or attribute actions.
+cryptography	access-control	Access control	Access control	Controlul accesului	The enforcement of a policy specifying which principals may perform which operations on resources.
+cryptography	role-based-access-control	Role-based access control	Role-based access control	Controlul accesului bazat pe roluri	An access-control model that assigns permissions to roles and makes those permissions available through role membership or activation.
+cryptography	audit-log	Audit log	Audit log	Jurnal de audit	A record of events retained to support accountability, investigation or verification against a policy.
+machine-learning	training-dataset	Training dataset	Training dataset	Set de date de antrenare	The observations used to fit the adjustable parameters of a model.
+machine-learning	validation-dataset	Validation dataset	Validation dataset	Set de date de validare	A data partition used for model selection or tuning decisions during development.
+machine-learning	test-dataset	Test dataset	Test dataset	Set de date de testare	A data partition reserved for a final evaluation under a specified development procedure.
+machine-learning	model-hyperparameter	Hyperparameter	Hyperparameter	Hiperparametru	A setting of a model family or training procedure selected outside the parameter fit of a single run.
+machine-learning	feature-vector	Feature vector	Feature vector	Vector de caracteristici	An ordered representation grouping the feature values for one observation.
+machine-learning	label-encoding-one-hot	One-hot encoding	One-hot encoding	Codificare one-hot	A representation of a categorical choice by a vector with one active component and all other components inactive.
+machine-learning	generalization-gap	Generalisation gap	Generalization gap	Decalaj de generalizare	The difference between a model's training performance and its performance on the stated evaluation distribution, under a chosen sign convention.
+machine-learning	data-leakage		Data leakage in model evaluation	Scurgere de informații în evaluarea modelelor	The use during development of information that should be unavailable at prediction or evaluation time under the study design.
+machine-learning	model-decision-boundary	Decision boundary	Decision boundary	Frontieră de decizie	A boundary in feature space separating regions assigned different predictions by a classifier.
+machine-learning	activation-function	Activation function	Activation function	Funcție de activare	A function applied to a unit's preactivation to determine its output in a neural computation.
+machine-learning	relu	Rectified linear unit	Rectified linear activation	Activare liniară redresată	The activation that returns zero on nonpositive real inputs and the input itself on positive real inputs.
+machine-learning	softmax	Softmax function	Softmax function	Funcție softmax	A map taking a finite real vector to positive components proportional to their exponentials, with components summing to one.
+number-theory	positional-numeral-system	Positional numeral system	Positional numeral system	Sistem pozițional de numerație	A numeral system in which a digit's contribution is determined by its position and a base or sequence of place values.
+number-theory	numeral-radix		Radix of a numeral system	Baza unui sistem de numerație	The base used for place weights in an ordinary fixed-base positional numeral system.
+number-theory	divisibility-remainder		Remainder in Euclidean division	Rest în împărțirea euclidiană	The integer r satisfying n = dq + r and 0 ≤ r < d for a given integer n and positive integer divisor d.
+computer-architecture	gate-logic	Logic gate	Logic gate	Poartă logică	A circuit component whose digital output implements a specified Boolean operation on its digital inputs.
+gate-logic	gate-and	AND gate	AND gate	Poartă ȘI	A logic gate whose output is true exactly when every input is true.
+gate-logic	gate-or	OR gate	OR gate	Poartă SAU	A logic gate whose output is true exactly when at least one input is true.
+gate-logic	gate-not	NOT gate	NOT gate	Poartă NU	A single-input logic gate with a true output exactly when its input is false.
+gate-logic	gate-xor	XOR gate	Two-input XOR gate	Poartă SAU exclusiv cu două intrări	A two-input gate whose output is true exactly when its inputs differ.
+gate-logic	gate-nand	NAND gate	NAND gate	Poartă ȘI-NU	A logic gate whose output is false exactly when every input is true.
+gate-logic	gate-nor	NOR gate	NOR gate	Poartă SAU-NU	A logic gate whose output is true exactly when every input is false.
+computer-architecture	full-adder	Full adder	Full adder	Sumator complet	A combinational circuit that adds two bits and a carry-in bit and outputs their sum bit and carry-out bit.
+computer-architecture	half-adder	Half adder	Half adder	Semisumator	A combinational circuit that adds two bits and produces a sum bit and a carry bit.
+array-indexing	zero-based-indexing		Zero-based indexing	Indexare de la zero	An indexing convention that assigns index zero to the first element in a finite indexed collection.
+array-indexing	one-based-indexing		One-based indexing	Indexare de la unu	An indexing convention that assigns index one to the first element in a finite indexed collection.
+programming-integer-type	fixed-width-integer-type		Fixed-width integer type	Tip întreg cu lățime fixă	An integer type whose representation uses a specified finite number of bits.
+databases	database-query	Database query	Database query	Interogare de bază de date	A declarative or procedural request to retrieve or compute information from a database.
+data-structures	singly-linked-list	Singly linked list	Singly linked list	Listă simplu înlănțuită	A linked list whose nodes each hold a reference to the next node, with no next node at the end.
+databases	database-management-system	Database management system	Database management system	Sistem de gestiune a bazelor de date	Software that manages access to stored databases and operations on their data and schemas.
+algorithms	linear-search	Linear search	Linear search	Căutare liniară	A search that examines items in their traversal order until a match is found or the collection is exhausted.
+propositional-logic	de-morgan-disjunction-law		De Morgan law for disjunction	Legea lui De Morgan pentru disjuncție	In two-valued Boolean logic, negating a disjunction gives the conjunction of the negated operands.
+number-theory	binary-numeral-system	Binary numeral system	Binary numeral system	Sistem binar de numerație	The positional numeral system with radix two and the digits 0 and 1.
+number-theory	decimal-numeral-system	Decimal numeral system	Decimal numeral system	Sistem zecimal de numerație	The positional numeral system with radix ten and digits 0 through 9.
+number-theory	hexadecimal-numeral-system	Hexadecimal numeral system	Hexadecimal numeral system	Sistem hexazecimal de numerație	The positional numeral system with radix sixteen; the ten decimal digits and six additional symbols represent digit values 0 through 15.
+number-theory	octal-numeral-system	Octal numeral system	Octal numeral system	Sistem octal de numerație	The positional numeral system with radix eight and the digits 0 through 7.
+number-theory	numeral-system	Numeral system	Numeral system	Sistem de numerație	A convention for writing numbers using symbols and rules for interpreting their combinations.
+number-theory	digit-sum	Digit sum	Digit sum	Suma cifrelor	An operation that totals the digit values of a nonnegative integer written in a specified base.
+number-theory	prime-factorisation	Prime factorisation	Prime factorisation	Descompunere în factori primi	The computation of prime factors and their multiplicities for an integer greater than one.
+graph-theory	graph-complete	Complete graph	Complete graph	Graf complet	A simple undirected graph in which every pair of distinct vertices is joined by an edge.
+graph-theory	graph-articulation-point	Articulation point	Articulation point	Punct de articulație	A vertex of an undirected graph whose removal together with its incident edges increases the number of connected components.
+graph-theory	graph-closed-walk	Closed walk	Closed walk	Parcurs închis	A walk in a graph whose initial and final vertices coincide.
+graph-theory	graph-connected	Connected graph	Connected undirected graph	Graf neorientat conex	A nonempty undirected graph in which a path joins each pair of vertices.
+graph-theory	graph-connected-component	Connected component	Connected component of an undirected graph	Componentă conexă a unui graf neorientat	A maximal nonempty connected subgraph of an undirected graph.
+graph-theory	graph-path-length	Path length	Path length in a graph	Lungimea unui drum în graf	The number of edge traversals in a finite path in an unweighted graph.
+algorithms	best-case-complexity	Best-case complexity	Best-case complexity	Complexitate în cazul optim	A resource requirement obtained by minimizing the cost of a specified algorithm over the admissible inputs of each size.
+algorithms	exhaustive-search	Brute force	Exhaustive search	Căutare exhaustivă	A search that considers each candidate in a finite search space until it finds a sufficient result or exhausts the candidates.
+algorithms	algorithm-loop-variant	Loop variant	Loop variant	Variantă de buclă	A quantity drawn from a well-founded order that strictly decreases on each iteration within the stated termination argument.
+algorithms	tree-inorder-traversal	Inorder traversal	Binary-tree inorder traversal	Parcurgerea în inordine a arborelui binar	A traversal that recursively visits the left subtree, then the current vertex, then the right subtree.
+algorithms	tree-preorder-traversal	Preorder traversal	Tree preorder traversal	Parcurgerea în preordine a arborelui	A traversal that visits the current vertex before recursively visiting its children in the specified order.
+algorithms	tree-postorder-traversal	Postorder traversal	Tree postorder traversal	Parcurgerea în postordine a arborelui	A traversal that recursively visits the children in the specified order before visiting the current vertex.
+computer-architecture	cpu	Central processing unit	Central processing unit	Unitate centrală de prelucrare	The processor in a computer that executes the system's main instruction stream or streams.
+computer-architecture	arithmetic-logic-unit	Arithmetic logic unit	Arithmetic logic unit	Unitate aritmetică și logică	A functional unit that carries out arithmetic and logical operations on operands supplied by its enclosing processor or circuit.
+computer-architecture	processor-control-unit	Control unit	Processor control unit	Unitate de comandă a procesorului	The processor circuitry that issues control signals to coordinate execution of instructions.
+computer-architecture	address-bus	Address bus	Address bus	Magistrală de adrese	Signal lines used to identify a location or endpoint involved in a transfer in a bus-based architecture.
+computer-architecture	data-bus	Data bus	Data bus	Magistrală de date	Signal lines used to carry the data values transferred between components of a bus-based architecture.
+computer-architecture	control-bus	Control bus	Control bus	Magistrală de control	Signal lines used to coordinate transfer or device operations in a bus-based architecture.
+computer-architecture	clock-frequency	Clock frequency	Clock frequency	Frecvență de ceas	The number of cycles of an electronic clock signal per unit time, ordinarily measured in hertz.
+computer-architecture	bit-width	Bit width	Bit width	Lățime în biți	The number of bit positions in a specified digital representation, register or interface.
+computer-architecture	digital-multiplexer	Multiplexer	Digital multiplexer	Multiplexor digital	A circuit that connects one of several inputs to a common output according to the current selector value.
+computer-architecture	digital-demultiplexer	Demultiplexer	Digital demultiplexer	Demultiplexor digital	A circuit that routes a data input to one of several outputs according to the current selector value.
+computer-architecture	addressing-mode	Addressing mode	Addressing mode	Mod de adresare	The rule an instruction format uses to locate or construct an operand from instruction fields and machine state.
+operating-systems	os-device-driver	Device driver	Device driver	Driver de dispozitiv	Software that manages interactions between system software and a hardware device or virtual device through a defined interface.
+operating-systems	os-firmware	Firmware	Firmware	Firmware	Software installed in a device to control its fundamental operations, often stored in nonvolatile memory.
+operating-systems	page-replacement-fifo	FIFO page replacement	FIFO page replacement	Înlocuirea paginilor în ordinea sosirii	A page replacement policy that selects the resident page that entered memory earliest, regardless of subsequent accesses.
+operating-systems	mutual-exclusion-lock	Mutex	Mutex	Mutex	A synchronization object that grants its lock to at most one owner at a time under its locking protocol.
+operating-systems	os-deadlock	Deadlock	Deadlock	Blocaj reciproc	A state in which a set of participants cannot proceed because the events or resources each is waiting for require progress by participants in the same set.
+databases	sql-null	Database NULL	SQL NULL	Valoare absentă SQL NULL	An SQL marker for missing or unknown information whose treatment in comparisons follows SQL three-valued logic.
+databases	database-composite-key	Composite key	Composite key	Cheie compusă	A key formed from a tuple of at least two columns rather than one column.
+databases	database-alternate-key	Alternate key	Alternate key	Cheie alternativă	A candidate key that is not chosen as the primary key for its relation.
+databases	database-not-null-constraint	Not-null constraint	Not-null constraint	Constrângere NOT NULL	A schema constraint requiring a column's value to be present in every row.
+databases	database-partial-dependency	Partial dependency	Partial functional dependency	Dependență funcțională parțială	A functional dependency from a set of attributes where a proper subset already determines the dependent attribute or attribute set.
+databases	database-trigger	Database trigger	Database trigger	Declanșator de bază de date	A rule in a database system that invokes a specified action when its defined database event occurs and its condition, if any, holds.
+databases	database-rollback	Database rollback	Transaction rollback	Anularea unei tranzacții	The operation that discards uncommitted changes from a transaction, either entirely or back to a named savepoint when supported.
+computer-networks	dns		Domain Name System	Sistemul de nume de domeniu	The distributed naming system that answers queries for resource records associated with names in its hierarchical namespace.
+computer-networks	dns-resolution	DNS resolution	DNS resolution	Rezoluție DNS	The process of obtaining an answer to a DNS query using cached data or by consulting DNS servers.
+computer-networks	dns-resource-record	DNS resource record	DNS resource record	Înregistrare de resurse DNS	A typed DNS entry with an owner name and data interpreted according to its record type and class.
+computer-networks	cidr	CIDR	Classless Inter-Domain Routing	Rutare interdomenii fără clase	A scheme for addressing and routing IP networks using variable-length address prefixes independent of the historical address classes.
+software-engineering	debugging	Debugging	Debugging	Depanare	The process of finding and correcting the causes of observed software faults.
+software-engineering	debugger	Debugger	Debugger	Depanator	A tool for observing or controlling a running program to investigate its behaviour.
+software-engineering	debug-breakpoint	Breakpoint	Debugger breakpoint	Punct de întrerupere	A designated program location or condition at which a debugger can suspend execution.
+software-engineering	software-branch-coverage	Branch coverage	Branch coverage	Acoperirea ramurilor	The proportion of defined program branch outcomes exercised by a test execution or test suite.
+software-engineering	code-review	Code review	Code review	Revizuirea codului	The examination of source-code changes by reviewers to evaluate behaviour, maintainability or compliance with project requirements.
+programming-languages	programming-closure	Closure	Closure	Închidere lexicală	A function together with the environment needed to resolve references to bindings captured from its enclosing scope.
+programming-languages	programming-assertion	Assertion	Program assertion	Aserțiune în program	A condition included in a program to express an expectation about its execution state, with checking determined by the language and configuration.
+programming-languages	programming-anonymous-function	Anonymous function	Anonymous function	Funcție anonimă	A function created without giving its defining expression or declaration an explicit function name.
+statistics	mean-absolute-error	Mean absolute error	Mean absolute error	Eroare medie absolută	The arithmetic mean of the absolute differences between corresponding observed and predicted values over a nonempty collection.
+statistics	categorical-data	Categorical data	Categorical data	Date categoriale	Observations recorded as membership in a finite or countable collection of categories, whether ordered or unordered.
+statistics	continuous-data	Continuous data	Continuous data	Date continue	Quantitative observations of a variable whose possible underlying values range over a continuum, even when recorded with finite precision.
+statistics	confusion-matrix	Confusion matrix	Confusion matrix	Matrice de confuzie	A square table counting cases for each combination of reference class and predicted class in a classification evaluation.
+statistics	classification-recall	Classification recall	Recall for a classification class	Rată de detecție pentru o clasă	The fraction of reference positives identified as positive for a specified class, defined when at least one reference positive exists.
+computer-networks	dns-protocol	DNS	DNS protocol	Protocol DNS	The query and response rules for exchanging DNS messages about names and their resource records.

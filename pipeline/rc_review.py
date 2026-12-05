@@ -51,6 +51,19 @@ def packet(manifest, data, plan):
     asserted, alignments, provenance = (data.graph(G[name]) for name in ("asserted", "alignments", "provenance"))
     topics = {s: local(asserted.value(s, SKOS.inScheme)) for s in asserted.subjects(RDF.type, SKOS.Concept)}
     families = {relation: family for family, predicates in plan["relation_families"].items() for relation in predicates}
+    families.update({
+        "hasConstituentType": "composition",
+        "introducesEntityType": "operations",
+        "canTarget": "operations",
+        "handlesCondition": "operations",
+        "canDescribe": "representation",
+        "implementsBooleanOperation": "implementation",
+        "canGuide": "constraints",
+        "canServeAs": "operations",
+        "canProduce": "operations",
+        "interpretedIn": "representation",
+        "specializes": "scientific-subtyping",
+    })
 
     def objects(graph, subject, predicate):
         return sorted(map(str, graph.objects(subject, predicate)))
