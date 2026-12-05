@@ -1,0 +1,33 @@
+# anchor: computer-architecture
+# source: https://www.nand2tetris.org/project05
+computer-system|Computer system|Computer system|Sistem de calcul|Hardware and software organized to accept data, carry out computation and make results available.|
+computer-hardware|Hardware artifact|Computer hardware|Componente fizice de calcul|The physical components of a computing device or system that perform computation, storage or communication.|
+embedded-system|Embedded system|Embedded computing system|Sistem de calcul încorporat|A computing system built into a larger device to perform a defined part of that device's operation.|specializes>computer-system
+cpu-accumulator|Accumulator register|Accumulator register|Registru acumulator|A processor register used to hold successive intermediate results of designated operations.|specializes>cpu-register
+program-counter|Program counter|Program counter|Contor de program|A processor register that tracks the instruction position used by the control flow and instruction-fetch mechanisms.|specializes>cpu-register
+instruction-register|Current instruction register|Instruction register|Registru de instrucțiune|A processor register in a control design that holds the instruction being decoded or executed.|specializes>cpu-register
+memory-address-register|Memory address register|Memory address register|Registru de adresă a memoriei|A register that holds the address used for a memory access in a datapath that uses such a register.|specializes>cpu-register
+memory-data-register|Memory data register|Memory data register|Registru de date al memoriei|A register that temporarily holds data traveling to or from memory in a datapath that uses such a register.|specializes>cpu-register
+direct-addressing|Direct addressing|Direct addressing|Adresare directă|An addressing mode in which the encoded address designates the operand location without an extra memory lookup for an address.|specializes>addressing-mode
+indirect-addressing|Indirect addressing|Indirect addressing|Adresare indirectă|An addressing mode in which the initial reference designates a location or register containing the operand address.|specializes>addressing-mode
+immediate-addressing|Immediate addressing|Immediate addressing|Adresare imediată|An instruction form that encodes an operand value directly in the instruction rather than referring to an operand location.|specializes>addressing-mode
+indexed-addressing|Indexed addressing|Indexed addressing|Adresare indexată|An addressing mode that computes an effective address by combining an index value with another address component.|specializes>addressing-mode
+computer-memory|Computer memory|Computer memory|Memorie de calculator|Storage accessible to a computer for retaining data or instructions under a specified access model.|
+memory-buffer|Buffer memory|Buffer memory|Memorie tampon|Temporary storage used to accommodate differences in timing or transfer rate between operations.|specializes>computer-memory
+random-access-memory|Random-access memory|Random-access memory|Memorie cu acces aleatoriu|Memory organized to address individual locations directly, with access time that does not require sequential traversal.|specializes>computer-memory
+dynamic-ram|Dynamic RAM|Dynamic random-access memory|Memorie dinamică cu acces aleatoriu|Random-access memory whose cells require periodic refresh to preserve stored data while powered.|specializes>random-access-memory
+static-ram|Static RAM|Static random-access memory|Memorie statică cu acces aleatoriu|Random-access memory whose cells retain their state while powered without periodic refresh.|specializes>random-access-memory
+read-only-memory|Read-only memory|Read-only memory|Memorie numai pentru citire|Memory designed to be read during normal operation and written only by fabrication or a distinct programming procedure.|specializes>computer-memory
+flash-memory|Flash memory|Flash memory|Memorie flash|Nonvolatile electronic memory programmed electrically and normally erased in groups of cells.|specializes>computer-memory
+memory-cache|Cache memory|Hardware memory cache|Memorie cache hardware|A memory that keeps copies of selected data or instructions to reduce the average cost of accessing a backing memory.|specializes>computer-memory
+risc-architecture|RISC architecture|RISC instruction-set design|Proiectare RISC a setului de instrucțiuni|A design approach that favors regular instruction forms and a relatively direct implementation of common operations.|
+cisc-architecture|CISC architecture|CISC instruction-set design|Proiectare CISC a setului de instrucțiuni|A design approach that supports comparatively elaborate instructions or operand addressing forms in the instruction set.|
+logic-flip-flop|Flip-flop|Flip-flop (digital electronics)|Bistabil sincron|A two-state storage circuit whose stored value changes in response to a specified clock event.|
+logic-xnor|XNOR gate|XNOR gate|Poartă XNOR|A two-input logic gate with a true output exactly when its input truth values agree.|specializes>gate-logic
+digital-comparator|-|Digital magnitude comparator|Comparator digital|A digital circuit that determines the equality or relative order of encoded input values under its representation convention.|
+sr-latch|-|Latch (digital electronics)|Bistabil asincron|A state-holding circuit that responds to input while enabled and otherwise retains its stored state.|
+bus-width|Bus width|Bus width|Lățimea magistralei|The number of parallel bit positions available for the relevant transfer or signal field on a bus.|canDescribe>data-bus
+machine-instruction|Machine instruction|Machine instruction|Instrucțiune mașină|An encoded operation recognized by a processor under its instruction-set architecture.|
+machine-language|Machine language|Machine language|Limbaj mașină|The set of encoded instruction forms a processor can execute directly under its architecture.|hasConstituentType>machine-instruction
+assembly-language|Assembly language|Assembly language|Limbaj de asamblare|A symbolic language whose instructions and operands can be translated to machine code for an architecture.|represents>machine-language
+hardware-clock-cycle|-|Clock cycle|Ciclu de ceas|One period of the periodic clock signal used to time a synchronous component.|uses>clock-frequency

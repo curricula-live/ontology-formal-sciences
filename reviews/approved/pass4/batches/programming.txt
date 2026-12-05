@@ -1,0 +1,41 @@
+# anchor: programming-languages
+# source: https://docs.oracle.com/javase/specs/jls/se25/html/index.html
+# id|legacy label|English label|Romanian label|independent definition|predicate>target
+programming-procedure|Procedure|Procedure (programming)|Procedură|A callable program unit used to perform a defined action, conventionally without producing a returned value.|
+programming-method|Method|Method (programming)|Metodă|A callable operation associated with a type or an object under the dispatch and binding rules of an object-oriented language.|
+object-field|Object attribute|Object field|Câmp al unui obiect|A named component of the state of an object or type in a programming language.|
+program-constructor|Constructor|Constructor (programming)|Constructor|An operation invoked to establish the initial state of a newly created instance.|
+program-object|Object instance|Object (programming)|Obiect (programare)|A program entity with an identity or state that is treated as an instance according to the language's object model.|
+method-overloading|Method overloading|Method overloading|Supraîncărcarea metodelor|The provision of multiple methods with a common name distinguished by their signatures in a common scope.|uses>programming-method
+method-overriding|Method overriding|Method overriding|Suprascrierea metodelor|The provision of a subclass or implementation method that replaces an inherited method for applicable dispatch.|uses>programming-method
+programming-inheritance|Inheritance|Class inheritance|Moștenire între clase|A language mechanism by which a class acquires selected members or behavior declared by another class under inheritance rules.|
+object-composition|Object composition|Object composition|Compoziția obiectelor|Building an object's behavior or state by storing and using references to other objects as components.|hasConstituentType>program-object
+encapsulation-programming|Encapsulation|Encapsulation (programming)|Încapsulare în programare|The practice of exposing a controlled interface while placing representation details or mutable state behind it.|
+programming-getter|Getter|Getter method|Metodă de acces pentru citire|A method that exposes the value of a property without requiring callers to access its storage directly.|specializes>programming-method
+programming-setter|Setter|Setter method|Metodă de acces pentru scriere|A method used to set a property's value through an interface that can enforce validation or other rules.|specializes>programming-method
+programming-module|Module|Module (programming)|Modul (programare)|A named grouping of program definitions with language-defined visibility or dependency boundaries.|
+programming-import|-|Import declaration|Declarație de import|A language construct that makes specified declarations accessible by name according to import rules.|uses>programming-module
+programming-syntax|-|Programming language syntax|Sintaxa limbajului de programare|The rules that determine which sequences and structures of tokens make up well-formed programs.|
+programming-semantics|-|Programming language semantics|Semantica limbajului de programare|The rules that assign behavior or meaning to well-formed program constructs.|
+null-reference|Null reference|Null reference|Referință nulă|A reference value that denotes the absence of a referenced object in a language with nullable references.|
+dangling-pointer|Dangling pointer|Dangling pointer|Pointer suspendat|A pointer whose former referent no longer has the lifetime required for access through that pointer.|
+programming-immutability|Immutability|Immutability (programming)|Imutabilitate|The property of a value or object whose defined state cannot be changed after it is established.|
+mutable-state|Mutable state|Mutable state|Stare modificabilă|Program state that can be changed by some operation during execution.|
+if-statement|If statement|If statement|Instrucțiune if|A selection statement that chooses whether a branch executes by evaluating a condition.|specializes>control-flow-selection
+conditional-expression|-|Conditional expression|Expresie condițională|An expression that tests a condition and chooses a value by evaluating the selected operand.|specializes>programming-expression
+comparison-operator|Comparison operator|Comparison operator|Operator de comparație|An operator that compares operands under a relation defined by their types and yields a comparison result.|
+numeric-widening|-|Widening conversion|Conversie de lărgire|A language-defined conversion to a type covering a broader range of values or representations, with precision subject to the conversion rules.|
+numeric-narrowing|-|Narrowing conversion|Conversie de restrângere|A language-defined conversion to a type with a more restricted range or representation, which may change the represented value.|
+iteration-iterator|Iterator|Iterator|Iterator|An object or stateful interface that advances through a sequence of available items according to a traversal protocol.|canTarget>programming-list
+programming-generator|Generator|Generator (programming)|Generator (programare)|A program construct that can suspend execution after yielding an item and resume to compute further items.|canServeAs>iteration-iterator
+list-comprehension|List comprehension|List comprehension|Comprehensiune de listă|A compact construct that builds a list by evaluating an expression for elements drawn from one or more iterables, subject to optional filters.|canProduce>programming-list
+dict-comprehension|Dictionary comprehension|Dictionary comprehension|Comprehensiune de dicționar|A compact construct that builds a mapping by evaluating key and value expressions over items selected from iterables.|
+functional-map|Functional map|Map operation on a sequence|Operația map pe o secvență|Application of a function element by element to produce the corresponding result sequence in traversal order.|
+functional-filter|Functional filter|Filter operation on a sequence|Operația filter pe o secvență|Selection of all elements satisfying a predicate, preserving the traversal order in the result.|canTarget>programming-list
+functional-fold|Functional reduce|Fold operation|Operație de reducere prin pliere|Combination of the elements of a structure using a specified combining operation and, where required, an initial accumulator.|
+event-driven-programming|Event-driven programming|Event-driven programming|Programare bazată pe evenimente|A programming model in which event arrival and dispatch determine which handlers execute.|
+block-programming-language|Block-based programming language|Block-based programming language|Limbaj de programare bazat pe blocuri|A programming language whose visual notation uses composable blocks to construct program syntax.|
+git-repository|Git|Git|Git|A distributed version control system that stores snapshots and references in a repository.|
+git-commit|Git commit|Git commit|Commit Git|An immutable Git object recording a project snapshot along with parent references and metadata.|uses>git-repository
+git-branch|Git branch|Git branch|Ramură Git|A movable Git reference that ordinarily identifies the current tip commit of a line of development.|canTarget>git-commit
+git-merge|Git merge|Git merge|Îmbinare Git|An operation integrating development histories, by advancing a branch when possible or recording their combination in a merge commit.|canTarget>git-branch

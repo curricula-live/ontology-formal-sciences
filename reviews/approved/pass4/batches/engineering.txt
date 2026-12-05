@@ -1,0 +1,44 @@
+# anchor: software-engineering
+# source: https://www.computer.org/education/bodies-of-knowledge/software-engineering
+engineering-api|Application programming interface|Application programming interface|Interfață de programare a aplicațiilor|A specification of operations and data conventions through which software components interact.|
+engineering-ide|Integrated development environment|Integrated development environment|Mediu integrat de dezvoltare|A software environment providing coordinated facilities for editing, building, executing and often debugging programs.|
+engineering-editor|Code editor|Code editor|Editor de cod|A text editor providing features aimed at reading and modifying source code.|
+program-comment|Code comment|Source code comment|Comentariu în codul sursă|Text in source code recognized as an annotation rather than executable syntax under the language's lexical rules.|
+program-indentation|Indentation|Source code indentation|Indentare a codului sursă|Horizontal leading whitespace used to indicate or improve readability of program structure.|
+program-guard-clause|Guard clause|Guard clause|Clauză de gardă|An initial conditional branch that exits or skips a computation when an entry condition dictates the early behavior.|uses>if-statement
+engineering-modularity|Modularity|Software modularity|Modularitate software|The partition of a software system into components with defined responsibilities and interfaces.|uses>engineering-api
+engineering-coupling|Coupling|Software coupling|Cuplaj software|The degree or form of interdependence among software components.|
+engineering-cohesion|Cohesion|Software cohesion|Coeziune software|The degree to which responsibilities or elements within one software module serve a coherent purpose.|
+software-agile|Agile development|Agile software development|Dezvoltare software agilă|A family of software development approaches emphasizing feedback, iterative delivery and adaptation to change.|
+software-iterative|Iterative development|Iterative software development|Dezvoltare software iterativă|Development structured as repeated cycles in which a product or design is refined using results from preceding cycles.|
+software-functional-requirement|Functional requirement|Functional requirement|Cerință funcțională|A statement specifying a behavior or service a system is required to provide under stated conditions.|
+software-nonfunctional-requirement|Nonfunctional requirement|Nonfunctional requirement|Cerință nefuncțională|A requirement governing an attribute, constraint or condition of service, such as allowable response time, beyond the service's functional behavior.|
+software-black-box-testing|Black-box testing|Black-box testing|Testare de tip cutie neagră|Testing based on observable behavior and an external specification, without relying on details of internal implementation.|
+software-white-box-testing|White-box testing|White-box testing|Testare de tip cutie albă|Testing whose selection or evaluation uses the internal structure of the tested software.|
+software-boundary-test-data|Boundary test data|Boundary test data|Date de test la limită|Inputs chosen on or near extremes or transitions of a specified input partition.|
+software-test-expected|Expected result|Expected test result|Rezultat așteptat al testului|The outcome prescribed for a test by a specification, oracle, or separately established calculation.|
+software-invalid-test-data|Invalid test data|Invalid test data|Date de test nevalide|Test inputs deliberately outside the validity conditions of the tested interface.|
+software-logic-error|Logic error|Program logic error|Eroare logică într-un program|A defect in program logic that can make a syntactically valid program yield incorrect behavior.|
+software-syntax-error|Syntax error|Program syntax error|Eroare de sintaxă într-un program|A failure of program text to satisfy the syntactic rules of its language.|uses>programming-syntax
+software-dry-run|Dry run|Manual program trace|Trasarea manuală a programului|A step-by-step simulation of a program or algorithm, usually recording state on a selected input.|
+software-corrective-maintenance|Corrective maintenance|Corrective software maintenance|Mentenanță software corectivă|Modification of software to repair discovered faults after delivery.|handlesCondition>software-logic-error
+software-adaptive-maintenance|Adaptive maintenance|Adaptive software maintenance|Mentenanță software adaptivă|Modification of software to continue functioning when its operational environment changes.|
+software-version-control|Version control|Version control|Controlul versiunilor|Tracking changes to files or structured artifacts so versions and their relationships can be compared and recovered.|
+software-code-reuse|Code reuse|Code reuse|Reutilizarea codului|Using established code or components in more than one context instead of implementing their functionality anew.|
+software-problem-decomposition|Problem decomposition|Problem decomposition|Descompunerea problemei|Dividing a problem into related subproblems whose solutions can contribute to the larger solution.|
+computational-thinking|Computational thinking|Computational thinking|Gândire computațională|Formulating problems and solution procedures in terms suitable for systematic execution and analysis.|uses>software-problem-decomposition
+software-flowchart|Flowchart|Flowchart|Schemă logică|A diagram using nodes and directed connections to represent steps and branching in a process.|
+# anchor: algorithms
+# source: https://xlinux.nist.gov/dads/
+algorithm-backtracking|Backtracking|Backtracking search|Căutare prin revenire|A search method that extends partial candidates and abandons a branch when a guard shows it cannot produce an accepted solution.|specializes>opencs-c13317
+algorithm-divide-and-conquer|Divide and conquer|Divide and conquer|Divide et impera|An algorithm-design strategy that decomposes an instance into smaller instances and combines the recursively obtained results.|
+algorithm-greedy|Greedy method|Greedy algorithm design|Proiectarea algoritmilor lacomi|A strategy that repeatedly selects a locally preferred candidate under a defined criterion, with correctness depending on the problem structure.|
+algorithm-merge-sequence|Merge ordered sequences|Merge sorted sequences|Interclasarea secvențelor ordonate|Combine two ordered sequences into one ordered sequence containing all input elements with their multiplicities.|hasOperandType>finite-sequence
+algorithm-sequence-max|Maximum finding|Maximum finding in a sequence|Determinarea maximului unei secvențe|Selection of a greatest value from a nonempty finite sequence under a total ordering.|hasOperandType>finite-sequence
+algorithm-sequence-min|Minimum finding|Minimum finding in a sequence|Determinarea minimului unei secvențe|Selection of a least value from a nonempty finite sequence under a total ordering.|hasOperandType>finite-sequence
+algorithm-prefix-sum|Prefix sum construction|Prefix sum construction|Calculul sumelor prefixate|Construction of accumulated sums for all prefixes of an ordered numeric sequence.|hasOperandType>finite-sequence
+algorithm-stable-sort|-|Stable sorting|Sortare stabilă|Sorting that preserves input order among elements whose sort keys compare as equal.|
+algorithm-memoization|Memoization|Memoization|Memoizare|Caching a computation's result by its arguments so equivalent later calls can reuse the result.|specializes>os-caching
+algorithm-primality-testing|Primality testing|Primality testing|Testarea primalității|Determining whether a specified integer greater than one is prime, with precise guarantees depending on the test used.|
+algorithm-factorial-computation|Factorial calculation|Factorial computation|Calcul factorial|Computation of the product of the positive integers through n, using value one for n = 0.|hasOperandType>number-naturals
+algorithm-fibonacci-generation|Fibonacci sequence generation|Fibonacci sequence generation|Generarea șirului lui Fibonacci|Computing the terms of a finite prefix of the Fibonacci sequence under the chosen initial index convention.|canProduce>finite-sequence

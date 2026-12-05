@@ -1,4 +1,4 @@
-"""Create the Pass 3 Java staging installation receipt and deterministic archives."""
+"""Create a qualified Java staging installation receipt and deterministic archives."""
 import argparse
 import gzip
 import json
@@ -27,11 +27,11 @@ def archive(source, target):
                         tar.addfile(item, stream)
 
 
-def assemble(output):
+def assemble(output, pass_number=3):
     package = ROOT / "dist"
     projection = output / "formal-projection"
     qualification = read(output / "formal-qualification.json")
-    projection_archive = output / "formal-consumption-pass3.tar.gz"
+    projection_archive = output / f"formal-consumption-pass{pass_number}.tar.gz"
     candidate = read(package / "manifest.json")
     canonical_digest = checksum(package / "manifest.json")
     verify(package, canonical_digest)
@@ -63,12 +63,14 @@ def assemble(output):
         "native_shards": [], "scope": "staging", "approval": "candidate",
     }
     write(bundle / "receipt.json", receipt)
-    archive(package, output / "formal-sciences-pass3.tar.gz")
-    archive(bundle, output / "formal-sciences-pass3-staging-bundle.tar.gz")
+    archive(package, output / f"formal-sciences-pass{pass_number}.tar.gz")
+    archive(bundle, output / f"formal-sciences-pass{pass_number}-staging-bundle.tar.gz")
     print(json.dumps({"receipt_sha256": checksum(bundle / "receipt.json"), "canonical_commit": commit}, sort_keys=True))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    assemble(parser.parse_args().output)
+    parser.add_argument("--pass-number", type=int, default=3, choices=(3, 4))
+    args = parser.parse_args()
+    assemble(args.output, args.pass_number)

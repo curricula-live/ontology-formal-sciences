@@ -1,0 +1,21 @@
+PREFIX graph: <https://curricula.live/id/formal-sciences/graph/>
+PREFIX c: <https://curricula.live/id/formal-sciences/concept/>
+PREFIX v: <https://curricula.live/id/formal-sciences/vocab/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?subject ?predicate ?object ?source WHERE {
+  VALUES (?subject ?predicate) {
+    (c:binary-addition v:hasOperandType)
+    (c:tcp-header v:hasConstituentType)
+    (c:db-er-model v:hasConstituentType)
+    (c:number-integers v:includedIn)
+    (c:multidimensional-array v:supportsOperation)
+    (c:program-object v:hasConstituentType)
+  }
+  GRAPH graph:asserted { ?subject ?predicate ?object . }
+  GRAPH graph:provenance {
+    ?statement a rdf:Statement ; rdf:subject ?subject ; rdf:predicate ?predicate ; rdf:object ?object ;
+      dct:source ?source .
+  }
+}
+ORDER BY ?subject ?predicate ?object

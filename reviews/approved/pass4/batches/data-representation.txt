@@ -1,0 +1,49 @@
+# anchor: computer-architecture
+# source: https://www.nand2tetris.org/project02
+data-representation|Data representation|Data representation|Reprezentarea datelor|A convention for encoding values or structures into a form suitable for storage, transfer or processing.|
+data-compression|Data compression|Data compression|Comprimarea datelor|Encoding intended to reduce the amount of storage or transmission required for data under a given model.|
+lossless-compression|Lossless compression|Lossless compression|Compresie fără pierderi|Compression with a decoding operation that exactly recovers the original data for every supported input.|specializes>data-compression
+lossy-compression|Lossy compression|Lossy compression|Compresie cu pierderi|Compression that allows decoded output to differ from the original under specified fidelity or utility criteria.|specializes>data-compression
+binary-addition|Binary addition|Binary addition|Adunare binară|Addition of numbers represented in radix two, applying carry rules whose place values are powers of two.|hasOperandType>binary-numeral
+binary-subtraction|Binary subtraction|Binary subtraction|Scădere binară|Subtraction of values represented in radix two, using the interpretation and arithmetic rules of the selected encoding.|hasOperandType>binary-numeral
+binary-carry|Carry bit|Carry bit|Bit de transport|An extra bit transferred to the next more significant position when an addition exceeds the capacity of the current positions.|
+binary-borrow|Borrow bit|Borrow bit|Bit de împrumut|A bit indicating that a digit subtraction has borrowed from a more significant position.|uses>binary-subtraction
+bit-vector|Bit vector|Bit vector|Vector de biți|An indexed sequence in which each component is a bit.|uses>binary-digit
+bitwise-operation|Bitwise operation|Bitwise operation|Operație pe biți|An operation defined directly in terms of bit positions in one or more encoded operands.|hasOperandType>bit-vector
+bitwise-and|Bitwise AND|Bitwise AND|Operație ȘI pe biți|A bitwise operation producing conjunction independently at corresponding operand positions.|specializes>bitwise-operation
+bitwise-or|Bitwise OR|Bitwise OR|Operație SAU pe biți|A bitwise operation producing inclusive disjunction independently at corresponding operand positions.|specializes>bitwise-operation
+bitwise-xor|Bitwise XOR|Bitwise XOR|Operație XOR pe biți|A bitwise operation producing exclusive disjunction independently at corresponding operand positions.|specializes>bitwise-operation
+bitwise-not|Bitwise NOT|Bitwise NOT|Operație NU pe biți|A unary bitwise operation that complements each bit of an operand at its specified width.|specializes>bitwise-operation
+bit-mask|-|Bit mask|Mască de biți|A bit pattern used to select, suppress or test specified bit positions in another word.|canTarget>bit-vector
+bit-mask-operation|Bit masking|Bit masking|Mascare pe biți|A use of bitwise operations with a mask to select, test or alter a defined subset of bit positions.|uses>bit-mask
+arithmetic-right-shift|Arithmetic right shift|Arithmetic right shift|Deplasare aritmetică la dreapta|A right shift that fills vacated high-order positions with copies of the original sign bit in a fixed-width signed representation.|
+logical-right-shift|Logical right shift|Logical right shift|Deplasare logică la dreapta|A right shift that fills vacated high-order positions with zeros.|specializes>bitwise-operation
+left-shift|Logical left shift|Left bit shift|Deplasare a biților la stânga|A shift moving bits to more significant positions and filling the vacated low-order positions with zeros.|specializes>bitwise-operation
+bit-set-operation|Bit set|Set-bit operation|Setarea unui bit|An operation forcing a selected bit position to one while leaving the other positions as they were.|specializes>bitwise-operation
+bit-clear-operation|Bit clear|Clear-bit operation|Resetarea unui bit|An operation forcing a selected bit position to zero while leaving the other positions as they were.|specializes>bitwise-operation
+bit-test-operation|Bit test|Bit-test operation|Testarea unui bit|An operation that reads or tests the Boolean value at a selected bit position.|hasOperandType>bit-vector
+binary-coded-decimal|Binary-coded decimal|Binary-coded decimal|Cod zecimal binar|A representation in which each decimal digit is separately encoded as a binary pattern.|represents>decimal-numeral-system
+# source: https://www.rfc-editor.org/rfc/rfc20
+ascii-encoding|ASCII|ASCII character encoding|Codificarea caracterelor ASCII|A character code assigning integer codes from 0 to 127 to control and graphic characters.|specializes>character-encoding
+# source: https://www.w3.org/Graphics/PNG/
+bitmap-image|Bitmap image|Raster image|Imagine raster|An image represented by a rectangular array of sampled pixel values.|hasConstituentType>image-pixel
+image-pixel|Pixel|Image pixel|Pixel de imagine|A sample at one image grid position specifying color or other channel values.|
+image-dimensions|Image resolution|Raster image dimensions|Dimensiunile imaginii raster|The horizontal and vertical counts of pixels in a raster image.|canDescribe>bitmap-image
+image-color-depth|Colour depth|Image color depth|Adâncime de culoare|The number of bits allotted to encode color information in a pixel, or in one color channel where that convention is specified.|canDescribe>bitmap-image
+image-aspect-ratio|Aspect ratio|Image aspect ratio|Raport de aspect al imaginii|The ratio of displayed image width to displayed image height.|
+rgb-colour-model|RGB colour model|RGB color model|Model de culoare RGB|An additive color model representing colors using red, green and blue components.|
+colour-model|Colour model|Color model|Model de culoare|A mathematical convention for representing colors by component values.|
+cmyk-colour-model|CMYK colour model|CMYK color model|Model de culoare CMYK|A model for printing using cyan, magenta, yellow and black colorant components.|specializes>colour-model
+# source: https://www.loc.gov/preservation/digital/formats/
+audio-sample|Audio sample|Digital audio sample|Eșantion audio digital|A numeric representation of signal amplitude for one sample time in a digital audio channel.|
+audio-channel|Audio channel|Audio channel|Canal audio|One individually represented stream of audio signal values in a recording, transfer or processing system.|hasConstituentType>audio-sample
+audio-sampling-rate|Sampling rate|Audio sampling rate|Rată de eșantionare audio|The number of signal samples taken per unit time for an audio channel, commonly expressed in hertz.|canDescribe>audio-channel
+audio-sample-depth|Sample resolution|Audio sample bit depth|Adâncime în biți a eșantionului audio|The number of bits allotted to represent each sample in an encoded digital audio signal.|canDescribe>audio-sample
+analogue-signal|Analogue signal|Analog signal|Semnal analogic|A signal represented by a physical quantity whose possible values vary continuously under its model.|
+digital-signal|Digital signal|Digital signal|Semnal digital|A signal interpreted as discrete symbols or levels under an encoding convention.|
+adc-conversion|Analogue-to-digital conversion|Analog-to-digital conversion|Conversie analog-digitală|Transformation of a continuous-valued input signal into discrete encoded values by sampling and quantization.|hasOperandType>analogue-signal+canProduce>digital-signal
+dac-conversion|Digital-to-analogue conversion|Digital-to-analog conversion|Conversie digital-analogică|Transformation of digitally encoded values into a corresponding continuous-valued output signal.|hasOperandType>digital-signal+canProduce>analogue-signal
+# source: https://www.rfc-editor.org/rfc/rfc8259
+json-format|JSON|JSON data interchange format|Formatul de schimb de date JSON|A text format for interchange of values represented as objects, arrays, numbers, strings, Boolean literals or null.|specializes>file-format
+# source: https://www.rfc-editor.org/rfc/rfc4180
+csv-format|CSV|CSV tabular text format|Format text tabular CSV|A family of delimited text formats representing records as lines and fields as values separated by commas under an agreed quoting convention.|specializes>file-format

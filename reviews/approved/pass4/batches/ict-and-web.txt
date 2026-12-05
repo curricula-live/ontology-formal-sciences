@@ -1,0 +1,57 @@
+# anchor: spreadsheet
+# source: https://help.libreoffice.org/latest/en-US/text/scalc/guide/main.html
+spreadsheet-cell-reference|Cell reference|Spreadsheet cell reference|Referință la o celulă|A formula token identifying a spreadsheet cell by address or defined name under the spreadsheet's reference syntax.|
+spreadsheet-absolute-reference|Absolute cell reference|Absolute spreadsheet reference|Referință absolută în foaia de calcul|A cell reference whose marked coordinate components remain fixed when a formula is copied or filled.|specializes>spreadsheet-cell-reference
+spreadsheet-relative-reference|Relative cell reference|Relative spreadsheet reference|Referință relativă în foaia de calcul|A cell reference whose relative coordinates adjust with the displacement of the copied formula.|specializes>spreadsheet-cell-reference
+spreadsheet-mixed-reference|Mixed cell reference|Mixed spreadsheet reference|Referință mixtă în foaia de calcul|A cell reference with one fixed coordinate component and one relative coordinate component.|specializes>spreadsheet-cell-reference
+spreadsheet-cell-range|Cell range|Spreadsheet cell range|Interval de celule|A collection of spreadsheet cells designated together, typically by a rectangular range with stated endpoints.|
+spreadsheet-validation-rule|Data validation rule|Spreadsheet validation rule|Regulă de validare în foaia de calcul|A constraint or check applied to values entered in specified cells, with rejection or warnings according to configuration.|canTarget>spreadsheet-cell-range
+spreadsheet-conditional-format|Conditional formatting|Spreadsheet conditional formatting|Formatare condiționată în foaia de calcul|Application of display formatting to cells according to rules evaluated from values or formula conditions.|canTarget>spreadsheet-cell-range
+spreadsheet-formula|Spreadsheet formula|Spreadsheet formula|Formulă în foaia de calcul|An expression evaluated by a spreadsheet to obtain a value from constants, references, operators or functions.|canTarget>spreadsheet-cell-reference
+spreadsheet-function|Spreadsheet function|Spreadsheet function|Funcție în foaia de calcul|A named spreadsheet operation that computes a result from arguments according to the program's formula semantics.|
+spreadsheet-data-filter|Data filter|Spreadsheet data filter|Filtru de date în foaia de calcul|A rule that selects displayed spreadsheet records satisfying stated conditions while preserving the original values.|canTarget>spreadsheet-cell-range
+spreadsheet-chart-data-series|-|Spreadsheet chart data series|Serie de date într-o diagramă|A collection of related chart values from a source range whose values are rendered under a common series configuration.|uses>spreadsheet-cell-range
+# anchor: computer-networks
+# source: https://html.spec.whatwg.org/multipage/
+web-markup-language|Markup language|Markup language|Limbaj de marcare|A notation that uses markers within a document to express structure, roles or other information about its content.|
+web-html|HTML|Hypertext Markup Language|Limbajul de marcare hipertext|A markup language for structuring documents and supporting interactive features in browsers under the HTML standard.|specializes>web-markup-language
+web-html-element|HTML element|HTML element|Element HTML|A node in the HTML document model with a defined element type and content/attribute semantics.|canTarget>web-html
+web-html-attribute|HTML attribute|HTML attribute|Atribut HTML|A named setting associated with an HTML element under the syntax and meaning of an applicable HTML standard rule.|canTarget>web-html-element
+web-html-tag|HTML tag|HTML tag|Marcaj HTML|A syntactic construct used in the textual representation of HTML to mark the start or end of an element where required.|represents>web-html-element
+web-html-heading|HTML heading|HTML heading element|Element titlu HTML|An HTML element identifying a section heading at one of the defined heading levels.|specializes>web-html-element
+web-html-list|HTML list|HTML list element|Element listă HTML|An HTML element defining an ordered list, unordered list, or description list under its respective content model.|specializes>web-html-element
+web-html-table|HTML table|HTML table element|Element tabel HTML|An HTML element whose content represents data with related rows and columns.|specializes>web-html-element
+web-html-form|HTML form|HTML form element|Element formular HTML|An HTML element defining a set of associated controls and the behavior of form submission.|specializes>web-html-element
+web-html-paragraph|HTML paragraph|HTML paragraph element|Element paragraf HTML|An HTML element representing a paragraph of content.|specializes>web-html-element
+web-alternative-text|Alternative text|Text alternative for an image|Text alternativ al imaginii|Text intended to present relevant content or function of an image when that image is unavailable to the user.|
+# source: https://www.w3.org/TR/css-syntax-3/
+web-css|CSS|Cascading Style Sheets|Foi de stil în cascadă|A style-sheet language for assigning presentation properties to document elements through matching, cascades and inheritance.|
+web-css-selector|CSS selector|CSS selector|Selector CSS|A pattern that identifies document elements for which a style rule may apply.|canTarget>web-html-element
+web-css-property|CSS property|CSS property|Proprietate CSS|A named stylistic characteristic with a defined range of values and application rules.|
+web-css-declaration|CSS declaration|CSS declaration|Declarație CSS|A property name paired with a specified value in a CSS style rule or declaration context.|hasConstituentType>web-css-property
+web-css-box-model|CSS box model|CSS box model|Modelul casetei CSS|A layout model in which an element's box may have content, padding, border and margin areas.|
+# anchor: software-engineering
+# source: https://csrc.nist.gov/glossary
+interactive-cli|Command-line interface|Command-line interface|Interfață în linie de comandă|An interaction interface in which a user or process submits commands primarily as text according to a command syntax.|
+desktop-environment|Desktop environment|Desktop environment|Mediu desktop|A collection of graphical software components that presents windows, launching facilities and common desktop interactions.|
+gui-dialog|Dialog box|Dialog box|Casetă de dialog|A graphical component presenting a targeted message or request for input and response.|
+gui-button|Button widget|Button widget|Control grafic de tip buton|An interface control that invokes an action when activated.|
+gui-clipboard|Clipboard|System clipboard|Zonă de transfer|A system-provided store used to transfer data between editing operations, views, or applications.|
+gui-cut-operation|Cut operation|Cut editing operation|Operație de decupare|An editing operation removing selected content from its current location while making it available for later insertion.|uses>gui-clipboard
+gui-copy-operation|Copy operation|Copy editing operation|Operație de copiere|An editing operation making data from selected content available for later insertion while leaving the source in place.|uses>gui-clipboard
+gui-paste-operation|Paste operation|Paste editing operation|Operație de lipire|An editing operation inserting data supplied by a transfer buffer at the designated target position.|uses>gui-clipboard
+software-accessibility|Digital accessibility|Accessibility of digital systems|Accesibilitatea sistemelor digitale|The provision of digital interfaces and content usable by people with a range of abilities, including through assistive tools.|
+assistive-technology|Assistive technology|Assistive technology|Tehnologie asistivă|Technology that supports a person's ability to perform tasks where a functional barrier arises.|
+# anchor: computer-architecture
+# source: https://www.loc.gov/preservation/digital/formats/
+raster-image-crop|Image cropping|Raster image cropping|Decuparea unei imagini raster|An operation producing a raster view or image restricted to a selected region of a source image.|hasOperandType>bitmap-image
+image-opacity|-|Image opacity|Opacitatea imaginii|The degree to which an image region hides what is behind it under a selected compositing convention.|
+image-layer|Image layer|Image layer|Strat de imagine|A separately represented contribution that can be combined with other contributions to form a composite image.|
+image-mask|Image mask|Image mask|Mască de imagine|A spatial selector controlling which parts of an image or layer are included or how strongly they contribute under compositing rules.|canTarget>image-layer
+media-closed-captions|Closed captions|Closed captions|Subtitrări opționale de accesibilitate|Selectable synchronized text giving speech and relevant non-speech audio information.|
+media-audio-description|Audio description|Audio description|Descriere audio|An audio track or delivery mode describing visual information relevant to understanding a work.|
+media-animation|Animation|Animation|Animație|Presentation of successive generated images producing the appearance of movement or other change over time.|
+media-animation-sprite|Animation sprite|Animation sprite|Sprite de animație|A separately managed graphical object that can be positioned or transformed across animation frames.|canTarget>media-animation
+media-audio-mixing|Audio mixing|Audio mixing|Mixaj audio|Combining audio signals, usually with adjustable gains or other processing, into one or more output channels.|canProduce>audio-channel
+media-audio-trimming|Audio trimming|Audio trimming|Decupare temporală audio|Removal or exclusion of selected portions of audio along its time axis, commonly at the start or end.|canTarget>audio-channel
+media-audio-waveform|Audio waveform|Audio waveform|Formă de undă audio|A depiction or representation of an audio signal's amplitude over time.|represents>analogue-signal

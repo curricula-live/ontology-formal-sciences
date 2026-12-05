@@ -6,6 +6,7 @@ from pyshacl import validate
 from pipeline.common import ROOT, C, V
 from pipeline.normalize import label_key
 from pipeline.curate.legacy_pass3 import PREDICATES as PASS3_PREDICATES
+from pipeline.curate.scientific_pass4 import PREDICATES as PASS4_PREDICATES
 
 RELATIONS = {
     SKOS.broader, SKOS.related, V.uses, V.solves, V.represents, V.hasProperty, V.proves,
@@ -16,7 +17,7 @@ RELATIONS = {
     V.isSolutionOf, V.producesEstimate,
     V.implementsAlgorithm, V.hasEvaluationComponent, V.reportsEvaluationMeasure,
     V.executesImplementation, V.documentsEvaluationOutput,
-    *(V[name] for name in PASS3_PREDICATES),
+    *(V[name] for name in PASS3_PREDICATES | PASS4_PREDICATES),
 }
 
 

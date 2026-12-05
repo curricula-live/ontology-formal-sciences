@@ -1,0 +1,13 @@
+PREFIX graph: <https://curricula.live/id/formal-sciences/graph/>
+PREFIX v: <https://curricula.live/id/formal-sciences/vocab/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?concept ?title ?kind ?source ?rule (COUNT(?premise) AS ?premises) WHERE {
+  GRAPH graph:provenance {
+    ?concept v:hasScientificCharacterisation ?entry .
+    ?entry dct:title ?title ; dct:type ?kind ; dct:source ?source .
+    OPTIONAL { ?entry prov:wasGeneratedBy ?rule ; prov:wasDerivedFrom ?premise }
+  }
+}
+GROUP BY ?concept ?title ?kind ?source ?rule
+ORDER BY ?concept ?title

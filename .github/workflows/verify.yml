@@ -2,12 +2,12 @@ name: Verify ontology release
 on:
   pull_request:
   push:
-    branches: [main, 'feat/formal-sciences', 'feat/preuniversity-curriculum-pass2', 'feat/canonical-knowledge-pass3']
+    branches: [main, 'feat/formal-sciences', 'feat/preuniversity-curriculum-pass2', 'feat/canonical-knowledge-pass3', 'feat/scientific-graph-pass4']
 permissions:
   contents: read
 jobs:
   release:
-    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/feat/preuniversity-curriculum-pass2' || github.ref == 'refs/heads/feat/canonical-knowledge-pass3'
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/feat/preuniversity-curriculum-pass2' || github.ref == 'refs/heads/feat/canonical-knowledge-pass3' || github.ref == 'refs/heads/feat/scientific-graph-pass4'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,22 +23,22 @@ jobs:
           python -m pipeline.cli build
           python -m pipeline.package_check dist
           test -z "$(git status --porcelain --untracked-files=all -- dist)"
-      - name: Verify Pass 3 compatibility and reproduce the formal supplement
+      - name: Verify Pass 4 compatibility and reproduce the formal supplement
         run: |
-          git fetch --no-tags --depth=1 origin 01caf7dbd4f1198d9ed419515391a5fa9add1b3f f631e446882003555650bbe5315d76625071b001
-          mkdir "$RUNNER_TEMP/pass2" "$RUNNER_TEMP/rc6" "$RUNNER_TEMP/rc6-projection" "$RUNNER_TEMP/pass3"
-          git archive 01caf7dbd4f1198d9ed419515391a5fa9add1b3f dist | tar -x -C "$RUNNER_TEMP/pass2"
+          git fetch --no-tags --depth=1 origin d37789e21974c9c5c6e3e2e06d1168de4cc13c1e f631e446882003555650bbe5315d76625071b001
+          mkdir "$RUNNER_TEMP/pass3-base" "$RUNNER_TEMP/rc6" "$RUNNER_TEMP/rc6-projection" "$RUNNER_TEMP/pass4"
+          git archive d37789e21974c9c5c6e3e2e06d1168de4cc13c1e dist | tar -x -C "$RUNNER_TEMP/pass3-base"
           git archive f631e446882003555650bbe5315d76625071b001 dist | tar -x -C "$RUNNER_TEMP/rc6"
           tar -xzf integration/formal-consumption-rc6.tar.gz -C "$RUNNER_TEMP/rc6-projection"
-          python -m pipeline.pass3_delta "$RUNNER_TEMP/pass2/dist" dist "$RUNNER_TEMP/pass3/pass2-delta.json"
+          python -m pipeline.pass4_delta "$RUNNER_TEMP/pass3-base/dist" dist "$RUNNER_TEMP/pass4/pass3-delta.json"
           python -m pipeline.formal_requalify "$RUNNER_TEMP/rc6/dist" dist "$RUNNER_TEMP/rc6-projection" \
-            "$RUNNER_TEMP/pass3-projection" "$RUNNER_TEMP/pass3/formal-consumption-pass3.tar.gz" \
-            "$RUNNER_TEMP/pass3/formal-qualification.json" --release formal-consumption-canonical-pass3
-          python -m pipeline.curate.finite_evidence dist "$RUNNER_TEMP/pass3/scientific-article-review.json"
+            "$RUNNER_TEMP/pass4-projection" "$RUNNER_TEMP/pass4/formal-consumption-pass4.tar.gz" \
+            "$RUNNER_TEMP/pass4/formal-qualification.json" --release formal-consumption-scientific-pass4
+          python -m pipeline.curate.profiles_pass4 dist "$RUNNER_TEMP/pass4"
       - uses: actions/upload-artifact@v4
         with:
-          name: pass3-scientific-and-formal-evidence
-          path: ${{ runner.temp }}/pass3/
+          name: pass4-scientific-and-formal-evidence
+          path: ${{ runner.temp }}/pass4/
       - uses: actions/upload-artifact@v4
         with:
           name: formal-sciences-rdf-v1

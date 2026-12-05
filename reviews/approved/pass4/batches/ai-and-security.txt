@@ -1,0 +1,47 @@
+# anchor: machine-learning
+# source: https://developers.google.com/machine-learning/glossary
+ml-artificial-neuron|Artificial neuron|Artificial neuron|Neuron artificial|A computational unit that combines input values with parameters and typically applies an activation function.|uses>activation-function
+ml-attention|Attention mechanism|Attention mechanism in machine learning|Mecanism de atenție|A mechanism that uses context-dependent relevance weights when combining or selecting representations.|
+ml-classification|Classification|Classification (machine learning)|Clasificare (învățare automată)|A prediction task whose outputs are labels from a specified collection of classes.|
+ml-class-label|Class label|Classification label|Etichetă de clasă|An identifier of one category in a classification task.|canTarget>ml-classification
+ml-accuracy|Accuracy metric|Classification accuracy|Acuratețea clasificării|The fraction of evaluated cases whose predicted class matches the reference class for a specified classification task.|canTarget>ml-classification
+ml-regression-task|Regression|Regression (machine learning)|Regresie (învățare automată)|A prediction task whose outputs are numerical quantities under a specified prediction objective.|
+ml-clustering|Clustering|Clustering (data analysis)|Grupare automată a datelor|The organization of observations into groups according to similarity or structure determined from the data.|
+ml-cluster-assignment|Cluster assignment|Cluster assignment|Atribuire la un grup|The designation of one or more clusters for an observation under a clustering algorithm or model.|canTarget>ml-clustering
+ml-cluster-centroid|Cluster centroid|Cluster centroid|Centroid al grupului|The point whose coordinates are the means of the corresponding coordinates of the points assigned to a nonempty Euclidean cluster.|canDescribe>ml-clustering
+ml-dataset-partition|Dataset partition|Dataset partition|Partiționarea setului de date|A division of a dataset into distinct subsets under stated assignment and exclusion rules.|
+ml-data-cleaning|Data cleaning|Data cleaning|Curățarea datelor|Identification and correction or treatment of recorded data errors and inconsistencies according to a documented policy.|
+ml-data-pipeline|Data pipeline|Data pipeline|Flux de prelucrare a datelor|An arranged series of stages that transfer or transform data between inputs and outputs.|
+ml-model-overfitting|Overfitting|Model overfitting|Supraînvățare|Fitting idiosyncrasies of training data so that performance on the intended population does not track the achieved training performance.|
+ml-underfitting|Underfitting|Model underfitting|Subînvățare|Failure of a fitted model to capture relevant structure because its learned response is too limited for the task.|
+ml-supervised-learning|Supervised learning|Supervised learning|Învățare supravegheată|Learning a predictive relationship by fitting a model to examples that include target values or labels.|uses>training-dataset
+ml-unsupervised-learning|Unsupervised learning|Unsupervised learning|Învățare nesupravegheată|Learning data structure or representations from observations without fitting supplied target labels for those observations.|
+ml-reinforcement-learning|Reinforcement learning|Reinforcement learning|Învățare prin recompensă|Learning decision behavior through interaction in which feedback is expressed as reward under the specified environment and objective.|
+ml-rl-policy|Reinforcement learning policy|Reinforcement learning policy|Politică de învățare prin recompensă|A rule assigning actions or distributions over actions to the information available to an agent under the selected reinforcement-learning model.|
+ml-mean-squared-error|Mean squared error|Mean squared prediction error|Eroare pătratică medie|The arithmetic mean of the squared differences between corresponding observed and predicted values in a nonempty evaluation set.|
+ml-min-max-scaling|Min-max scaling|Min–max scaling|Scalare minim–maxim|An affine rescaling that sends distinct fitted minimum and maximum values to two specified scale endpoints.|canTarget>feature-vector
+ml-dummy-classifier|-|Majority-class baseline|Referință bazată pe clasa majoritară|A classification baseline that predicts a most frequent training class using a fixed tie-breaking rule.|canTarget>ml-classification
+# anchor: cryptography
+# source: https://csrc.nist.gov/glossary
+information-security-confidentiality|Confidentiality|Information confidentiality|Confidențialitatea informației|The property that information is disclosed only to parties authorized under the applicable policy.|
+information-security-integrity|Data integrity|Data integrity|Integritatea datelor|Preservation of accuracy or completeness, including protection against unauthorized alteration under the applicable policy.|
+information-security-availability|Availability|Information-system availability|Disponibilitatea sistemului informațional|The property that an authorized user or process can use a resource when required under stated conditions.|
+cia-triad|CIA triad|CIA triad|Triada confidențialitate–integritate–disponibilitate|A security framework grouping confidentiality, integrity and availability as distinct protection objectives.|hasConstituentType>information-security-confidentiality+hasConstituentType>information-security-integrity+hasConstituentType>information-security-availability
+cryptographic-key|Cryptographic key|Cryptographic key|Cheie criptografică|A parameter controlling the operation performed by a cryptographic algorithm for an authorized use.|
+cryptographic-ciphertext|Ciphertext|Ciphertext|Text cifrat|Data output by an encryption operation, with its interpretation fixed by the encryption scheme.|
+cryptographic-plaintext|Plaintext|Plaintext|Text în clar|Data supplied to encryption or recovered through a corresponding successful decryption.|
+cryptographic-encryption|Encryption|Encryption|Criptare|Transformation of plaintext under a cryptographic scheme and key to obtain ciphertext.|hasOperandType>cryptographic-plaintext+canProduce>cryptographic-ciphertext+uses>cryptographic-key
+cryptographic-decryption|Decryption|Decryption|Decriptare|An operation using a scheme and key to recover the plaintext represented by valid ciphertext, or to signal failure where applicable.|hasOperandType>cryptographic-ciphertext+canProduce>cryptographic-plaintext
+symmetric-cryptography|Symmetric cryptography|Symmetric-key cryptography|Criptografie cu cheie simetrică|Cryptography in which the applicable parties share secret key material enabling complementary authorized operations.|uses>cryptographic-key
+asymmetric-cryptography|Asymmetric cryptography|Public-key cryptography|Criptografie cu cheie publică|Cryptography using related public and private keys with distinct roles in operations such as encryption or signing.|uses>cryptographic-key
+digital-signature|Digital signature|Cryptographic digital signature|Semnătură digitală criptografică|A cryptographic value generated with a signing key and checked with a verification key against a message.|uses>asymmetric-cryptography
+cryptographic-nonce|Cryptographic nonce|Cryptographic nonce|Valoare folosită o singură dată în criptografie|A value required to be unique under a protocol-defined scope, such as a specified key or session.|
+cryptographic-salt|Cryptographic salt|Cryptographic salt|Sare criptografică|An auxiliary input used to distinguish otherwise identical inputs to a selected hash or derivation function.|
+security-credential|Authentication credential|Authentication credential|Credențial de autentificare|Data or an artifact offered as evidence of a claimed identity or association during authentication.|canServeAs>authentication
+security-auth-factor|Authentication factor|Authentication factor|Factor de autentificare|A category of evidence involved in authenticating a subject, such as knowledge, possession, or an inherent trait.|canServeAs>authentication
+security-access-right|Access right|Access right|Drept de acces|An authorization allowing a principal to perform a specified action on a resource.|canTarget>security-principal
+information-checksum|Checksum|Checksum|Sumă de control|A value computed from data and used to detect changes under an agreed checking rule.|
+information-check-digit|Check digit|Check digit|Cifră de control|A digit computed from other digits of an identifier to detect errors covered by the identifier's check rule.|canServeAs>information-checksum
+information-data-anonymisation|Anonymisation|Data anonymization|Anonimizarea datelor|Transformation of personal data to prevent identification within a stated attack and auxiliary-information model.|
+information-data-restoration|Data restoration|Data restoration|Restaurarea datelor|Reconstruction of lost, unavailable or altered data from retained records or copies according to a recovery procedure.|uses>data-backup
+information-cert-authority|Certificate authority|Certification authority|Autoritate de certificare|An organization or service trusted to issue digital certificates under a stated validation and revocation policy.|

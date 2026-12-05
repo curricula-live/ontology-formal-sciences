@@ -1,0 +1,409 @@
+[
+  {
+    "concept": "number-naturals",
+    "key": "number-system-formulation",
+    "kind": "definition",
+    "title": "Natural numbers with zero",
+    "scope": "Ordinary discrete arithmetic using the convention 0 ∈ ℕ.",
+    "text": "ℕ = {0, 1, 2, …}. Including zero is an explicit choice of convention.",
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+    "claimScope": "descriptive",
+    "legacy": [
+      "24d91fa8-3023-51c7-ba12-df7c88f032ca",
+      "2e9d631a-d1a5-5871-b2df-4db3b2eb6220"
+    ]
+  },
+  {
+    "concept": "number-integers",
+    "key": "number-system-formulation",
+    "kind": "definition",
+    "title": "Integers and additive inverses",
+    "scope": "Integers as extensions of the nonnegative natural numbers.",
+    "text": "ℤ consists of zero, the positive natural numbers and their negatives.",
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+    "claimScope": "descriptive",
+    "legacy": [
+      "13ac6921-0115-5f90-89c8-badf9dab1a91",
+      "77f01cba-24c3-5d34-ad26-d0b2752f568c"
+    ]
+  },
+  {
+    "concept": "number-rationals",
+    "key": "number-system-formulation",
+    "kind": "definition",
+    "title": "Rational numbers",
+    "scope": "Quotients of integers are compared by equality of their numerical value.",
+    "text": "A rational number has a representation a/b with integers a and b and b ≠ 0; each integer n corresponds to n/1.",
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+    "claimScope": "descriptive",
+    "legacy": [
+      "f3f9f958-c73c-534b-bd3e-8017d53fe648"
+    ]
+  },
+  {
+    "concept": "number-reals",
+    "key": "number-system-formulation",
+    "kind": "definition",
+    "title": "The real number system",
+    "scope": "Standard real arithmetic with its usual order.",
+    "text": "The real numbers form a complete ordered field under the usual arithmetic operations.",
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+    "claimScope": "descriptive",
+    "legacy": [
+      "1f79d2af-583f-56e5-9fbf-b1cc8bcf28f2"
+    ]
+  },
+  {
+    "concept": "tree-root",
+    "key": "connected-rooted-tree",
+    "kind": "definition",
+    "title": "Root in a rooted tree",
+    "scope": "A nonempty, connected, acyclic, undirected graph with one distinguished vertex.",
+    "text": "The root is the distinguished vertex. Every vertex has a unique simple path to it; the root has the path of length zero.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/sec_intro-graphs.html",
+    "claimScope": "equivalent",
+    "legacy": []
+  },
+  {
+    "concept": "rooted-tree",
+    "key": "empty-graph-counterexample",
+    "kind": "observation",
+    "title": "Why a rooted tree is nonempty",
+    "scope": "Ordinary rooted trees have an explicitly distinguished vertex.",
+    "text": "An empty graph has no vertex to designate as its root. Local conditions on parent links alone do not supply a distinguished root or global connectedness.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/sec_intro-graphs.html",
+    "claimScope": "scoped",
+    "legacy": []
+  },
+  {
+    "concept": "bit-vector",
+    "key": "boolean-sequence",
+    "kind": "definition",
+    "title": "Fixed-length bit vector",
+    "scope": "A specified nonnegative integer length n with zero-based indexing.",
+    "text": "A length-n bit vector is an ordered n-tuple with each component in {0, 1}. For n = 0 there is one empty vector.",
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+    "claimScope": "descriptive",
+    "legacy": [
+      "f20cbafb-2414-5455-a6cf-5ed248213d24",
+      "d01bc3be-f4b2-52ec-8e6f-50853202f178"
+    ]
+  },
+  {
+    "concept": "binary-addition",
+    "key": "carry-invariant",
+    "kind": "observation",
+    "title": "Binary single-position carry",
+    "scope": "Two bit values a and b and one incoming bit c, using base two.",
+    "text": "Write t = a + b + c. The output bit is t mod 2 and the outgoing carry is ⌊t/2⌋. For a = b = 1 and c = 0, the output bit is zero and the outgoing carry is one.",
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+    "claimScope": "scoped",
+    "legacy": [
+      "dbff2fa0-5459-5e51-8dc8-0aa61f90c857"
+    ]
+  },
+  {
+    "concept": "binary-subtraction",
+    "key": "borrow-invariant",
+    "kind": "observation",
+    "title": "Binary single-position borrow",
+    "scope": "Two bit values a and b and one incoming borrow bit c, using base two.",
+    "text": "Write t = a − b − c. If t is negative, the output bit equals t + 2 and the outgoing borrow is one. Otherwise, the output bit equals t and the outgoing borrow is zero.",
+    "source": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+    "claimScope": "scoped",
+    "legacy": [
+      "4fbcaf73-1843-58df-a765-178b0e5d3c0d"
+    ]
+  },
+  {
+    "concept": "logic-absorption-law",
+    "key": "equational-form",
+    "kind": "observation",
+    "title": "Boolean absorption identities",
+    "scope": "Two-valued Boolean semantics for p and q.",
+    "text": "Both p ∧ (p ∨ q) and p ∨ (p ∧ q) have the same value as p.",
+    "source": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html#jls-15.22.2",
+    "claimScope": "scoped",
+    "legacy": [
+      "e0d4515b-7ff0-58bc-bff0-6034414b3c04"
+    ]
+  },
+  {
+    "concept": "mean-absolute-error",
+    "key": "nonempty-paired-sample",
+    "kind": "definition",
+    "title": "Mean absolute prediction error",
+    "scope": "A nonempty finite set of paired real observations yᵢ and predictions ŷᵢ.",
+    "text": "The mean absolute error equals (Σᵢ |yᵢ − ŷᵢ|)/n, where n is the positive number of pairs. For absolute errors 2 and 4 the mean is 3.",
+    "source": "https://scikit-learn.org/stable/modules/model_evaluation.html#mean-absolute-error",
+    "claimScope": "descriptive",
+    "legacy": [
+      "aec93374-a55b-55b1-aa13-ff06d9f1a6c9"
+    ]
+  },
+  {
+    "concept": "classification-recall",
+    "key": "positive-denominator",
+    "kind": "definition",
+    "title": "Recall for a designated positive class",
+    "scope": "An evaluation set with one or more reference positives.",
+    "text": "Recall is TP/(TP + FN), with TP the true-positive count and FN the false-negative count. Under this definition it is undefined when both counts are zero.",
+    "source": "https://scikit-learn.org/stable/modules/model_evaluation.html#classification-metrics",
+    "claimScope": "descriptive",
+    "legacy": [
+      "6e6e3db9-831e-58b8-a7be-4b8305d19264"
+    ]
+  },
+  {
+    "concept": "algorithm-prefix-sum",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Exclusive integer prefix sums",
+    "scope": "A finite immutable sequence of n integers.",
+    "text": "Begin with P[0] = 0. For each index i in order set P[i+1] = P[i] + a[i].",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "9fa947e4-dadd-5d24-ae16-25749a287eae",
+      "88ec64d2-169b-5936-af6d-5d3988002f0c"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "Every a[i] is defined for 0 ≤ i < n; the arithmetic is exact."
+      },
+      {
+        "role": "postcondition",
+        "text": "P has n+1 entries and P[k] is the sum of the elements before position k for every 0 ≤ k ≤ n."
+      },
+      {
+        "role": "invariant",
+        "text": "Before processing i, entries P[0] through P[i] satisfy the prefix-sum relation."
+      }
+    ]
+  },
+  {
+    "concept": "algorithm-merge-sequence",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Stable two-way merge",
+    "scope": "A finite pair of ascending sequences over a total order.",
+    "text": "Advance the pointer for the smaller head value; take from the left on ties. Append the remainder of either sequence.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "c0db6879-d40b-54f2-8c47-eca77f6b63cd",
+      "7035548d-c409-5dfa-bc26-9e23765cb1e4"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The input sequences are sorted by a total ordering."
+      },
+      {
+        "role": "postcondition",
+        "text": "The output is sorted and contains all input elements with their multiplicities. Tied elements retain input order, with left elements first."
+      },
+      {
+        "role": "invariant",
+        "text": "The output so far is the prefix selected from both input prefixes and all still-unread elements are at least its final key when that prefix is nonempty."
+      }
+    ]
+  },
+  {
+    "concept": "algorithm-sequence-max",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Maximum of a nonempty sequence",
+    "scope": "Finite immutable sequence of totally ordered values.",
+    "text": "Start with the first value. Scan the rest, retaining the larger value at each step.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "bfbfe2c4-d758-5dce-8d6f-5580a439b4d5",
+      "a8281cad-4ebe-5ba8-9586-8c88c731d007"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The sequence is nonempty and the comparison is total."
+      },
+      {
+        "role": "postcondition",
+        "text": "The result is a greatest value among the input values."
+      },
+      {
+        "role": "invariant",
+        "text": "The current candidate is a greatest value of the nonempty prefix already inspected."
+      }
+    ]
+  },
+  {
+    "concept": "algorithm-sequence-min",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Minimum of a nonempty sequence",
+    "scope": "Finite immutable sequence of totally ordered values.",
+    "text": "Start with the first value. Scan the rest, retaining the smaller value at each step.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "355dd1e9-2e2a-55d8-8096-3a1887faa042",
+      "1e63626b-94d0-52a7-814a-078e8e19036e"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The sequence is nonempty and the comparison is total."
+      },
+      {
+        "role": "postcondition",
+        "text": "The result is a least value among the input values."
+      },
+      {
+        "role": "invariant",
+        "text": "The current candidate is a least value of the nonempty prefix already inspected."
+      }
+    ]
+  },
+  {
+    "concept": "algorithm-factorial-computation",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Iterative factorial",
+    "scope": "Exact arithmetic on nonnegative integers.",
+    "text": "Set the accumulator to one, then multiply by each integer from one through n.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "9c811c9c-831d-58c0-b8de-5257307bf10f",
+      "f99d7c9b-8e97-5dcd-8dd0-a146e01afbe2"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "n is an integer and n ≥ 0."
+      },
+      {
+        "role": "postcondition",
+        "text": "The accumulator equals n!, with 0! = 1."
+      },
+      {
+        "role": "invariant",
+        "text": "After processing k factors the accumulator equals k!."
+      }
+    ]
+  },
+  {
+    "concept": "digit-sum",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Decimal digit-sum algorithm",
+    "scope": "Nonnegative integer input, using base ten.",
+    "text": "Accumulate the remainder modulo ten and replace the unprocessed integer by its quotient on division by ten until it is zero.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "0401cf66-5b9c-5425-aa20-adf3f418fbb0",
+      "7c5002e8-1a5f-54f5-8f18-a3a7a942cffa"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The input is a nonnegative integer."
+      },
+      {
+        "role": "postcondition",
+        "text": "Return the sum of the base-ten digits; zero gives zero."
+      },
+      {
+        "role": "invariant",
+        "text": "The accumulator plus the sum of the digits of the unprocessed quotient equals the original digit sum."
+      }
+    ]
+  },
+  {
+    "concept": "algorithm-fibonacci-generation",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Iterative finite Fibonacci prefix",
+    "scope": "Exact natural number arithmetic starting with F₀ = 0 and F₁ = 1.",
+    "text": "Start with consecutive entries 0 and 1. Emit the first and repeatedly replace the pair (a,b) by (b,a+b).",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "e26a7923-e031-56b8-86e0-df008fa3d117",
+      "e76aaa9c-1711-518d-b30f-0c84a92ab3e2"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The requested length n is a nonnegative integer."
+      },
+      {
+        "role": "postcondition",
+        "text": "Return the prefix of n terms starting at F₀."
+      },
+      {
+        "role": "invariant",
+        "text": "The pair before the k-th emission equals (Fₖ,Fₖ₊₁)."
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c35199",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Stable insertion sort",
+    "scope": "Finite sequence with comparable keys under a total preorder.",
+    "text": "Insert each next record into its ordered prefix, moving only elements with strictly greater keys to its right.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "534c0d41-7308-56ce-961d-5c7e9095b0e1",
+      "4b874d50-a8c4-5803-880a-7c1908583c98"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The collection is finite and key comparisons follow the specified total preorder."
+      },
+      {
+        "role": "postcondition",
+        "text": "Produce an ordered permutation preserving relative input order for equal keys."
+      },
+      {
+        "role": "invariant",
+        "text": "The processed prefix is a stable sorted permutation of the original prefix."
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c33039",
+    "key": "bounded-variant",
+    "kind": "specification",
+    "title": "Ascending bubble sort",
+    "scope": "Finite sequence with comparable keys under a total preorder.",
+    "text": "Compare adjacent pairs left to right, swapping only when the left key is greater. Repeat over progressively shorter prefixes.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "60d2cfa0-10f8-5b41-8d17-09a2747b21fd",
+      "ff2ad7d1-1dd7-5ef2-a0a7-d2d82116b5a6"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The collection is finite and key comparisons follow the specified total preorder."
+      },
+      {
+        "role": "postcondition",
+        "text": "Produce a stable, sorted permutation."
+      },
+      {
+        "role": "invariant",
+        "text": "After each full pass, the largest remaining key is in its final position at the start of the fixed suffix."
+      }
+    ]
+  }
+]

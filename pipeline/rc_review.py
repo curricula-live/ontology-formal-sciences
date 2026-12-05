@@ -63,6 +63,8 @@ def packet(manifest, data, plan):
         "canProduce": "operations",
         "interpretedIn": "representation",
         "specializes": "scientific-subtyping",
+        "includedIn": "scientific-subtyping",
+        "hasOperandType": "operations",
     })
 
     def objects(graph, subject, predicate):

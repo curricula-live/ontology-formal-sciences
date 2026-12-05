@@ -1,0 +1,26 @@
+# anchor: data-structures
+# source: https://xlinux.nist.gov/dads/
+linked-list-circular|Circular linked list|Circular linked list|Listă înlănțuită circulară|A linked list whose last link returns to the first node rather than terminating at an end marker.|specializes>opencs-c2885
+doubly-linked-list|Doubly linked list|Doubly linked list|Listă dublu înlănțuită|A linked list whose nodes provide links to predecessor and successor positions where those positions exist.|specializes>opencs-c2885
+circular-queue|Circular queue ADT|Circular queue implemented with a ring buffer|Coadă circulară|A FIFO queue implemented with indexed storage whose logical front and rear advance cyclically through a fixed ring.|specializes>queue
+dictionary-adt|Dictionary ADT|Dictionary abstract data type|Tip abstract de date dicționar|An abstract collection associating each stored key with a value and supporting lookup by key.|
+trie|-|Trie|Arbore de prefixe|A rooted tree storing keys by traversing edges corresponding to successive symbols or parts of a key.|
+avl-tree|AVL tree|AVL tree|Arbore AVL|A binary search tree in which the heights of the two child subtrees of each node differ by at most one.|specializes>binary-search-tree
+balanced-search-tree|Balanced search tree|Balanced search tree|Arbore de căutare echilibrat|A search tree maintained under a structural balance condition that bounds its height.|
+complete-binary-tree|Complete binary tree|Complete binary tree|Arbore binar complet|A binary tree whose levels are filled except possibly the last, whose occupied positions precede unoccupied positions from left to right.|
+tree-root|Tree root|Root of a rooted tree|Rădăcina unui arbore înrădăcinat|The distinguished vertex of a rooted tree from which all other vertices have a unique tree path.|specializes>graph-vertex
+tree-parent-node|Parent node|Parent of a tree vertex|Părinte al unui vârf de arbore|For a nonroot vertex of a rooted tree, its adjacent vertex on the unique path toward the root.|specializes>graph-vertex
+tree-child-node|Child node|Child of a tree vertex|Copil al unui vârf de arbore|For a specified vertex in a rooted tree, an adjacent vertex whose parent is that vertex.|specializes>graph-vertex
+tree-path-depth|Tree depth|Maximum depth of a rooted tree|Adâncimea maximă a unui arbore|The largest vertex depth in a finite nonempty rooted tree, measuring each depth in edges from its root.|uses>tree-node-depth
+multidimensional-array|Multidimensional array|Multidimensional array|Tablou multidimensional|An array whose element positions are identified by an ordered tuple of indices from several dimensions.|specializes>array-data-structure
+hash-table-lookup|Hash table lookup|Hash table lookup|Căutare în tabela de dispersie|A lookup operation that uses a hash value to determine where a key may be stored and compares keys to decide the match.|uses>hash-function-table
+hash-table-insert|Hash table insertion|Hash table insertion|Inserare în tabela de dispersie|Insertion of a key or key–value association into a table at a position selected through its hash and collision policy.|uses>hash-function-table
+freq-array|Frequency array|Frequency array|Tablou de frecvențe|An indexed array storing the counts for a known finite collection of values or categories.|specializes>array-data-structure
+finite-sequence|Finite sequence|Finite sequence|Secvență finită|An ordered family indexed by a finite initial segment of the nonnegative or positive integers.|
+graph-adt|Graph ADT|Graph abstract data type|Tip abstract de date graf|An interface for storing vertices and relations between vertices, with operations for the graph conventions it supports.|represents>graph-graph-theory
+graph-cycle|Graph cycle|Simple cycle in a graph|Ciclu simplu într-un graf|A nontrivial closed walk in which no vertices repeat except the coinciding start and end and no edge is repeated.|specializes>graph-closed-walk
+graph-directed-edge|Directed edge|Directed edge of a graph|Arc într-un graf|A graph edge with a designated source and a designated target, which may coincide if loops are allowed.|specializes>graph-edge
+graph-adjacency|Adjacency|Vertex adjacency|Adiacența vârfurilor|The relation between two graph vertices for which the specified edge criterion holds, such as an undirected edge joining them.|canTarget>graph-vertex
+graph-acyclicity|Acyclicity|Acyclicity of a graph|Aciclicitatea unui graf|Absence of cycles under the cycle definition applicable to the graph, including edge direction where relevant.|canTarget>graph-graph-theory
+graph-connectivity|Connectivity|Connectivity of an undirected graph|Conexitatea unui graf neorientat|The property that each pair of vertices of a nonempty undirected graph is joined by a path.|canTarget>graph-graph-theory
+rooted-tree-data-structure|-|Rooted tree data structure|Structură de date arbore înrădăcinat|A connected, acyclic hierarchy of linked elements organized around one distinguished root element.|represents>rooted-tree

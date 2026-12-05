@@ -1,0 +1,40 @@
+# anchor: operating-systems
+# source: https://pages.cs.wisc.edu/~remzi/OSTEP/
+program-process|Process|Process (operating systems)|Proces (sisteme de operare)|An executing program instance with control state and operating-system-managed resources.|
+process-thread|Thread|Thread of execution|Fir de execuție|An independently scheduled execution sequence that typically shares its process's address space and resources.|
+process-running-state|Running process state|Running process state|Stare de execuție a procesului|The scheduler state of a process or thread currently assigned a processor for execution.|canTarget>program-process
+process-ready-state|Ready process state|Ready process state|Stare pregătită a procesului|The scheduler state of an execution unit eligible for a processor but currently waiting to be dispatched.|canTarget>program-process
+process-blocked-state|Blocked process state|Blocked process state|Stare blocată a procesului|The state of an execution unit that must wait for an event before it becomes eligible to run.|canTarget>program-process
+os-scheduler|-|Operating-system scheduler|Planificator al sistemului de operare|The operating-system component that chooses eligible execution units to run according to a scheduling policy.|canTarget>program-process
+round-robin-scheduling|Round-robin scheduling|Round-robin scheduling|Planificare cu rotație|A policy that cycles through eligible execution units, allocating a bounded time slice at each turn.|specializes>process-scheduling
+preemptive-scheduling|-|Preemptive scheduling|Planificare cu preempțiune|Scheduling in which the system may stop the current execution unit and dispatch another before the current one yields or terminates.|specializes>process-scheduling
+os-semaphore|Semaphore|Semaphore|Semafor (sincronizare)|A synchronization object with atomic acquire and release operations and a permit count that controls admission to a resource.|canGuide>program-process
+process-synchronization|-|Process synchronization|Sincronizarea proceselor|Coordination of concurrent execution units so access to shared resources or the ordering of events satisfies a required constraint.|canTarget>program-process
+race-condition|-|Race condition|Condiție de cursă|A condition in which an outcome depends on the timing or ordering of concurrent events that are insufficiently coordinated.|
+os-interrupt|Interrupt|Interrupt (computer systems)|Întrerupere (sisteme de calcul)|A signal or event that causes control to transfer to a designated handling routine according to the machine's interrupt rules.|
+os-kernel|-|Operating-system kernel|Nucleu al sistemului de operare|The part of an operating system responsible for protected execution and coordinating access to core resources.|
+system-call|-|System call|Apel de sistem|A defined request by an executing program for a service performed by the operating-system kernel.|canTarget>os-kernel
+memory-paging|Paging|Memory paging|Paginarea memoriei|An address translation and memory management technique using fixed-size units of address space and storage.|uses>virtual-memory-page
+page-table|Page table|Page table|Tabel de pagini|A mapping structure used to translate virtual page numbers to physical frames and store associated control attributes.|uses>virtual-memory-page
+page-replacement-policy|-|Page replacement policy|Politică de înlocuire a paginilor|A rule that chooses a resident page to remove when a controlled memory region needs space for another page.|canTarget>virtual-memory-page
+lru-page-replacement|LRU page replacement|Least recently used page replacement|Înlocuirea paginii cel mai puțin recent utilizate|A policy that selects the resident page whose most recent reference was earliest.|specializes>page-replacement-policy
+process-context|-|Process execution context|Context de execuție al procesului|The machine and operating-system state needed to resume a suspended process correctly.|
+os-device-buffering|Buffering|Buffering|Utilizarea memoriei tampon|Temporary retention of data so producers and consumers with different rates or timing can operate independently.|uses>memory-buffer
+os-caching|Caching|Caching|Stocare în cache|Retention of reusable data or results in storage designed to speed repeated requests for them.|
+containerization|Containerisation|Operating-system containerization|Containerizare la nivelul sistemului de operare|The isolation and packaging of applications using separate views of system resources while sharing a host kernel.|uses>os-kernel
+os-virtualization|Virtualisation|Machine virtualization|Virtualizarea mașinii|Presentation of a virtual machine interface to a guest system while allocating the underlying resources through a host or hypervisor.|
+os-hypervisor|Hypervisor|Hypervisor|Hipervizor|Software or firmware that presents virtual machine interfaces and mediates guest access to physical resources.|uses>os-virtualization
+file-path|File path|File path|Cale de fișier|A sequence of names and path notation interpreted to locate a file or directory within a file-system namespace.|canTarget>file-directory
+file-absolute-path|Absolute file path|Absolute file path|Cale absolută de fișier|A file path interpreted from an explicitly identified root or equivalent starting point independent of the current directory.|specializes>file-path
+file-relative-path|Relative file path|Relative file path|Cale relativă de fișier|A file path interpreted with respect to a context-dependent starting directory.|specializes>file-path
+file-binary|Binary file|Binary file|Fișier binar|A file whose format interprets its bytes according to a structured or binary convention rather than as a stream of textual characters.|
+file-format|File format|File format|Format de fișier|A convention for organizing and interpreting information stored in a file.|
+file-extension|File extension|File-name extension|Extensie de nume de fișier|A conventional suffix of a file name used as a hint about the file's format or application association.|
+file-seek|File seek|File seek|Repoziționare în fișier|A file operation that changes the position used by subsequent reads or writes on a seekable open file.|
+boot-firmware|Boot firmware|Boot firmware|Firmware de pornire|Firmware that initializes enough of a system to select and begin loading a boot target.|specializes>os-firmware
+device-boot|Booting|Booting (computer systems)|Pornirea sistemului de calcul|The sequence by which a computing device initializes hardware and begins executing its operating environment.|uses>boot-firmware
+abstract-syntax-tree|Abstract syntax tree|Abstract syntax tree|Arbore sintactic abstract|A tree representation of the syntactic structure relevant to later processing, abstracted from details such as punctuation.|represents>programming-syntax
+program-compilation|Compilation|Compilation|Compilare|Translation of a source program into another representation that preserves the intended behavior under the applicable semantics.|
+compiler-code-generation|Code generation|Compiler code generation|Generare de cod în compilator|Translation of a compiler's intermediate program representation into the instructions or code of a target representation.|
+program-bytecode|Bytecode|Bytecode|Cod intermediar pentru mașină virtuală|An encoded instruction representation for an abstract machine or language runtime.|
+program-assembler|Assembler|Assembler|Asamblor|A program that translates assembly language into encoded machine instructions and related object data.|uses>assembly-language

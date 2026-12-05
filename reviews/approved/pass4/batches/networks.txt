@@ -1,0 +1,56 @@
+# anchor: computer-networks
+# source: https://www.rfc-editor.org/rfc/rfc1122
+network-communication-protocol|Communication protocol|Communication protocol|Protocol de comunicație|Rules that specify the format and interpretation of messages and permitted exchanges between communicating entities.|
+network-application-layer|Application layer|Application layer of a network stack|Nivel de aplicație al stivei de rețea|The layer where networked applications define the messages and services they exchange.|
+network-transport-layer|Transport layer|Transport layer of a network stack|Nivel de transport al stivei de rețea|The layer that provides communication between application endpoints above the internetwork delivery layer.|
+network-link-layer|Data link layer|Data link layer|Nivelul legăturii de date|The network-stack layer responsible for transfer of frames over a link or selected local link technology.|
+network-routing-layer|Network layer|Network layer|Nivel de rețea|The network-stack layer that supplies addressing and forwarding between networks.|
+network-packet|-|Network packet|Pachet de rețea|A discrete unit of information handled by a packet-based network protocol.|hasConstituentType>packet-payload
+network-frame|-|Data link frame|Cadru la nivelul legăturii de date|A transmission unit delimited according to a link protocol, typically including control fields and a payload.|canServeAs>protocol-data-unit
+packet-switching|Packet switching|Packet switching|Comutare de pachete|A transfer model in which discrete packets share links and are forwarded according to a network's forwarding rules.|uses>network-packet
+circuit-switching|Circuit switching|Circuit switching|Comutare de circuite|A transfer model that establishes a channel and reserves selected resources for its use for the duration of a connection.|
+network-client-server|Client-server model|Client–server communication model|Model de comunicație client–server|An arrangement in which one application role requests a service and another role supplies it under an agreed protocol.|
+network-peer-to-peer|Peer-to-peer model|Peer-to-peer network|Rețea de la egal la egal|A networked arrangement in which participating peers can both request and provide relevant services without a permanently distinct server role for each service.|
+network-bandwidth|Network bandwidth|Network link bandwidth|Capacitate de transmisie a legăturii|The offered or nominal information transfer capacity of a link, commonly expressed in bits per second.|
+network-throughput|-|Network throughput|Debit efectiv al rețelei|The rate at which traffic is successfully delivered across a specified measurement boundary.|
+full-duplex|Full-duplex transmission|Full-duplex transmission|Transmisie duplex integral|Communication that permits transmission in both directions at the same time.|
+half-duplex|Half-duplex transmission|Half-duplex transmission|Transmisie semiduplex|Communication that permits transmission in either direction and only one direction at a time.|
+network-acknowledgment|Acknowledgement|Network acknowledgment|Confirmare de recepție în rețea|A control message or field confirming receipt of specified data or a protocol event.|canTarget>network-packet
+network-flow-control|Flow control|Network flow control|Controlul fluxului de rețea|Regulation of transmission so that a sender does not exceed the receiver's current ability to accept data.|
+network-congestion-control|Congestion control|Network congestion control|Controlul congestiei rețelei|Adjustment of traffic to keep shared network resources from being overloaded and sustain usable delivery.|
+network-retransmission|Retransmission|Network retransmission|Retransmisie în rețea|Sending previously transmitted data again after a delivery condition triggers a retry under a protocol.|uses>network-packet
+network-router|Router|Network router|Ruter de rețea|A device or software component that forwards packets between networks according to forwarding information.|uses>network-packet
+network-switch|Network switch|Network switch|Comutator de rețea|A link-layer device that transfers incoming frames toward selected outgoing ports within a local network.|uses>network-frame
+network-subnet|-|IP subnet|Subrețea IP|An IP network subdivision specified by a shared address prefix under the addressing plan.|uses>network-prefix
+ip-address|IP address|IP address|Adresă IP|An identifier of an interface or other addressed endpoint used by an Internet Protocol version.|
+dynamic-ip-address|Dynamic IP address|Dynamic IP address|Adresă IP dinamică|An IP address assigned by a mechanism that may give the endpoint a different address over time.|specializes>ip-address
+static-ip-address|Static IP address|Static IP address|Adresă IP statică|An IP address configured to remain assigned until changed through an explicit administrative action.|specializes>ip-address
+network-topology|Network topology|Network topology|Topologie de rețea|The pattern of links and connections among nodes of a network under a specified physical or logical view.|canDescribe>computer-networks
+star-topology|Star topology|Star network topology|Topologie de rețea stea|A topology in which each peripheral node is connected directly to a designated central node.|specializes>network-topology
+ring-topology|Ring topology|Ring network topology|Topologie de rețea inel|A topology whose participating nodes form a cycle through their neighbor links.|specializes>network-topology
+bus-topology|Bus topology|Bus network topology|Topologie de rețea magistrală|A topology in which stations use a common shared communication medium.|specializes>network-topology
+full-mesh-topology|Full-mesh topology|Fully meshed network topology|Topologie de rețea complet conectată|A topology in which every pair of distinct participating nodes has a direct link.|specializes>network-topology
+# source: https://www.rfc-editor.org/rfc/rfc9110
+http-protocol|HTTP|Hypertext Transfer Protocol|Protocolul de transfer hipertext|An application-layer protocol family with request and response semantics for interacting with resources.|specializes>network-communication-protocol
+http3-protocol|HTTP/3|HTTP/3|HTTP/3|A mapping of HTTP semantics onto a transport that supplies multiplexed streams using QUIC.|specializes>http-protocol
+http-cache|Browser cache|Browser HTTP cache|Memorie cache HTTP a browserului|Storage used by a browser to reuse eligible HTTP responses for later requests under caching rules.|uses>http-response
+# source: https://www.rfc-editor.org/rfc/rfc1034
+dns-domain-name|Domain name|Domain name in DNS|Nume de domeniu DNS|A sequence of labels identifying a node in the DNS hierarchy.|canTarget>dns
+# source: https://www.rfc-editor.org/rfc/rfc2131
+dhcp|DHCP|Dynamic Host Configuration Protocol|Protocol de configurare dinamică a gazdelor|A protocol for delivering host network configuration, which can include a leased IP address.|canProduce>dynamic-ip-address
+# source: https://www.rfc-editor.org/rfc/rfc792
+icmp|ICMP|Internet Control Message Protocol|Protocolul de mesaje de control Internet|A protocol associated with IP that carries messages about delivery errors and some diagnostic functions.|specializes>network-communication-protocol
+# source: https://www.rfc-editor.org/rfc/rfc826
+arp|ARP|Address Resolution Protocol|Protocol de rezoluție a adreselor|A link protocol that resolves a protocol address to a corresponding local hardware address for delivery on supported networks.|uses>network-link-layer
+# source: https://www.rfc-editor.org/rfc/rfc9293.html#name-header-format
+tcp-header|-|TCP segment header|Antet de segment TCP|The control portion preceding TCP segment data and containing addressing, sequence, and control information under RFC 9293.|
+tcp-source-port|TCP source port|TCP source port field|Câmpul portului TCP sursă|The RFC 9293 header field identifying the source port associated with the segment.|
+tcp-destination-port|TCP destination port|TCP destination port field|Câmpul portului TCP destinație|The RFC 9293 header field identifying the destination port associated with the segment.|
+tcp-sequence-number|TCP sequence number|TCP sequence number field|Câmpul numărului de secvență TCP|The RFC 9293 header field carrying the sequence number associated with a segment under TCP's sequence-space rules.|
+tcp-acknowledgment-number|TCP acknowledgment number|TCP acknowledgment number field|Câmpul numărului de confirmare TCP|The RFC 9293 header field interpreted, when ACK is set, as the next sequence number the sender of the segment expects to receive.|
+tcp-data-offset|TCP data offset|TCP data offset field|Câmpul deplasării datelor TCP|The RFC 9293 header field specifying the length of the header in 32-bit words.|
+tcp-reserved-bits|TCP reserved bits|TCP reserved field|Câmpul rezervat TCP|The reserved portion of the RFC 9293 base header, subject to extension assignments.|
+tcp-flags|TCP flags|TCP base-header control bits|Biții de control din antetul TCP de bază|The control bits designated by the RFC 9293 base-header layout for indicating segment handling conditions.|
+tcp-receive-window|TCP receive window|TCP receive-window field|Câmpul ferestrei de recepție TCP|The TCP header field advertising the receive window under the protocol's interpretation and any negotiated window scaling.|
+tcp-checksum|TCP checksum|TCP checksum field|Câmpul sumei de control TCP|The RFC 9293 header field carrying the protocol's prescribed integrity-check value for the segment and its pseudo-header.|
+tcp-urgent-pointer|TCP urgent pointer|TCP urgent pointer field|Câmpul indicatorului urgent TCP|The RFC 9293 header field giving an offset to the sequence position following urgent data when the applicable control bit is set.|

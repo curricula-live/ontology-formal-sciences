@@ -1,0 +1,52 @@
+# anchor: mathematics
+# source: https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations
+number-naturals|Natural number set|Set of natural numbers|Mulțimea numerelor naturale|The set of counting numbers. Here the convention includes zero.|includedIn>number-integers
+number-integers|Integer number set|Set of integers|Mulțimea numerelor întregi|The set consisting of zero, the positive whole numbers, and their additive inverses.|includedIn>number-rationals
+number-rationals|Rational number set|Set of rational numbers|Mulțimea numerelor raționale|The set of numbers representable as a quotient of two integers with nonzero denominator.|includedIn>number-reals
+number-reals|Real number set|Set of real numbers|Mulțimea numerelor reale|The ordered complete field whose elements correspond to the points of the real number line.|
+integer-even|-|Even integer|Număr întreg par|An integer divisible by two.|includedIn>number-integers
+integer-odd|-|Odd integer|Număr întreg impar|An integer with remainder one when divided by two using the Euclidean remainder convention.|includedIn>number-integers
+whole-number-parity|-|Parity of an integer|Paritatea unui număr întreg|The classification of an integer by its remainder modulo two.|canTarget>number-integers
+negate-number|-|Additive inverse|Invers aditiv|An element that combines with a given element under addition to give the additive identity.|
+integer-factor|-|Integer divisor|Divizor întreg|An integer d for which the designated integer n has the form d times an integer.|
+integer-multiple|-|Integer multiple|Multiplu întreg|An integer obtained by multiplying a specified integer by another integer.|
+fibonacci-sequence|-|Fibonacci sequence|Șirul lui Fibonacci|The sequence beginning with 0 and 1 in which each later entry is the sum of the preceding two.|
+arithmetic-expression|-|Arithmetic expression|Expresie aritmetică|An expression built from numerical literals or variables and arithmetic operations under specified binding rules.|
+linear-equation-one-variable|-|Linear equation in one variable|Ecuație liniară cu o necunoscută|An equality in one variable equivalent to ax = b for constants a and b with a nonzero.|hasOperandType>number-reals
+linear-function-affine|-|Affine function of one real variable|Funcție afină de o variabilă reală|A real-valued function of a real variable given by x ↦ ax + b for fixed real coefficients.|
+coordinate-plane|-|Cartesian coordinate plane|Plan cartezian|A Euclidean plane equipped with perpendicular axes, a common origin, and units for specifying ordered pairs of coordinates.|
+cartesian-coordinate-pair|-|Cartesian coordinate pair|Pereche de coordonate carteziene|The ordered pair of coordinates specifying a point relative to the axes and origin of a Cartesian plane.|canDescribe>coordinate-plane
+line-slope|-|Slope of a nonvertical line|Panta unei drepte neverticale|The ratio of vertical change to nonzero horizontal change between two distinct points on a nonvertical line.|
+rectangular-perimeter|-|Perimeter of a rectangle|Perimetrul unui dreptunghi|The total length of the rectangle boundary, equal to twice the sum of adjacent side lengths.|
+triangle-area|-|Area of a triangle|Aria unui triunghi|The measure of the triangle's interior region, equal to one half of a selected base length times its corresponding perpendicular height.|
+direct-proportionality|-|Direct proportionality|Proporționalitate directă|A relationship between two quantities in which one is a fixed constant times the other.|
+percentage|-|Percentage|Procent|A ratio expressed relative to a base of one hundred.|
+percentage-point|-|Percentage point|Punct procentual|The unit of absolute difference between two quantities expressed as percentages.|
+# anchor: graph-theory
+# source: https://discrete.openmathbooks.org/dmoi4/sec_intro-graphs.html
+undirected-graph|Undirected graph|Undirected graph|Graf neorientat|A graph whose edges specify unordered endpoint pairs, with loops or repeated edges allowed only under conventions that permit them.|specializes>graph-graph-theory
+rooted-tree|Rooted tree|Rooted tree|Arbore înrădăcinat|A tree with one distinguished vertex designated as its root.|hasConstituentType>tree-root
+subtree|Subtree|Subtree|Subarbore|A subgraph of a tree that is itself a tree; in a rooted tree the word may specify the tree descended from a chosen vertex.|
+graph-isolated-vertex|-|Isolated vertex|Vârf izolat|A vertex incident to no edges in the graph being considered.|specializes>graph-vertex
+# anchor: logic
+# source: https://plato.stanford.edu/entries/logic-classical/
+bool-expression|Boolean expression|Boolean expression|Expresie booleană|An expression evaluated to a truth value under a given assignment of its operands.|
+bool-variable|Boolean variable|Boolean variable|Variabilă booleană|A variable that ranges over exactly the two Boolean values true and false.|
+logic-absorption-law|Absorption law|Boolean absorption laws|Legile de absorbție booleene|The Boolean identities p or (p and q) = p and p and (p or q) = p under two-valued semantics.|
+logic-idempotence-law|Idempotent law|Boolean idempotence laws|Legile de idempotență booleene|The identities p and p = p and p or p = p in Boolean logic.|
+logic-double-negation|-|Double negation in Boolean logic|Dubla negație în logica booleană|In two-valued Boolean logic, negating a proposition twice gives its original truth value.|
+logic-exclusive-disjunction|Logical exclusive disjunction|Exclusive disjunction|Disjuncție exclusivă|The Boolean operation that returns true exactly when its two inputs differ.|
+# anchor: statistics
+# source: https://openstax.org/books/introductory-statistics-2e/pages/1-2-data-sampling-and-variation-in-data-and-sampling
+statistics-sample|-|Statistical sample|Eșantion statistic|Observations or units selected from a population or sampling process for study.|
+statistics-population|-|Statistical population|Populație statistică|The collection or model of units to which a statistical study's target quantities refer.|
+statistics-frequency|-|Frequency count|Frecvență absolută|The number of observations in a specified category, value, or interval.|
+statistics-relative-frequency|-|Relative frequency|Frecvență relativă|The frequency count for a category divided by the positive total number of observations.|uses>statistics-frequency
+statistics-bar-chart|Bar chart|Bar chart|Diagramă cu bare|A graphic using separate bars to show numeric values for discrete categories, with bar lengths measured on a common scale.|
+statistics-histogram|Histogram|Histogram|Histogramă|A graphic for binned quantitative data in which each interval has a bar whose area encodes its frequency or relative frequency.|
+statistics-discrete-data|Discrete data|Discrete numerical data|Date numerice discrete|Observations of numeric values that take values from a finite or countable set.|
+statistics-median|-|Statistical median|Mediană statistică|A middle location of ordered data or a distribution. For an even sample under the common numerical convention it is the average of the two central observations.|
+statistics-mode|-|Statistical mode|Mod statistic|A value attaining maximal frequency in a sample, or maximal probability mass in a discrete distribution. Multiple values can tie.|
+statistics-range|-|Sample range|Amplitudinea eșantionului|The difference between the largest and smallest observations in a nonempty numerical sample.|canDescribe>statistics-sample
+statistics-probability-event|-|Probability event|Eveniment probabilistic|A subset of the outcomes assigned a probability in a probability space.|
+statistics-probability-complement|-|Complement of a probability event|Complementul unui eveniment probabilistic|The event consisting of all outcomes in the sample space outside the given event.|hasOperandType>statistics-probability-event
