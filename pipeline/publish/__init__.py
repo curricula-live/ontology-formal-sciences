@@ -12,7 +12,7 @@ from pipeline.curate.openmath import apply_formal_properties
 from pipeline.curate.mathlib_evidence import apply_declarations
 from pipeline.curate.cs_evidence import apply_reviewed_claims
 from pipeline.curate.revisions import apply_revisions
-from pipeline.curate import formal_semantics, preuniversity, rc2, rc3
+from pipeline.curate import curriculum, formal_semantics, preuniversity, rc2, rc3
 from pipeline.curate.identities import apply_migrations
 from pipeline.curate.roles import apply_roles, role_profile
 from pipeline.rights import inventory as rights_inventory
@@ -57,6 +57,7 @@ def build(dest=None):
     rc3.apply(graph, prov)
     withheld_assertions.extend(remove_withheld_assertions(graph))
     foundations = preuniversity.apply(graph, prov)
+    school_curriculum = curriculum.apply(graph, prov)
     roles, role_errors = role_profile(graph, prov)
     report = check(graph, prov)
     role_errors.extend(rc2.findings(graph, prov))
@@ -125,6 +126,7 @@ def build(dest=None):
         manifest["quality"] = quality(graph, maps, prov, inferred, inventory, report)
         manifest["quality"]["computer_science_evidence"] = primary_claims
         manifest["quality"]["preuniversity_foundations"] = foundations
+        manifest["quality"]["preuniversity_curriculum"] = school_curriculum
         manifest["quality"]["withheld_scope_claims"] = withheld_scopes
         manifest["quality"]["withheld_assertions"] = withheld_assertions
         manifest["quality"]["relation_revisions"] = revisions

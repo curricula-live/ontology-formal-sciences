@@ -1,8 +1,8 @@
 {
   "artifacts": {
-    "formal-sciences.nq": "afc8005866ae1e57c8fed38c00a372de817c43209ccfc931eb75054885ecb0cf",
-    "formal-sciences.trig": "65e8b269424ec5b39c1ae49ff776caeafbf9bc3a9e73f5512c5ec70370dd0633",
-    "formal-sciences.ttl": "1f7928085d465ba332ae3cfc46dbe2b59a0d02a68030315b525c45a8fe636554",
+    "formal-sciences.nq": "e23c2d0af60667cdf0daeb1f5751ec483105d422d64062ca74122d7fb56eda41",
+    "formal-sciences.trig": "5c8883826243c9aa8bd62e656d46301a8f1b6957a237fe4c0a5389160b1f2e85",
+    "formal-sciences.ttl": "2e696807b5a34a1420972b095499a396d52592861bce6fdf4062150e2b991ab4",
     "source-alignments.trig": "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34",
     "validation-report.json": "53d08d3d3ba0eb867f1671cd1ae50c0254b5122d63db5c5d209e180c92008116"
   },
@@ -13,7 +13,7 @@
     "alignments": 234,
     "asserted": 15155,
     "inferred": 3446,
-    "provenance": 22286
+    "provenance": 23281
   },
   "namespace": "https://curricula.live/id/formal-sciences/",
   "predicates": 44,
@@ -682,6 +682,26 @@
     },
     "pending_mapping_pairs": 232,
     "pending_nonconcept_pairs": 3,
+    "preuniversity_curriculum": {
+      "new_canonical_concepts": 0,
+      "placement_evidence_assertions": 82,
+      "placements": 82,
+      "placements_by_source": {
+        "ap-csa-2025": 10,
+        "ap-csp-2023": 7,
+        "cam-0478-2026-28": 8,
+        "cam-9618-2027-29": 11,
+        "ib-dp-cs-2027": 5,
+        "k12-cs-framework-2016": 7,
+        "pearson-ial-cs-2026": 9,
+        "ro-bac-2011-mi": 14,
+        "ro-lyceum-4370-2026-ix": 3,
+        "ro-lyceum-4370-2026-x": 3,
+        "ro-lyceum-4370-2026-xi": 1,
+        "ro-lyceum-4370-2026-xii": 2,
+        "ro-lyceum-media-2022": 2
+      }
+    },
     "preuniversity_foundations": {
       "coverage": {
         "DigComp 3.0": {
@@ -737,8 +757,8 @@
       "https://curricula.live/id/formal-sciences/vocab/usesReferenceDistribution": 2
     },
     "relation_revisions": {
-      "ledger_sha256": "0e944b6c219e2be1402cb753ce87101eec34fb472650b709e082ff5ab99d9bf6",
-      "retired_assertions": 29
+      "ledger_sha256": "a6e2d2c3e10e9e33dba017c4c3689388f82bc677ddc6714d1805489ee4cd0e15",
+      "retired_assertions": 30
     },
     "scientific_connectivity": {
       "citation_coverage": 1.0,
@@ -2566,7 +2586,7 @@
         "passage:d2l-gradient"
       ],
       "path": "NOTICE.md",
-      "sha256": "66310d661983e01cb8cf8befed06bf2cc54cd7f13795e42140ddf935d6233e23"
+      "sha256": "f8712c099cf62c02be25326594207f0ab09ac62219af77b5e3c7b2a40c8e0bd0"
     },
     "project": {
       "authored_rdf_and_editorial_mappings": "CC-BY-4.0",
@@ -2616,6 +2636,54 @@
     "reference_policy": "Identifiers, independently authored scientific statements, bibliographic references and passage fingerprints are tracked separately from copied source prose, snapshots and materially derived representations. A citation alone does not assign its source licence to a statement.",
     "scope": "Excluded source material is not emitted in the public graph. Dependent claims listed here are withheld rather than restated under a different source. Disposition refers to the reviewed publication channel; external material retains its own terms.",
     "sources": {
+      "curriculum:ap-csa-2025": {
+        "attribution": "College Board",
+        "basis": "Independently authored, selective topic-level references. Source prose, tasks, examples and curriculum tables are outside the approved channel.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://privacy.collegeboard.org/copyright-trademark/request-instructions",
+        "source_sha256": "c81501ad5a022c83f1ca51119cccd1907b1394e1416d8c2a01bd43a38ab16486",
+        "terms": "College Board copyright, Course and Exam Description"
+      },
+      "curriculum:ap-csp-2023": {
+        "attribution": "College Board",
+        "basis": "Independently authored, selective topic-level references. Source prose, tasks, examples and curriculum tables are outside the approved channel.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://privacy.collegeboard.org/copyright-trademark/request-instructions",
+        "source_sha256": "144e1af475c01ced6d068356d5494e09d8ed8136d397872ce03c448a4886b1f5",
+        "terms": "College Board copyright, Course and Exam Description"
+      },
+      "curriculum:cam-0478-2026-28": {
+        "attribution": "Cambridge International Education",
+        "basis": "Independently authored, selective topic-level references. Source prose, tasks, examples and curriculum tables are outside the approved channel.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf#page=2",
+        "source_sha256": "e89c9629185d75b7e182e74460f1b0fd62e30c71f2ae4d67c9563123ca0558d1",
+        "terms": "Cambridge copyright, syllabus notice"
+      },
+      "curriculum:cam-9618-2027-29": {
+        "attribution": "Cambridge International Education",
+        "basis": "Independently authored, selective topic-level references. Source prose, tasks, examples and curriculum tables are outside the approved channel.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://www.cambridgeinternational.org/Images/721397-2027-2029-syllabus.pdf#page=2",
+        "source_sha256": "c8a4c6d033c07c6d8025689abed5ef481d581c28bae640986d275303ed6c08bc",
+        "terms": "Cambridge copyright, syllabus notice"
+      },
       "curriculum:digcomp-3": {
         "attribution": "J. Cosgrove and R. Cachia, European Commission Joint Research Centre, © European Union 2025, doi:10.2760/0001149",
         "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
@@ -2627,6 +2695,42 @@
         "notice_or_source": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC144121/JRC144121_01.pdf",
         "source_sha256": "203896c478b72ebb86446c017be78d313be75b03eb9ca1139d061299dfdec84d",
         "terms": "CC-BY-4.0"
+      },
+      "curriculum:ib-dp-cs-2027": {
+        "attribution": "International Baccalaureate Organization",
+        "basis": "Independently authored, selective topic-level references. Source prose, tasks, examples and curriculum tables are outside the approved channel.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/dp_comp_sci_subjectbrief_en.pdf#page=3",
+        "source_sha256": "9662fe5eec118bfc8534010d4946862ef15ed9380370807edcc86342abf46fae",
+        "terms": "IB copyright, subject brief"
+      },
+      "curriculum:k12-cs-framework-2016": {
+        "attribution": "K–12 Computer Science Framework Steering Committee",
+        "basis": "Independent factual citations with attribution. Framework prose and adaptations are outside the approved channel.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+        "source_sha256": "a061a0d21a102d5780582935c44ad166257c2561dc8489be27649a0bc47741f8",
+        "terms": "CC BY-NC-SA 4.0, factual citation only"
+      },
+      "curriculum:pearson-ial-cs-2026": {
+        "attribution": "Pearson Education Limited",
+        "basis": "Independently authored, selective topic-level references. Source prose, tasks, examples and curriculum tables are outside the approved channel.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://qualifications.pearson.com/en/support/support-topics/exams/past-papers/pearson-copyright-policy.html",
+        "source_sha256": "73a63871603bb21ec03f20229edaaaeefadeea2d68b5e162e58ac758b9cbb67e",
+        "terms": "Pearson copyright, specification"
       },
       "curriculum:python-controlflow": {
         "attribution": "Python Software Foundation",
@@ -2663,6 +2767,78 @@
         "notice_or_source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/introduction.rst",
         "source_sha256": "2a2bba97766cd2d161513975b3ba1123978647cebab19ad5d5e1a3e4491bc787",
         "terms": "PSF-2.0"
+      },
+      "curriculum:ro-bac-2011-mi": {
+        "attribution": "Ministerul Educației, Cercetării, Tineretului și Sportului",
+        "basis": "Factual bibliographic placement in an official administrative text.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://legislatie.just.ro/Public/DetaliiDocument/7816",
+        "source_sha256": "85d895f1f99d6930a5530674b4fca443b1217528fb21b5f732ce8afcac141008",
+        "terms": "Romanian Law 8/1996 Art. 9(b), official text"
+      },
+      "curriculum:ro-lyceum-4370-2026-ix": {
+        "attribution": "Ministerul Educației și Cercetării",
+        "basis": "Factual bibliographic placement in an official administrative text.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://legislatie.just.ro/Public/DetaliiDocument/7816",
+        "source_sha256": "14b0249e15d7c341fdc8ac00f46ba01d4261641f4e17fb0555a08a085d3a6837",
+        "terms": "Romanian Law 8/1996 Art. 9(b), official text"
+      },
+      "curriculum:ro-lyceum-4370-2026-x": {
+        "attribution": "Ministerul Educației și Cercetării",
+        "basis": "Factual bibliographic placement in an official administrative text.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://legislatie.just.ro/Public/DetaliiDocument/7816",
+        "source_sha256": "799022a389737b7496d90412e920c028ee440d7c6d557ea0d65d2c53b46b72fc",
+        "terms": "Romanian Law 8/1996 Art. 9(b), official text"
+      },
+      "curriculum:ro-lyceum-4370-2026-xi": {
+        "attribution": "Ministerul Educației și Cercetării",
+        "basis": "Factual bibliographic placement in an official administrative text.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://legislatie.just.ro/Public/DetaliiDocument/7816",
+        "source_sha256": "420d44a6fe2f372e70f936bb049e3482ccab3b53fce50a206a08c3d97954a7d8",
+        "terms": "Romanian Law 8/1996 Art. 9(b), official text"
+      },
+      "curriculum:ro-lyceum-4370-2026-xii": {
+        "attribution": "Ministerul Educației și Cercetării",
+        "basis": "Factual bibliographic placement in an official administrative text.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://legislatie.just.ro/Public/DetaliiDocument/7816",
+        "source_sha256": "a0486682902df1781248a936ae69e873e2dd844ab0da5eebfe25fb14d99c4e2e",
+        "terms": "Romanian Law 8/1996 Art. 9(b), official text"
+      },
+      "curriculum:ro-lyceum-media-2022": {
+        "attribution": "Ministerul Educației",
+        "basis": "Factual bibliographic placement in an official administrative text.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://legislatie.just.ro/Public/DetaliiDocument/7816",
+        "source_sha256": "a6db7e153b6e11408142ee028a114940c20255d6ae95d46a73cb0bb6a3097e51",
+        "terms": "Romanian Law 8/1996 Art. 9(b), official text"
       },
       "curriculum:ro-omen-3393-2017-ict": {
         "attribution": "Ministerul Educației Naționale, Anexa nr. 2 la OMEN 3393 din 28.02.2017",

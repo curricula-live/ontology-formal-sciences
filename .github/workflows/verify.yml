@@ -2,12 +2,12 @@ name: Verify ontology release
 on:
   pull_request:
   push:
-    branches: [main, 'feat/formal-sciences']
+    branches: [main, 'feat/formal-sciences', 'feat/preuniversity-curriculum-pass2']
 permissions:
   contents: read
 jobs:
   release:
-    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/feat/preuniversity-curriculum-pass2'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,13 +23,19 @@ jobs:
           python -m pipeline.cli build
           python -m pipeline.package_check dist
           test -z "$(git status --porcelain --untracked-files=all -- dist)"
-      - name: Verify the candidate against the pinned rights-scoped RC6
+      - name: Verify Pass 2 compatibility and reproduce the formal supplement
         run: |
-          baseline=f631e446882003555650bbe5315d76625071b001
-          git fetch --no-tags --depth=1 origin "$baseline"
-          mkdir "$RUNNER_TEMP/rc6"
-          git archive "$baseline" dist | tar -x -C "$RUNNER_TEMP/rc6"
-          python -m pipeline.preuniversity_delta "$RUNNER_TEMP/rc6/dist" dist "$RUNNER_TEMP/rc6-delta.json"
+          git fetch --no-tags --depth=1 origin 0e4d7cfb056c6ee2724255a30a143ffd7231563f f631e446882003555650bbe5315d76625071b001
+          mkdir "$RUNNER_TEMP/pass1" "$RUNNER_TEMP/rc6" "$RUNNER_TEMP/rc6-projection"
+          git archive 0e4d7cfb056c6ee2724255a30a143ffd7231563f dist | tar -x -C "$RUNNER_TEMP/pass1"
+          git archive f631e446882003555650bbe5315d76625071b001 dist | tar -x -C "$RUNNER_TEMP/rc6"
+          tar -xzf integration/formal-consumption-rc6.tar.gz -C "$RUNNER_TEMP/rc6-projection"
+          python -m pipeline.curriculum_delta "$RUNNER_TEMP/pass1/dist" dist "$RUNNER_TEMP/pass2-delta.json"
+          python -m pipeline.formal_requalify "$RUNNER_TEMP/rc6/dist" dist "$RUNNER_TEMP/rc6-projection" \
+            "$RUNNER_TEMP/pass2-projection" "$RUNNER_TEMP/pass2-projection.tar.gz" "$RUNNER_TEMP/pass2-projection.json"
+          mkdir "$RUNNER_TEMP/committed-projection"
+          tar -xzf integration/formal-consumption-preuniversity-pass2.tar.gz -C "$RUNNER_TEMP/committed-projection"
+          diff -r "$RUNNER_TEMP/pass2-projection" "$RUNNER_TEMP/committed-projection"
       - uses: actions/upload-artifact@v4
         with:
           name: formal-sciences-rdf-v1

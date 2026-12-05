@@ -64,6 +64,7 @@ The daily revision-proposal workflow rotates through fifteen ontology sources an
 To publish a numbered release after main review, set the intended version in ontology.yaml in the release PR, commit the regenerated dist files, then tag the accepted commit v<version>. The tag workflow checks main ancestry, version consistency and stable status before rebuilding, testing and attaching all six files.
 
 See the [pre-university foundations pass](docs/preuniversity-foundations-pass1.md) for private corpus reconciliation, editorial replay, and the Java compatibility check.
+See the [Pass 2 curriculum and formal-evidence handoff](docs/preuniversity-curriculum-pass2.md) for the staging pair and activation procedure.
 
 ## Review the source batches
 

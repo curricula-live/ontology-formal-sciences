@@ -64,3 +64,27 @@ Romanian placement citations identify Annex 2 to Ministerial Order 3393
 of 28 February 2017, issued by the Romanian Ministry of National Education.
 The public mapping records only topics, grade, and locators from the official
 administrative text. The PDF remains private.
+
+## Pre-university curriculum placement citations
+
+Pass 2 records selected factual topic placements from Cambridge International
+Education, College Board, the International Baccalaureate Organization, and
+Pearson Education Limited. The references link to the cited editions.
+Publisher wording, learning objectives, assessment material, and curriculum
+tables remain outside the approved publication channel.
+
+The 2016 K–12 Computer Science Framework is credited to its Steering
+Committee and was led by ACM, Code.org, CSTA, the Cyber Innovation Center,
+and the National Math and Science Initiative. The framework is
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+Curricula publishes selected independent factual citations to grade-band
+topic coverage. The framework text and adaptations remain under the
+source's terms and outside this package.
+
+Romanian examination placements cite the official Informatics programme in
+Annex 2 to OMECTS 4800/2010. The edition and examination track appear on
+each placement witness.
+Romanian lyceum placements cite the official intensive Informatics programme
+in OMEC 4370/2026 annexes 8–11 and the optional Digital Education and Media
+Literacy programme in OME 4800/2022 annex 1. The source notices give the
+grade, track and progressive implementation scope.

@@ -6,6 +6,7 @@ from rdflib.namespace import DCTERMS
 
 from pipeline.common import BASE, ROOT, checksum, read
 from pipeline.curate.preuniversity import LEDGER as FOUNDATIONS_LEDGER
+from pipeline.curate.curriculum import rights_entries as curriculum_rights_entries
 from pipeline.curate.cs_evidence import file_url, review_inputs
 from pipeline.publication_scope import (EXCLUDED_FORMAL_PROPERTY_SOURCES,
                                         EXCLUDED_PASSAGE_CORPORA,
@@ -141,6 +142,7 @@ def inventory(sources, provenance):
             "notice_or_source": entry["url"], "source_sha256": entry["sha256"],
             "channels": channels, "disposition": "verified", "basis": basis,
         }
+    result.update(curriculum_rights_entries())
     return {
         "project": {"software": "MIT", "authored_rdf_and_editorial_mappings": "CC-BY-4.0",
                     "credit": "Curricula contributors", "notice": "LICENSE"},
