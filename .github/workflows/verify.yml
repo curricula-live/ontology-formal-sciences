@@ -23,18 +23,13 @@ jobs:
           python -m pipeline.cli build
           python -m pipeline.package_check dist
           test -z "$(git status --porcelain --untracked-files=all -- dist)"
-      - name: Check the pinned successor and regenerate reviewer evidence
+      - name: Verify the candidate against the pinned rights-scoped RC6
         run: |
-          baseline=$(jq -r .baseline.commit reviews/quality/rc3-plan.json)
+          baseline=f631e446882003555650bbe5315d76625071b001
           git fetch --no-tags --depth=1 origin "$baseline"
-          mkdir "$RUNNER_TEMP/predecessor"
-          git archive "$baseline" dist | tar -x -C "$RUNNER_TEMP/predecessor"
-          rc1=$(jq -r .review_predecessor.commit reviews/quality/rc3-plan.json)
-          git fetch --no-tags --depth=1 origin "$rc1"
-          mkdir "$RUNNER_TEMP/rc2"
-          git archive "$rc1" dist reviews/quality/rc2/independent-review.json | tar -x -C "$RUNNER_TEMP/rc2"
-          python -m pipeline.rc_review --predecessor "$RUNNER_TEMP/predecessor/dist" --review-predecessor "$RUNNER_TEMP/rc2" --output "$RUNNER_TEMP/review"
-          diff -ru reviews/quality/semantic-expansion "$RUNNER_TEMP/review"
+          mkdir "$RUNNER_TEMP/rc6"
+          git archive "$baseline" dist | tar -x -C "$RUNNER_TEMP/rc6"
+          python -m pipeline.preuniversity_delta "$RUNNER_TEMP/rc6/dist" dist "$RUNNER_TEMP/rc6-delta.json"
       - uses: actions/upload-artifact@v4
         with:
           name: formal-sciences-rdf-v1

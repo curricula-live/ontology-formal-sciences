@@ -1,19 +1,19 @@
 {
   "artifacts": {
-    "formal-sciences.nq": "298d960eb4d6437fd3f6fb6be907d0b8bc81a6c844970fd2c1a27bfb2793a65d",
-    "formal-sciences.trig": "18e34e82757694da1d426e4ac88ac33bfba6f533609ba3bf04de7c7ea96cb1e2",
-    "formal-sciences.ttl": "cd4f68936400626863a4aa32f85b32974cef7835bed676b0a45478dd22a1acb0",
+    "formal-sciences.nq": "afc8005866ae1e57c8fed38c00a372de817c43209ccfc931eb75054885ecb0cf",
+    "formal-sciences.trig": "65e8b269424ec5b39c1ae49ff776caeafbf9bc3a9e73f5512c5ec70370dd0633",
+    "formal-sciences.ttl": "1f7928085d465ba332ae3cfc46dbe2b59a0d02a68030315b525c45a8fe636554",
     "source-alignments.trig": "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34",
     "validation-report.json": "53d08d3d3ba0eb867f1671cd1ae50c0254b5122d63db5c5d209e180c92008116"
   },
-  "concepts": 3203,
+  "concepts": 3241,
   "conforms": true,
   "contract": "curricula.rdf-release/v1",
   "counts": {
     "alignments": 234,
-    "asserted": 14919,
-    "inferred": 3408,
-    "provenance": 20171
+    "asserted": 15155,
+    "inferred": 3446,
+    "provenance": 22286
   },
   "namespace": "https://curricula.live/id/formal-sciences/",
   "predicates": 44,
@@ -58,7 +58,7 @@
         "participating": 10
       },
       "data-structures": {
-        "canonical": 97,
+        "canonical": 102,
         "evidence_backed_participating": 37,
         "participating": 37
       },
@@ -83,7 +83,7 @@
         "participating": 40
       },
       "programming-languages": {
-        "canonical": 126,
+        "canonical": 151,
         "evidence_backed_participating": 20,
         "participating": 20
       },
@@ -235,6 +235,7 @@
       "computer-science/modules/lean-formal-knowledge.ttl": 16,
       "computer-science/modules/machine-learning.ttl": 8,
       "computer-science/modules/operating-systems.ttl": 5,
+      "computer-science/modules/preuniversity-foundations.ttl": 38,
       "computer-science/modules/programming-languages.ttl": 6,
       "computer-science/modules/scientific-cohorts.ttl": 8,
       "computer-science/modules/software-engineering.ttl": 5,
@@ -319,7 +320,7 @@
       "statistics/modules/stochastic-processes.ttl": 8
     },
     "concepts_by_scheme": {
-      "computer-science": 1320,
+      "computer-science": 1358,
       "logic": 216,
       "mathematics": 1171,
       "statistics": 496
@@ -665,9 +666,9 @@
         "d054a8a21a1314f9e7f8a856b9ab756397df27e514be94882e6a8db035fff429"
       ]
     },
-    "inferred_triples": 3408,
+    "inferred_triples": 3446,
     "isolated_concepts": 0,
-    "largest_component": 3203,
+    "largest_component": 3241,
     "lean_kernel_probe": {
       "checked_fixture_theorems": 2,
       "mathlib_checked_declarations": 0,
@@ -681,10 +682,29 @@
     },
     "pending_mapping_pairs": 232,
     "pending_nonconcept_pairs": 3,
+    "preuniversity_foundations": {
+      "coverage": {
+        "DigComp 3.0": {
+          "competency-coverage": 8,
+          "concept-evidence": 7
+        },
+        "Python 3.12 Tutorial": {
+          "concept-evidence": 10
+        },
+        "Romania Informatics and ICT (OMEN 3393/2017)": {
+          "curriculum-placement": 16
+        },
+        "Rust Book": {
+          "concept-evidence": 29
+        }
+      },
+      "new_concepts": 38,
+      "source_mappings": 70
+    },
     "rejected_mappings": 7,
     "relation_counts": {
       "http://purl.org/dc/terms/isReplacedBy": 1,
-      "http://www.w3.org/2004/02/skos/core#broader": 3323,
+      "http://www.w3.org/2004/02/skos/core#broader": 3361,
       "http://www.w3.org/2004/02/skos/core#related": 85,
       "https://curricula.live/id/formal-sciences/vocab/analyzes": 6,
       "https://curricula.live/id/formal-sciences/vocab/appliesToModel": 24,
@@ -744,10 +764,10 @@
         "9": 3
       },
       "components_with_edges": 127,
-      "concepts_without_specific_relations": 2485,
+      "concepts_without_specific_relations": 2523,
       "coverage_by_scheme": {
         "computer-science": {
-          "canonical": 1320,
+          "canonical": 1358,
           "evidence_backed_participating": 320,
           "participating": 320
         },
@@ -2417,7 +2437,7 @@
         "Result": 95,
         "Structure": 44
       },
-      "unclassified_subjects": 2946,
+      "unclassified_subjects": 2984,
       "unconstrained_predicates": [
         "analyzes",
         "appliesToModel",
@@ -2472,7 +2492,7 @@
     "staged_triples": 1113204,
     "taxonomic_connectivity": {
       "component_size_histogram": {
-        "1536": 1,
+        "1574": 1,
         "1667": 1
       },
       "components_with_edges": 2,
@@ -2483,13 +2503,13 @@
       "cross_domain_relations": 2,
       "largest_component": 1667,
       "participating_by_scheme": {
-        "computer-science": 1320,
+        "computer-science": 1358,
         "logic": 216,
         "mathematics": 1171,
         "statistics": 496
       },
-      "participating_concepts": 3203,
-      "relations": 3323
+      "participating_concepts": 3241,
+      "relations": 3361
     },
     "validation_findings": 0,
     "withheld_assertions": [
@@ -2546,7 +2566,7 @@
         "passage:d2l-gradient"
       ],
       "path": "NOTICE.md",
-      "sha256": "3863c577c25ac34303156b428b93133dc56858a183bfd7791131817f78413f7d"
+      "sha256": "66310d661983e01cb8cf8befed06bf2cc54cd7f13795e42140ddf935d6233e23"
     },
     "project": {
       "authored_rdf_and_editorial_mappings": "CC-BY-4.0",
@@ -2596,6 +2616,126 @@
     "reference_policy": "Identifiers, independently authored scientific statements, bibliographic references and passage fingerprints are tracked separately from copied source prose, snapshots and materially derived representations. A citation alone does not assign its source licence to a statement.",
     "scope": "Excluded source material is not emitted in the public graph. Dependent claims listed here are withheld rather than restated under a different source. Disposition refers to the reviewed publication channel; external material retains its own terms.",
     "sources": {
+      "curriculum:digcomp-3": {
+        "attribution": "J. Cosgrove and R. Cachia, European Commission Joint Research Centre, © European Union 2025, doi:10.2760/0001149",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC144121/JRC144121_01.pdf",
+        "source_sha256": "203896c478b72ebb86446c017be78d313be75b03eb9ca1139d061299dfdec84d",
+        "terms": "CC-BY-4.0"
+      },
+      "curriculum:python-controlflow": {
+        "attribution": "Python Software Foundation",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/controlflow.rst",
+        "source_sha256": "23844cf6d42e67063c7ef9354a2529da7c0b02266e46d9d3823d5f6c0f1b7809",
+        "terms": "PSF-2.0"
+      },
+      "curriculum:python-datastructures": {
+        "attribution": "Python Software Foundation",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/datastructures.rst",
+        "source_sha256": "eddd812992aa24ed1c213b8fb1ab6ff43197352c4b8df6d1586438fd8e1cfa52",
+        "terms": "PSF-2.0"
+      },
+      "curriculum:python-introduction": {
+        "attribution": "Python Software Foundation",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/introduction.rst",
+        "source_sha256": "2a2bba97766cd2d161513975b3ba1123978647cebab19ad5d5e1a3e4491bc787",
+        "terms": "PSF-2.0"
+      },
+      "curriculum:ro-omen-3393-2017-ict": {
+        "attribution": "Ministerul Educației Naționale, Anexa nr. 2 la OMEN 3393 din 28.02.2017",
+        "basis": "Bibliographic topic placement in an official administrative text. Romanian Law 8/1996, Art. 9(b).",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front",
+        "source_sha256": "aeb3f966dd918a7f0e2abd9bf0bab86a0630467c06f38fa2aee45fcb3cf313fe",
+        "terms": "RO-official-text-reference"
+      },
+      "curriculum:rust-control": {
+        "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-05-control-flow.md",
+        "source_sha256": "dcf589530b27653579874f189bf572600a3061712964f525a06844642a2defb6",
+        "terms": "Apache-2.0"
+      },
+      "curriculum:rust-functions": {
+        "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-03-how-functions-work.md",
+        "source_sha256": "e7e7b8a143345a7deaf64163ea8a728526fe6d6af6e42f3a5191cd682ae0f268",
+        "terms": "Apache-2.0"
+      },
+      "curriculum:rust-types": {
+        "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-02-data-types.md",
+        "source_sha256": "edd88c0a5be94e0b804d01121bab8d70f6732d75bfc988052d855e8b44920a90",
+        "terms": "Apache-2.0"
+      },
+      "curriculum:rust-variables": {
+        "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-01-variables-and-mutability.md",
+        "source_sha256": "f8e3bd09891f35846d61ec183508fcd4e88ef3450da1107cb6749eeddc815f60",
+        "terms": "Apache-2.0"
+      },
+      "curriculum:rust-vectors": {
+        "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+        "basis": "Pinned bibliographic evidence supporting independently authored topics and mappings.",
+        "channels": [
+          "citations",
+          "source-identifiers"
+        ],
+        "disposition": "verified",
+        "notice_or_source": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch08-01-vectors.md",
+        "source_sha256": "8ded9a736f59d44aa6dc9c9121b503db8ef1d3e2eae8db5be83c04180e3d618f",
+        "terms": "Apache-2.0"
+      },
       "native:acm-ccs": {
         "attribution": "Association for Computing Machinery",
         "basis": "Pinned source metadata and reviewed publication channels.",

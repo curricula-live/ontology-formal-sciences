@@ -1,0 +1,150 @@
+{
+  "status": "pending",
+  "curricula": [
+    {
+      "curriculum": "Cambridge Primary and Lower Secondary Computing",
+      "source_ids": [
+        "cam-p-computing-framework",
+        "cam-ls-computing-framework",
+        "legacy-paradis-CURR-001",
+        "legacy-paradis-CURR-005"
+      ],
+      "decision": "Obtain stage-level frameworks and establish publication rights before assigning stages to sequence, selection, iteration or variables."
+    },
+    {
+      "curriculum": "Cambridge IGCSE and AS/A Level Computer Science",
+      "source_ids": [
+        "cam-0478-2026-28",
+        "legacy-paradis-CURR-009"
+      ],
+      "locators": [
+        "Paradis CURR-009 IGCSE 0478, PDF pages 27–29 and 36–45, sections 8.1 and 8.2",
+        "Tower 721397 AS/A Level 2027–2029, PDF pages 28–29, sections 10.1–10.4 and 11"
+      ],
+      "candidate_concepts": [
+        "programming-data-type",
+        "array-data-structure",
+        "program-variable",
+        "program-assignment"
+      ],
+      "decision": "Retain the AS/A Level evidence for rights review. Check IGCSE editions and syllabus codes individually."
+    },
+    {
+      "curriculum": "Romanian lyceum and Bacalaureat informatics",
+      "source_ids": [
+        "ro-bac-2026-regulations"
+      ],
+      "locators": [
+        "Tower 2011 Bacalaureat Informatics programme, PDF pages 3 and 6"
+      ],
+      "candidate_concepts": [
+        "program-variable",
+        "control-flow-sequence",
+        "control-flow-selection",
+        "control-flow-iteration",
+        "array-data-structure"
+      ],
+      "decision": "Resolve current order and track-specific applicability before publishing placements. Gymnasium wording for sequences of values does not establish an array type."
+    },
+    {
+      "curriculum": "CSTA and K–12 Computer Science Framework",
+      "source_ids": [
+        "legacy-ontology-csta",
+        "w001-5edbc892d6f68757b9e3971d",
+        "w001-k12-a189672aba738d7e0d3b",
+        "w001-k12-481f2b8e081a483293b6"
+      ],
+      "decision": "Review publication terms for licensed grade-band statements. Review 2026 CSTA identifiers separately from the 2017 version and keep framework placement distinct from formal alignment."
+    },
+    {
+      "curriculum": "AP Computer Science A and Principles",
+      "source_ids": [
+        "legacy-paradis-CURR-065",
+        "legacy-paradis-CURR-066"
+      ],
+      "candidate_concepts": [
+        "programming-data-type",
+        "program-variable",
+        "program-assignment",
+        "control-flow-selection",
+        "control-flow-iteration",
+        "array-data-structure",
+        "programming-list",
+        "binary-numeral"
+      ],
+      "decision": "Confirm editions and publication scope. Separate Java array and ArrayList scope in CSA from pseudocode lists in CSP.",
+      "locators": [
+        "Paradis CURR-065 AP CSA, PDF pages 23–25 (course outline), 28 and 43 (types), 62–79 (selection and iteration), 100–124 (array and ArrayList)",
+        "Paradis CURR-066 AP CSP, PDF pages 53–55 (topic 2.1), 67–74 (topics 3.1–3.2), 78–89 (conditionals, iteration and lists)"
+      ]
+    },
+    {
+      "curriculum": "IB Diploma Programme Computer Science",
+      "source_ids": [
+        "legacy-paradis-CURR-050"
+      ],
+      "locators": [
+        "Tower DP subject brief, PDF page 3"
+      ],
+      "decision": "Review full SL/HL guides and keep the abstract-data-type scope distinct from arrays."
+    },
+    {
+      "curriculum": "UK exam boards",
+      "source_ids": [
+        "legacy-paradis-CURR-042",
+        "legacy-paradis-CURR-057",
+        "legacy-paradis-CURR-061"
+      ],
+      "locators": [
+        "Tower Pearson IAL specification, PDF pages 20, 26–27 and 40–42"
+      ],
+      "decision": "Verify award-specific versions and evidence rights. Continue the Teach Computing acquisition hold."
+    },
+    {
+      "curriculum": "National curricula outside Romania",
+      "source_ids": [
+        "legacy-paradis-CURR-098",
+        "legacy-paradis-CURR-100",
+        "legacy-paradis-CURR-111"
+      ],
+      "decision": "Confirm publication terms, grade scope and authority for French SNT/NSI and German KMK. Review mathematics and science only where they support explicit cross-curriculum mappings.",
+      "locators": [
+        "Paradis CURR-111 KMK Informatics, PDF page 69, array example"
+      ]
+    },
+    {
+      "curriculum": "ACM/IEEE/AAAI coverage references",
+      "source_ids": [
+        "legacy-ontology-acm-ccs",
+        "w001-539cde7f8a4babf4b0fedb8d",
+        "w001-9d24c8ca3ecc49bb59991ef5"
+      ],
+      "decision": "Use ACM CCS and the CS2023 Software Development Fundamentals and Foundations of Programming Languages knowledge areas for breadth checks. Review remaining gaps in testing, debugging, decomposition, objects and collections before promoting source-specific relationships.",
+      "locators": [
+        "https://csed.acm.org/sdf-cs-core/ (SDF-A and SDF-B for foundations, SDF-D for testing and debugging)"
+      ]
+    }
+  ],
+  "relationship_candidates": [
+    {
+      "from": "program-variable",
+      "to": "program-assignment",
+      "decision": "Seek explicit prerequisite evidence and distinguish instructional ordering from dependence."
+    },
+    {
+      "from": "binary-numeral",
+      "to": "programming-integer-type",
+      "decision": "Review separate arithmetic representation and language-level type scope before adding a bridge."
+    },
+    {
+      "from": "array-data-structure",
+      "to": "programming-list",
+      "decision": "Keep indexed representation distinct from the abstract sequence interface."
+    },
+    {
+      "from": "programming-boolean-type",
+      "to": "boolean-truth-value",
+      "decision": "The data type contains values. Scope the potential relation before asserting a cross-domain link."
+    }
+  ]
+}

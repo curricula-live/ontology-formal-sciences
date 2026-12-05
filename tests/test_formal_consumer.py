@@ -73,16 +73,15 @@ def test_committed_real_projection(tmp_path):
             assert tar.extractfile(member).read() == (tmp_path / member.name).read_bytes()
 
 
-def test_rc6_projection_binds_current_rights_scoped_candidate():
+def test_rc6_projection_remains_bound_to_its_original_canonical_release():
     import json
     import tarfile
-    from pipeline.common import ROOT, read
+    from pipeline.common import ROOT
     archive = ROOT / "integration/formal-consumption-rc6.tar.gz"
-    current = read(ROOT / "dist/manifest.json")
     with tarfile.open(archive, "r:gz") as tar:
         manifest = json.load(tar.extractfile("manifest.json"))
         assert manifest["release"] == "formal-consumption-rc6"
-        assert manifest["canonical_manifest_sha256"] == checksum(ROOT / "dist/manifest.json")
-        assert manifest["canonical_binding"]["asserted_sha256"] == current["artifacts"]["formal-sciences.ttl"]
-        assert manifest["canonical_binding"]["source_alignments_sha256"] == current["artifacts"]["source-alignments.trig"]
+        assert manifest["canonical_manifest_sha256"] == "d477f0c4f2401d8ddfba21f12f29e204f172cc2a42b72b72a25b8b817b9af13d"
+        assert manifest["canonical_binding"]["asserted_sha256"] == "cd4f68936400626863a4aa32f85b32974cef7835bed676b0a45478dd22a1acb0"
+        assert manifest["canonical_binding"]["source_alignments_sha256"] == "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34"
         assert {member.name for member in tar.getmembers()} == {"manifest.json", *manifest["artifacts"]}

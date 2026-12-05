@@ -1,0 +1,88 @@
+{
+  "registry_sha256": "8cb5f728ccf937a80038a9950a4cc2123d3d0fb1d5098d7baf260f84d2b1f70e",
+  "verified_bundled_entries": 12,
+  "source_records": 1717,
+  "status": {
+    "original-verified": 1157,
+    "inventory-only": 516,
+    "hold": 44,
+    "external-unresolved": 0
+  },
+  "registry_status": {
+    "original_preserved": 1078,
+    "metadata_only": 579,
+    "historical_manifest_external": 56,
+    "structured_content_extracted": 3,
+    "metadata_and_rights_verified_content_partial": 1
+  },
+  "original_members_by_batch": {
+    "batch-01": 0,
+    "batch-02": 0,
+    "batch-03": 178,
+    "batch-04": 880,
+    "batch-05": 7
+  },
+  "distinct_w001_original_digests": 1065,
+  "distinct_resolved_original_digests_including_hold": 1177,
+  "duplicate_record_digest_groups": 22,
+  "records_with_digest_aliases": 46,
+  "records_matching_rc6_source_ids_digests_or_direct_urls": 0,
+  "remote_archives": {
+    "Tower-Ontology-Legacy-Sources.zip": {
+      "sha256": "490c248f738b5f671be183814d08539806a86f88cc5107135d9a6f426bf56f8c",
+      "verified_members": 72,
+      "distinct_payloads": 64,
+      "registry_member_matches": 60
+    },
+    "Tower-Previous-Ontology-96430f3.zip": {
+      "sha256": "df6f2406c3ad0eef04a90288e593e627e16488ab7a142c2dc7078206f753bcc1",
+      "verified_members": 371,
+      "distinct_payloads": 346
+    },
+    "Paradis-STEM-Curricula-Originals.zip": {
+      "sha256": "5dd861ca84c8efc57ad345f2e739106f450edc11519e657e5bbe6626f116823a",
+      "verified_members": 189,
+      "distinct_payloads": 160,
+      "pdf_members": 65,
+      "registry_member_matches": 68
+    }
+  },
+  "legacy_comparison": {
+    "0.6.0_inventory_records": 1938,
+    "1.0.0_inventory_records": 1995,
+    "96430f3_inventory_records": 1995,
+    "byte_identical_in_1.0.0_and_96430f3": [
+      "concept-inventory.csv",
+      "ontology-schema.json",
+      "ontology-consolidated.json",
+      "audit/final-id-crosswalk.json",
+      "baseline/native-v2-code/scholarly/source-register.json"
+    ],
+    "proposed_id_correspondences": 10
+  },
+  "digcomp_supplement": {
+    "sha256": "f282a4f76891e1a0f5371cd2f2b13dd0ca3c36ead430980ca4114aa0dec84390",
+    "duplicate_source_ids": [
+      "legacy-ontology-file-f282a4f76891e1a0f537",
+      "legacy-tower-src_379a15bbcfa31ee15f52"
+    ],
+    "verified_competence_statement_ids": [
+      "CS1.1.04",
+      "CS1.2.06",
+      "CS1.3.02",
+      "CS1.3.03",
+      "CS1.3.04",
+      "CS3.4.04",
+      "CS4.1.04",
+      "CS4.2.01"
+    ]
+  },
+  "supplemental_originals": [
+    {
+      "source_id": "legacy-ontology-file-49f7911725537408517d",
+      "name": "acm_ccs2012-1626988337597.xml",
+      "expected_sha256": "49f7911725537408517d00a3a7fef2ab5600777a9e1c1b79d9a0925b868dc045",
+      "status": "original-verified"
+    }
+  ]
+}

@@ -1,0 +1,944 @@
+{
+  "sources": {
+    "rust-variables": {
+      "file": "ch03-01-variables-and-mutability.md",
+      "url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-01-variables-and-mutability.md",
+      "sha256": "f8e3bd09891f35846d61ec183508fcd4e88ef3450da1107cb6749eeddc815f60",
+      "collection": "Rust Book",
+      "license": "Apache-2.0",
+      "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+      "sections": {
+        "variables": "Variables and Mutability",
+        "constants": "Declaring Constants",
+        "shadowing": "Shadowing"
+      }
+    },
+    "rust-types": {
+      "file": "ch03-02-data-types.md",
+      "url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-02-data-types.md",
+      "sha256": "edd88c0a5be94e0b804d01121bab8d70f6732d75bfc988052d855e8b44920a90",
+      "collection": "Rust Book",
+      "license": "Apache-2.0",
+      "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+      "sections": {
+        "types": "Data Types",
+        "integers": "Integer Types",
+        "floats": "Floating-Point Types",
+        "boolean": "The Boolean Type",
+        "character": "The Character Type",
+        "tuple": "The Tuple Type",
+        "array": "The Array Type",
+        "index": "Array Element Access",
+        "bounds": "Invalid Array Element Access"
+      }
+    },
+    "rust-functions": {
+      "file": "ch03-03-how-functions-work.md",
+      "url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-03-how-functions-work.md",
+      "sha256": "e7e7b8a143345a7deaf64163ea8a728526fe6d6af6e42f3a5191cd682ae0f268",
+      "collection": "Rust Book",
+      "license": "Apache-2.0",
+      "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+      "sections": {
+        "functions": "Functions",
+        "parameters": "Parameters",
+        "expressions": "Statements and Expressions",
+        "return": "Functions with Return Values"
+      }
+    },
+    "rust-control": {
+      "file": "ch03-05-control-flow.md",
+      "url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-05-control-flow.md",
+      "sha256": "dcf589530b27653579874f189bf572600a3061712964f525a06844642a2defb6",
+      "collection": "Rust Book",
+      "license": "Apache-2.0",
+      "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+      "sections": {
+        "flow": "Control Flow",
+        "selection": "`if` Expressions",
+        "loops": "Repetition with Loops",
+        "while": "Streamlining Conditional Loops with while",
+        "for": "Looping Through a Collection with `for`"
+      }
+    },
+    "rust-vectors": {
+      "file": "ch08-01-vectors.md",
+      "url": "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch08-01-vectors.md",
+      "sha256": "8ded9a736f59d44aa6dc9c9121b503db8ef1d3e2eae8db5be83c04180e3d618f",
+      "collection": "Rust Book",
+      "license": "Apache-2.0",
+      "attribution": "Steve Klabnik, Carol Nichols, and contributors",
+      "sections": {
+        "vectors": "Storing Lists of Values with Vectors"
+      }
+    },
+    "python-introduction": {
+      "file": "python-introduction.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/introduction.rst",
+      "sha256": "2a2bba97766cd2d161513975b3ba1123978647cebab19ad5d5e1a3e4491bc787",
+      "collection": "Python 3.12 Tutorial",
+      "license": "PSF-2.0",
+      "attribution": "Python Software Foundation",
+      "sections": {
+        "calculator": "Using Python as a Calculator",
+        "numbers": "Numbers",
+        "strings": "Text",
+        "lists": "Lists",
+        "first-steps": "First Steps Towards Programming"
+      }
+    },
+    "python-controlflow": {
+      "file": "python-controlflow.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/controlflow.rst",
+      "sha256": "23844cf6d42e67063c7ef9354a2529da7c0b02266e46d9d3823d5f6c0f1b7809",
+      "collection": "Python 3.12 Tutorial",
+      "license": "PSF-2.0",
+      "attribution": "Python Software Foundation",
+      "sections": {
+        "range": "The :func:`range` Function",
+        "break": ":keyword:`!break` and :keyword:`!continue` Statements, and :keyword:`!else` Clauses on Loops",
+        "functions": "Defining Functions",
+        "pass": ":keyword:`!pass` Statements"
+      }
+    },
+    "python-datastructures": {
+      "file": "python-datastructures.rst",
+      "url": "https://raw.githubusercontent.com/python/cpython/0fb18b02c8ad56299d6a2910be0bab8ad601ef24/Doc/tutorial/datastructures.rst",
+      "sha256": "eddd812992aa24ed1c213b8fb1ab6ff43197352c4b8df6d1586438fd8e1cfa52",
+      "collection": "Python 3.12 Tutorial",
+      "license": "PSF-2.0",
+      "attribution": "Python Software Foundation",
+      "sections": {
+        "lists": "More on Lists",
+        "tuples": "Tuples and Sequences",
+        "dictionaries": "Dictionaries",
+        "sets": "Sets"
+      }
+    },
+    "digcomp-3": {
+      "file": "digcomp-3.pdf",
+      "url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC144121/JRC144121_01.pdf",
+      "sha256": "203896c478b72ebb86446c017be78d313be75b03eb9ca1139d061299dfdec84d",
+      "registry_id": "legacy-tower-src_10d38ac6d3a856bc4070",
+      "collection": "DigComp 3.0",
+      "license": "CC-BY-4.0",
+      "attribution": "J. Cosgrove and R. Cachia, European Commission Joint Research Centre, © European Union 2025, doi:10.2760/0001149",
+      "sections": {
+        "CS1.1.04": {
+          "pdf_page": 31,
+          "label": "CS1.1.04",
+          "anchor": "CS1.1.04"
+        },
+        "CS1.2.06": {
+          "pdf_page": 32,
+          "label": "CS1.2.06",
+          "anchor": "CS1.2.06"
+        },
+        "CS1.3.02": {
+          "pdf_page": 33,
+          "label": "CS1.3.02",
+          "anchor": "CS1.3.02"
+        },
+        "CS1.3.03": {
+          "pdf_page": 33,
+          "label": "CS1.3.03",
+          "anchor": "CS1.3.03"
+        },
+        "CS1.3.04": {
+          "pdf_page": 33,
+          "label": "CS1.3.04",
+          "anchor": "CS1.3.04"
+        },
+        "CS3.4.04": {
+          "pdf_page": 43,
+          "label": "CS3.4.04",
+          "anchor": "CS3.4.04"
+        },
+        "CS4.1.04": {
+          "pdf_page": 44,
+          "label": "CS4.1.04",
+          "anchor": "CS4.1.04"
+        },
+        "CS4.2.01": {
+          "pdf_page": 45,
+          "label": "CS4.2.01",
+          "anchor": "CS4.2.01"
+        }
+      }
+    },
+    "ro-omen-3393-2017-ict": {
+      "file": "ro-omen-3393-2017-ict.pdf",
+      "url": "https://rocnee.eu/index.php/dcee-oriz/curriculum-oriz/programe-scolare-front",
+      "sha256": "aeb3f966dd918a7f0e2abd9bf0bab86a0630467c06f38fa2aee45fcb3cf313fe",
+      "registry_id": "legacy-tower-src_af972654162665c0e1a3",
+      "collection": "Romania Informatics and ICT (OMEN 3393/2017)",
+      "license": "RO-official-text-reference",
+      "attribution": "Ministerul Educației Naționale, Anexa nr. 2 la OMEN 3393 din 28.02.2017",
+      "sections": {
+        "v-variables": {
+          "pdf_page": 6,
+          "label": "Grade V, algorithms",
+          "anchor": "Constante și variabile"
+        },
+        "v-sequence": {
+          "pdf_page": 6,
+          "label": "Grade V, algorithms",
+          "anchor": "Structura secvenţială (liniară)"
+        },
+        "v-selection": {
+          "pdf_page": 6,
+          "label": "Grade V, algorithms",
+          "anchor": "structurilor secvențiale și alternative"
+        },
+        "v-files": {
+          "pdf_page": 6,
+          "label": "Grade V, operating systems",
+          "anchor": "Operații cu fișiere și directoare"
+        },
+        "v-web-search": {
+          "pdf_page": 6,
+          "label": "Grade V, internet",
+          "anchor": "motoare de căutare"
+        },
+        "v-source-evaluation": {
+          "pdf_page": 4,
+          "label": "Grade V, competency 1.3",
+          "anchor": "credibilității"
+        },
+        "vi-loops": {
+          "pdf_page": 9,
+          "label": "Grade VI, algorithms",
+          "anchor": "Structura repetitivă condiționată anterior"
+        },
+        "vi-privacy": {
+          "pdf_page": 9,
+          "label": "Grade VI, internet",
+          "anchor": "Protecția datelor personale"
+        },
+        "vi-device": {
+          "pdf_page": 9,
+          "label": "Grade VI, internet",
+          "anchor": "antivirus"
+        },
+        "vii-sequence": {
+          "pdf_page": 12,
+          "label": "Grade VII, programming language",
+          "anchor": "structurii liniare"
+        },
+        "vii-selection": {
+          "pdf_page": 12,
+          "label": "Grade VII, programming language",
+          "anchor": "structurii alternative"
+        },
+        "vii-iteration": {
+          "pdf_page": 12,
+          "label": "Grade VII, programming language",
+          "anchor": "structurilor repetitive"
+        },
+        "viii-spreadsheet": {
+          "pdf_page": 14,
+          "label": "Grade VIII, spreadsheets",
+          "anchor": "Calcul tabelar"
+        }
+      }
+    }
+  },
+  "concepts": [
+    {
+      "id": "program-variable",
+      "en": "Program variable",
+      "ro": "Variabilă de program",
+      "broader": "programming-languages",
+      "definition": "A program name associated with a value or storage location within a scope.",
+      "alt_en": "Variable (programming)"
+    },
+    {
+      "id": "program-constant",
+      "en": "Program constant",
+      "ro": "Constantă de program",
+      "broader": "programming-languages",
+      "definition": "A named value whose binding cannot change during its use in a program."
+    },
+    {
+      "id": "program-assignment",
+      "en": "Assignment (programming)",
+      "ro": "Atribuire",
+      "broader": "programming-languages",
+      "definition": "An operation that stores a value in a program target such as a variable or array element."
+    },
+    {
+      "id": "variable-shadowing",
+      "en": "Variable shadowing",
+      "ro": "Mascarea variabilelor",
+      "broader": "programming-languages",
+      "definition": "A declaration that hides an earlier binding with the same name within a region of a program."
+    },
+    {
+      "id": "programming-data-type",
+      "en": "Data type",
+      "ro": "Tip de date",
+      "broader": "programming-languages",
+      "definition": "A category of values that determines which operations apply to values of that category."
+    },
+    {
+      "id": "programming-integer-type",
+      "en": "Integer type",
+      "ro": "Tip întreg",
+      "broader": "programming-data-type",
+      "definition": "A data type whose values represent whole numbers."
+    },
+    {
+      "id": "programming-floating-point-type",
+      "en": "Floating-point type",
+      "ro": "Tip în virgulă mobilă",
+      "broader": "programming-data-type",
+      "definition": "A data type that represents numbers with a significand and exponent at finite precision."
+    },
+    {
+      "id": "programming-boolean-type",
+      "en": "Boolean type",
+      "ro": "Tip boolean",
+      "broader": "programming-data-type",
+      "definition": "A data type with the two logical values true and false."
+    },
+    {
+      "id": "programming-character-type",
+      "en": "Character type",
+      "ro": "Tip caracter",
+      "broader": "programming-data-type",
+      "definition": "A data type whose values represent individual characters or units of character encoding, as defined by a language."
+    },
+    {
+      "id": "programming-string",
+      "en": "String (programming)",
+      "ro": "Șir de caractere",
+      "broader": "data-structures",
+      "definition": "A finite ordered collection of text units used to represent text in a program.",
+      "alt_en": "Text string"
+    },
+    {
+      "id": "programming-statement",
+      "en": "Statement (programming)",
+      "ro": "Instrucțiune",
+      "broader": "programming-languages",
+      "definition": "A syntactic unit that directs an action during program execution."
+    },
+    {
+      "id": "programming-expression",
+      "en": "Expression (programming)",
+      "ro": "Expresie de program",
+      "broader": "programming-languages",
+      "definition": "A combination of program constructs that can be evaluated to produce a value."
+    },
+    {
+      "id": "program-control-flow",
+      "en": "Program control flow",
+      "ro": "Fluxul de control al programului",
+      "broader": "programming-languages",
+      "definition": "The order in which control passes through the instructions or expressions of a running program."
+    },
+    {
+      "id": "control-flow-sequence",
+      "en": "Sequence (control flow)",
+      "ro": "Structură secvențială",
+      "broader": "program-control-flow",
+      "definition": "Execution of a series of actions in their specified order.",
+      "alt_en": "Sequential execution"
+    },
+    {
+      "id": "control-flow-selection",
+      "en": "Selection (control flow)",
+      "ro": "Structură alternativă",
+      "broader": "program-control-flow",
+      "definition": "A choice of which program path to execute based on a condition or computed value.",
+      "alt_en": "Conditional branching"
+    },
+    {
+      "id": "control-flow-iteration",
+      "en": "Iteration (control flow)",
+      "ro": "Structură repetitivă",
+      "broader": "program-control-flow",
+      "definition": "Repeated execution of a block of instructions according to a loop rule.",
+      "alt_en": "Loop (programming)"
+    },
+    {
+      "id": "while-loop",
+      "en": "While loop",
+      "ro": "Buclă cu test inițial",
+      "broader": "control-flow-iteration",
+      "definition": "A loop that tests its continuation condition before each execution of the body."
+    },
+    {
+      "id": "collection-traversal-loop",
+      "en": "Collection traversal loop",
+      "ro": "Buclă de parcurgere a unei colecții",
+      "broader": "control-flow-iteration",
+      "definition": "A loop that performs an action for successive elements of a collection."
+    },
+    {
+      "id": "programming-function",
+      "en": "Function (programming)",
+      "ro": "Funcție de program",
+      "broader": "programming-languages",
+      "definition": "A callable program unit that can accept arguments and optionally return a value."
+    },
+    {
+      "id": "programming-parameter",
+      "en": "Parameter (programming)",
+      "ro": "Parametru formal",
+      "broader": "programming-languages",
+      "definition": "A name declared by a function to receive an argument supplied by a caller."
+    },
+    {
+      "id": "programming-argument",
+      "en": "Argument (programming)",
+      "ro": "Argument",
+      "broader": "programming-languages",
+      "definition": "A value supplied by a caller to a function invocation.",
+      "alt_en": "Actual parameter"
+    },
+    {
+      "id": "function-return-value",
+      "en": "Return value",
+      "ro": "Valoare returnată",
+      "broader": "programming-languages",
+      "definition": "A value delivered to the caller when a function completes."
+    },
+    {
+      "id": "array-data-structure",
+      "en": "Array (data structure)",
+      "ro": "Tablou (structură de date)",
+      "broader": "data-structures",
+      "definition": "An ordered collection whose elements are addressed by integer positions along one or more dimensions.",
+      "alt_en": "Array"
+    },
+    {
+      "id": "array-index",
+      "en": "Array index",
+      "ro": "Indice de tablou",
+      "broader": "programming-languages",
+      "definition": "An integer coordinate that specifies an element position along an array dimension."
+    },
+    {
+      "id": "array-bounds-check",
+      "en": "Array bounds check",
+      "ro": "Verificarea limitelor unui tablou",
+      "broader": "programming-languages",
+      "definition": "A test of whether an index lies within the valid positions of an array dimension."
+    },
+    {
+      "id": "programming-list",
+      "en": "List (data structure)",
+      "ro": "Listă (structură de date)",
+      "broader": "data-structures",
+      "definition": "An ordered collection that may contain repeated elements."
+    },
+    {
+      "id": "programming-tuple",
+      "en": "Tuple (data structure)",
+      "ro": "Tuplu (structură de date)",
+      "broader": "data-structures",
+      "definition": "An ordered grouping with a specified number of components, which may have different types."
+    },
+    {
+      "id": "dynamic-array",
+      "en": "Dynamic array",
+      "ro": "Tablou dinamic",
+      "broader": "array-data-structure",
+      "definition": "An array-backed collection that can change its length as elements are added or removed."
+    },
+    {
+      "id": "binary-numeral",
+      "en": "Binary number representation",
+      "ro": "Reprezentarea numerelor în baza doi",
+      "broader": "computer-architecture",
+      "definition": "Positional representation of numbers in base two using the digits zero and one.",
+      "alt_en": "Binary numeral"
+    },
+    {
+      "id": "loop-break",
+      "en": "Loop break",
+      "ro": "Ieșire din buclă",
+      "broader": "program-control-flow",
+      "definition": "A transfer of control that exits an enclosing loop before its ordinary termination."
+    },
+    {
+      "id": "loop-continue",
+      "en": "Loop continue",
+      "ro": "Trecere la următoarea iterație",
+      "broader": "program-control-flow",
+      "definition": "A transfer of control that skips the remaining instructions of the current iteration and proceeds with the loop rule."
+    },
+    {
+      "id": "digital-information-search",
+      "en": "Digital information search",
+      "ro": "Căutarea informațiilor digitale",
+      "broader": "computer-science",
+      "definition": "Finding digital information by selecting and refining queries in a search tool."
+    },
+    {
+      "id": "digital-source-evaluation",
+      "en": "Digital source evaluation",
+      "ro": "Evaluarea surselor digitale",
+      "broader": "computer-science",
+      "definition": "Assessing the credibility and relevance of digital sources for a specific purpose."
+    },
+    {
+      "id": "digital-file-management",
+      "en": "Digital file management",
+      "ro": "Gestionarea fișierelor digitale",
+      "broader": "operating-systems",
+      "definition": "Organizing, locating, copying, moving and removing digital files and folders."
+    },
+    {
+      "id": "data-backup",
+      "en": "Data backup",
+      "ro": "Copie de siguranță a datelor",
+      "broader": "computer-science",
+      "definition": "A copy kept separately so data can be recovered after loss or damage."
+    },
+    {
+      "id": "spreadsheet",
+      "en": "Spreadsheet",
+      "ro": "Foaie de calcul",
+      "broader": "computer-science",
+      "definition": "An electronic grid in which cells store values or formulas and data can be organized or calculated."
+    },
+    {
+      "id": "digital-device-protection",
+      "en": "Digital device protection",
+      "ro": "Protecția dispozitivelor digitale",
+      "broader": "computer-science",
+      "definition": "Measures that reduce unauthorized access to a device or damage to its contents."
+    },
+    {
+      "id": "personal-data-privacy",
+      "en": "Personal data privacy",
+      "ro": "Confidențialitatea datelor cu caracter personal",
+      "broader": "computer-science",
+      "definition": "Control over how information relating to an identifiable person is collected, used or disclosed."
+    }
+  ],
+  "mappings": [
+    {
+      "concept": "program-variable",
+      "source": "rust-variables",
+      "section": "variables",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "program-constant",
+      "source": "rust-variables",
+      "section": "constants",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "program-assignment",
+      "source": "rust-variables",
+      "section": "variables",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "variable-shadowing",
+      "source": "rust-variables",
+      "section": "shadowing",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-data-type",
+      "source": "rust-types",
+      "section": "types",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-integer-type",
+      "source": "rust-types",
+      "section": "integers",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-floating-point-type",
+      "source": "rust-types",
+      "section": "floats",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-boolean-type",
+      "source": "rust-types",
+      "section": "boolean",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-character-type",
+      "source": "rust-types",
+      "section": "character",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-string",
+      "source": "python-introduction",
+      "section": "strings",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-statement",
+      "source": "rust-functions",
+      "section": "expressions",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-expression",
+      "source": "rust-functions",
+      "section": "expressions",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "program-control-flow",
+      "source": "rust-control",
+      "section": "flow",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "control-flow-sequence",
+      "source": "python-introduction",
+      "section": "first-steps",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "control-flow-selection",
+      "source": "rust-control",
+      "section": "selection",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "control-flow-iteration",
+      "source": "rust-control",
+      "section": "loops",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "while-loop",
+      "source": "rust-control",
+      "section": "while",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "collection-traversal-loop",
+      "source": "rust-control",
+      "section": "for",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-function",
+      "source": "rust-functions",
+      "section": "functions",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-parameter",
+      "source": "rust-functions",
+      "section": "parameters",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-argument",
+      "source": "rust-functions",
+      "section": "parameters",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "function-return-value",
+      "source": "rust-functions",
+      "section": "return",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "array-data-structure",
+      "source": "rust-types",
+      "section": "array",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "array-index",
+      "source": "rust-types",
+      "section": "index",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "array-bounds-check",
+      "source": "rust-types",
+      "section": "bounds",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-list",
+      "source": "python-datastructures",
+      "section": "lists",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-tuple",
+      "source": "rust-types",
+      "section": "tuple",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "dynamic-array",
+      "source": "rust-vectors",
+      "section": "vectors",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "binary-numeral",
+      "source": "rust-types",
+      "section": "integers",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "loop-break",
+      "source": "python-controlflow",
+      "section": "break",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "loop-continue",
+      "source": "python-controlflow",
+      "section": "break",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "opencs-c10557",
+      "source": "rust-types",
+      "section": "integers",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "opencs-c8022",
+      "source": "python-datastructures",
+      "section": "dictionaries",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "program-assignment",
+      "source": "python-introduction",
+      "section": "numbers",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-function",
+      "source": "python-controlflow",
+      "section": "functions",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-tuple",
+      "source": "python-datastructures",
+      "section": "tuples",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "programming-list",
+      "source": "python-introduction",
+      "section": "lists",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "array-index",
+      "source": "rust-types",
+      "section": "bounds",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "control-flow-iteration",
+      "source": "rust-vectors",
+      "section": "vectors",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "digital-information-search",
+      "source": "digcomp-3",
+      "section": "CS1.1.04",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "digital-information-search",
+      "source": "digcomp-3",
+      "section": "CS1.1.04",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "digital-source-evaluation",
+      "source": "digcomp-3",
+      "section": "CS1.2.06",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "digital-source-evaluation",
+      "source": "digcomp-3",
+      "section": "CS1.2.06",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "digital-file-management",
+      "source": "digcomp-3",
+      "section": "CS1.3.03",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "digital-file-management",
+      "source": "digcomp-3",
+      "section": "CS1.3.03",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "data-backup",
+      "source": "digcomp-3",
+      "section": "CS1.3.02",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "data-backup",
+      "source": "digcomp-3",
+      "section": "CS1.3.02",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "spreadsheet",
+      "source": "digcomp-3",
+      "section": "CS1.3.04",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "spreadsheet",
+      "source": "digcomp-3",
+      "section": "CS1.3.04",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "digital-device-protection",
+      "source": "digcomp-3",
+      "section": "CS4.1.04",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "digital-device-protection",
+      "source": "digcomp-3",
+      "section": "CS4.1.04",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "personal-data-privacy",
+      "source": "digcomp-3",
+      "section": "CS4.2.01",
+      "relationship": "concept-evidence"
+    },
+    {
+      "concept": "personal-data-privacy",
+      "source": "digcomp-3",
+      "section": "CS4.2.01",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "control-flow-sequence",
+      "source": "digcomp-3",
+      "section": "CS3.4.04",
+      "relationship": "competency-coverage"
+    },
+    {
+      "concept": "program-variable",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-variables",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "program-constant",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-variables",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "control-flow-sequence",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-sequence",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "control-flow-selection",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-selection",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "digital-file-management",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-files",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "operating-systems",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-files",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "digital-information-search",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-web-search",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "digital-source-evaluation",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "v-source-evaluation",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "control-flow-iteration",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "vi-loops",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "while-loop",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "vi-loops",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "personal-data-privacy",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "vi-privacy",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "digital-device-protection",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "vi-device",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "control-flow-sequence",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "vii-sequence",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "control-flow-selection",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "vii-selection",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "control-flow-iteration",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "vii-iteration",
+      "relationship": "curriculum-placement"
+    },
+    {
+      "concept": "spreadsheet",
+      "source": "ro-omen-3393-2017-ict",
+      "section": "viii-spreadsheet",
+      "relationship": "curriculum-placement"
+    }
+  ]
+}

@@ -45,3 +45,22 @@ remain recorded in the source audit repository. The exclusion ledger in the
 manifest identifies the exact withheld publication channels and reason for
 each source. Exclusion is not a rights clearance or a claim that the material
 was independently approved.
+
+## Pre-university foundations
+
+The foundations module uses contributor-authored definitions and translations
+with bibliographic citations to The Rust Programming Language by Steve
+Klabnik, Carol Nichols, and contributors (Apache-2.0 option), and The Python
+Tutorial by the Python Software Foundation (PSF-2.0). Their original
+documents and examples are retained separately from the release.
+
+Credit J. Cosgrove and R. Cachia, *DigComp 3.0: European Digital Competence
+Framework*, European Commission Joint Research Centre, © European Union
+2025, JRC144121, DOI 10.2760/0001149. The selected identifiers and Curricula
+topic correspondences are an editorial adaptation. The report's EU-owned
+material is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Romanian placement citations identify Annex 2 to Ministerial Order 3393
+of 28 February 2017, issued by the Romanian Ministry of National Education.
+The public mapping records only topics, grade, and locators from the official
+administrative text. The PDF remains private.

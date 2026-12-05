@@ -5,6 +5,7 @@ from collections import defaultdict
 from rdflib.namespace import DCTERMS
 
 from pipeline.common import BASE, ROOT, checksum, read
+from pipeline.curate.preuniversity import LEDGER as FOUNDATIONS_LEDGER
 from pipeline.curate.cs_evidence import file_url, review_inputs
 from pipeline.publication_scope import (EXCLUDED_FORMAL_PROPERTY_SOURCES,
                                         EXCLUDED_PASSAGE_CORPORA,
@@ -127,6 +128,18 @@ def inventory(sources, provenance):
             "revision": corpus["revision"], "source_sha256": corpus["files"][corpus["license_path"]],
             "channels": channels, "disposition": "unresolved" if key in {"opendsa", "openstax-conditional", "d2l-gradient"} else "verified", "basis": basis,
             "reviewed_passages": sum(row["corpus"] == key for row in passages),
+        }
+    foundations = read(FOUNDATIONS_LEDGER)
+    for source_id, entry in foundations["sources"].items():
+        channels = ["citations", "source-identifiers"]
+        basis = "Pinned bibliographic evidence supporting independently authored topics and mappings."
+        if entry["license"] == "RO-official-text-reference":
+            basis = "Bibliographic topic placement in an official administrative text. Romanian Law 8/1996, Art. 9(b)."
+        check_public_use(source_id, entry["license"], channels, basis)
+        result["curriculum:" + source_id] = {
+            "terms": entry["license"], "attribution": entry["attribution"],
+            "notice_or_source": entry["url"], "source_sha256": entry["sha256"],
+            "channels": channels, "disposition": "verified", "basis": basis,
         }
     return {
         "project": {"software": "MIT", "authored_rdf_and_editorial_mappings": "CC-BY-4.0",
