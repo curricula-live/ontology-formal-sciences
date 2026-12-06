@@ -1,0 +1,12 @@
+PREFIX graph: <https://curricula.live/id/formal-sciences/graph/>
+PREFIX v: <https://curricula.live/id/formal-sciences/vocab/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?concept ?entry ?title ?rule ?premise WHERE {
+  GRAPH graph:provenance {
+    ?concept v:hasScientificCharacterisation ?entry .
+    ?entry dct:title ?title ; prov:wasGeneratedBy ?rule ; prov:wasDerivedFrom ?premise .
+    FILTER(STRSTARTS(STR(?entry), "https://curricula.live/id/formal-sciences/article/pass5/"))
+  }
+}
+ORDER BY ?entry ?premise

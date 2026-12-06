@@ -1,0 +1,228 @@
+{
+  "baseline_manifest_sha256": "12dfff5846491d7b3c1a6eca44446fc55d2461445ef38e3760b75b9b04f30fcb",
+  "by_module": {
+    "ai": {
+      "deferred": 3,
+      "enriched": 4,
+      "migrated": 36,
+      "represented": 13,
+      "retained-private": 80
+    },
+    "algorithms": {
+      "enriched": 7,
+      "migrated": 35,
+      "represented": 13,
+      "retained-private": 6
+    },
+    "core": {
+      "deferred": 4,
+      "enriched": 1,
+      "migrated": 10,
+      "represented": 5,
+      "retained-private": 21
+    },
+    "coverage-repairs": {
+      "deferred": 1,
+      "merged-historical": 3,
+      "migrated": 9,
+      "represented": 2,
+      "retained-private": 91
+    },
+    "databases": {
+      "enriched": 7,
+      "migrated": 66,
+      "represented": 1,
+      "retained-private": 3
+    },
+    "engineering": {
+      "deferred": 1,
+      "enriched": 5,
+      "migrated": 39,
+      "represented": 3,
+      "retained-private": 14
+    },
+    "extended": {
+      "deferred": 3,
+      "enriched": 4,
+      "merged-historical": 1,
+      "migrated": 36,
+      "represented": 17,
+      "retained-private": 71
+    },
+    "files": {
+      "migrated": 35,
+      "retained-private": 9
+    },
+    "formal-extensions": {
+      "migrated": 9,
+      "retained-private": 3
+    },
+    "foundations": {
+      "deferred": 2,
+      "migrated": 17,
+      "represented": 11,
+      "retained-private": 27
+    },
+    "hardware": {
+      "deferred": 1,
+      "enriched": 1,
+      "migrated": 76,
+      "retained-private": 52
+    },
+    "ict": {
+      "migrated": 29,
+      "represented": 1,
+      "retained-private": 98
+    },
+    "media": {
+      "deferred": 1,
+      "migrated": 23,
+      "retained-private": 33
+    },
+    "networks": {
+      "deferred": 1,
+      "enriched": 8,
+      "merged-historical": 2,
+      "migrated": 66,
+      "represented": 2,
+      "retained-private": 69
+    },
+    "programming": {
+      "deferred": 2,
+      "enriched": 6,
+      "migrated": 73,
+      "represented": 19,
+      "retained-private": 14
+    },
+    "representation": {
+      "deferred": 1,
+      "enriched": 1,
+      "merged-historical": 1,
+      "migrated": 70,
+      "represented": 5,
+      "retained-private": 83
+    },
+    "security": {
+      "deferred": 2,
+      "enriched": 2,
+      "migrated": 37,
+      "represented": 4,
+      "retained-private": 70
+    },
+    "semantic-core": {
+      "enriched": 2,
+      "migrated": 12,
+      "represented": 2,
+      "retained-private": 2
+    },
+    "semantic-roles": {
+      "enriched": 1,
+      "migrated": 19,
+      "represented": 2,
+      "retained-private": 69
+    },
+    "society": {
+      "deferred": 1,
+      "migrated": 3,
+      "retained-private": 52
+    },
+    "structures": {
+      "enriched": 6,
+      "migrated": 78,
+      "represented": 21,
+      "retained-private": 2
+    },
+    "systems": {
+      "enriched": 4,
+      "migrated": 41,
+      "represented": 2,
+      "retained-private": 38
+    },
+    "tcp-structure": {
+      "migrated": 20
+    },
+    "web": {
+      "migrated": 19,
+      "retained-private": 20
+    }
+  },
+  "decisions": {
+    "deferred": 23,
+    "enriched": 59,
+    "merged-historical": 7,
+    "migrated": 858,
+    "represented": 123,
+    "retained-private": 927
+  },
+  "formal_records": {
+    "algorithms": {
+      "pending-identity": 29,
+      "pending-scientific-validation": 36,
+      "reexpressed": 9,
+      "reexpressed-pass5": 10,
+      "withheld-audit-defect": 1
+    },
+    "classDefinitions": {
+      "pending-identity": 727,
+      "pending-scientific-validation": 689,
+      "reexpressed": 5,
+      "reexpressed-pass5": 11,
+      "withheld-audit-defect": 1
+    },
+    "formalDefinitions": {
+      "pending-identity": 366,
+      "pending-scientific-validation": 477,
+      "reexpressed": 17,
+      "reexpressed-pass5": 31,
+      "withheld-audit-defect": 1
+    },
+    "semanticModels": {
+      "editorial-association-only": 512,
+      "pending-identity": 162,
+      "pending-scientific-validation": 326,
+      "recovered-from-versioned-source": 20
+    }
+  },
+  "formal_records_reexpressed": 52,
+  "legacy_input_sha256": "4e6ff79570b68de6a6d1d1d4136dcb413e26b999af05fa0ea19cb329ab50df58",
+  "legacy_records_processed": 1997,
+  "protected_relations_held": 14,
+  "remaining_by_reason": {
+    "concept-scope": 3,
+    "identity-scope-conflict": 9,
+    "insufficient-evidence": 2,
+    "modelling-defect": 4,
+    "research-ai": 80,
+    "research-algorithms": 6,
+    "research-application-layer": 1,
+    "research-core": 21,
+    "research-coverage-repairs": 91,
+    "research-databases": 3,
+    "research-defensive-scope": 1,
+    "research-engineering": 14,
+    "research-extended": 71,
+    "research-files": 9,
+    "research-formal-extensions": 3,
+    "research-foundations": 27,
+    "research-hardware": 52,
+    "research-ict": 98,
+    "research-language-standard": 2,
+    "research-media": 33,
+    "research-networks": 69,
+    "research-pedagogical-layer": 1,
+    "research-programming": 14,
+    "research-representation": 83,
+    "research-security": 70,
+    "research-semantic-core": 2,
+    "research-semantic-roles": 69,
+    "research-society": 52,
+    "research-structures": 2,
+    "research-systems": 38,
+    "research-web": 20
+  },
+  "resolved_from_previous_reason": {
+    "identity-ambiguous": 88,
+    "modelling-defect": 1,
+    "unprocessed-capacity": 319
+  }
+}

@@ -5,6 +5,7 @@ PREFIX prov: <http://www.w3.org/ns/prov#>
 SELECT ?concept ?entry ?title ?kind ?source ?rule (COUNT(?premise) AS ?premises) WHERE {
   GRAPH graph:provenance {
     ?concept v:hasScientificCharacterisation ?entry .
+    FILTER(STRSTARTS(STR(?entry), "https://curricula.live/id/formal-sciences/article/pass4/"))
     ?entry dct:title ?title ; dct:type ?kind ; dct:source ?source .
     OPTIONAL { ?entry prov:wasGeneratedBy ?rule ; prov:wasDerivedFrom ?premise }
   }

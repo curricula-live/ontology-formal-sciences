@@ -1,0 +1,52 @@
+# anchor: operating-systems
+# source: https://pages.cs.wisc.edu/~remzi/OSTEP/
+mem-fragmentation-internal|-|Internal fragmentation|Fragmentare internă a memoriei|Unused storage inside an allocated region caused by differences between request sizes and allocation units.|canDescribe>os-allocate
+mem-fragmentation-external|-|External fragmentation|Fragmentare externă a memoriei|Free storage split into noncontiguous regions, which can prevent a larger contiguous allocation even when total free space would suffice.|canDescribe>os-allocate
+mem-locality-temporal|-|Temporal locality of reference|Localitate temporală a referințelor|A tendency for recently accessed locations to be accessed again within a short time.|canDescribe>cache-memory
+mem-locality-spatial|-|Spatial locality of reference|Localitate spațială a referințelor|A tendency for locations near a recently accessed address to be accessed soon.|canDescribe>cache-memory
+mem-garbage-collection|-|Garbage collection|Colectarea memoriei neutilizate|Automatic reclamation of allocated storage whose referring objects are no longer reachable under the runtime's reachability rules.|supportsOperation>os-deallocate
+disk-rotational-delay|-|Rotational delay of a disk|Întârzierea de rotație a discului|The time spent waiting for a rotating disk to bring the requested sector under the active head.|
+disk-seek-time|-|Disk seek time|Timpul de poziționare a discului|The time for a disk drive to position its access head over a requested track.|
+# anchor: data-structures
+# source: https://xlinux.nist.gov/dads/
+algo-kd-tree|-|k-d tree|Arbore k-d|A binary search structure that partitions multidimensional points by coordinate comparisons, with a split dimension selected at each internal node.|uses>cartesian-coordinate-pair
+algo-quadratic-probing|-|Quadratic probing|Sondare pătratică|An open-addressing scheme in which probe positions are computed from the initial position using a quadratic function of the probe count.|specializes>hash-open-addressing
+algo-sparse-matrix|-|Sparse matrix|Matrice rară|A matrix for which relatively few entries are nonzero under the intended representation or computational model.|
+algo-exact-match-query|-|Exact-match query|Interogare de potrivire exactă|A data lookup asking for records with keys equal to a specified search key under a chosen equality relation.|uses>algo-comparison-key
+# anchor: programming-languages
+# source: https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html
+program-early-loop-exit|-|Early loop exit|Ieșire anticipată din buclă|Termination of the active loop from within its body before the governing loop condition or iterable would normally end it.|canTarget>control-flow-iteration
+program-continue-statement|-|Continue statement|Instrucțiune continue|A control statement ending the current loop iteration and proceeding according to the loop’s next-iteration rules.|canTarget>control-flow-iteration
+program-source-code|-|Source code|Cod sursă|A program written in an input language intended for human authoring and for compilation or interpretation.|hasConstituentType>os-token
+# anchor: mathematics
+# source: https://openstax.org/books/prealgebra-2e
+math-scientific-notation|-|Decimal scientific notation|Notație științifică zecimală|Representation of a nonzero real value as a signed coefficient with magnitude at least one and less than ten multiplied by an integer power of ten.|uses>math-exponentiation
+math-surface-area|-|Surface area of a solid|Aria suprafeței unui corp|The measure of the boundary surface of a three-dimensional object, expressed in square units.|
+math-rigid-transformation|-|Rigid transformation|Transformare rigidă|A transformation preserving distances between all points in its geometric domain.|uses>math-euclidean-distance
+math-scale-drawing|-|Scale drawing|Desen la scară|A representation whose corresponding lengths are related to the object by a fixed scale factor.|uses>math-scale-factor
+math-collinear-points|-|Collinearity|Coliniaritate|The relation holding among points contained in a single straight line.|
+math-number-line|-|Real number line|Dreapta numerelor reale|A line with an origin, direction and unit identifying its points with real numbers in their natural order.|represents>number-reals
+# anchor: statistics
+# source: https://openstax.org/books/introductory-statistics-2e
+stat-dot-plot|-|Univariate dot plot|Diagramă univariată cu puncte|A display placing a dot for each observed value on a number line or scale, commonly stacking dots for repeated values.|uses>math-number-line
+# anchor: machine-learning
+# source: https://developers.google.com/machine-learning/glossary
+ml-data-science|Data science|Data science|Știința datelor|Study and practice using computational and statistical methods to prepare, analyze, and interpret data under a defined problem.|
+ml-dataset|Dataset|Dataset|Set de date|A deliberately organized collection of observations or examples with documented variables and scope.|
+ml-data-collection|Data collection|Data collection|Colectarea datelor|Obtaining observations or records under a defined measurement, selection or acquisition procedure.|canProduce>ml-dataset
+ml-data-analysis|Data analysis|Data analysis|Analiza datelor|Applying methods to describe, compare, model or draw inferences from data under a specified task.|hasOperandType>ml-dataset
+ml-data-visualization|Data visualisation|Data visualization|Vizualizarea datelor|Representing data visually under an encoding chosen to communicate patterns, values or uncertainty.|hasOperandType>ml-dataset
+ml-loss-function|Loss function|Loss function|Funcție de pierdere|A function assigning a scalar cost to a prediction or decision under a target value and stated modelling objective.|canTarget>ml-regression-task
+ml-training-epoch|-|Training epoch|Epocă de antrenare|A complete traversal of the examples in a specified training set under a model’s training schedule.|uses>training-dataset
+ml-batch-training|-|Training mini-batch|Mini-lot de antrenare|A subset of training examples processed together to calculate a learning update under a specified schedule.|uses>training-dataset
+ml-backpropagation|Backpropagation|Backpropagation|Retropropagare|An algorithm applying the derivative chain rule backward through a differentiable computational graph to obtain derivatives of an output.|uses>ml-chain-rule
+ml-chain-rule|Chain rule|Chain rule for derivatives|Regula lanțului pentru derivate|The derivative rule for a composition obtained by combining the derivatives of the outer and inner functions at the applicable points.|
+ml-decision-leaf|Decision leaf|Decision-tree leaf|Frunză a arborelui de decizie|A terminal decision-tree node that specifies a prediction or other outcome for an input reaching it.|specializes>tree-leaf
+ml-decision-node|Decision node|Decision-tree split node|Nod de ramificare în arborele de decizie|An internal decision-tree node that selects a branch according to a condition on an input.|canTarget>ml-decision-tree-model
+ml-decision-tree-model|Decision tree model|Decision tree model|Model de arbore de decizie|A prediction model represented by a rooted tree of input tests and terminal outcomes.|hasConstituentType>ml-decision-leaf+represents>rooted-tree
+ml-decision-tree-inference|Decision tree inference|Decision-tree prediction|Predicție cu arbore de decizie|Predicting by evaluating split tests from a tree's root toward a terminal node.|hasOperandType>ml-decision-tree-model
+ml-nearest-neighbours|-|k-nearest neighbors prediction|Predicție cu cei k vecini cei mai apropiați|A method using the labeled examples nearest to a query according to a specified distance or similarity measure.|
+ml-neural-network|Neural network|Artificial neural network model|Model de rețea neuronală artificială|A parameterized computational model formed from connected units transforming inputs to outputs.|hasConstituentType>ml-artificial-neuron
+ml-validation-cross|-|Cross-validation|Validare încrucișată|Repeated evaluation using different held-out portions of a dataset under a documented split and aggregation procedure.|uses>ml-dataset-partition
+ml-computer-vision|Computer vision|Computer vision|Viziune artificială|A field developing methods that extract information from visual inputs such as images or video.|canTarget>bitmap-image
+ml-overfitting-control|-|Early stopping for model training|Oprire timpurie a antrenării|Termination of training when a monitored criterion ceases to improve under a declared rule.|handlesCondition>ml-model-overfitting

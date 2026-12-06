@@ -1,0 +1,40 @@
+# anchor: computer-networks
+# source: https://www.rfc-editor.org/rfc/rfc1122
+net-protocol-ip|IP|Internet Protocol family|Familia protocoalelor Internet IP|The internetwork packet-delivery protocols defining addressing and forwarding for IPv4 and IPv6.|uses>network-routing-layer
+net-ipv4|IPv4|Internet Protocol version 4|Protocol Internet versiunea 4|The IP version using 32-bit addresses and the IPv4 datagram format.|specializes>net-protocol-ip+uses>net-ipv4-address
+net-ipv6|IPv6|Internet Protocol version 6|Protocol Internet versiunea 6|The IP version using 128-bit addresses and the IPv6 base header and extension model.|specializes>net-protocol-ip+uses>net-ipv6-address
+net-ipv4-address|IPv4 address|IPv4 address|Adresă IPv4|A 32-bit address interpreted under IPv4 addressing and routing rules.|specializes>ip-address
+net-ipv6-address|IPv6 address|IPv6 address|Adresă IPv6|A 128-bit address interpreted under IPv6 addressing and routing conventions.|specializes>ip-address
+net-ipv4-broadcast|IPv4 broadcast address|IPv4 broadcast address|Adresă de difuzare IPv4|An IPv4 destination with broadcast semantics, determined by the network scope and address rules.|specializes>net-ipv4-address
+net-subnet-mask|Subnet mask|IPv4 subnet mask|Mască de subrețea IPv4|A 32-bit mask distinguishing an IPv4 network prefix from the remaining host-address positions.|represents>network-prefix
+net-udp|UDP|User Datagram Protocol|Protocolul datagramelor utilizator|A transport protocol supplying datagram communication with port identifiers and without stream or retransmission guarantees.|specializes>network-communication-protocol+uses>network-transport-layer
+net-port-number|Port number|Transport port number|Număr de port la transport|A protocol number used to distinguish communication endpoints on a host in transports such as TCP and UDP.|canDescribe>net-udp
+net-automatic-repeat|Automatic repeat request|Automatic repeat request|Cerere automată de retransmisie|A family of link or transport mechanisms using feedback or timeout to retry data delivery after an error or missing acknowledgement.|uses>network-retransmission+uses>network-acknowledgment
+net-service-https|HTTPS|HTTPS|HTTPS|HTTP communication over an authenticated encrypted transport under the HTTPS URI scheme.|uses>http-protocol
+net-tls|TLS|Transport Layer Security protocol|Protocolul de securitate la nivel de transport|A protocol establishing protected communication with authentication and integrity under the selected version and security configuration.|uses>authentication
+net-enterprise-lan|Local area network|Local area network|Rețea locală|A network serving devices within a limited location or local administrative area.|
+net-enterprise-wan|Wide area network|Wide area network|Rețea de arie largă|A network interconnecting endpoints or local networks across geographically separated sites.|
+net-wireless-lan|-|Wireless local area network|Rețea locală fără fir|A local area network using wireless links for network access.|specializes>net-enterprise-lan
+net-copper-cable|Copper cable|Copper network cable|Cablu de rețea din cupru|A transmission medium carrying electrical signals on copper conductors.|
+net-fibre-cable|Fibre-optic cable|Fiber-optic communications cable|Cablu de comunicație cu fibră optică|A guided transmission medium carrying optical signals along fibers.|
+net-internet|Internet|Internet|Internet|The global system of interconnected networks using the Internet Protocol family for communication.|uses>net-protocol-ip
+net-intranet|-|Intranet|Intranet|A restricted organizational network using Internet protocols and services for authorized participants.|uses>net-protocol-ip
+net-ethernet|Ethernet protocol|Ethernet|Ethernet|A family of link-layer technologies for transferring frames under IEEE 802.3 specifications.|uses>network-frame+uses>network-link-layer
+# source: https://csrc.nist.gov/pubs/sp/800/145/final
+net-cloud|Cloud computing|Cloud computing|Calcul în cloud|An on-demand service model providing access to a shared pool of configurable computing resources.|
+net-cloud-model|Cloud service model|Cloud service model|Model de servicii cloud|A division of responsibilities between a cloud provider and users governing which computational resources or capabilities are supplied.|canDescribe>net-cloud
+net-cloud-deployment|Cloud deployment model|Cloud deployment model|Model de implementare cloud|A classification of a cloud environment based on its ownership, access population and deployment arrangements.|canDescribe>net-cloud
+net-service-iaas|Infrastructure as a service|Infrastructure as a service|Infrastructură ca serviciu|A cloud model giving customers control over operating systems and applications on provider-managed compute, storage and networking resources.|specializes>net-cloud-model
+net-service-paas|Platform as a service|Platform as a service|Platformă ca serviciu|A cloud model in which users deploy applications using a provider-managed application platform.|specializes>net-cloud-model
+net-service-saas|Software as a service|Software as a service|Software ca serviciu|A cloud model in which users access applications run and substantially managed by the provider.|specializes>net-cloud-model
+net-deploy-private|Private cloud|Private cloud|Cloud privat|A cloud deployment intended for exclusive use by a particular organization's authorized users.|specializes>net-cloud-deployment
+net-deploy-public|Public cloud|Public cloud|Cloud public|A cloud deployment offered for open use by a broad population under provider service terms.|specializes>net-cloud-deployment
+net-deploy-hybrid|Hybrid cloud|Hybrid cloud|Cloud hibrid|A composition of distinctive cloud environments joined by technology enabling controlled data or application portability.|specializes>net-cloud-deployment
+net-edge-computing|Edge computing|Edge computing|Calcul la marginea rețelei|Placement of computation or storage near data sources or consumers to meet operational goals such as latency or bandwidth.|canTarget>network-latency
+# source: https://www.rfc-editor.org/rfc/rfc5598
+net-email-message|Email message|Internet mail message|Mesaj de poștă electronică|A structured electronic mail item with header fields and a body conveyed by mail services.|
+net-email-client|Email client|Mail user agent|Agent de utilizator pentru poștă electronică|Software providing user functions to compose, submit, receive or manage mail messages.|canTarget>net-email-message
+net-email-attachment|Email attachment|Email attachment|Atașament de poștă electronică|A body part carried with a mail message under a representation such as MIME.|canTarget>net-email-message
+net-email-recipient|Email recipient|Email recipient role|Rol de destinatar al mesajului electronic|The role of an addressed endpoint intended to receive a mail message.|canTarget>net-email-message
+net-imap|IMAP|Internet Message Access Protocol|Protocol de acces la mesaje Internet|An application protocol for accessing and manipulating mailboxes and messages held by a server.|canTarget>net-email-message
+net-smtp|SMTP|Simple Mail Transfer Protocol|Protocol simplu de transfer al mesajelor|An application protocol by which a mail client or server transfers messages to the next SMTP service.|canTarget>net-email-message

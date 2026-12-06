@@ -12,7 +12,7 @@ from pipeline.curate.openmath import apply_formal_properties
 from pipeline.curate.mathlib_evidence import apply_declarations
 from pipeline.curate.cs_evidence import apply_reviewed_claims
 from pipeline.curate.revisions import apply_revisions
-from pipeline.curate import curriculum, finite_evidence, formal_semantics, legacy_pass3, preuniversity, profiles_pass4, rc2, rc3, scientific_pass4
+from pipeline.curate import curriculum, finite_evidence, formal_semantics, legacy_pass3, preuniversity, profiles_pass4, profiles_pass5, rc2, rc3, scientific_pass4
 from pipeline.curate.identities import apply_migrations
 from pipeline.curate.roles import apply_roles, role_profile
 from pipeline.rights import inventory as rights_inventory
@@ -25,6 +25,7 @@ from pipeline.parse.lean_index import release_summary as mathlib_index_summary
 from pipeline.validate import check
 from pipeline.reason import reason
 from pipeline.quality import quality
+from pipeline.reconcile_pass5 import LEDGER as PASS5_LEDGER
 from pipeline.semantic_audit import release_audit
 
 
@@ -61,6 +62,10 @@ def build(dest=None):
     legacy_expansion = legacy_pass3.publish(graph, prov)
     pass4 = scientific_pass4.publish(graph, prov)
     pass4_profiles = profiles_pass4.publish(graph, prov)
+    pass5 = scientific_pass4.publish(graph, prov, directory=PASS5_LEDGER,
+                                    editorial=URIRef(BASE + "module/pass5/scientific-editorial"),
+                                    declare_vocabulary=False)
+    pass5_profiles = profiles_pass5.publish(graph, prov)
     roles, role_errors = role_profile(graph, prov)
     report = check(graph, prov)
     role_errors.extend(rc2.findings(graph, prov))
@@ -134,6 +139,8 @@ def build(dest=None):
         manifest["quality"]["legacy_pass3"] = legacy_expansion
         manifest["quality"]["scientific_pass4"] = pass4
         manifest["quality"]["pass4_characterisations"] = pass4_profiles
+        manifest["quality"]["scientific_pass5"] = pass5
+        manifest["quality"]["pass5_characterisations"] = pass5_profiles
         manifest["quality"]["pass3_scientific_evidence"] = scientific_evidence
         manifest["quality"]["withheld_scope_claims"] = withheld_scopes
         manifest["quality"]["withheld_assertions"] = withheld_assertions

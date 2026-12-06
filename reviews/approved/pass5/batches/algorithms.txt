@@ -1,0 +1,44 @@
+# anchor: algorithms
+# source: https://xlinux.nist.gov/dads/
+algo-counting-sort|Counting sort|Counting sort|Sortare prin numărare|A sorting method that counts occurrences of bounded discrete keys and uses cumulative counts to place records in key order.|uses>freq-array+uses>algorithm-prefix-sum
+algo-radix-sort|Radix sort|Radix sort|Sortare după cifre|A non-comparison sorting method that groups keys by consecutive digit positions or segments in a positional representation.|uses>positional-numeral-system
+algo-dynamic-programming|Dynamic programming|Dynamic programming|Programare dinamică|An algorithm design technique that combines results of explicitly identified subproblems and stores them to avoid redundant work.|uses>algorithm-memoization
+algo-sieve-eratosthenes|Sieve of Eratosthenes|Sieve of Eratosthenes|Ciurul lui Eratostene|An algorithm enumerating primes up to a bound by marking multiples of each successive unmarked integer starting at two.|canProduce>prime-number
+algo-integer-reversal|Integer reversal|Reversal of integer digits|Inversarea cifrelor unui întreg|A calculation reversing the order of the digits in a selected positional notation, with sign conventions stated separately.|uses>positional-numeral-system
+algo-pseudocode|Pseudocode|Pseudocode|Pseudocod|A notation for writing algorithm steps using conventions meant for communication and independent of executable language syntax.|
+algo-trace-table|Trace table|Algorithm trace table|Tabel de trasare a unui algoritm|A table showing successive states or variable values in a trace of an execution on selected inputs.|represents>software-dry-run
+algo-numerical|Numerical algorithm|Numerical algorithm|Algoritm numeric|An algorithm calculating numerical quantities or approximations under a specified arithmetic model.|
+algo-combination-enumeration|Combination generation|Combination enumeration|Generarea combinărilor|Enumeration of subsets of a specified size from a finite collection without counting permutations as new choices.|canTarget>finite-sequence
+algo-adjacent-comparison|Adjacent comparison|Adjacent comparison in a sequence|Compararea elementelor vecine|Comparison of elements occupying consecutive positions in a sequence.|hasOperandType>finite-sequence
+algo-asymptotic-notation|Asymptotic notation|Asymptotic notation for growth|Notație asimptotică pentru creștere|A family of mathematical notations describing growth bounds of functions for sufficiently large inputs.|
+algo-big-o|Big O notation|Big O upper bound|Notația O mare|An asymptotic upper bound in which the first nonnegative function is eventually bounded by a constant times the reference function.|specializes>algo-asymptotic-notation
+algo-big-omega|Big Omega notation|Big Omega lower bound|Notația Omega mare|An asymptotic lower bound in which the first nonnegative function is eventually at least a positive constant times the reference function.|specializes>algo-asymptotic-notation
+algo-big-theta|Big Theta notation|Big Theta tight bound|Notația Theta mare|An asymptotic bound requiring eventual positive constant multiples of a reference function both above and below the bounded function.|specializes>algo-asymptotic-notation+uses>algo-big-o+uses>algo-big-omega
+algo-worst-case|Worst-case complexity|Worst-case complexity|Complexitate în cazul defavorabil|A resource requirement obtained by maximizing the cost of the specified algorithm over the admissible inputs of each size.|canDescribe>opencs-c8660
+algo-average-case|Average-case complexity|Average-case complexity|Complexitate în medie|An expected resource requirement of a specified algorithm under a stated probability distribution on inputs of each size.|canDescribe>opencs-c8660
+algo-amortised-complexity|Amortised complexity|Amortized complexity|Complexitate amortizată|A bound on total cost over a sequence of operations expressed as an average cost per operation without requiring a distribution of input sequences.|canDescribe>opencs-c8660
+algo-correctness|Algorithm correctness|Algorithm correctness|Corectitudinea algoritmului|Conformance of the result or behavior to a formal or informal specification for all admissible inputs, with termination required for total correctness.|
+algo-algorithm-design-strategy|Algorithm design strategy|Algorithm design strategy|Strategie de proiectare a algoritmilor|A systematic way of structuring a solution procedure for a family of problem instances, such as decomposition and combination.|
+algo-order-ascending|Ascending order|Ascending order|Ordine crescătoare|Ordering of a sequence in which each element is no greater than the next under a stated comparison relation.|canDescribe>finite-sequence
+algo-order-descending|Descending order|Descending order|Ordine descrescătoare|Ordering of a sequence in which each element is no less than the next under a stated comparison relation.|canDescribe>finite-sequence
+algo-comparison-key|Comparison key|Comparison key|Cheie de comparare|A value derived from an item and used by a specified ordering or equality test when comparing items.|uses>comparison-operator
+algo-substring-search|Substring search|Substring search|Căutarea unui subșir contiguu|Search for one or more positions at which a pattern occurs contiguously in a text string.|hasOperandType>program-substring
+algo-activity-selection|Activity selection|Interval activity-selection problem|Problema selectării activităților neconcurente|Selection of a largest number of pairwise nonoverlapping intervals from a finite collection under a specified boundary convention.|
+algo-hamiltonian-path|-|Hamiltonian path|Drum hamiltonian|A path in a graph that visits every vertex exactly once.|specializes>path-graph-theory
+algo-graph-euler-trail|Eulerian trail|Eulerian trail|Lanț eulerian|A trail traversing each edge of the graph exactly once, subject to direction if the graph is directed.|specializes>graph-trail
+algo-graph-euler-circuit|Eulerian circuit|Eulerian circuit|Circuit eulerian|An Eulerian trail that starts and ends at the same vertex.|specializes>algo-graph-euler-trail
+algo-graph-weighted|Weighted graph|Weighted graph|Graf ponderat|A graph with numeric weights associated with edges or vertices according to the graph model.|specializes>graph-graph-theory
+# anchor: data-structures
+# source: https://xlinux.nist.gov/dads/
+adt-set|Set ADT|Set abstract data type|Tip abstract de date mulțime|An abstract type representing distinct members with operations such as membership, insertion, and removal.|specializes>program-type-abstract
+adt-tree|Tree ADT|Tree abstract data type|Tip abstract de date arbore|An abstract type exposing operations on elements organized in a tree hierarchy.|specializes>program-type-abstract
+adt-list-operation|List operation|List operation|Operație pe o listă|A defined action inspecting or transforming a list under the designated list interface.|hasOperandType>programming-list
+adt-sentinel|Sentinel|Sentinel value in a data structure|Valoare santinelă într-o structură de date|A designated control value that signifies a boundary or termination condition rather than an ordinary data entry.|
+adt-double-ended-push-front|Front insertion|Front insertion|Inserare la începutul colecției|An operation adding an element before the existing first element in a collection that exposes a front.|hasOperandType>deque-adt
+adt-double-ended-push-back|Back insertion|Back insertion|Inserare la sfârșitul colecției|An operation adding an element after the existing last element in a collection that exposes a rear.|hasOperandType>deque-adt
+adt-double-ended-pop-front|Front deletion|Front removal|Eliminarea primului element|Removal of the first element in a nonempty collection that exposes its front.|hasOperandType>deque-adt
+adt-double-ended-pop-back|Back deletion|Back removal|Eliminarea ultimului element|Removal of the last element in a nonempty collection that exposes its rear.|hasOperandType>deque-adt
+adt-avl-balance|AVL balance condition|AVL local balance condition|Condiția locală de echilibru AVL|The condition that the heights of the left and right subtrees differ by at most one at each node.|canDescribe>avl-tree
+adt-bst-order|Binary-search-tree ordering|Binary-search-tree order invariant|Invariantul de ordine al arborelui binar de căutare|The invariant restricting subtree keys relative to each node's key under the selected equality and duplicate-key rule.|canDescribe>binary-search-tree
+adt-circular-link|Circular linkage|Circular linkage|Înlănțuire circulară|A linking arrangement in which following designated successor links returns to an earlier node, typically the designated first node.|canDescribe>linked-list-circular
+adt-binary-branching|Binary branching|Binary branching|Ramificare binară|A branching constraint allowing at most two designated children at each eligible node.|canDescribe>complete-binary-tree

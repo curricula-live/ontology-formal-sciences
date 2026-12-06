@@ -1,0 +1,60 @@
+# anchor: computer-architecture
+# source: https://www.nand2tetris.org/project05
+hw-instruction-operand|Instruction operand|Machine-instruction operand|Operand al instrucțiunii mașină|A value, location or reference that an instruction operates on according to its instruction format.|canTarget>machine-instruction
+hw-instruction-set|Instruction set|Processor instruction set|Set de instrucțiuni al procesorului|The set of machine instructions defined by a processor architecture, including their permitted forms and effects.|hasConstituentType>machine-instruction
+hw-gpu|Graphics processing unit|Graphics processing unit|Unitate de procesare grafică|A processor designed for graphics operations and frequently for parallel numerical tasks under its execution model.|canServeAs>computer-hardware
+hw-general-register|General-purpose register|General-purpose processor register|Registru de uz general|A processor register available for several ordinary instruction operations according to the instruction-set architecture.|specializes>cpu-register
+hw-index-register|Index register|Index register|Registru index|A register that can supply an index contribution when calculating a memory operand address.|specializes>cpu-register+uses>indexed-addressing
+hw-stack-pointer|-|Stack pointer register|Registru indicator de stivă|A register tracking the designated boundary of a stack in memory according to the calling convention or architecture.|specializes>cpu-register+canTarget>opencs-c2009
+hw-harvard|Harvard architecture|Harvard architecture|Arhitectură Harvard|An architecture with distinct instruction and data memory systems or access paths under the model considered.|uses>computer-memory
+hw-von-neumann|Von Neumann architecture|Von Neumann computer architecture|Arhitectură de calculator von Neumann|A stored-program architecture in which instructions and data share a memory model, with the processor fetching instructions for execution.|uses>computer-memory+uses>fetch-decode-execute
+hw-input-device|Input device|Computer input device|Dispozitiv de intrare|Hardware that accepts signals from a user or external process and makes corresponding data available to a computer.|specializes>computer-hardware
+hw-output-device|Output device|Computer output device|Dispozitiv de ieșire|Hardware that presents or transfers the results of computation to a user or external process.|specializes>computer-hardware
+hw-io-device|Input-output device|Input/output device|Dispozitiv de intrare și ieșire|Hardware supporting both input to and output from a computing system under the relevant interface.|specializes>hw-input-device+specializes>hw-output-device
+hw-io-port|Input-output port|Input/output port|Port de intrare și ieșire|An identified interface endpoint through which input or output transfers occur according to a hardware or system convention.|
+hw-display|Display screen|Display screen|Ecran de afișare|An output device presenting visually encoded information on a screen.|specializes>hw-output-device
+hw-touchscreen|Touchscreen|Touchscreen|Ecran tactil|A display with a sensing interface that accepts touch input on or near its visual surface.|specializes>hw-io-device
+hw-keyboard|Keyboard|Computer keyboard|Tastatură de calculator|An input device with keys used to submit characters or commands to a computer.|specializes>hw-input-device
+hw-mouse|Mouse|Computer mouse|Mouse de calculator|An input device that controls pointer movement and can signal actions through buttons or comparable controls.|specializes>hw-input-device
+hw-scanner|Scanner|Document scanner|Scaner de documente|A device that converts visual information from physical material into a digital image.|specializes>hw-input-device+canProduce>bitmap-image
+hw-barcode-scanner|Barcode scanner|Barcode scanner|Cititor de coduri de bare|An optical input device interpreting a machine-readable pattern according to a barcode format.|specializes>hw-input-device
+hw-camera|Digital camera|Digital camera|Cameră digitală|An input device capturing light and representing images or video as digital data.|specializes>hw-input-device+canProduce>bitmap-image
+hw-3d-printer|3D printer|3D printer|Imprimantă 3D|A computer-controlled output device building a physical object by adding material according to model data.|specializes>hw-output-device
+hw-inkjet-printer|Inkjet printer|Inkjet printer|Imprimantă cu jet de cerneală|An output device producing images or text by depositing successive droplets of ink.|specializes>hw-output-device
+hw-laser-printer|Laser printer|Laser printer|Imprimantă laser|An output device forming an electrostatic image with a laser and transferring toner to a medium.|specializes>hw-output-device
+hw-joystick|Joystick|Joystick|Manetă de comandă|An input device that reports displacement of a control handle along one or more axes.|specializes>hw-input-device
+hw-loudspeaker|Speaker|Computer loudspeaker|Difuzor de calculator|An output transducer converting an electrical signal to audible sound.|specializes>hw-output-device
+hw-microphone|Microphone|Computer microphone|Microfon de calculator|An input transducer converting acoustic pressure variations to a corresponding signal.|specializes>hw-input-device
+hw-actuator|Actuator|Actuator|Element de acționare|A component converting a control signal and supplied energy into a physical action or change.|
+hw-feedback-control|Feedback control|Feedback control|Control cu reacție|A control method using measured system outputs to adjust subsequent control actions.|uses>hw-actuator
+hw-control-signal|Control signal|Control signal|Semnal de comandă|A signal conveying a commanded action, state choice or synchronization cue to a component.|canTarget>hw-actuator
+hw-sensor|Sensor|Sensor|Senzor|A component detecting an attribute or event and providing a signal representing the measurement or detection.|canServeAs>hw-input-device
+hw-accelerometer|Accelerometer|Accelerometer|Accelerometru|A sensor reporting acceleration along one or more axes under its measurement model.|specializes>hw-sensor
+hw-temperature-sensor|Temperature sensor|Temperature sensor|Senzor de temperatură|A sensor providing a signal related to the temperature at its sensing location.|specializes>hw-sensor
+hw-humidity-sensor|Humidity sensor|Humidity sensor|Senzor de umiditate|A sensor measuring humidity in its local environment under a stated humidity convention.|specializes>hw-sensor
+hw-infrared-sensor|Infrared sensor|Infrared sensor|Senzor infraroșu|A sensor responding to infrared radiation, such as a receiver for reflected or emitted infrared light.|specializes>hw-sensor
+# anchor: operating-systems
+# source: https://pages.cs.wisc.edu/~remzi/OSTEP/
+os-application-software|Application software|Application software|Software de aplicații|Software providing functions for user or domain tasks through an operating environment.|uses>os-kernel
+os-boot-loader|-|Boot loader|Încărcător de pornire|Software that locates and loads the next boot stage or operating-system image and transfers control to it.|canTarget>os-kernel
+os-executable-code|Executable code|Executable code|Cod executabil|Code in a representation that a specified processor, runtime or execution system can run.|
+os-object-code|Object code|Object code|Cod obiect|Translated code with associated metadata in a form that a linker or loader can process.|
+os-linking|Linking|Linking of object code|Legarea codului obiect|Combining compiled components and resolving symbol references under a link model to produce another object or executable.|hasOperandType>os-object-code
+os-loading|Loading|Program loading|Încărcarea unui program|Placing an executable representation and resources in the execution environment and preparing it to run.|hasOperandType>os-executable-code
+os-compiler|Compiler|Compiler|Compilator|A program that translates source representations into target forms according to language and execution rules.|supportsOperation>program-compilation
+os-interpreter|Interpreter|Interpreter|Interpretor|A program that carries out another program’s specified execution by processing its representation under an execution model.|canTarget>program-language
+os-interpretation|Interpretation|Program interpretation|Interpretarea unui program|Executing a program under an interpreter’s processing rules for its representation.|uses>os-interpreter
+os-lexer|Lexical analysis|Lexical analysis|Analiză lexicală|Conversion of a character stream to lexical units according to a language’s token rules.|canProduce>os-token
+os-token|Lexical token|Lexical token|Unitate lexicală|A classified unit in a source language, such as an identifier, literal or operator.|
+os-bnf|Backus-Naur form|Backus–Naur form|Forma Backus–Naur|A notation for writing production rules of a context-free grammar.|represents>programming-syntax
+os-first-come|First-come first-served scheduling|First-come first-served scheduling|Planificare în ordinea sosirii|A policy selecting eligible jobs by the order in which they entered the scheduling queue.|specializes>process-scheduling+uses>queue-discipline-fifo
+os-multitasking|Multitasking|Multitasking|Multitasking|Scheduling and management of more than one task so their executions progress during overlapping time periods.|uses>process-scheduling
+os-mutual-exclusion|Mutual exclusion|Mutual exclusion|Excludere reciprocă|A constraint that at most one participant can occupy a designated critical section or hold exclusive access at a time.|canDescribe>mutual-exclusion-lock
+os-interrupt-handling|Interrupt handling|Interrupt handling|Tratarea întreruperilor|The processing of a recognized interrupt by saving or transferring necessary state and running a corresponding handler.|hasOperandType>os-interrupt
+os-interrupt-vector|Interrupt vector|Interrupt vector|Vector de întrerupere|An identifier or table entry that selects the handler for a recognized interrupt under an architecture convention.|canTarget>os-interrupt
+os-interrupt-priority|Interrupt priority|Interrupt priority|Prioritatea întreruperii|An ordering criterion determining which interrupt may be serviced or preempt another.|canDescribe>os-interrupt
+os-memory-management|Memory management|Memory management|Gestionarea memoriei|Allocation, protection and translation of memory resources under an operating system or runtime.|canTarget>computer-memory
+os-allocate|Dynamic memory allocation|Dynamic storage allocation|Alocare dinamică a memoriei|Provision of a region of storage during execution in response to a program or runtime request.|specializes>os-memory-management
+os-deallocate|Memory deallocation|Memory deallocation|Dezalocarea memoriei|Release of an allocated region so the system can reuse or reclaim it.|specializes>os-memory-management
+os-memory-leak|Memory leak|Memory leak|Pierdere de memorie|A defect in which unused allocations remain unavailable for reuse even though the program no longer needs them.|canTarget>os-allocate
+os-utilisation|CPU utilisation|Processor utilization|Grad de utilizare a procesorului|The fraction of a defined measurement interval during which the processor is busy under the specified accounting rules.|canDescribe>cpu

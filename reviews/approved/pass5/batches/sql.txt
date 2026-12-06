@@ -1,0 +1,29 @@
+# anchor: databases
+# source: https://www.postgresql.org/docs/current/sql-commands.html
+sql-standard-language|SQL|SQL|Limbajul SQL|A standardized language family for defining, querying, and updating relational databases.|specializes>database-language
+sql-stmt-create-table|SQL CREATE TABLE|SQL CREATE TABLE|Instrucțiunea SQL CREATE TABLE|A schema statement that defines a new table and may specify columns and constraints.|specializes>database-ddl+canProduce>database-table
+sql-stmt-alter-table|SQL ALTER TABLE|SQL ALTER TABLE|Instrucțiunea SQL ALTER TABLE|A statement that changes the definition or schema attributes of an existing table.|specializes>database-ddl+canTarget>database-table
+sql-stmt-drop-table|SQL DROP TABLE|SQL DROP TABLE|Instrucțiunea SQL DROP TABLE|A statement that removes the table definition and its stored contents according to dependency rules.|specializes>database-ddl+canTarget>database-table
+sql-stmt-select|SQL SELECT|SQL SELECT|Instrucțiunea SQL SELECT|A query construct that produces rows from expressions and optional table sources, filters and grouping.|specializes>database-query
+sql-stmt-insert|SQL INSERT|SQL INSERT|Instrucțiunea SQL INSERT|A data manipulation statement that adds rows, using explicitly given values or the result of a query.|specializes>database-dml+canTarget>database-table
+sql-stmt-update|SQL UPDATE|SQL UPDATE|Instrucțiunea SQL UPDATE|A statement modifying designated column values in the rows that satisfy its selection criterion.|specializes>database-dml+canTarget>database-column
+sql-stmt-delete|SQL DELETE|SQL DELETE|Instrucțiunea SQL DELETE|A statement removing rows that satisfy an optional selection criterion from a table.|specializes>database-dml+canTarget>database-table
+sql-clause-where|SQL WHERE filtering|SQL WHERE clause|Clauza SQL WHERE|A clause filtering candidate rows by keeping those for which the specified predicate evaluates to true.|canTarget>sql-stmt-select
+sql-clause-group-by|SQL GROUP BY|SQL GROUP BY clause|Clauza SQL GROUP BY|A clause that partitions candidate rows into groups using specified grouping expressions.|canTarget>sql-stmt-select
+sql-clause-having|SQL HAVING|SQL HAVING clause|Clauza SQL HAVING|A clause filtering groups by a group-level predicate evaluated after grouping.|canTarget>sql-clause-group-by
+sql-clause-order-by|SQL ORDER BY|SQL ORDER BY clause|Clauza SQL ORDER BY|A clause requesting an ordering of result rows by designated sort expressions and directions.|canTarget>sql-stmt-select
+sql-join|SQL JOIN|SQL join|Îmbinare SQL|A table expression that combines rows from input sources according to a join type and condition.|hasOperandType>database-table
+sql-like|SQL LIKE matching|SQL LIKE predicate|Predicatul SQL LIKE|A predicate testing whether a text value matches a pattern using the SQL underscore and percent wildcard rules.|hasOperandType>programming-string
+sql-aggregate-count|SQL COUNT|SQL COUNT aggregate|Funcția agregată SQL COUNT|An aggregate counting input rows with COUNT(*) or non-null expression values with COUNT(expression).|canTarget>sql-clause-group-by
+sql-aggregate-max|SQL MAX|SQL MAX aggregate|Funcția agregată SQL MAX|An aggregate returning the largest non-null input value under the type's ordering.|canTarget>sql-clause-group-by
+sql-aggregate-min|SQL MIN|SQL MIN aggregate|Funcția agregată SQL MIN|An aggregate returning the least non-null input value under the type's ordering.|canTarget>sql-clause-group-by
+sql-aggregate-sum|SQL SUM|SQL SUM aggregate|Funcția agregată SQL SUM|An aggregate returning the total of the non-null numeric input values under the type rules.|canTarget>sql-clause-group-by
+sql-aggregate-avg|SQL AVG|SQL AVG aggregate|Funcția agregată SQL AVG|An aggregate computing the arithmetic mean of the non-null input values under the type rules.|canTarget>sql-clause-group-by
+sql-unique-constraint|Unique constraint|SQL uniqueness constraint|Constrângere de unicitate SQL|A constraint restricting repetitions of values in designated columns, subject to the database's null and equality rules.|canTarget>database-column
+db-entity-integrity|Entity integrity|Relational entity integrity|Integritatea entităților relaționale|The requirement that each row has a well-defined, non-null, unique primary key under the selected relational design.|uses>db-primary-key-constraint
+db-relationship-cardinality|Relationship cardinality|Relationship cardinality|Cardinalitatea unei relații de entități|A constraint describing how many instances can be associated with an instance in a database relationship.|canDescribe>db-relationship
+db-sequence|Database sequence|Database sequence generator|Generator de secvențe în baza de date|A database object that supplies values from a configured numeric progression to callers.|canProduce>number-integers
+db-table-generated-column|Database calculated field|Calculated database field|Câmp calculat în baza de date|A field whose value is computed from an expression over other data instead of assigned directly.|specializes>database-column
+db-connection|Database connection|Database connection|Conexiune la baza de date|A client session or communication channel established to send requests to a database service.|canTarget>database-management-system
+db-import|Database import|Database import|Import de date în baza de date|Loading and transforming external records into a database under a specified schema and correspondence.|canTarget>database
+db-export|Database export|Database export|Export de date din baza de date|Extraction of selected database data or schema metadata into an external representation.|canTarget>database

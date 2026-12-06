@@ -22,9 +22,9 @@ PREDICATES = {
 OTHER_RELATIONS = {"implementsAlgorithm", "hasInputStructure", "hasProperty", "appliesToModel", "solves"}
 
 
-def batch_records():
+def batch_records(directory=LEDGER):
     entries = {}
-    for path in sorted((LEDGER / "batches").glob("*.txt")):
+    for path in sorted((directory / "batches").glob("*.txt")):
         context = {}
         for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
             if line.startswith(("# source: ", "# anchor: ")):
@@ -61,18 +61,18 @@ def live(graph, node):
             and (node, OWL.deprecated, Literal(True)) not in graph)
 
 
-def publish(graph, provenance):
-    decisions = read(LEDGER / "publication.json")
-    records = batch_records()
+def publish(graph, provenance, *, directory=LEDGER, editorial=EDITORIAL, declare_vocabulary=True):
+    decisions = read(directory / "publication.json")
+    records = batch_records(directory)
     if set(decisions["concepts"]) != set(records):
         raise ValueError("Pass 4 identity review roster does not match the editorial batch")
-    provenance.add((EDITORIAL, RDF.type, PROV.Entity))
-    provenance.add((EDITORIAL, DCTERMS.description, Literal(
+    provenance.add((editorial, RDF.type, PROV.Entity))
+    provenance.add((editorial, DCTERMS.description, Literal(
         "Independent scientific editorial formulation. Source references identify supporting context.", lang="en")))
     metrics = Counter()
     groups = Counter()
     scientific = Counter()
-    for term, description in PREDICATES.items():
+    for term, description in (PREDICATES.items() if declare_vocabulary else ()):
         for predicate, value in ((RDF.type, RDF.Property), (RDFS.label, Literal(term, lang="en")),
                                  (RDFS.comment, Literal(description, lang="en"))):
             graph.add((V[term], predicate, value))
@@ -89,8 +89,8 @@ def publish(graph, provenance):
                            (target, SKOS.prefLabel, Literal(row["en"], lang="en")),
                            (target, SKOS.prefLabel, Literal(row["ro"], lang="ro"))):
                 graph.add(triple)
-                write_statement(provenance, triple, row["source"])
-            provenance.add((target, PROV.wasDerivedFrom, EDITORIAL))
+                write_statement(provenance, triple, row["source"], editorial)
+            provenance.add((target, PROV.wasDerivedFrom, editorial))
             metrics["new_concepts"] += 1
             groups[row["batch"]] += 1
         if not live(graph, target):
@@ -100,12 +100,12 @@ def publish(graph, provenance):
             if graph.value(target, SKOS.definition) is not None:
                 raise ValueError(f"Pass 4 definition would replace existing content: {target}")
             graph.add(triple)
-            write_statement(provenance, triple, row["source"])
+            write_statement(provenance, triple, row["source"], editorial)
             metrics["definitions_added"] += 1
         if decision["romanian_alias"]:
             triple = target, SKOS.altLabel, Literal(row["ro"], lang="ro")
             graph.add(triple)
-            write_statement(provenance, triple, row["source"])
+            write_statement(provenance, triple, row["source"], editorial)
             metrics["romanian_aliases_added"] += 1
     for target, iri in decisions["crosswalks"]:
         if not live(graph, C[target]):
@@ -119,7 +119,7 @@ def publish(graph, provenance):
                 or source == target or triple in graph or not live(graph, triple[0]) or not live(graph, triple[2])):
             raise ValueError(f"Invalid Pass 4 scientific assertion {decision}")
         graph.add(triple)
-        write_statement(provenance, triple, reference)
+        write_statement(provenance, triple, reference, editorial)
         scientific[predicate] += 1
     for iri, (source, predicate, target) in decisions["historical_connections"].items():
         triple = C[source], V[predicate], C[target]

@@ -18,7 +18,7 @@ EXCLUDED = {V.hasScientificRole, V.containsSymbol, V.hasFormalEvidence, V.hasSci
 EDUCATION = "https://curricula.live/ns/education#curriculumMapping"
 
 
-def quality(graph, provenance, cohort=None):
+def quality(graph, provenance, cohort=None, *, article_prefixes=(ARTICLE,)):
     nodes = set(graph.subjects(RDF.type, SKOS.Concept))
     selected = nodes if cohort is None else cohort
     relationships = []
@@ -32,7 +32,7 @@ def quality(graph, provenance, cohort=None):
     supported = sum(provenance.value(statement_for(t), DCTERMS.source) is not None for t in incident)
     article_types = {"checked-finite-boolean", "editorial-algorithm-variant"}
     profiles = {uri for record, uri in provenance.subject_objects(DCTERMS.subject)
-                if str(record).startswith(ARTICLE) or str(provenance.value(record, DCTERMS.type)) in article_types}
+                if str(record).startswith(article_prefixes) or str(provenance.value(record, DCTERMS.type)) in article_types}
     return {
         "canonical": len(selected),
         "by_domain": Counter(str(graph.value(node, SKOS.inScheme)).rsplit("/", 1)[-1] for node in selected),

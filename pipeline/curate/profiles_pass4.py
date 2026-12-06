@@ -138,8 +138,12 @@ def publish(graph, provenance):
     provenance.add((URIRef(FINITE), DCTERMS.description, Literal("Evaluate both sides over every assignment in the Boolean domains.")))
     provenance.add((URIRef(INCLUSION), DCTERMS.description, Literal(
         "For arbitrary x, compose successive implications x∈A implies x∈B for supplied, asserted set-inclusion premises.")))
+    return publish_entries(graph, provenance, records(graph), witness_rules={FINITE}, rule_count=2)
+
+
+def publish_entries(graph, provenance, entries, *, witness_rules, rule_count):
     added, propositions, sources = set(), 0, set()
-    for item in records(graph):
+    for item in entries:
         concept, record = URIRef(item["conceptIri"]), URIRef(item["id"])
         if not live(graph, concept) or item["id"] in added:
             raise ValueError(f"Unknown concept or duplicate scientific record: {item['id']}")
@@ -163,16 +167,17 @@ def publish(graph, provenance):
             provenance.add((record, PROV.wasGeneratedBy, URIRef(derivation["ruleIri"])))
             for premise in derivation["premises"]:
                 witness = URIRef(premise["assertionIri"])
-                if derivation["ruleIri"] == FINITE:
+                if derivation["ruleIri"] in witness_rules:
                     provenance.add((witness, DCTERMS.description, Literal(premise["text"], lang="en")))
                 elif (witness, RDF.type, RDF.Statement) not in provenance:
                     raise ValueError(f"Unresolved set-inclusion provenance: {witness}")
                 provenance.add((record, PROV.wasDerivedFrom, witness))
     return {"records": len(added), "checked_propositions": propositions,
-            "inference_rules": 2, "legacy_formal_records_referenced": len(sources)}
+            "inference_rules": rule_count, "legacy_formal_records_referenced": len(sources)}
 
 
-def export(canonical, output):
+def export(canonical, output, *, fixture_topics=("tcp-source-port", "tree-root", "algorithm-prefix-sum",
+                                    "number-naturals", "logic-absorption-law")):
     digest = checksum(canonical / "manifest.json")
     verify(canonical, digest)
     data = Dataset()
@@ -191,7 +196,7 @@ def export(canonical, output):
     # This synthetic review transition is a J002 test fixture only, never production metadata.
     fixture = {"note": "Fixture-only review marks. The candidate RDF records remain editorial-candidate.",
                "cases": []}
-    for topic in ("tcp-source-port", "tree-root", "algorithm-prefix-sum", "number-naturals", "logic-absorption-law"):
+    for topic in fixture_topics:
         article = by_concept[str(C[topic])]
         entries = []
         for raw in article["entries"]:

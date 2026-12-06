@@ -1,0 +1,81 @@
+{
+  "bounded_by_collection": {
+    "paradis": {
+      "admitted-pass5": 116,
+      "reconciled-to-existing": 40,
+      "retained-private": 258,
+      "scientific-or-identity-blocker": 9
+    },
+    "tower": {
+      "admitted-pass5": 129,
+      "reconciled-to-existing": 42,
+      "retained-private": 395,
+      "scientific-or-identity-blocker": 10
+    },
+    "w001": {
+      "admitted-pass5": 117,
+      "reconciled-to-existing": 48,
+      "retained-private": 215,
+      "scientific-or-identity-blocker": 12
+    }
+  },
+  "bounded_by_disposition": {
+    "admitted-pass5": 175,
+    "reconciled-to-existing": 63,
+    "retained-private": 483,
+    "scientific-or-identity-blocker": 12
+  },
+  "bounded_examined": 733,
+  "collections": {
+    "paradis": {
+      "all_normalized_phrases": 4741,
+      "by_channel": {
+        "layout-short-line": 587,
+        "learning-objective": 30,
+        "mathematical-notation": 7,
+        "topic-list": 495
+      },
+      "documents": 36,
+      "parse_failures": {},
+      "retained": 1034
+    },
+    "tower": {
+      "all_normalized_phrases": 2645,
+      "by_channel": {
+        "emphasised-term": 1,
+        "layout-short-line": 279,
+        "learning-objective": 61,
+        "mathematical-notation": 3,
+        "topic-list": 149
+      },
+      "documents": 46,
+      "parse_failures": {},
+      "retained": 449
+    },
+    "w001": {
+      "all_normalized_phrases": 6876,
+      "by_channel": {
+        "emphasised-term": 945,
+        "glossary": 7,
+        "heading": 887,
+        "layout-short-line": 75,
+        "learning-objective": 74,
+        "mathematical-notation": 3,
+        "topic-list": 456
+      },
+      "documents": 1021,
+      "parse_failures": {},
+      "retained": 2105
+    }
+  },
+  "discovered_new_canonical_targets": 25,
+  "scope": "Deduplication by normalized phrase SHA-256 prefix. Matches are vocabulary signals, independently verified definitions determine admission. Unresolved phrases include administrative text and unreviewed subject material.",
+  "unbounded_by_disposition": {
+    "ambiguous-match": 3,
+    "existing-canonical": 167,
+    "new-canonical": 25,
+    "related-context": 11,
+    "unresolved-phrase": 3159
+  },
+  "unbounded_normalized_union": 3365
+}

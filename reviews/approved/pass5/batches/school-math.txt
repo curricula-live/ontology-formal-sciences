@@ -1,0 +1,63 @@
+# anchor: mathematics
+# source: https://openstax.org/books/prealgebra-2e
+math-op-arithmetic|Arithmetic operation|Arithmetic operation|Operație aritmetică|An operation on numbers under a designated arithmetic convention, such as addition or subtraction.|
+math-exponent|Exponent|Exponent in a power|Exponentul unei puteri|The component of a power expression specifying the exponent applied to its base according to the number system and domain rules.|canDescribe>math-exponentiation
+math-exponentiation|Exponentiation|Exponentiation|Ridicare la putere|Formation of a power from a base and exponent, extending repeated multiplication where the domain permits.|specializes>math-op-arithmetic
+math-divisibility|Divisibility|Integer divisibility|Divizibilitate în numere întregi|The relation d divides n when n is an integer multiple of d.|canTarget>number-integers
+math-int-square-root|Integer square root|Integer square root|Rădăcină pătrată întreagă|For a nonnegative integer n, the largest nonnegative integer k satisfying k² ≤ n.|hasOperandType>number-naturals
+math-square-root|-|Principal square root of a nonnegative real|Rădăcină pătrată principală|The unique nonnegative real number whose square equals a given nonnegative real number.|hasOperandType>number-reals
+math-perfect-square|-|Perfect square|Pătrat perfect|A nonnegative integer equal to the square of an integer.|includedIn>number-naturals
+math-associativity|Associative law|Associativity of a binary operation|Asociativitatea unei operații binare|The property that the two parenthesizations of three operands under a binary operation give the same result.|
+math-commutativity|Commutative law|Commutativity of a binary operation|Comutativitatea unei operații binare|The property that exchanging the order of two operands of a binary operation leaves its result unchanged.|
+math-distributivity|Distributive law|Distributivity of binary operations|Distributivitatea operațiilor binare|A property in which applying one binary operation to the result of another distributes it over the original operands on a specified side.|
+math-fraction-equivalent|-|Equivalent fractions|Fracții echivalente|Fraction representations whose nonzero denominators and numerators express the same rational value under cross multiplication.|represents>number-rationals
+math-common-denominator|-|Common denominator|Numitor comun|A shared denominator used to represent two or more fractions without changing their values.|uses>math-fraction-equivalent
+math-decimal-fraction|-|Finite decimal fraction|Fracție zecimală finită|A rational value represented with finitely many base-ten places to the right of the radix point.|represents>number-rationals
+math-order-of-operations|-|Order of arithmetic operations|Ordinea operațiilor aritmetice|Conventions for deciding the grouping and evaluation order of operations in an arithmetic expression.|canDescribe>arithmetic-expression
+math-inequality|-|Inequality in real arithmetic|Inegalitate în aritmetica reală|A statement comparing two real expressions by an ordered relation, such as less than or greater than.|hasOperandType>number-reals
+math-linear-inequality|-|Linear inequality in one variable|Inecuație liniară cu o necunoscută|An order condition on a linear expression in one variable under a stated inequality relation.|specializes>math-inequality
+math-consecutive-integers|-|Consecutive integers|Numere întregi consecutive|A sequence of integers in which each value is one more than its predecessor.|specializes>finite-sequence
+math-arithmetic-progression|-|Arithmetic progression|Progresie aritmetică|A sequence with a constant difference between successive terms.|canDescribe>finite-sequence
+math-geometric-progression|-|Geometric progression|Progresie geometrică|A sequence in which each successive term is the preceding term multiplied by a fixed ratio.|canDescribe>finite-sequence
+math-linear-system|-|System of linear equations|Sistem de ecuații liniare|A collection of linear equations on shared variables whose solutions satisfy every equation simultaneously.|
+math-polynomial|-|Polynomial in one variable|Polinom de o variabilă|A finite sum of constant coefficients multiplied by nonnegative integer powers of one variable.|uses>math-exponentiation
+math-quadratic-equation|-|Quadratic equation|Ecuație de gradul al doilea|An equation reducible to ax² + bx + c = 0 with nonzero real coefficient a.|uses>math-polynomial
+math-quadratic-discriminant|-|Quadratic discriminant|Discriminantul ecuației de gradul al doilea|The value b² − 4ac of a quadratic equation’s coefficients, determining the number of distinct real roots.|canDescribe>math-quadratic-equation
+math-interval-real|-|Interval of real numbers|Interval de numere reale|A subset of the real line containing every real number between any two of its members.|includedIn>number-reals
+math-euclidean-distance|Euclidean distance|Euclidean distance|Distanță euclidiană|The length of the displacement between two points in Euclidean space, computed from the sum of squared coordinate differences.|uses>cartesian-coordinate-pair
+math-manhattan-distance|Manhattan distance|Manhattan distance|Distanță Manhattan|The sum of absolute coordinate differences between two vectors in a Cartesian grid.|uses>cartesian-coordinate-pair
+math-parallel-lines|-|Parallel lines in a plane|Drepte paralele în plan|Distinct lines in a Euclidean plane that never intersect.|
+math-perpendicular-lines|-|Perpendicular lines|Drepte perpendiculare|Lines meeting in a right angle.|
+math-right-triangle|-|Right triangle|Triunghi dreptunghic|A triangle with one interior angle of 90 degrees.|uses>math-perpendicular-lines
+math-pythagorean-theorem|-|Pythagorean theorem|Teorema lui Pitagora|In a right triangle, the square of the hypotenuse length equals the sum of the squares of the two leg lengths.|canDescribe>math-right-triangle
+math-scale-factor|-|Scale factor in similarity|Factor de scară al asemănării|The positive ratio between corresponding lengths under a Euclidean similarity transformation.|uses>direct-proportionality
+math-perimeter|-|Perimeter of a plane region|Perimetrul unei regiuni plane|The total length of a plane region's boundary when that length is defined.|
+math-area|-|Area of a plane region|Aria unei regiuni plane|A measure of a plane region's extent, in square units.|
+math-circle-circumference|-|Circumference of a circle|Lungimea cercului|The length of a circle, equal to 2π times its radius.|specializes>math-perimeter
+math-circle-area|-|Area of a disk|Aria discului|The area enclosed by a circle, equal to π times the square of its radius.|specializes>math-area
+# anchor: mathematics
+# source: https://discrete.openmathbooks.org/dmoi4/
+math-set|Mathematical set|Set (mathematics)|Mulțime (matematică)|A mathematical object whose members determine it under extensional equality.|
+math-binary-relation|Binary relation|Binary relation|Relație binară|A set of ordered pairs drawn from the Cartesian product of the designated source and target sets.|specializes>math-set
+math-equivalence-relation|Equivalence relation|Equivalence relation|Relație de echivalență|A binary relation on one set that is reflexive, symmetric and transitive.|specializes>math-binary-relation
+math-set-union|Set union|Union of sets|Reuniunea mulțimilor|The set of elements belonging to at least one of the specified sets.|hasOperandType>math-set
+math-set-intersection|Set intersection|Intersection of sets|Intersecția mulțimilor|The set of elements shared by all the specified sets.|hasOperandType>math-set
+math-set-difference|Set difference|Difference of sets|Diferența mulțimilor|For ordered operands A and B, the set of members of A that are not members of B.|hasOperandType>math-set
+math-set-subset|-|Subset|Submulțime|A set all of whose elements are members of the specified containing set.|specializes>math-set
+math-set-power|-|Power set|Mulțimea părților|The set of all subsets of a specified set.|hasOperandType>math-set+uses>math-set-subset
+math-combination|Combination|Combination of a fixed size|Combinare de mărime fixă|An unordered selection of a fixed number of distinct elements from a finite set.|specializes>math-set-subset
+math-permutation|Permutation|Permutation of a finite collection|Permutare a unei colecții finite|A bijective rearrangement of the elements or positions of a finite collection.|
+# anchor: statistics
+# source: https://openstax.org/books/introductory-statistics-2e
+stat-probability-space|-|Finite probability space|Spațiu probabilistic finit|A finite outcome set with a probability assignment whose nonnegative outcome probabilities sum to one.|hasConstituentType>stat-probability-outcome
+stat-probability-outcome|-|Elementary outcome|Rezultat elementar|A single possible elementary result in a specified experiment or sample space.|
+stat-relative-complement|-|Probability complement rule|Regula probabilității complementului|In a probability space the complement of an event of probability p has probability 1−p.|canDescribe>statistics-probability-complement
+stat-event-disjoint|-|Disjoint events|Evenimente incompatibile|Events with empty intersection under the same sample space.|uses>math-set-intersection
+stat-event-union-rule|-|Probability addition rule for disjoint events|Regula adunării probabilităților pentru evenimente disjuncte|The probability of the union of two disjoint events is the sum of their probabilities.|uses>stat-event-disjoint
+stat-variance|-|Population variance|Varianța populației|The mean squared deviation from the population mean when the second moment is finite.|uses>statistics-population
+stat-standard-deviation|-|Population standard deviation|Abatere standard a populației|The nonnegative square root of population variance for a distribution with a finite second moment.|uses>stat-variance
+stat-quartile|-|Quartile of a distribution|Cuartilă a unei distribuții|A quantile associated with one of the quarter probabilities under a specified quantile convention.|
+stat-interquartile-range|-|Interquartile range|Amplitudine intercuartilică|The difference between the third and first quartiles under the same convention.|uses>stat-quartile
+stat-boxplot|-|Box plot|Diagramă cu mustăți|A plot displaying quartiles and a median with a stated convention for whiskers and outliers.|uses>stat-quartile
+stat-scatterplot|-|Scatter plot|Diagramă de dispersie|A graph of paired quantitative observations using one coordinate per measured variable.|uses>cartesian-coordinate-pair
+stat-sampling-with-replacement|-|Sampling with replacement|Eșantionare cu revenire|A sampling method in which a selected unit returns to the eligible sampling population before another selection.|canProduce>statistics-sample

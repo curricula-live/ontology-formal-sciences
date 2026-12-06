@@ -1,0 +1,33 @@
+# anchor: computer-architecture
+# source: https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html
+type-array|Array type|Array type|Tip tablou|A data type specifying indexed collections with a designated element type and dimension or shape rules.|canDescribe>array-data-structure
+type-boolean|Boolean type|Boolean type|Tip boolean|A data type whose ordinary values represent the two truth values false and true.|canDescribe>bool-variable
+type-character|Character type|Character data type|Tip caracter|A data type representing a single text unit under a specific language's encoding convention.|uses>character-encoding
+type-enumerated|Enumerated type|Enumerated data type|Tip enumerat|A data type whose values are designated by an explicit list of distinct named members.|specializes>programming-data-type
+type-composite|Composite type|Composite data type|Tip compus|A data type built by combining component types according to a construction rule, such as record or tuple composition.|specializes>programming-data-type
+type-date|Date type|Date data type|Tip dată calendaristică|A data type representing calendar dates under a specified calendar and allowable range.|specializes>programming-data-type
+type-floating-overflow|Floating-point overflow|Floating-point overflow|Depășirea intervalului în virgulă mobilă|A condition in which a finite mathematical result lies beyond the representable finite range under a floating-point format and rounding mode.|
+type-bool-assignment|Boolean assignment|Boolean-variable assignment|Atribuire unei variabile booleene|Assignment of a Boolean value to a Boolean variable in a model that permits variable updates.|canTarget>bool-variable
+# source: https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes
+unit-kibibyte|Kibibyte|Kibibyte|Kibioctet|A binary-prefixed unit of information equal to 1,024 bytes.|uses>computing-byte
+unit-mebibyte|Mebibyte|Mebibyte|Mebioctet|A binary-prefixed unit of information equal to 1,048,576 bytes.|uses>computing-byte
+unit-gibibyte|Gibibyte|Gibibyte|Gibioctet|A binary-prefixed unit of information equal to 1,073,741,824 bytes.|uses>computing-byte
+unit-tebibyte|Tebibyte|Tebibyte|Tebioctet|A binary-prefixed unit of information equal to 1,099,511,627,776 bytes.|uses>computing-byte
+data-file-size|File size|Size of a file in bytes|Dimensiunea fișierului în octeți|The number of bytes in the logical contents of a file under the file system's length convention.|uses>computing-byte
+# source: https://www.unicode.org/versions/latest/
+character-set|Character set|Character repertoire|Repertoriu de caractere|The collection of abstract characters made available by a character standard or encoding specification.|
+character-encoding-operation|Character encoding operation|Character encoding operation|Operație de codare a caracterelor|Conversion of a sequence of text units to code units or bytes according to a given character encoding.|uses>character-encoding
+character-decoding-operation|Character decoding operation|Character decoding operation|Operație de decodare a caracterelor|Interpretation of code units or bytes as text under a specified encoding and invalid-input policy.|uses>character-encoding
+# source: https://xlinux.nist.gov/dads/
+binary-cyclic-shift|Cyclic shift|Cyclic bit rotation|Rotație ciclică a biților|A fixed-width permutation moving bits by a specified displacement with wraparound instead of discarding shifted-out bits.|hasOperandType>bit-vector
+binary-range-signed|Signed integer range|Two's-complement signed integer range|Intervalul întregilor în complement față de doi|The set of integers from −2^(n−1) through 2^(n−1)−1 for a positive n-bit two's-complement representation.|canDescribe>twos-complement
+binary-range-unsigned|Unsigned integer range|Unsigned binary integer range|Intervalul întregilor binari fără semn|The values from zero through 2 to the power n, minus one, inclusive for a positive n-bit unsigned binary encoding.|canDescribe>binary-numeral
+binary-even-parity|Even parity|Even bit parity|Paritate pară a biților|The condition that a bit sequence has an even number of ones.|canDescribe>bit-vector
+binary-odd-parity|Odd parity|Odd bit parity|Paritate impară a biților|The condition that a bit sequence has an odd number of ones.|canDescribe>bit-vector
+encoding-error-detection|Error detection|Error detection in data transmission|Detectarea erorilor în transmisia datelor|Detection of changes or inconsistencies in received data using a model of valid messages or associated check information.|
+encoding-error-correction|Error correction|Error correction by coding|Corectarea erorilor prin codare|Recovery of encoded data despite errors within the correction capability of the selected code and error model.|uses>encoding-error-detection
+encoding-error-correcting-code|Error-correcting code|Error-correcting code|Cod corector de erori|A set of encoded messages and decoding rules that permit recovery from defined patterns of errors.|supportsOperation>encoding-error-correction
+encoding-crc|Cyclic redundancy check|Cyclic redundancy check|Verificare ciclică a redundanței|An error-detection check computed as a polynomial remainder over bits under designated generator and representation rules.|canServeAs>encoding-error-detection
+digital-compression-ratio|Compression ratio|Data compression ratio|Raport de compresie|A comparison of input and compressed sizes under a declared ratio convention, such as original size divided by compressed size.|canDescribe>data-compression
+digital-encoded-audio|Digital audio|Encoded digital audio|Audio digital codificat|Audio represented by a sequence of coded digital values conveying sampled or transformed sound.|hasConstituentType>audio-sample
+digital-encoded-video|Digital video|Encoded digital video|Video digital codificat|A digital representation conveying successive pictures and their timing, optionally with associated streams.|

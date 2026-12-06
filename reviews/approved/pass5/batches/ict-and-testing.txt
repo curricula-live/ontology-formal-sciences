@@ -1,0 +1,43 @@
+# anchor: software-engineering
+# source: https://www.computer.org/education/bodies-of-knowledge/software-engineering
+test-acceptance|Acceptance testing|Acceptance testing|Testare de acceptare|Evaluation of a system against agreed acceptance criteria for its intended users or deployment.|specializes>software-testing
+test-integration|Integration testing|Integration testing|Testare de integrare|Testing interactions among combined units or components under an integration plan.|specializes>software-testing
+test-unit|Unit testing|Unit testing|Testare unitară|Testing an individual software unit under specified dependencies and inputs.|specializes>software-testing
+test-system|System testing|System testing|Testare de sistem|Testing the integrated system against defined functional and other requirements.|specializes>software-testing
+test-statement-coverage|Statement coverage|Statement coverage|Acoperirea instrucțiunilor|The proportion of executable statements in a defined scope exercised by a test execution or suite.|specializes>code-coverage
+test-case|Test case|Software test case|Caz de test software|A defined set of inputs, setup, actions and expected results for testing specified behavior.|uses>software-test-expected
+test-plan|Test plan|Software test plan|Plan de testare software|A document or model specifying the scope, approach, resources, and acceptance criteria of testing activities.|canDescribe>test-case
+software-requirement|Software requirement|Software requirement|Cerință software|A property, constraint, or behavior a software system must satisfy according to an authorized specification.|canTarget>software-specification
+software-runtime-error|Runtime error|Program runtime error|Eroare în timpul execuției|An error detected while a program executes, such as a failure to satisfy the conditions of an operation.|canTarget>programming-exception
+software-refactoring|Refactoring|Refactoring|Refactorizare|Changing the internal structure of software while preserving its defined observable behavior.|
+software-requirement-coverage|Requirement coverage|Requirements coverage by tests|Acoperirea cerințelor prin teste|The proportion of in-scope requirements for which the designated suite contains a linked test or verification action.|canDescribe>software-requirement
+software-single-step|Single stepping|Debugger single stepping|Execuție pas cu pas în depanator|A debugging operation that advances execution by one instruction or source-level step and pauses again.|uses>debugger
+software-readability|Code readability|Source code readability|Lizibilitatea codului sursă|The ease with which the intended reader can follow source code's structure and purpose under stated familiarity assumptions.|canDescribe>program-source-code
+software-naming-convention|Naming convention|Program naming convention|Convenție de denumire în cod|A project or language convention specifying how identifiers are chosen and formed for particular program roles.|canDescribe>program-identifier
+# source: https://openstax.org/books/workplace-software-skills
+ict-gui|Graphical user interface|Graphical user interface|Interfață grafică cu utilizatorul|An interface presenting controls and information primarily as graphical elements, with input operations acting on those elements.|hasConstituentType>gui-button
+ict-gui-event|GUI event|Graphical interface event|Eveniment al interfeței grafice|An occurrence reported by a graphical interface, such as an action on a control or change in focus.|canTarget>ict-gui
+ict-icon|Desktop icon|Desktop icon|Pictogramă de desktop|A graphic in a desktop environment representing a file, application, shortcut, or system object.|uses>desktop-environment
+ict-gui-label|GUI label widget|Graphical label control|Control grafic etichetă|A graphical control that displays descriptive text or an identifying image for other elements or information.|specializes>ict-gui-component
+ict-gui-component|-|Graphical interface control|Control al interfeței grafice|A component of a graphical interface with a defined display role, action, or input behavior.|canTarget>ict-gui
+ict-hyperlink|Hyperlink|Hyperlink|Legătură hipertext|A reference connected to a resource or fragment that a user or process can follow to reach its target.|
+ict-font|Font|Digital font|Font digital|A resource defining glyph appearances and associated rendering information for a typeface or variant.|
+ict-font-size|Font size|Font size|Mărimea fontului|A nominal measure used by a system to scale font glyphs, distinct from the visible dimensions of a particular glyph.|canDescribe>ict-font
+ict-document-style|Document style|Document style|Stil de document|A named set of formatting properties applied consistently to designated elements of a document.|
+ict-bulleted-list|Bulleted list|Bulleted list|Listă cu marcatori|A rendered list in which items are introduced by markers that do not encode an ordinal sequence.|canDescribe>web-html-list
+ict-find-replace|Find and replace|Find and replace|Căutare și înlocuire|Locate occurrences matching a text criterion and replace selected occurrences using the specified substitution rule.|uses>algo-substring-search
+ict-file-permission|File permission|File permission|Permisiune pentru fișier|Authorization for a specified action on a file or directory under an operating system’s access control model.|specializes>security-access-right
+# anchor: computer-architecture
+# source: https://www.loc.gov/preservation/digital/formats/
+raster-image-resize|Image resizing|Image resizing|Redimensionarea imaginii|Changing image dimensions by recomputing or reassigning samples according to a selected resampling method.|hasOperandType>bitmap-image
+raster-image-rotation|Image rotation|Image rotation|Rotirea imaginii|Changing image orientation by a rotation about a designated point, with sampling decisions for raster output.|uses>math-rigid-transformation
+raster-image-horizontal-reflect|Image horizontal reflection|Left–right reflection of an image|Reflexia stânga–dreapta a imaginii|Reversal of horizontal positions about a vertical axis while preserving vertical positions under the selected image coordinates.|uses>math-rigid-transformation
+raster-image-conversion|Image rasterisation|Image rasterization|Rasterizarea imaginii|Conversion of a geometric or vector description into sampled values on a raster grid.|canProduce>bitmap-image
+raster-image-filter|Image filtering|Image filtering|Filtrarea imaginii|Transformation of image samples by a selected operator, often depending on neighboring samples.|hasOperandType>bitmap-image
+raster-image-hue|Hue|Hue|Nuanță cromatică|A color attribute associated with categories such as red, green or blue under a stated color model.|
+raster-image-contrast|Image contrast|Image contrast|Contrastul imaginii|Difference between regions or pixels in a measured image attribute, such as luminance, under an explicit contrast definition.|canDescribe>bitmap-image
+media-keyframe|Keyframe|Animation keyframe|Cadru-cheie de animație|A frame or time point at which selected animation properties are explicitly specified for interpolation or control.|canTarget>media-animation
+media-audio-amplitude|Audio amplitude|Audio signal amplitude|Amplitudinea semnalului audio|Magnitude of the varying audio signal relative to a designated baseline under an amplitude measure.|canDescribe>media-audio-waveform
+media-audio-frequency|Audio frequency|Audio frequency|Frecvență audio|Rate of oscillations of a periodic audio component, measured in cycles per second.|canDescribe>media-audio-waveform
+media-audio-pitch|Audio pitch|Pitch of a sound|Înălțimea sunetului|Perceptual attribute by which a sound can be placed from low to high, often related to its fundamental frequency or periodicity.|uses>media-audio-frequency
+media-noise-reduction|Noise reduction|Audio noise reduction|Reducerea zgomotului audio|Processing intended to reduce unwanted signal components while retaining useful audio content under a stated model.|hasOperandType>audio-channel

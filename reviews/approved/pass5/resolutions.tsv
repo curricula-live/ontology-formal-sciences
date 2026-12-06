@@ -1,0 +1,66 @@
+legacy	target	decision	rationale
+Algorithm	algorithm	represented	Reuse the generic executable-procedure canonical identity; verification of particular algorithms is a separate decision.
+Arithmetic mean	stato-0000573	represented	The finite equal-weight arithmetic average is the canonical statistic, separate from weighted means.
+Bellman-Ford algorithm	bellman-ford-algorithm	represented	Reuse the established repeated edge-relaxation identity; protected shortest-path evidence remains in its existing scope.
+Binary tree	opencs-c8565	represented	The named rooted tree family carries the at-most-two-children scope.
+Breadth-first search	breadth-first-search	represented	Reuse the queue/layer-based graph traversal identity rather than a new curriculum-facing alias node.
+Cartesian product	cartesian-product	represented	Reuse the set of ordered pairs from specified input sets; the prior formal witness remains attached.
+Classification accuracy	stato-0000415	merged-historical	Both historical accuracy labels denote the proportion of correct classifications under the same evaluation scope.
+Computational problem	computational-problem	represented	Reuse the input/output problem abstraction, distinct from an algorithm that solves it.
+Convolutional neural network	opencs-c3063	represented	Reuse the network class characterized by convolutional processing, distinct from the convolution operation.
+Cryptographic hash function	cryptographic-hash-function	represented	Reuse the security-qualified hash-function identity, distinct from the resulting digest.
+Decidability	decidability	represented	Reuse the existence of a terminating algorithm deciding membership for every input, distinct from a decision problem.
+Decision tree learning	decision-tree-learning	represented	The established target denotes learning decision trees rather than applying a trained tree.
+Deep learning	opencs-c20377	represented	Retain the ML family identified by multiple representation layers.
+Depth-first search	depth-first-search	represented	Reuse the traversal exhausting an available branch before backtracking, independent of recursive implementation.
+Deterministic finite automaton	opencs-c21398	represented	Reuse the DFA model; no correspondence asserted between particular deterministic and nondeterministic machines.
+Directed acyclic graph	directed-acyclic-graph	represented	The defining directed-cycle exclusion matches the canonical graph family.
+F1 score	stato-0000628	represented	The evaluation measure is the harmonic mean of precision and recall in a designated classification setting.
+Feature extraction	opencs-c2801	represented	Reuse the transformation of observations into features, separate from feature selection.
+Fixed-width integer type	fixed-width-integer-type	merged-historical	The historical width-specific type identity coincides with the existing editorial representation-width type.
+Formal grammar	opencs-c26158	represented	Reuse the formal production-rule abstraction for generating languages.
+Gradient descent	gradient-descent	represented	Reuse the iterative negative-gradient update family without adding historical convergence claims.
+Halting problem	halting-problem	represented	Reuse the general program-and-input termination decision problem, separate from any restricted procedure.
+Hierarchical clustering	opencs-c29024	represented	Reuse hierarchical grouping without choosing an agglomerative or divisive variant.
+High-level programming language	opencs-c13045	represented	The established language level is relative to machine-level representation, not a programming paradigm.
+Huffman coding	huffman-coding	represented	Reuse the prefix-coding procedure with weighted symbols, separate from its resulting code tree.
+Integer type	programming-integer-type	represented	The programming type is distinct from the mathematical set of integers.
+K-means clustering	opencs-c26767	represented	Reuse the centroid-based clustering task and method family, without identifying every implementation with a particular optimization proof.
+Kruskal's algorithm	kruskal-s-algorithm	represented	Reuse Kruskal's edge-order minimum spanning forest algorithm; retain its existing library evidence.
+Linear regression	linear-regression	represented	Reuse the linear predictor model family rather than asserting the least-squares estimator as its only fitting method.
+Logic programming	opencs-c10327	represented	Reuse the rule-and-query paradigm, distinct from formal logic as a discipline.
+Logistic regression	logistic-regression	represented	Reuse the model for probabilities based on logistic link, distinct from linear regression.
+Low-level programming language	opencs-c45210	represented	The canonical language category refers to comparatively direct machine representation.
+Matrix	matrix	represented	The historical mathematical matrix denotes the rectangular mathematical array, distinct from a programming array type.
+Network packet	network-packet	merged-historical	Reuse the prior discrete protocol-unit definition for the historical packet synonym.
+Network throughput	network-throughput	merged-historical	Both identities refer to delivered traffic per measurement interval, not nominal link capacity.
+Nondeterministic finite automaton	opencs-c30272	represented	The canonical NFA model permits multiple successors; no deterministic correspondence inferred.
+Partial order	partial-order	represented	Reuse the reflexive antisymmetric transitive relation under the non-strict convention.
+Perceptron	opencs-c25201	represented	Reuse the elementary perceptron model, distinct from the broader neural-network class.
+Personal area network	opencs-c17976	represented	The short-range individual-area topology matches the existing network category.
+Population variance	stato-0000646	represented	Reuse population dispersion rather than the sample variance statistic.
+Prim's algorithm	opencs-c43738	represented	Reuse the frontier-edge minimum spanning tree algorithm, distinct from Kruskal’s edge-order procedure.
+Probability	ontomath-pro-e2410	represented	Reuse the canonical probability notion; the measure model and particular event probabilities remain distinct.
+Recurrence relation	recurrence-relation	represented	Reuse the mathematical relation expressing terms through designated previous terms.
+Recurrent neural network	opencs-c17261	represented	The network family includes recurrence across sequence steps, independent of the training variant.
+Regression coefficient	stato-0000565	represented	Reuse the parameter in a specified regression model, distinct from the prediction output.
+Regular language	regular-language	represented	Reuse the finite-state-recognizable language class.
+Relational algebra	relational-algebra	represented	Reuse the algebra of operations on relations, distinct from SQL syntax and stored tables.
+Search algorithm	opencs-c13317	represented	The general procedure family covers finding specified items or states and is distinct from indexed structures.
+Software design	opencs-c30036	represented	The canonical process identity concerns developing a software design and is distinct from source code implementation.
+Software maintenance	opencs-c35202	represented	Reuse the established activity concerning modifications after delivery.
+Software testing	software-testing	represented	Reuse the verified umbrella activity and preserve relationships for individual testing methods.
+Sorting algorithm	opencs-c16028	represented	Reuse the general ordering procedure, independent of particular ordering keys or stability.
+Spanning tree	spanning-tree	represented	The existing tree subgraph containing every vertex matches the historical graph structure.
+Standard deviation	stato-0000237	represented	Reuse the square-root-of-variance measure while retaining the choice of distribution or sample estimand in specific records.
+Strongly connected component	strongly-connected-component	represented	The maximal mutual-reachability scope matches the canonical directed graph component.
+Structured programming	opencs-c12846	represented	The canonical approach emphasizes structured control constructs rather than a specific language implementation.
+Transaction atomicity	db-transaction-atomicity	merged-historical	Reuse the all-or-nothing transaction effect already defined in Pass 4.
+Transaction durability	db-transaction-durability	merged-historical	Reuse retention of committed effects under the stated recovery guarantees.
+Transaction isolation	db-transaction-isolation	merged-historical	Reuse the transaction concurrency guarantee scope; individual isolation levels remain distinct.
+Transaction processing	opencs-c15611	represented	Reuse the general execution and management of operations in transactions.
+Turing machine	turing-machine	represented	Reuse the abstract machine model, separate from specific tape conventions and halting theorems.
+Variance	variance	represented	Reuse the mathematical variance measure, keeping the sample variance estimator distinct.
+Virtual memory	virtual-memory	represented	Reuse the virtual address-space abstraction rather than a page replacement method.
+Within-cluster sum of squares	within-cluster-squared-distance	represented	Both concepts denote the sum of squared distances to each assigned cluster center.
+A* search	a-star-search	represented	Reuse the stable general search identity; the historical pseudocode remains withheld for its reopening and heuristic defects.

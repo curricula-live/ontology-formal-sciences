@@ -1,0 +1,28 @@
+# anchor: computer-architecture
+# source: https://www.loc.gov/preservation/digital/formats/
+format-bmp|BMP|BMP raster image format|Format raster BMP|A bitmap file format storing pixel data and associated information using a Windows bitmap file structure.|specializes>file-format+represents>bitmap-image
+format-gif|GIF|GIF raster image format|Format raster GIF|A palette-based image format capable of representing multiple frames and simple transparency under the applicable version.|specializes>file-format+represents>bitmap-image
+format-jpeg|JPEG|JPEG image coding|Codificare de imagine JPEG|A family of image compression methods commonly used for continuous-tone still images, including lossy transform coding.|canServeAs>lossy-compression
+format-png|PNG|PNG image file format|Format de fișier PNG|A lossless raster image format conveying image channels, optional transparency, and metadata in named chunks.|specializes>file-format+represents>bitmap-image
+format-svg|SVG|Scalable Vector Graphics format|Format de grafică vectorială SVG|An XML-based format for representing vector graphics and related graphical behavior.|specializes>file-format
+format-pdf|PDF|Portable Document Format|Format portabil pentru documente|A file format representing pages and associated resources with specified layout and rendering semantics.|specializes>file-format
+format-mp3|MP3|MPEG Audio Layer III coding|Codificare audio MPEG Layer III|A perceptual lossy coding method for digitized audio.|canServeAs>lossy-compression
+format-mp4|MP4|MP4 multimedia container|Container multimedia MP4|A container based on the ISO base media file format for timed tracks of media data and associated metadata.|specializes>file-format+canDescribe>digital-encoded-video
+format-avi|AVI|Audio Video Interleave format|Format Audio Video Interleave|A RIFF container format for synchronized audiovisual streams under defined chunk conventions.|specializes>file-format
+format-midi|MIDI|MIDI musical events|Evenimente muzicale MIDI|A protocol representation of musical performance and device-control events according to the MIDI standard.|
+format-wav|-|WAVE audio container|Container audio WAVE|A RIFF-derived format for audio samples and metadata in chunks, with encoding specified by format information.|specializes>file-format+represents>digital-encoded-audio
+format-html-document|HTML document format|Encoded HTML document|Document HTML codificat|A document serialized as HTML text with a character encoding and parsed under HTML document rules.|represents>web-html
+file-content|File|Computer file|Fișier de calculator|A logical collection of stored data that a file system or storage interface treats as one addressable unit.|uses>file-path
+file-open|File open|Opening a file|Deschiderea unui fișier|Obtaining an open file handle or stream for specified access under file system and permissions rules.|hasOperandType>file-content
+file-close|File close|Closing an open file|Închiderea unui fișier deschis|Releasing an open file handle, with operation-specific consequences for buffered data and resources.|canTarget>file-open
+file-read|File read|Reading from a file|Citirea unui fișier|Retrieval of data from a file through an access interface, typically with a current position and permissions.|hasOperandType>file-content
+file-write|File write|Writing to a file|Scrierea într-un fișier|Placement of data into a file according to its opened access mode and current position rules.|hasOperandType>file-content
+file-append|File append|Appending to a file|Adăugarea la sfârșitul fișierului|Writing data at the end of the file under an append operation or a suitable checked position.|specializes>file-write
+file-copy|File copy|Copying a file|Copierea unui fișier|Creating another file containing the source file's data under a specified metadata and error policy.|hasOperandType>file-content
+file-rename|File rename|Renaming a file|Redenumirea unui fișier|Changing the name or directory entry by which the file is addressed under a file-system operation.|hasOperandType>file-path
+file-delete|File deletion|Deleting a file entry|Ștergerea unei intrări de fișier|Removal of a file system name or entry, with data reclamation governed by references and the storage policy.|hasOperandType>file-path
+file-eof|End-of-file marker|End-of-file indication|Indicator de sfârșit de fișier|An indication from a file interface that no more data remain to be read under the current access context.|canTarget>file-read
+file-sequential-access|Sequential file access|Sequential file access|Acces secvențial la fișier|Accessing file data by preceding elements in file order rather than directly selecting an arbitrary position.|supportsOperation>file-read
+file-random-access|Random file access|Random-access file operations|Acces direct la fișier|Accessing file data at a designated position without reading all earlier positions first.|supportsOperation>file-seek
+file-sequential-organisation|Sequential file organisation|Sequential organization of records|Organizarea secvențială a înregistrărilor|Storage of records in a sequence governed by physical order or an explicitly chosen key order.|canDescribe>file-content
+file-record-key|File record key|File record key|Cheie a înregistrării din fișier|A field or combination of fields used to identify, order or retrieve file records under a chosen organization.|canServeAs>algo-comparison-key

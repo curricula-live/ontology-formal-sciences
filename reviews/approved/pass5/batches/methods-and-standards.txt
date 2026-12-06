@@ -1,0 +1,37 @@
+# anchor: algorithms
+# source: https://xlinux.nist.gov/dads/
+algo-euclidean|Euclidean algorithm|Euclidean greatest-common-divisor algorithm|Algoritmul lui Euclid pentru cmmdc|An algorithm that repeatedly replaces a pair of integers by the divisor and its remainder until the divisor becomes zero.|uses>divisibility-remainder+canProduce>greatest-common-divisor
+algo-quicksort|Quicksort|Quicksort|Sortare rapidă Quicksort|A sorting family that partitions input by comparisons with a pivot and recursively sorts the relevant partitions.|specializes>opencs-c16028+uses>algorithm-divide-and-conquer
+algo-shortest-path|Shortest path algorithm|Shortest-path algorithm family|Familie de algoritmi pentru drumuri minime|Algorithms solving a stated shortest-path problem under a graph and weight model, with the appropriate conditions for the variant.|specializes>graph-algorithm+hasInputStructure>weighted-graph
+algo-search-exponential|-|Exponential search over sorted values|Căutare exponențială în valori sortate|Search that doubles a probe distance to delimit a candidate interval and then searches within that interval.|specializes>opencs-c13317
+# anchor: computer-networks
+# source: https://www.rfc-editor.org/rfc/rfc9293.html#name-header-format
+tcp-flag-ack|TCP ACK flag|TCP ACK control bit|Bitul de control TCP ACK|A TCP control bit indicating that the acknowledgment field is significant.|canTarget>tcp-acknowledgment-number
+tcp-flag-cwr|TCP CWR flag|TCP CWR control bit|Bitul de control TCP CWR|A TCP control bit used with explicit congestion notification to indicate congestion-window reduction under the applicable protocol.|uses>tcp-flags
+tcp-flag-ece|TCP ECE flag|TCP ECE control bit|Bitul de control TCP ECE|A TCP control bit whose ECN-related significance depends on whether the segment is negotiating use or reporting congestion.|uses>tcp-flags
+tcp-flag-fin|TCP FIN flag|TCP FIN control bit|Bitul de control TCP FIN|A TCP control bit that indicates the sending endpoint has no more data to send in this direction.|uses>tcp-flags
+tcp-flag-psh|TCP PSH flag|TCP PSH control bit|Bitul de control TCP PSH|A TCP control bit indicating the push function under the transport's data-delivery rules.|uses>tcp-flags
+tcp-flag-rst|TCP RST flag|TCP RST control bit|Bitul de control TCP RST|A TCP control bit identifying a segment that requests a reset under applicable connection-state and validity rules.|uses>tcp-flags
+tcp-flag-syn|TCP SYN flag|TCP SYN control bit|Bitul de control TCP SYN|A TCP control bit used to synchronize sequence numbers during connection establishment.|canTarget>tcp-sequence-number
+tcp-flag-urg|TCP URG flag|TCP URG control bit|Bitul de control TCP URG|A TCP control bit indicating that the urgent pointer has significance under the transport's rules.|canTarget>tcp-urgent-pointer
+tcp-options|TCP options|TCP header options|Opțiuni din antetul TCP|Variable-length encoded control information following the fixed portion of a TCP header under its option format rules.|canTarget>tcp-header
+tcp-header-padding|TCP header padding|TCP header padding|Completare a antetului TCP|Padding in the TCP header used to bring its length to an integral number of 32-bit words.|canTarget>tcp-data-offset
+# anchor: computer-science
+# source: https://www.w3.org/TR/rdf11-concepts/
+standard-rdf|RDF|Resource Description Framework|Cadrul de descriere a resurselor RDF|A standard data model describing a graph by subject, predicate, and object triples.|
+rdf-triple|-|RDF triple|Tripletă RDF|An RDF graph element consisting of a subject, predicate IRI and object with term kinds constrained by the model.|
+rdf-dataset|-|RDF dataset|Set de date RDF|An RDF data structure comprising a default graph and a set of named graphs.|hasConstituentType>rdf-named-graph
+rdf-named-graph|-|RDF named graph|Graf RDF numit|A graph paired with a name in an RDF dataset under its dataset semantics.|hasConstituentType>rdf-triple
+standard-sparql|SPARQL|SPARQL query language|Limbajul de interogare SPARQL|A query language for matching graph patterns and computing results over RDF datasets.|hasOperandType>rdf-dataset
+standard-shacl|SHACL|Shapes Constraint Language|Limbajul de constrângeri pentru forme SHACL|A language expressing constraints for validation of an RDF data graph using a shapes graph.|hasOperandType>standard-rdf
+standard-owl|OWL|Web Ontology Language|Limbajul de ontologii web OWL|A family of ontology languages for defining classes, properties and axioms under specified semantics.|uses>standard-rdf
+# anchor: data-structures
+# source: https://xlinux.nist.gov/dads/
+adt-empty-test|Empty test|Emptiness test on a data structure|Test de vid al unei structuri de date|An operation reporting whether a collection contains no elements under its interface semantics.|hasOperandType>program-data-structure
+adt-set-membership-test|Set membership test|Membership query on a set ADT|Interogare de apartenență la un tip abstract de date mulțime|An operation reporting whether a supplied element belongs to the abstract set.|hasOperandType>adt-set
+adt-nil-sentinel|-|End-of-list sentinel|Santinelă de sfârșit de listă|A distinguished value or node that marks a boundary of a list traversal.|specializes>adt-sentinel
+# anchor: mathematics
+# source: https://discrete.openmathbooks.org/dmoi4/
+predicate-acyclicity|Acyclicity predicate|Acyclicity predicate for graphs|Predicat de aciclicitate pentru grafuri|A graph predicate that holds exactly when no cycle of the relevant directed or undirected kind exists.|canDescribe>graph-acyclicity
+predicate-connected|Connectivity predicate|Connectivity predicate for undirected graphs|Predicat de conexitate pentru grafuri neorientate|A predicate requiring a path between each pair of vertices under a nonempty undirected graph model.|canDescribe>graph-connectivity
+predicate-tree|Tree predicate|Tree predicate for finite undirected graphs|Predicat de arbore pentru grafuri neorientate finite|A predicate requiring a finite nonempty undirected graph to be connected and acyclic.|uses>predicate-acyclicity+uses>predicate-connected

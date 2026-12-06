@@ -1,0 +1,22 @@
+PREFIX graph: <https://curricula.live/id/formal-sciences/graph/>
+PREFIX c: <https://curricula.live/id/formal-sciences/concept/>
+PREFIX v: <https://curricula.live/id/formal-sciences/vocab/>
+PREFIX dct: <http://purl.org/dc/terms/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+SELECT ?topic ?relation ?target ?source WHERE {
+  VALUES (?topic ?relation) {
+    (c:sql-stmt-create-table v:canProduce)
+    (c:program-string-concatenation v:hasOperandType)
+    (c:algo-euclidean v:uses)
+    (c:algo-quicksort v:specializes)
+    (c:math-set-power v:hasOperandType)
+    (c:tcp-flag-ack v:canTarget)
+    (c:standard-sparql v:hasOperandType)
+  }
+  GRAPH graph:asserted { ?topic ?relation ?target . }
+  GRAPH graph:provenance {
+    ?assertion a rdf:Statement ; rdf:subject ?topic ; rdf:predicate ?relation ; rdf:object ?target ;
+               dct:source ?source .
+  }
+}
+ORDER BY ?topic ?relation ?target

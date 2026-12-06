@@ -1,0 +1,611 @@
+[
+  {
+    "concept": "unit-kibibyte",
+    "key": "binary-factor",
+    "kind": "definition",
+    "title": "Binary information unit",
+    "scope": "IEC binary prefix applied to a byte in an information-size quantity.",
+    "text": "One kibibyte equals 1,024 bytes, or 2^10 bytes. The factor is exact.",
+    "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+    "claimScope": "descriptive",
+    "legacy": [
+      "030c382e-2ca7-50e7-9adc-ee4627f6b14f"
+    ]
+  },
+  {
+    "concept": "unit-mebibyte",
+    "key": "binary-factor",
+    "kind": "definition",
+    "title": "Binary information unit",
+    "scope": "IEC binary prefix applied to a byte in an information-size quantity.",
+    "text": "One mebibyte equals 1,048,576 bytes, or 2^20 bytes. The factor is exact.",
+    "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+    "claimScope": "descriptive",
+    "legacy": [
+      "88891317-f505-5fd1-94f2-890d0366f691"
+    ]
+  },
+  {
+    "concept": "unit-gibibyte",
+    "key": "binary-factor",
+    "kind": "definition",
+    "title": "Binary information unit",
+    "scope": "IEC binary prefix applied to a byte in an information-size quantity.",
+    "text": "One gibibyte equals 1,073,741,824 bytes, or 2^30 bytes. The factor is exact.",
+    "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+    "claimScope": "descriptive",
+    "legacy": [
+      "cf5bfb20-f0ca-58fb-be49-c79a3c5bf3d6"
+    ]
+  },
+  {
+    "concept": "unit-tebibyte",
+    "key": "binary-factor",
+    "kind": "definition",
+    "title": "Binary information unit",
+    "scope": "IEC binary prefix applied to a byte in an information-size quantity.",
+    "text": "One tebibyte equals 1,099,511,627,776 bytes, or 2^40 bytes. The factor is exact.",
+    "source": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+    "claimScope": "descriptive",
+    "legacy": [
+      "4229d7b2-72e0-5e9b-97cd-6e3f5aacb7cf"
+    ]
+  },
+  {
+    "concept": "set-union",
+    "key": "mathematical-scope",
+    "kind": "definition",
+    "title": "Mathematical scope",
+    "scope": "Ordinary extensional finite-set examples with the specified operand sets.",
+    "text": "An element belongs to A ∪ B exactly when it belongs to A or to B, or to both.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "a593eef4-2a60-5f92-b08b-764ea3b286ff",
+      "bcc550ad-0b5e-5aea-b64e-2e69845225b8"
+    ]
+  },
+  {
+    "concept": "set-intersection",
+    "key": "mathematical-scope",
+    "kind": "definition",
+    "title": "Mathematical scope",
+    "scope": "Ordinary extensional finite-set examples with the specified operand sets.",
+    "text": "An element belongs to A ∩ B exactly when it belongs to both A and B.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "fe06f709-32ac-5eca-ab10-53a6a0271c7a",
+      "26eb844a-3ead-583c-880a-0261ae3ba9c8"
+    ]
+  },
+  {
+    "concept": "set-difference",
+    "key": "mathematical-scope",
+    "kind": "definition",
+    "title": "Mathematical scope",
+    "scope": "Ordinary extensional finite-set examples with the specified operand sets.",
+    "text": "An element belongs to A ∖ B exactly when it belongs to A and does not belong to B.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "9cef859a-cfbb-52f3-b042-d54ffd3e7fe4",
+      "c674c3cc-f7e2-517c-b5d8-f59be3e55ed3"
+    ]
+  },
+  {
+    "concept": "cartesian-product",
+    "key": "mathematical-scope",
+    "kind": "definition",
+    "title": "Mathematical scope",
+    "scope": "Ordinary extensional finite-set examples with the specified operand sets.",
+    "text": "A × B consists of all ordered pairs (a,b) with a ∈ A and b ∈ B. If either operand is empty, the product is empty.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "50e63d70-7186-54bb-99d3-a48b66556298"
+    ]
+  },
+  {
+    "concept": "math-equivalence-relation",
+    "key": "mathematical-scope",
+    "kind": "definition",
+    "title": "Mathematical scope",
+    "scope": "Ordinary extensional finite-set examples with the specified operand sets.",
+    "text": "A relation on one set is an equivalence if and only if it is reflexive, symmetric and transitive.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "a69c68a1-9704-57ca-86a2-6de3adce0a54"
+    ]
+  },
+  {
+    "concept": "math-combination",
+    "key": "mathematical-scope",
+    "kind": "definition",
+    "title": "Mathematical scope",
+    "scope": "Ordinary extensional finite-set examples with the specified operand sets.",
+    "text": "Choosing k distinct elements from a set of size n produces an unordered k-element subset, for integers 0 ≤ k ≤ n.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "a7f13813-5aa8-5f75-b1b4-21a670deabe8"
+    ]
+  },
+  {
+    "concept": "permutation",
+    "key": "mathematical-scope",
+    "kind": "definition",
+    "title": "Mathematical scope",
+    "scope": "Ordinary extensional finite-set examples with the specified operand sets.",
+    "text": "A permutation of a finite set is a bijection from the set to itself. For n distinct elements there are n! permutations.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "80524776-08e7-5cd5-a0a4-d9796ab8cda5"
+    ]
+  },
+  {
+    "concept": "predicate-tree",
+    "key": "graph-scope",
+    "kind": "definition",
+    "title": "Graph model and guard",
+    "scope": "Finite graph with stated orientation and conventions.",
+    "text": "A finite undirected graph is a tree when it is nonempty, connected and contains no cycle.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "d69a9c66-c378-55de-8ee2-426099f86bf0"
+    ]
+  },
+  {
+    "concept": "predicate-acyclicity",
+    "key": "graph-scope",
+    "kind": "definition",
+    "title": "Graph model and guard",
+    "scope": "Finite graph with stated orientation and conventions.",
+    "text": "The predicate holds when the graph contains no cycle. For a directed graph only directed cycles count under the directed convention.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "a20e56f2-d034-5807-a245-1947972e6377"
+    ]
+  },
+  {
+    "concept": "predicate-connected",
+    "key": "graph-scope",
+    "kind": "definition",
+    "title": "Graph model and guard",
+    "scope": "Finite graph with stated orientation and conventions.",
+    "text": "The predicate holds exactly when each pair of vertices is connected by an undirected path. This convention assumes a nonempty graph.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "7755afb4-0fd9-5e8b-affa-a3188309b01c"
+    ]
+  },
+  {
+    "concept": "binary-range-signed",
+    "key": "bounds",
+    "kind": "definition",
+    "title": "Bounds from positional weights",
+    "scope": "Positive integer width n and the indicated fixed-width binary encoding.",
+    "text": "For n ≥ 1, the leading bit contributes −2^(n−1), and the other bits contribute their nonnegative positional weights.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "descriptive",
+    "legacy": [
+      "bd79f635-351a-5103-852c-2c6ff73c0334"
+    ]
+  },
+  {
+    "concept": "binary-range-unsigned",
+    "key": "bounds",
+    "kind": "definition",
+    "title": "Bounds from positional weights",
+    "scope": "Positive integer width n and the indicated fixed-width binary encoding.",
+    "text": "For n ≥ 1, the largest value is the sum of all n powers of two from 2⁰ to 2^(n−1), equal to 2^n−1.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "descriptive",
+    "legacy": [
+      "d842e809-37ac-57d5-adc1-755870c58106"
+    ]
+  },
+  {
+    "concept": "math-manhattan-distance",
+    "key": "grid-formula",
+    "kind": "definition",
+    "title": "Coordinatewise absolute distance",
+    "scope": "Cartesian vectors of the same finite dimension.",
+    "text": "D(p,q) = Σᵢ|pᵢ−qᵢ|. For (1,2) and (4,6), it is 7.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "descriptive",
+    "legacy": [
+      "cdc5aeb0-75d9-5472-8282-03d8a2d73c7a"
+    ]
+  },
+  {
+    "concept": "math-int-square-root",
+    "key": "inequality-specification",
+    "kind": "definition",
+    "title": "Floor square root condition",
+    "scope": "Nonnegative integer n and candidate nonnegative integer k.",
+    "text": "The result k is characterized by k² ≤ n < (k+1)². For n=15 the result is 3.",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "claimScope": "equivalent",
+    "legacy": [
+      "b4ca2e86-59fd-5507-895c-d2625d89f170"
+    ]
+  },
+  {
+    "concept": "sql-clause-where",
+    "key": "three-valued-filter",
+    "kind": "observation",
+    "title": "Row selection under SQL three-valued logic",
+    "scope": "A single SQL WHERE predicate evaluated on candidate rows.",
+    "text": "Rows with result TRUE are retained; rows with FALSE or UNKNOWN are discarded. An ordinary equality test against NULL gives UNKNOWN.",
+    "source": "https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-WHERE",
+    "claimScope": "scoped",
+    "legacy": [
+      "2ba29d9d-c153-5c03-8288-f104f90f2632"
+    ]
+  },
+  {
+    "concept": "stato-0000415",
+    "key": "evaluation-count",
+    "kind": "definition",
+    "title": "Accuracy from evaluation counts",
+    "scope": "A nonempty single-label evaluation collection with one reference and predicted class per observation.",
+    "text": "Accuracy is the number of predictions equal to their reference labels divided by the number of observations.",
+    "source": "https://openstax.org/books/introductory-statistics-2e",
+    "claimScope": "descriptive",
+    "legacy": [
+      "4bb659e6-08a2-5512-928f-44cf21264bb6"
+    ]
+  },
+  {
+    "concept": "stato-0000628",
+    "key": "positive-class-formula",
+    "kind": "definition",
+    "title": "Binary F1 from counts",
+    "scope": "A designated positive class with 2TP + FP + FN greater than zero.",
+    "text": "F1 = 2TP/(2TP + FP + FN). The chosen definition requires a separate convention when the denominator is zero.",
+    "source": "https://scikit-learn.org/stable/modules/model_evaluation.html#f-measure",
+    "claimScope": "descriptive",
+    "legacy": [
+      "a3f40f26-7bfa-5536-bd0d-fc8e62ce4938"
+    ]
+  },
+  {
+    "concept": "conditional-probability",
+    "key": "positive-condition-probability",
+    "kind": "definition",
+    "title": "Defining ratio for conditioning on an event",
+    "scope": "Events A and B in one probability space, with P(B) > 0.",
+    "text": "P(A given B) = P(A ∩ B)/P(B). This event-ratio formula leaves conditioning on a probability-zero event outside its domain.",
+    "source": "https://openstax.org/books/introductory-statistics-2e",
+    "claimScope": "descriptive",
+    "legacy": [
+      "d463948e-cbfd-5f07-9f20-9d2af5202b05"
+    ]
+  },
+  {
+    "concept": "math-quadratic-discriminant",
+    "key": "real-root-case-split",
+    "kind": "observation",
+    "title": "Discriminant and real-root multiplicity",
+    "scope": "A real quadratic equation ax² + bx + c = 0 with a ≠ 0.",
+    "text": "Let D = b² − 4ac. D > 0 gives two different real roots; D = 0 gives one distinct real root; D < 0 gives no real roots.",
+    "source": "https://openstax.org/books/prealgebra-2e",
+    "claimScope": "scoped",
+    "legacy": []
+  },
+  {
+    "concept": "math-pythagorean-theorem",
+    "key": "right-triangle-example",
+    "kind": "observation",
+    "title": "Right-triangle example",
+    "scope": "A Euclidean right triangle with perpendicular leg lengths 3 and 4.",
+    "text": "The hypotenuse length is 5, since 3² + 4² = 25 and the length is positive.",
+    "source": "https://openstax.org/books/prealgebra-2e",
+    "claimScope": "scoped",
+    "legacy": []
+  },
+  {
+    "concept": "stat-relative-complement",
+    "key": "disjoint-union-identity",
+    "kind": "observation",
+    "title": "Complement probability",
+    "scope": "An event A in an ordinary probability space.",
+    "text": "A and its complement are disjoint and their union is the sample space. Their probabilities add to one.",
+    "source": "https://openstax.org/books/introductory-statistics-2e",
+    "claimScope": "scoped",
+    "legacy": []
+  },
+  {
+    "concept": "algo-euclidean",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Nonnegative-remainder Euclidean algorithm",
+    "scope": "Integers a,b ≥ 0, not both zero.",
+    "text": "While b > 0, replace (a,b) by (b,a mod b). Return a when b is zero.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "d392f74c-056d-59f7-b8bc-a46cd7dfab12",
+      "93e888c7-db4f-500f-8508-75a96ac849ee",
+      "75d20a0a-932f-5e43-867b-010cacde0f87"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "At least one input is positive."
+      },
+      {
+        "role": "postcondition",
+        "text": "The result is the positive greatest common divisor of the inputs."
+      },
+      {
+        "role": "invariant",
+        "text": "The common divisors of the current pair are those of the original pair; the second component decreases on each step."
+      }
+    ]
+  },
+  {
+    "concept": "math-int-square-root",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Binary search for the integer square root",
+    "scope": "Exact integer arithmetic with n ≥ 0.",
+    "text": "Start with L=0 and U=n+1; if the midpoint squared is at most n, replace L by the midpoint, otherwise replace U. Stop when U−L=1.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "53b9950f-ce9e-5558-ac79-ec700dff3b4a"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "n is a nonnegative integer."
+      },
+      {
+        "role": "postcondition",
+        "text": "Return L with L² ≤ n < (L+1)²."
+      },
+      {
+        "role": "invariant",
+        "text": "L² ≤ n < U² and the integer search interval shrinks strictly."
+      }
+    ]
+  },
+  {
+    "concept": "algo-sieve-eratosthenes",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Sieve over the closed interval up to n",
+    "scope": "A finite integer bound n ≥ 0.",
+    "text": "For p=2,3,… while p² ≤ n, if p is unmarked mark its multiples from p² through n. Return unmarked integers at least two.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "defdf86c-a8f5-5d0b-8ff3-28b62074920f",
+      "c18f2ee6-41c1-5d05-9c55-7a041db25837",
+      "c7660de0-bc65-54df-bcb4-4b01215ba782"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The flag array covers the integers 0 through n."
+      },
+      {
+        "role": "postcondition",
+        "text": "The output contains exactly the primes at most n."
+      },
+      {
+        "role": "invariant",
+        "text": "Before processing p, multiples of every smaller prime have already been marked from its square onward."
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c42816",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Stable counting sort for bounded keys",
+    "scope": "A finite sequence of records with integer keys between 0 and k−1.",
+    "text": "Count each key; form running totals. Process inputs from right to left by decrementing the total for the key at each placement.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "995b8107-e505-5a68-800c-25de11212c68",
+      "a473c945-b9a1-5c1e-959d-54000d60e4a3",
+      "28c6bc38-d4f4-5c21-baf7-978c6122cf49"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The key range is finite and sufficient storage is available."
+      },
+      {
+        "role": "postcondition",
+        "text": "Return all records ordered by key, preserving input order among equal keys."
+      },
+      {
+        "role": "invariant",
+        "text": "After processing a suffix, its records occupy their final stable ranks within the designated key intervals."
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c36074",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Least-significant-digit radix sort",
+    "scope": "Nonnegative bounded integer keys of one radix with common padded width.",
+    "text": "Apply a stable grouping by each digit, beginning with the least significant and ending with the most significant.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "4d6fdd92-e6d9-527b-ad5d-aac0d85a0893",
+      "5dcfa87a-23b2-5b57-8606-e6638fe8394b",
+      "aaaff080-63eb-5dbc-8ba3-9292538c6c1f"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "All keys have an agreed radix and effective fixed width. Each grouping is stable."
+      },
+      {
+        "role": "postcondition",
+        "text": "The final sequence is sorted by full numerical key."
+      },
+      {
+        "role": "invariant",
+        "text": "After processing j digits, keys are ordered by their j least significant digits."
+      }
+    ]
+  },
+  {
+    "concept": "algo-quicksort",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Three-way recursive quicksort",
+    "scope": "Finite sequence with comparable keys under a total preorder.",
+    "text": "Choose a present pivot, split into less-than, equal-to and greater-than groups, sort the outer groups recursively, then concatenate.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "afe7252e-ba28-52c2-aeb1-8ee6b6f9091b",
+      "41b388b3-5d5b-55dc-815a-96a02166ef72",
+      "96f64c5b-ab16-5ed1-aee2-e9f3a5f41388"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "Key comparisons follow a total preorder."
+      },
+      {
+        "role": "postcondition",
+        "text": "Return a sorted permutation of the input."
+      },
+      {
+        "role": "invariant",
+        "text": "Each partition preserves the multiset; at least the pivot is removed from the recursive groups."
+      }
+    ]
+  },
+  {
+    "concept": "breadth-first-search",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "FIFO breadth-first traversal",
+    "scope": "Finite unweighted graph and valid start vertex.",
+    "text": "Mark the start on insertion and use a FIFO queue. For each removed vertex, insert each unvisited neighbor after marking it.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "37c02206-ac82-56c2-a586-709b61be8bf7",
+      "e267d846-3cb2-5fc0-aa17-41ddcbe89168",
+      "3c230f5c-7d56-5097-a8fb-9f572b598dc2"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The graph supplies all neighbors in the chosen traversal direction."
+      },
+      {
+        "role": "postcondition",
+        "text": "Visit exactly the reachable vertices in nondecreasing distance from the start."
+      },
+      {
+        "role": "invariant",
+        "text": "Each vertex is enqueued at most once, and queue entries are ordered by the discovered graph distance."
+      }
+    ]
+  },
+  {
+    "concept": "depth-first-search",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Recursive depth-first traversal",
+    "scope": "Finite graph and independently provided adjacency lists.",
+    "text": "Mark a vertex on entering it, recurse on each unvisited neighbor, then return to the calling vertex.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "a73aeba8-807b-5679-a059-ff8f95f22714",
+      "9dbeb5e9-f11c-572a-9f0e-4092fb82c3c8",
+      "1878b2f7-c987-577d-93e2-df5e14cf3c08"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The starting vertex and the chosen neighbor order are defined."
+      },
+      {
+        "role": "postcondition",
+        "text": "Every reachable vertex is visited once."
+      },
+      {
+        "role": "invariant",
+        "text": "The recursion stack is a path of discovered vertices with unexplored adjacency positions."
+      }
+    ]
+  },
+  {
+    "concept": "algo-integer-reversal",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Reverse decimal digits of a nonnegative integer",
+    "scope": "Nonnegative integers using exact base-ten arithmetic.",
+    "text": "Start with result zero. Repeatedly append the last input digit to the result and replace the unprocessed input by its quotient on division by ten.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "8c36dd19-8643-5688-9d9a-8a6bed3beb43",
+      "adedec5d-098d-55f9-adad-9ca282438b06"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The value is a nonnegative integer."
+      },
+      {
+        "role": "postcondition",
+        "text": "Return its reversed decimal digit value with no padding; zero gives zero."
+      },
+      {
+        "role": "invariant",
+        "text": "The result represents the reversed suffix already removed from the input."
+      }
+    ]
+  },
+  {
+    "concept": "binary-search",
+    "key": "variant-contract",
+    "kind": "specification",
+    "title": "Half-open interval membership search",
+    "scope": "A finite array in nondecreasing order with total comparisons.",
+    "text": "Maintain [L,U) and inspect its midpoint while nonempty. Return on equality and otherwise discard the half whose ordering cannot contain the target.",
+    "source": "https://xlinux.nist.gov/dads/",
+    "claimScope": "algorithm-variant",
+    "legacy": [
+      "a4f72eb5-f8bf-5da1-ad18-d03d58ed7a78",
+      "42d5a6ff-3383-5a0f-afe5-18968ecdc5a9",
+      "6e83045d-82bb-5d53-ad45-3d9825f690a4"
+    ],
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The searched array is sorted under the comparison used during the search."
+      },
+      {
+        "role": "postcondition",
+        "text": "A returned position holds a match; the absent result implies no match in the input."
+      },
+      {
+        "role": "invariant",
+        "text": "If the target occurs and has not been returned, some occurrence lies in [L,U)."
+      }
+    ]
+  }
+]

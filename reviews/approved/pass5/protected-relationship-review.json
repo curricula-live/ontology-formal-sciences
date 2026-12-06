@@ -1,0 +1,100 @@
+[
+  {
+    "object": "algorithm-stable-sort",
+    "predicate": "specializes",
+    "reason": "formal-projection-context-protection",
+    "source": "https://xlinux.nist.gov/dads/",
+    "subject": "opencs-c35199"
+  },
+  {
+    "object": "prime-number",
+    "predicate": "canTarget",
+    "reason": "formal-projection-context-protection",
+    "source": "https://xlinux.nist.gov/dads/",
+    "subject": "algorithm-primality-testing"
+  },
+  {
+    "object": "cartesian-product",
+    "predicate": "uses",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "math-binary-relation"
+  },
+  {
+    "object": "prime-number",
+    "predicate": "uses",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "prime-factorisation"
+  },
+  {
+    "object": "prime-number",
+    "predicate": "specializes",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "ontomath-pro-e3448"
+  },
+  {
+    "object": "prime-number",
+    "predicate": "canProduce",
+    "reason": "formal-projection-context-protection",
+    "source": "https://xlinux.nist.gov/dads/",
+    "subject": "algo-sieve-eratosthenes"
+  },
+  {
+    "object": "greatest-common-divisor",
+    "predicate": "canProduce",
+    "reason": "formal-projection-context-protection",
+    "source": "https://xlinux.nist.gov/dads/",
+    "subject": "algo-euclidean"
+  },
+  {
+    "object": "math-set",
+    "predicate": "hasOperandType",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "math-set-union"
+  },
+  {
+    "object": "math-set",
+    "predicate": "hasOperandType",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "math-set-intersection"
+  },
+  {
+    "object": "math-set",
+    "predicate": "hasOperandType",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "math-set-difference"
+  },
+  {
+    "object": "math-set",
+    "predicate": "specializes",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "math-set-subset"
+  },
+  {
+    "object": "math-set-subset",
+    "predicate": "uses",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "math-set-power"
+  },
+  {
+    "object": "math-set-subset",
+    "predicate": "specializes",
+    "reason": "formal-projection-context-protection",
+    "source": "https://discrete.openmathbooks.org/dmoi4/",
+    "subject": "math-combination"
+  },
+  {
+    "object": "math-set-intersection",
+    "predicate": "uses",
+    "reason": "formal-projection-context-protection",
+    "source": "https://openstax.org/books/introductory-statistics-2e",
+    "subject": "stat-event-disjoint"
+  }
+]

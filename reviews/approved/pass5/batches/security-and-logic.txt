@@ -1,0 +1,24 @@
+# anchor: cryptography
+# source: https://csrc.nist.gov/glossary
+security-biometric-auth|Biometric authentication|Biometric authentication|Autentificare biometrică|Use of measured human characteristics in an authentication process under a defined matching and decision policy.|specializes>authentication
+security-multifactor|Multi-factor authentication|Multifactor authentication|Autentificare multifactor|Authentication using evidence from at least two distinct factor categories under a specified policy.|specializes>authentication+uses>security-auth-factor
+security-digital-certificate|Digital certificate|Digital identity certificate|Certificat digital de identitate|A signed data structure binding identifying information to a public key or other declared attributes under a trust policy.|uses>digital-signature+uses>information-cert-authority
+security-firewall|Firewall|Network firewall|Paravan de protecție a rețelei|A control that permits or rejects network traffic according to an authorized policy and its available connection context.|uses>security-firewall-rule
+security-firewall-rule|Firewall rule|Firewall policy rule|Regulă a paravanului de protecție|A policy clause specifying how matching traffic is handled under given direction, interface or context criteria.|canTarget>network-packet
+security-disaster-recovery|Disaster recovery|Disaster recovery for information systems|Recuperare în caz de dezastru|Restoring information and essential system services after disruptive events using tested recovery plans.|uses>information-data-restoration
+security-integrity-authenticity|Authenticity|Information authenticity|Autenticitatea informației|Confidence that an information item or message originates from the entity or source claimed under the applicable evidence model.|canDescribe>digital-signature
+security-data-check|Data validation|Data validation|Validarea datelor|Checking input against specified conditions on format, range, presence or permitted relationships.|
+security-range-check|Range check|Range check for input data|Verificarea intervalului datelor|Checking that a value lies within a specified allowable range.|specializes>security-data-check
+security-format-check|Format check|Format check for input data|Verificarea formatului datelor|Testing that an input follows the expected syntactic or structural pattern.|specializes>security-data-check
+security-existence-check|Existence check|Existence check for input data|Verificarea existenței datelor|Checking that a required value or referenced record is present in the stated input context.|specializes>security-data-check
+security-data-verification|Data verification|Verification of recorded data|Verificarea datelor înregistrate|Checking whether recorded data agree with their intended input or an independent reference under a defined comparison.|
+security-photo-dlp|-|Data loss prevention|Prevenirea pierderii de date|Controls intended to prevent unauthorized transfer or disclosure of protected data under an organizational policy.|uses>access-control
+# anchor: logic
+# source: https://plato.stanford.edu/entries/logic-classical/
+logic-contradiction|Contradiction|Logical contradiction|Contradicție logică|A formula that is false for every admissible interpretation under the stated logic.|
+logic-tautology|Tautology|Propositional tautology|Tautologie propozițională|A propositional formula that evaluates to true under every truth-value assignment in the designated semantics.|canDescribe>bool-expression
+logic-boolean-function|Boolean function|Boolean-valued truth function|Funcție de adevăr booleană|A function from a specified tuple of Boolean input values to a Boolean output value.|canTarget>bool-variable
+logic-proof-induction|-|Mathematical induction|Inducție matematică|A proof principle establishing a property for all integers from a starting value using the starting case and an implication to the next value.|
+logic-induction-hypothesis|-|Induction hypothesis|Ipoteză de inducție|The property assumed for the current induction index when proving the induction step under a stated induction principle.|uses>logic-proof-induction
+logic-induction-step|-|Induction step|Pas de inducție|The implication establishing the next case under the assumptions permitted by the induction principle.|uses>logic-proof-induction
+logic-proof-by-contradiction|-|Proof by contradiction|Demonstrație prin reducere la absurd|A classical proof pattern deriving a contradiction from the negation of the intended conclusion.|uses>logic-contradiction
