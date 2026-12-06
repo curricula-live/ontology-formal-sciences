@@ -1,0 +1,1395 @@
+{
+  "profile": "curricula-scientific-article-gap-report/v1",
+  "publication": {
+    "conceptCount": 4252,
+    "conceptsWithStructuredRecords": 68,
+    "manifestSha256": "c8c2b05dc3d52135a9defdc4fe3393ee91942b7416efaa32bd053930b9969110",
+    "productionActivationApproval": "not-present-in-staging-receipt",
+    "sourceCommit": "142ca76e5724038ca253505d09e55bf6553ac90b",
+    "structuredRecordCount": 81,
+    "structuredRecordReviewStates": {
+      "editorial-candidate": 81
+    }
+  },
+  "scope": {
+    "curriculum": "Sourced placement statements reified in the pinned publication provenance.",
+    "evidence": "Locally resolved RDF source and premise identifiers.",
+    "mathematics": "Structured expressions, notation and delimited TeX. Mathematical prose is possible in records flagged as gaps."
+  },
+  "topics": [
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/algorithms"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/opencs-c40594",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/invokesAlgorithm",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/b4ecdaa7c3a124a8ee4626a9610c2b3a4056fce9a340ff4edc8aa02cd3ffa41b",
+              "sourceIris": [
+                "https://github.com/patmorin/ods/blob/9d22c44906dda2017b2ef0c762025bee644b58aa/latex/integers.tex#L178-L252"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/binary-search",
+          "curriculumPlacements": [
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/22045031bf485545bfea5062bc528ef858c494d89300dc2b518709e381721a07",
+              "label": "Informatică, matematică-informatică intensiv | OMEC 4370/2026, Annex 9, Monitorul Oficial 591 bis | Class X, progressive application to the cohort entering class IX in 2026–2027 | Binary search | PDF p. 176",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/ro-lyceum-4370-2026-x/search",
+              "sourceIri": "https://educamp.ro/materiale/informatica/programa-scolara/programe-noi/Ordinul%20nr.%204370-2026%2C%20Monitorul%20Oficial%20nr.%20591%20bis.pdf#page=176"
+            }
+          ],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "structuredMathematicalExpressionOrNotation",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Binary search",
+          "notations": [],
+          "slug": "binary-search",
+          "structuredRecords": [
+            {
+              "claimScope": "algorithm-variant",
+              "conditionRoles": [
+                "precondition",
+                "postcondition",
+                "invariant"
+              ],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/binary-search/variant-contract",
+              "kind": "specification",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://xlinux.nist.gov/dads/",
+              "sourceResolved": true,
+              "title": "Half-open interval membership search"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Binary search"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/algorithms"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/divisibility-remainder",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/58f53f8df5d22b3be79d66eea5ee8d0eaccc99ae0e066ea77d96187550343bec",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/ce481d463a5649aef7d58b601c145cf0a9e91844f4ee4630001193681b8fe6e9",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/algo-euclidean",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Euclidean greatest-common-divisor algorithm",
+          "notations": [],
+          "slug": "algo-euclidean",
+          "structuredRecords": [
+            {
+              "claimScope": "algorithm-variant",
+              "conditionRoles": [
+                "precondition",
+                "postcondition",
+                "invariant"
+              ],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/algo-euclidean/variant-contract",
+              "kind": "specification",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://xlinux.nist.gov/dads/",
+              "sourceResolved": true,
+              "title": "Nonnegative-remainder Euclidean algorithm"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Euclidean algorithm"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/algorithms",
+            "https://curricula.live/id/formal-sciences/concept/graph-algorithm"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/opencs-c37941",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/invokesAlgorithm",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/0db125b044b6b49f8287e6b8547d24c786a9eab7651c2d74b57382ca0edc85a2",
+              "sourceIris": [
+                "https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/HopcroftKarp.java#L17-L39"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/unweighted-shortest-paths",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/solves",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/ab920c9e1766b6fb0f91736246ec332fd947c510412a2086943b0f16dcf1d567",
+              "sourceIris": [
+                "https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/BreadthFirstDirectedPaths.java#L32-L49"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/opencs-c23309",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/specializes",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/e48648a9c635af67b67b4df457a4be126268fe322812f06395fbe39b67c9ae19",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/graph-vertex",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/ea426a929d5a0d6418352fd7b4563c90724ee26445b25ff35d6ac6006e46e10d",
+              "sourceIris": [
+                "https://algs4.cs.princeton.edu/41graph/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/queue",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/c5782c1ab65876c8c306150ef0cfaea82a0acfbe3d61ab3de2854d24b4c27cde",
+              "sourceIris": [
+                "https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/BreadthFirstDirectedPaths.java#L94-L108"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/breadth-first-search",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Breadth-first search",
+          "notations": [],
+          "slug": "breadth-first-search",
+          "structuredRecords": [
+            {
+              "claimScope": "algorithm-variant",
+              "conditionRoles": [
+                "precondition",
+                "postcondition",
+                "invariant"
+              ],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/breadth-first-search/variant-contract",
+              "kind": "specification",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://xlinux.nist.gov/dads/",
+              "sourceResolved": true,
+              "title": "FIFO breadth-first traversal"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Breadth-first search"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/algorithms",
+            "https://curricula.live/id/formal-sciences/concept/graph-algorithm"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/depth-first-topological-sort",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/invokesAlgorithm",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/b7388e2e1c909e37bd2d2a525b1acefb971a5ca930d60cef6ea8c209f8b55354",
+              "sourceIris": [
+                "https://github.com/cp-algorithms/cp-algorithms/blob/9392ad98aabadd2bc2feab65b91881918dfe560e/src/graph/topological-sort.md#L7-L28"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/opencs-c34708",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/invokesAlgorithm",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/df86d0680854739fb08aebe7fe789aee4b42c5e84f6eb72b77c2ca076d5d03b7",
+              "sourceIris": [
+                "https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/TarjanSCC.java#L27-L46"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/opencs-c23309",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/specializes",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/0cc617ae58a2a1d63e82db519cbbca0e177291efca6a7805e537c5dc62be937d",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/graph-vertex",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/c3dad5e3fbed02b0777bc5e1c8db5b9d2e70954f1d2b7fea5e8007118975faed",
+              "sourceIris": [
+                "https://algs4.cs.princeton.edu/41graph/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/depth-first-search",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Depth-first search",
+          "notations": [],
+          "slug": "depth-first-search",
+          "structuredRecords": [
+            {
+              "claimScope": "algorithm-variant",
+              "conditionRoles": [
+                "precondition",
+                "postcondition",
+                "invariant"
+              ],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/depth-first-search/variant-contract",
+              "kind": "specification",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://xlinux.nist.gov/dads/",
+              "sourceResolved": true,
+              "title": "Recursive depth-first traversal"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Depth-first search"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/data-structures"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-peek",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasInputStructure",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/5cdd4c3961726aca722a2365543b6b23c336eef4134bfe389594c6d3ec8479de",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/HTML/stack.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-pop",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasInputStructure",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/a3e4f9cc1cf63146eb3b7c7c74c087dd7570c671c943d6943387bcc69d4634c4",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/HTML/stack.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/nondeterministic-pushdown-automaton",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/1558bb5fadc38c18ed9c7e5d6eb59ea763fa6fceebc829200d06b42febb41053",
+              "sourceIris": [
+                "https://search.worldcat.org/isbn/9781133187790"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/opencs-c40824",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/6ee397deb9e6776b5bfd839e88543a1ec5fc3db4443bc3d43b64cc85cbe70a0c",
+              "sourceIris": [
+                "https://github.com/kevin-wayne/algs4/blob/7bb62c32f03fec900f0cc796a548ab992feffe4e/src/main/java/edu/princeton/cs/algs4/GabowSCC.java#L26-L50"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-discipline-lifo",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasProperty",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/271a2362e4b9a15579e167c8a07acc540c966e1188d8a6f5d6eb464beba2fdaf",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/HTML/stack.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-peek",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/supportsOperation",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/9faf837f528422cfa9a1b0ffb61a31f1ad929baedeebe5bfa5a19b1c8d44936e",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-pop",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/supportsOperation",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/761006d0a791d88a953a58ab238f66a7c8bdf1266e3626b12c1e2979905f02ec",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-push",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/supportsOperation",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/56835cc1a72ca4a6874516e607700b0c16ae5e495b6f2558de7b36507610d39f",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/a6152eda28a04787c60ec356659da0ed4feebf7739104246540f963991d8ace8",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-data-structure",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisation"
+          ],
+          "label": "Stack (data structure)",
+          "notations": [],
+          "slug": "stack-data-structure",
+          "structuredRecords": [],
+          "symbolIris": []
+        },
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/data-structures"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/opencs-c2009",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/supportsOperation",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/85bd7618110501207d05929ca9d5176cbe3dcc891ce7e193069274c9cb7e0531",
+              "sourceIris": [
+                "https://docs.python.org/3/reference/executionmodel.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-data-structure",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/supportsOperation",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/761006d0a791d88a953a58ab238f66a7c8bdf1266e3626b12c1e2979905f02ec",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-data-structure",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasInputStructure",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/a3e4f9cc1cf63146eb3b7c7c74c087dd7570c671c943d6943387bcc69d4634c4",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/HTML/stack.html"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/85c39b820cade2ac70a5cdd85eacd5c3c08c68c602d60f7ed0482cc103482d59",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/stack-pop",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [
+            {
+              "id": "https://curricula.live/id/formal-sciences/article/pass3/stack-pop/specification",
+              "kind": "editorial-algorithm-variant",
+              "sourceIri": "https://xlinux.nist.gov/dads/HTML/stack.html",
+              "title": "Pop from a nonempty stack"
+            }
+          ],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisation"
+          ],
+          "label": "Stack pop",
+          "notations": [],
+          "slug": "stack-pop",
+          "structuredRecords": [],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Stack"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/programming-languages"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/program-assignment",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/canTarget",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/12caf706e4832270425ce438b9d4a4730670fc9dc66b3833f1cc3f39de8d6d88",
+              "sourceIris": [
+                "https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html#jls-15.26"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/program-scope",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/canTarget",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/b6c9688b9d94d05cbf4f4425fae4740134588de0945321d7d5cdb18970f0333b",
+              "sourceIris": [
+                "https://docs.oracle.com/javase/specs/jls/se25/html/index.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/variable-initialization",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/canTarget",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/101144ae3f87e8e0bf464998b126ad8e958f6beee453b6a4147a0f7a7a1f3b8c",
+              "sourceIris": [
+                "https://docs.python.org/3/reference/executionmodel.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/variable-declaration",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/introducesEntityType",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/d61c4e97c8f65019493a7216eac34a51946d04862c2277aec0c3343f5ddab772",
+              "sourceIris": [
+                "https://docs.python.org/3/reference/executionmodel.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/global-variable",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/specializes",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/4de78d28705b60bfc0fb7efa7084b41e173066249c3d7d4a91774f43c47a4c23",
+              "sourceIris": [
+                "https://docs.python.org/3/reference/executionmodel.html"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/local-variable",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/specializes",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/9717f8ed4c88d4ebb4520e5939f4313c7a886d48d994d3ca84961b9b77033620",
+              "sourceIris": [
+                "https://docs.python.org/3/reference/executionmodel.html"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/1366f28a05e84da42e1ae7d869863326075e3af43a7bfa5f4f4acaa9b6eb70f9",
+              "sourceIris": [
+                "https://raw.githubusercontent.com/rust-lang/book/c976903459e37407cfa6964530ea3469957b3549/src/ch03-01-variables-and-mutability.md"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/program-variable",
+          "curriculumPlacements": [
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/0f6952d52afa6d41feb4b7be2aa3a984ebcb4da63708717505241b228a5b718a",
+              "label": "Computer Science XCP01/YCP01 | First teaching September 2026, first examination June 2027 | International Advanced Subsidiary content | Topic 8, flow control and assignment | PDF p. 40",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/pearson-ial-cs-2026/8-control",
+              "sourceIri": "https://qualifications.pearson.com/content/dam/pdf/International%20Advanced%20Level/computer-science/2026/specification-and-sample-assessments/ial-computer-science-specification.pdf#page=40"
+            },
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/1f8b53f84339de78541d7f28037406cf3b8c4aea4ea0609abb0e6313e8ef4dcf",
+              "label": "Algorithms and programming | 2016 | Grades 6–8 | Chapter 5, variables | PDF p. 121",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/k12-cs-framework-2016/6-8-variables",
+              "sourceIri": "https://k12cs.org/wp-content/uploads/2016/09/K%E2%80%9312-Computer-Science-Framework.pdf#page=121"
+            },
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/3dbc153618d14357986afcfc148f5213c21c72b38f5bc12a3c2100327ff495f0",
+              "label": "Computer Science A | Effective Fall 2025 | Secondary, college-level course | 1.5 variable casting and range | PDF p. 43",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/ap-csa-2025/1-5",
+              "sourceIri": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-a-course-and-exam-description.pdf#page=43"
+            },
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/457bc1c9af854dbc972735808645971db460b59ece82b1eb070365c1ffd535c2",
+              "label": "Computer Science 0478 | Examinations 2026–2028, version 6 | Upper secondary | 8.1 programming basics | PDF p. 27",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/cam-0478-2026-28/8-1",
+              "sourceIri": "https://www.cambridgeinternational.org/Images/697167-2026-2028-syllabus.pdf#page=27"
+            },
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/515cd73c509606e94dda6aec20e60bed597a81227073a86ce6bb9d14268af7ad",
+              "label": "Computer Science Principles | Effective Fall 2023 | Secondary, college-level course | 3.1 storage of values | PDF p. 70",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/ap-csp-2023/3-1",
+              "sourceIri": "https://apcentral.collegeboard.org/media/pdf/ap-computer-science-principles-course-and-exam-description.pdf#page=70"
+            },
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/73194a7f6f0d321d90a1a8d11f62474ec2326f5ec83a5cb83e31d1d75b58606b",
+              "label": "Computer Science 9618 | Examinations 2027–2029, version 2 | AS Level content | 11.1 programming basics | PDF p. 29",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/cam-9618-2027-29/11-1",
+              "sourceIri": "https://www.cambridgeinternational.org/Images/721397-2027-2029-syllabus.pdf#page=29"
+            },
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/d9a9e15921671c1c5a011a2b5970dea36db53e939bdb9d4eb9815a488f5a57bc",
+              "label": "Informatică, matematică-informatică and intensiv informatică | OMECTS 4800/2010 Annex 2, Bacalaureat 2011 syllabus | Lyceum completion examination | III §§2.2–2.8, programming basics | PDF p. 3",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/ro-bac-2011-mi/iii-2",
+              "sourceIri": "https://www.edu.ro/sites/default/files/Programa_Bac_2011_E%20d%29_Informatica.pdf#page=3"
+            },
+            {
+              "evidenceIri": "https://curricula.live/id/formal-sciences/assertion/e2ac0cf4feb93ffd0a47aa0b8c25feb572eb51793a983f73b35eaa6f3b8b18ea",
+              "label": "Algorithms and programming | 2016 | Grades 3–5 | Chapter 5, variables | PDF p. 113",
+              "locatorIri": "https://curricula.live/id/formal-sciences/curriculum/k12-cs-framework-2016/3-5-variables",
+              "sourceIri": "https://k12cs.org/wp-content/uploads/2016/09/K%E2%80%9312-Computer-Science-Framework.pdf#page=113"
+            }
+          ],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "structuredCharacterisation"
+          ],
+          "label": "Program variable",
+          "notations": [],
+          "slug": "program-variable",
+          "structuredRecords": [],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Program variable"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/discrete-mathematics"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/logic-boolean-function",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/de7e1e6fd8e686036f66208af9710dc7a074db512a82632001da6f56f373fd04",
+              "sourceIris": [
+                "https://discrete.openmathbooks.org/dmoi4/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/boolean-algebra",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisation"
+          ],
+          "label": "Boolean algebra",
+          "notations": [],
+          "slug": "boolean-algebra",
+          "structuredRecords": [],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Boolean algebra"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/computer-architecture"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/binary-range-signed",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/canDescribe",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/dc60a2f0cd74432ebef96d478bd968136889ac8f56d6519bfb1c3a5bec8837b3",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/fixed-width-integer-type",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/represents",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/ee38928f37b133a41e18b004dbee344cfcaac7f71235aa4028c7b9c5671ff3f2",
+              "sourceIris": [
+                "https://www.rfc-editor.org/rfc/rfc3629"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/816c8abf6b24caad76b9d8527691d902d2776f302f9453cc0132603dcc6ac360",
+              "sourceIris": [
+                "https://www.rfc-editor.org/rfc/rfc3629"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/twos-complement",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisation"
+          ],
+          "label": "Two's complement",
+          "notations": [],
+          "slug": "twos-complement",
+          "structuredRecords": [],
+          "symbolIris": []
+        },
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/computer-architecture"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/twos-complement",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/canDescribe",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/dc60a2f0cd74432ebef96d478bd968136889ac8f56d6519bfb1c3a5bec8837b3",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/1964343e6bb2ab556411a641bef0efe38805d6b35fe9542b37295f53a0132d56",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/binary-range-signed",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Two's-complement signed integer range",
+          "notations": [],
+          "slug": "binary-range-signed",
+          "structuredRecords": [
+            {
+              "claimScope": "descriptive",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/binary-range-signed/bounds",
+              "kind": "definition",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://discrete.openmathbooks.org/dmoi4/",
+              "sourceResolved": true,
+              "title": "Bounds from positional weights"
+            },
+            {
+              "claimScope": "conditional",
+              "conditionRoles": [],
+              "derivationStatus": "checked",
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/binary-range-signed/verified-width-2",
+              "kind": "proposition",
+              "premises": [
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/article/pass5/binary-range-signed/verified-width-2/enumeration",
+                  "resolved": true
+                }
+              ],
+              "reviewState": "editorial-candidate",
+              "ruleIri": "https://curricula.live/id/formal-sciences/article/pass5/rule/finite-bit-encoding-range-v1",
+              "sourceIri": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html#jls-4.2.1",
+              "sourceResolved": true,
+              "title": "Values of 2-bit two's-complement words"
+            },
+            {
+              "claimScope": "conditional",
+              "conditionRoles": [],
+              "derivationStatus": "checked",
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/binary-range-signed/verified-width-4",
+              "kind": "proposition",
+              "premises": [
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/article/pass5/binary-range-signed/verified-width-4/enumeration",
+                  "resolved": true
+                }
+              ],
+              "reviewState": "editorial-candidate",
+              "ruleIri": "https://curricula.live/id/formal-sciences/article/pass5/rule/finite-bit-encoding-range-v1",
+              "sourceIri": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html#jls-4.2.1",
+              "sourceResolved": true,
+              "title": "Values of 4-bit two's-complement words"
+            },
+            {
+              "claimScope": "conditional",
+              "conditionRoles": [],
+              "derivationStatus": "checked",
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/binary-range-signed/verified-width-8",
+              "kind": "proposition",
+              "premises": [
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/article/pass5/binary-range-signed/verified-width-8/enumeration",
+                  "resolved": true
+                }
+              ],
+              "reviewState": "editorial-candidate",
+              "ruleIri": "https://curricula.live/id/formal-sciences/article/pass5/rule/finite-bit-encoding-range-v1",
+              "sourceIri": "https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html#jls-4.2.1",
+              "sourceResolved": true,
+              "title": "Values of 8-bit two's-complement words"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Signed binary representation"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/set-theory"
+          ],
+          "assertedScientificRelationships": [],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": null,
+              "sourceIris": []
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/set-union",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinitionSource",
+            "typedScientificRelationship",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Set union",
+          "notations": [],
+          "slug": "set-union",
+          "structuredRecords": [
+            {
+              "claimScope": "equivalent",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/set-union/mathematical-scope",
+              "kind": "definition",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://discrete.openmathbooks.org/dmoi4/",
+              "sourceResolved": true,
+              "title": "Mathematical scope"
+            }
+          ],
+          "symbolIris": []
+        },
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/set-theory"
+          ],
+          "assertedScientificRelationships": [],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/set-intersection",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "typedScientificRelationship",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Set intersection",
+          "notations": [],
+          "slug": "set-intersection",
+          "structuredRecords": [
+            {
+              "claimScope": "equivalent",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/set-intersection/mathematical-scope",
+              "kind": "definition",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://discrete.openmathbooks.org/dmoi4/",
+              "sourceResolved": true,
+              "title": "Mathematical scope"
+            }
+          ],
+          "symbolIris": []
+        },
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/set-theory"
+          ],
+          "assertedScientificRelationships": [],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": null,
+              "sourceIris": []
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/set-difference",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinitionSource",
+            "typedScientificRelationship",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Set difference",
+          "notations": [],
+          "slug": "set-difference",
+          "structuredRecords": [
+            {
+              "claimScope": "equivalent",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/set-difference/mathematical-scope",
+              "kind": "definition",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://discrete.openmathbooks.org/dmoi4/",
+              "sourceResolved": true,
+              "title": "Mathematical scope"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Set operations"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/number-theory"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2114",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/specializes",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/ebc57a47a177aa7f81ce6cb23b5e67c0eb784aa926b0a6f807db58f399b0974e",
+              "sourceIris": [
+                "https://discrete.openmathbooks.org/dmoi4/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2119",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisation"
+          ],
+          "label": "Natural number",
+          "notations": [],
+          "slug": "ontomath-pro-e2119",
+          "structuredRecords": [],
+          "symbolIris": []
+        },
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/mathematics"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/algorithm-factorial-computation",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasOperandType",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/dafea4f96941f2ff1f23b79e4d1c655047710d750f9aebce3c80a3bcb5aa3a93",
+              "sourceIris": [
+                "https://xlinux.nist.gov/dads/"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-int-square-root",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasOperandType",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/a25df4c19fb7415ad87f48ad44b8feecd0f05e0a4c9c529d522a6463b6148bcc",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-perfect-square",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/includedIn",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/076927a1cc746e7af01ef55fdf811af8f76661fd3596cf9cd6350d24e69a0106",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/number-integers",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/includedIn",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/d1c42d7ef6e44671ed2b6f1e3e1b510e5f291dfb1e8ab82d9b8b08fdd11ad2ba",
+              "sourceIris": [
+                "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/20b01cbc964e2e2cc63ccdfff0987c708a334800d79278717528a1ec53aa39f9",
+              "sourceIris": [
+                "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/number-naturals",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Set of natural numbers",
+          "notations": [],
+          "slug": "number-naturals",
+          "structuredRecords": [
+            {
+              "claimScope": "conditional",
+              "conditionRoles": [],
+              "derivationStatus": "checked",
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass4/number-naturals/included-in-number-rationals",
+              "kind": "proposition",
+              "premises": [
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/assertion/d1c42d7ef6e44671ed2b6f1e3e1b510e5f291dfb1e8ab82d9b8b08fdd11ad2ba",
+                  "resolved": true
+                },
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/assertion/4e37f419d3f67ad2d843700bd08caa055550008eefb1b695d2b95e64077306e5",
+                  "resolved": true
+                }
+              ],
+              "reviewState": "editorial-candidate",
+              "ruleIri": "https://curricula.live/id/formal-sciences/article/pass4/rule/set-inclusion-transitivity-v1",
+              "sourceIri": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+              "sourceResolved": true,
+              "title": "Transitive number-set inclusion"
+            },
+            {
+              "claimScope": "conditional",
+              "conditionRoles": [],
+              "derivationStatus": "checked",
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass4/number-naturals/included-in-number-reals",
+              "kind": "proposition",
+              "premises": [
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/assertion/d1c42d7ef6e44671ed2b6f1e3e1b510e5f291dfb1e8ab82d9b8b08fdd11ad2ba",
+                  "resolved": true
+                },
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/assertion/4e37f419d3f67ad2d843700bd08caa055550008eefb1b695d2b95e64077306e5",
+                  "resolved": true
+                },
+                {
+                  "assertionIri": "https://curricula.live/id/formal-sciences/assertion/b5b8c3092c7199317c3952412f33a4509a8385671ceb802286c5ec99dbea8180",
+                  "resolved": true
+                }
+              ],
+              "reviewState": "editorial-candidate",
+              "ruleIri": "https://curricula.live/id/formal-sciences/article/pass4/rule/set-inclusion-transitivity-v1",
+              "sourceIri": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+              "sourceResolved": true,
+              "title": "Transitive number-set inclusion"
+            },
+            {
+              "claimScope": "descriptive",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass4/number-naturals/number-system-formulation",
+              "kind": "definition",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+              "sourceResolved": true,
+              "title": "Natural numbers with zero"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Natural number"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/number-theory"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2114",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/specializes",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/b8e4598cd7f4256513c1f2856d2dfcddff0883e93597eb013f683d89bfc23292",
+              "sourceIris": [
+                "https://discrete.openmathbooks.org/dmoi4/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/ontomath-pro-e2116",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisation"
+          ],
+          "label": "Real number",
+          "notations": [],
+          "slug": "ontomath-pro-e2116",
+          "structuredRecords": [],
+          "symbolIris": []
+        },
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/mathematics"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/linear-equation-one-variable",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasOperandType",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/b4bb6eb7eefd31f4b76e0e4e01efda37c5718fdce1e6a8bb02b2130bfd2c1398",
+              "sourceIris": [
+                "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-inequality",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasOperandType",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/8484a9316368c4c3f5eae560178ba8c11d17a064ac167b4b988db251bec1c0a4",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-square-root",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/hasOperandType",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/a32fb7fbe27b0cab2c1a2a0d8aec33b7d464fe08d072a9d6af250d34bc5ce2b3",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-interval-real",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/includedIn",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/8636cc7ea9867982a42c706d086e047ebdf96267389f0ec6377e91dd89398cee",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/number-rationals",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/includedIn",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/b5b8c3092c7199317c3952412f33a4509a8385671ceb802286c5ec99dbea8180",
+              "sourceIris": [
+                "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations"
+              ]
+            },
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-number-line",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/represents",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/033ba168cc9c31ae4ca2048ea9dcb4a56a8c89080ffadc884caecc9325e2d531",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/577d02f444c94b631165b1eb258d7cb7de196b074d19af0f577f51e5b1a06875",
+              "sourceIris": [
+                "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/number-reals",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Set of real numbers",
+          "notations": [],
+          "slug": "number-reals",
+          "structuredRecords": [
+            {
+              "claimScope": "descriptive",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass4/number-reals/number-system-formulation",
+              "kind": "definition",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://openstax.org/books/contemporary-mathematics/pages/4-2-the-numbers-and-their-operations",
+              "sourceResolved": true,
+              "title": "The real number system"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Real number"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/mathematics"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-right-triangle",
+              "direction": "outgoing",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/canDescribe",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/632626d267d67deb7d000ae1d859631c50449a67c88e021a287d44d425111b35",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [
+            {
+              "language": "en",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/8058e4a1e9960294399af4617b220ee72ce1d9744ec66bdffaa2f7ba11fab385",
+              "sourceIris": [
+                "https://openstax.org/books/prealgebra-2e"
+              ]
+            }
+          ],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/math-pythagorean-theorem",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Pythagorean theorem",
+          "notations": [],
+          "slug": "math-pythagorean-theorem",
+          "structuredRecords": [
+            {
+              "claimScope": "scoped",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/math-pythagorean-theorem/right-triangle-example",
+              "kind": "observation",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://openstax.org/books/prealgebra-2e",
+              "sourceResolved": true,
+              "title": "Right-triangle example"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Pythagorean theorem"
+    },
+    {
+      "concepts": [
+        {
+          "assertedBroaderConcepts": [
+            "https://curricula.live/id/formal-sciences/concept/probability-theory"
+          ],
+          "assertedScientificRelationships": [
+            {
+              "conceptIri": "https://curricula.live/id/formal-sciences/concept/bayesian-network",
+              "direction": "incoming",
+              "predicateIri": "https://curricula.live/id/formal-sciences/vocab/uses",
+              "provenanceIri": "https://curricula.live/id/formal-sciences/assertion/2694e0ecea6c0d25c49c0b6cfadd286dff2d5affe7727dc3711877a990277d96",
+              "sourceIris": [
+                "https://web.stanford.edu/~shervine/teaching/cs-221/cheatsheet-variables-models/"
+              ]
+            }
+          ],
+          "canonicalDefinitions": [],
+          "conceptIri": "https://curricula.live/id/formal-sciences/concept/conditional-probability",
+          "curriculumPlacements": [],
+          "derivedBroaderConcepts": [],
+          "earlierProvenanceOnlyCharacterisations": [],
+          "gaps": [
+            "canonicalDefinition",
+            "structuredMathematicalExpressionOrNotation",
+            "curriculumPlacement",
+            "structuredCharacterisationPublicationApproval"
+          ],
+          "label": "Conditional probability",
+          "notations": [],
+          "slug": "conditional-probability",
+          "structuredRecords": [
+            {
+              "claimScope": "descriptive",
+              "conditionRoles": [],
+              "derivationStatus": null,
+              "hasDelimitedTex": false,
+              "hasExpression": false,
+              "id": "https://curricula.live/id/formal-sciences/article/pass5/conditional-probability/positive-condition-probability",
+              "kind": "definition",
+              "premises": [],
+              "reviewState": "editorial-candidate",
+              "ruleIri": null,
+              "sourceIri": "https://openstax.org/books/introductory-statistics-2e",
+              "sourceResolved": true,
+              "title": "Defining ratio for conditioning on an event"
+            }
+          ],
+          "symbolIris": []
+        }
+      ],
+      "requestedTopic": "Conditional probability"
+    }
+  ]
+}
