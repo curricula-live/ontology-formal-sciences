@@ -69,7 +69,7 @@ def http_case(java, env, log, check):
                 process.wait()
 
 
-def smoke(java, bundle, rc6, logs, *, extra_checks=None):
+def smoke(java, bundle, rc6, logs, *, extra_checks=None, additional_placements=()):
     logs.mkdir(parents=True, exist_ok=True)
     receipt_path = bundle / "receipt.json"
     receipt = read(receipt_path)
@@ -107,6 +107,12 @@ def smoke(java, bundle, rc6, logs, *, extra_checks=None):
                     page = details.get("publication_page", details["pdf_page"])
                     for concept in details["concepts"]:
                         placements.setdefault(concept, set()).add((target, f'{entry["url"]}#page={page}'))
+            for concept, source, section in additional_placements:
+                entry = sources[source]
+                metadata = entry["sections"][section]
+                page = metadata.get("publication_page", metadata["pdf_page"])
+                target = f"https://curricula.live/id/formal-sciences/curriculum/{source}/{section}"
+                placements.setdefault(concept, set()).add((target, f'{entry["url"]}#page={page}'))
             for concept, expected in placements.items():
                 rows = request(base, f"/concepts/{concept}/provenance",
                                predicate="https://curricula.live/ns/education#curriculumMapping")

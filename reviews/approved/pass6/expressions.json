@@ -1,0 +1,277 @@
+{
+  "array-indexing": {
+    "op": "and",
+    "args": [
+      {
+        "op": "le",
+        "args": [
+          {
+            "op": "number",
+            "value": "0"
+          },
+          {
+            "op": "symbol",
+            "value": "i"
+          }
+        ]
+      },
+      {
+        "op": "lt",
+        "args": [
+          {
+            "op": "symbol",
+            "value": "i"
+          },
+          {
+            "op": "symbol",
+            "value": "n"
+          }
+        ]
+      }
+    ]
+  },
+  "linear-function-affine": {
+    "op": "eq",
+    "args": [
+      {
+        "op": "symbol",
+        "value": "y"
+      },
+      {
+        "op": "add",
+        "args": [
+          {
+            "op": "mul",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "a"
+              },
+              {
+                "op": "symbol",
+                "value": "x"
+              }
+            ]
+          },
+          {
+            "op": "symbol",
+            "value": "b"
+          }
+        ]
+      }
+    ]
+  },
+  "math-right-triangle": {
+    "op": "eq",
+    "args": [
+      {
+        "op": "mul",
+        "args": [
+          {
+            "op": "symbol",
+            "value": "c"
+          },
+          {
+            "op": "symbol",
+            "value": "c"
+          }
+        ]
+      },
+      {
+        "op": "add",
+        "args": [
+          {
+            "op": "mul",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "a"
+              },
+              {
+                "op": "symbol",
+                "value": "a"
+              }
+            ]
+          },
+          {
+            "op": "mul",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "b"
+              },
+              {
+                "op": "symbol",
+                "value": "b"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "math-fraction-equivalent": {
+    "op": "eq",
+    "args": [
+      {
+        "op": "mul",
+        "args": [
+          {
+            "op": "number",
+            "value": "2"
+          },
+          {
+            "op": "number",
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "op": "mul",
+        "args": [
+          {
+            "op": "number",
+            "value": "3"
+          },
+          {
+            "op": "number",
+            "value": "4"
+          }
+        ]
+      }
+    ]
+  },
+  "math-linear-inequality": {
+    "op": "iff",
+    "args": [
+      {
+        "op": "lt",
+        "args": [
+          {
+            "op": "mul",
+            "args": [
+              {
+                "op": "number",
+                "value": "-2"
+              },
+              {
+                "op": "symbol",
+                "value": "x"
+              }
+            ]
+          },
+          {
+            "op": "number",
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "op": "gt",
+        "args": [
+          {
+            "op": "symbol",
+            "value": "x"
+          },
+          {
+            "op": "number",
+            "value": "-3"
+          }
+        ]
+      }
+    ]
+  },
+  "math-circle-area": {
+    "op": "eq",
+    "args": [
+      {
+        "op": "symbol",
+        "value": "A"
+      },
+      {
+        "op": "mul",
+        "args": [
+          {
+            "op": "symbol",
+            "value": "π"
+          },
+          {
+            "op": "mul",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "r"
+              },
+              {
+                "op": "symbol",
+                "value": "r"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "binary-numeral": {
+    "op": "eq",
+    "args": [
+      {
+        "op": "add",
+        "args": [
+          {
+            "op": "add",
+            "args": [
+              {
+                "op": "number",
+                "value": "8"
+              },
+              {
+                "op": "number",
+                "value": "2"
+              }
+            ]
+          },
+          {
+            "op": "number",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "op": "number",
+        "value": "11"
+      }
+    ]
+  },
+  "twos-complement": {
+    "op": "eq",
+    "args": [
+      {
+        "op": "add",
+        "args": [
+          {
+            "op": "add",
+            "args": [
+              {
+                "op": "number",
+                "value": "-8"
+              },
+              {
+                "op": "number",
+                "value": "2"
+              }
+            ]
+          },
+          {
+            "op": "number",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "op": "number",
+        "value": "-5"
+      }
+    ]
+  }
+}

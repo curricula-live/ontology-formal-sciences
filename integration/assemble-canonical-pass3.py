@@ -71,6 +71,6 @@ def assemble(output, pass_number=3):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("output", type=Path)
-    parser.add_argument("--pass-number", type=int, default=3, choices=(3, 4, 5))
+    parser.add_argument("--pass-number", type=int, default=3, choices=(3, 4, 5, 6))
     args = parser.parse_args()
     assemble(args.output, args.pass_number)

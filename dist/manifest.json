@@ -1,8 +1,8 @@
 {
   "artifacts": {
-    "formal-sciences.nq": "fcc349376cf2e8ee753d23301f0d11fdb68c04f14839db7693e323b3cb243503",
-    "formal-sciences.trig": "075a1d611a765e520f06f0ef75042ad2a9bbab5c7277b5af8fc59451c41902a9",
-    "formal-sciences.ttl": "97ea0ebbea2484f19366481f84b817a872d13bbdd80813050b80e6fa72cad2b1",
+    "formal-sciences.nq": "7fc1821e7fcd3c95c2613279a92b2f6c6d9f8fa612ccb9becf4d248824f651b6",
+    "formal-sciences.trig": "2fd696d5d5ca524737553f2993be95d54bc57ffc83d3d5e2f1923216bc716fc6",
+    "formal-sciences.ttl": "05c242a0e98f1b1767a55a11d4f21bbf25e7b6b69b187cd80212ba4a7d08cc1d",
     "source-alignments.trig": "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34",
     "validation-report.json": "53d08d3d3ba0eb867f1671cd1ae50c0254b5122d63db5c5d209e180c92008116"
   },
@@ -11,9 +11,9 @@
   "contract": "curricula.rdf-release/v1",
   "counts": {
     "alignments": 234,
-    "asserted": 22534,
+    "asserted": 22542,
     "inferred": 4457,
-    "provenance": 70677
+    "provenance": 72007
   },
   "namespace": "https://curricula.live/id/formal-sciences/",
   "predicates": 57,
@@ -845,6 +845,27 @@
     "relation_revisions": {
       "ledger_sha256": "a6e2d2c3e10e9e33dba017c4c3689388f82bc677ddc6714d1805489ee4cd0e15",
       "retired_assertions": 30
+    },
+    "school_pass6": {
+      "checked_propositions": 1,
+      "cross_references": 26,
+      "curriculum": {
+        "ap-csa-2025": 3,
+        "ap-csp-2023": 3,
+        "cam-0478-2026-28": 5,
+        "cam-9618-2027-29": 4,
+        "curriculum-placement": 15,
+        "ib-dp-cs-2027": 2,
+        "k12-cs-framework-2016": 3,
+        "pearson-ial-cs-2026": 2,
+        "recommended-learning-progression": 10,
+        "ro-lyceum-4370-2026-ix": 2,
+        "ro-lyceum-4370-2026-x": 1
+      },
+      "inference_rules": 1,
+      "legacy_formal_records_referenced": 7,
+      "records": 58,
+      "romanian_aliases": 8
     },
     "scientific_connectivity": {
       "citation_coverage": 1.0,

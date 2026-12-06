@@ -12,7 +12,7 @@ from pipeline.curate.openmath import apply_formal_properties
 from pipeline.curate.mathlib_evidence import apply_declarations
 from pipeline.curate.cs_evidence import apply_reviewed_claims
 from pipeline.curate.revisions import apply_revisions
-from pipeline.curate import curriculum, finite_evidence, formal_semantics, legacy_pass3, preuniversity, profiles_pass4, profiles_pass5, rc2, rc3, scientific_pass4
+from pipeline.curate import curriculum, finite_evidence, formal_semantics, legacy_pass3, preuniversity, profiles_pass4, profiles_pass5, profiles_pass6, rc2, rc3, scientific_pass4
 from pipeline.curate.identities import apply_migrations
 from pipeline.curate.roles import apply_roles, role_profile
 from pipeline.rights import inventory as rights_inventory
@@ -66,6 +66,7 @@ def build(dest=None):
                                     editorial=URIRef(BASE + "module/pass5/scientific-editorial"),
                                     declare_vocabulary=False)
     pass5_profiles = profiles_pass5.publish(graph, prov)
+    pass6_profiles = profiles_pass6.publish(graph, prov)
     roles, role_errors = role_profile(graph, prov)
     report = check(graph, prov)
     role_errors.extend(rc2.findings(graph, prov))
@@ -141,6 +142,7 @@ def build(dest=None):
         manifest["quality"]["pass4_characterisations"] = pass4_profiles
         manifest["quality"]["scientific_pass5"] = pass5
         manifest["quality"]["pass5_characterisations"] = pass5_profiles
+        manifest["quality"]["school_pass6"] = pass6_profiles
         manifest["quality"]["pass3_scientific_evidence"] = scientific_evidence
         manifest["quality"]["withheld_scope_claims"] = withheld_scopes
         manifest["quality"]["withheld_assertions"] = withheld_assertions

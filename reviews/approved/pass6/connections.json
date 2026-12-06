@@ -1,0 +1,158 @@
+[
+  [
+    "program-assignment",
+    "programming-expression",
+    "https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html",
+    "The right-hand expression is evaluated before its result is assigned."
+  ],
+  [
+    "programming-parameter",
+    "function-return-value",
+    "https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html",
+    "Use the same call trace to distinguish supplied inputs from the returned result."
+  ],
+  [
+    "control-flow-iteration",
+    "control-flow-selection",
+    "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html",
+    "A tested loop makes a Boolean branch decision before another iteration."
+  ],
+  [
+    "while-loop",
+    "program-early-loop-exit",
+    "https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html",
+    "An explicit exit can terminate a loop even while its condition is true."
+  ],
+  [
+    "array-data-structure",
+    "array-indexing",
+    "https://docs.oracle.com/javase/specs/jls/se25/html/jls-10.html",
+    "Index bounds determine which positions can be accessed."
+  ],
+  [
+    "dynamic-array",
+    "array-data-structure",
+    "https://docs.oracle.com/javase/specs/jls/se25/html/jls-10.html",
+    "A resizable-array implementation can replace its backing array when capacity is exhausted."
+  ],
+  [
+    "array-indexing",
+    "binary-search",
+    "https://xlinux.nist.gov/dads/",
+    "Midpoint indexing is used to locate the next comparison in the sorted-array variant."
+  ],
+  [
+    "binary-search",
+    "linear-search",
+    "https://xlinux.nist.gov/dads/",
+    "The linear variant can search without a sortedness precondition."
+  ],
+  [
+    "stack-pop",
+    "stack-data-structure",
+    "https://xlinux.nist.gov/dads/",
+    "The pop contract returns the top under last-in, first-out ordering."
+  ],
+  [
+    "queue-dequeue",
+    "queue",
+    "https://xlinux.nist.gov/dads/",
+    "The dequeue contract returns the front under first-in, first-out ordering."
+  ],
+  [
+    "binary-search-tree",
+    "binary-search",
+    "https://xlinux.nist.gov/dads/",
+    "Both can discard a region using order, with an explicit tree or array representation."
+  ],
+  [
+    "half-adder",
+    "gate-xor",
+    "https://www.nand2tetris.org/project02",
+    "XOR gives a sum bit of one exactly when the two input bits differ."
+  ],
+  [
+    "half-adder",
+    "logical-conjunction",
+    "https://www.nand2tetris.org/project02",
+    "The carry bit is one exactly when both input bits are one."
+  ],
+  [
+    "binary-numeral",
+    "twos-complement",
+    "https://www.nand2tetris.org/project02",
+    "The same bit pattern can denote different numbers when the place weights change."
+  ],
+  [
+    "virtual-memory",
+    "program-process",
+    "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "An address space is an abstraction used to isolate process memory."
+  ],
+  [
+    "cpu",
+    "cache-memory",
+    "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "Caching reduces accesses to slower memory under a reference locality model."
+  ],
+  [
+    "dns-resolution",
+    "ip-address",
+    "https://www.rfc-editor.org/rfc/rfc1034",
+    "Address lookups can return one or more address records for a name."
+  ],
+  [
+    "database-foreign-key",
+    "database-primary-key",
+    "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "A primary key can be the referenced key in a foreign-key constraint."
+  ],
+  [
+    "opencs-c32747",
+    "database-normalization",
+    "https://www.postgresql.org/docs/current/ddl-constraints.html",
+    "Third normal form is one target used to examine a relational schema."
+  ],
+  [
+    "linear-function-affine",
+    "line-slope",
+    "https://openstax.org/books/prealgebra-2e",
+    "The coefficient of x gives the slope of the graph."
+  ],
+  [
+    "math-right-triangle",
+    "math-pythagorean-theorem",
+    "https://openstax.org/books/prealgebra-2e",
+    "The perpendicular legs and hypotenuse are the quantities in the theorem."
+  ],
+  [
+    "math-circle-area",
+    "math-circle-circumference",
+    "https://openstax.org/books/prealgebra-2e",
+    "Scaling radius changes area and circumference by different factors."
+  ],
+  [
+    "math-fraction-equivalent",
+    "number-rationals",
+    "https://openstax.org/books/prealgebra-2e",
+    "Different integer numerator–denominator pairs can represent the same rational value."
+  ],
+  [
+    "conditional-probability",
+    "statistics-probability-event",
+    "https://openstax.org/books/introductory-statistics-2e",
+    "The conditioning event restricts which outcomes enter the calculation."
+  ],
+  [
+    "stat-event-disjoint",
+    "set-intersection",
+    "https://openstax.org/books/introductory-statistics-2e",
+    "Disjoint events have empty set intersection."
+  ],
+  [
+    "statistics-relative-frequency",
+    "conditional-probability",
+    "https://openstax.org/books/introductory-statistics-2e",
+    "Restricting the empirical denominator offers a finite-data illustration of conditioning."
+  ]
+]
