@@ -1,7 +1,7 @@
 {
   "artifacts": {
-    "formal-sciences.nq": "7fc1821e7fcd3c95c2613279a92b2f6c6d9f8fa612ccb9becf4d248824f651b6",
-    "formal-sciences.trig": "2fd696d5d5ca524737553f2993be95d54bc57ffc83d3d5e2f1923216bc716fc6",
+    "formal-sciences.nq": "e5dc6fe05f06ae465b737713c33d4bd7b5d0546263492805f543a77423683eff",
+    "formal-sciences.trig": "ad0ff33ff9325310f4a5a0a06a2c9348ed37fce520b5a6218914930599740dc6",
     "formal-sciences.ttl": "05c242a0e98f1b1767a55a11d4f21bbf25e7b6b69b187cd80212ba4a7d08cc1d",
     "source-alignments.trig": "373a560fbbef3688b718ad203c713478180da0bda9ef9f9955b587d455386d34",
     "validation-report.json": "53d08d3d3ba0eb867f1671cd1ae50c0254b5122d63db5c5d209e180c92008116"
@@ -13,7 +13,7 @@
     "alignments": 234,
     "asserted": 22542,
     "inferred": 4457,
-    "provenance": 72007
+    "provenance": 72189
   },
   "namespace": "https://curricula.live/id/formal-sciences/",
   "predicates": 57,
@@ -752,6 +752,17 @@
       "inference_rules": 1,
       "legacy_formal_records_referenced": 52,
       "records": 41
+    },
+    "pass7_chapter_readiness": {
+      "checked_propositions": 0,
+      "complexity_claims": 7,
+      "concepts_touched": 12,
+      "inference_rules": 0,
+      "legacy_formal_records_referenced": 0,
+      "records": 13,
+      "records_with_complexity": 2,
+      "records_with_expression": 3,
+      "records_with_structured_conditions": 4
     },
     "pending_mapping_pairs": 232,
     "pending_nonconcept_pairs": 3,
