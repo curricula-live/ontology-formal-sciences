@@ -1100,5 +1100,2375 @@
     "claimScope": "descriptive",
     "scopeNote": "Algorithm with a well-defined admissible input set I(n) of size n and cost function T. Assumes a nonempty admissible input set; a supremum need not be attained.",
     "text": "Worst-case complexity W(n) is the maximum (or supremum) of the resource cost T(x) over all admissible inputs x of size n. It is independent of any probability distribution over inputs and bounds every valid run of size n, unlike best-case or average-case complexity."
+  },
+  {
+    "concept": "binary-search",
+    "key": "excluded-range-invariant",
+    "kind": "specification",
+    "title": "Why discarding half a sorted array is sound",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all/fall-2019/Public_Instance/html/BinarySearch.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Equality-return half-open search [L,U), initially [0,n), on a finite sorted array; total key order.",
+    "text": "At each guard check, every occurrence of target k lies in the remaining interval. At midpoint m=floor((L+U)/2), exclude [L,m+1) if A[m]<k and [m,U) if A[m]>k. Equality returns m. If L=U without a match, no occurrence exists. The interval width decreases on each non-returning iteration.",
+    "variableDomains": {
+      "A": "finite zero-indexed sequence of keys in a total order",
+      "n": "nonnegative integer, length of A",
+      "k": "target key",
+      "L": "integer lower endpoint",
+      "U": "integer exclusive upper endpoint"
+    },
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "Array is sorted; length equals n.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "len",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "A"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "j",
+                  "domain": "integer"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "number",
+                            "value": "0"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "sub",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "n"
+                              },
+                              {
+                                "op": "number",
+                                "value": "1"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "index",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "A"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "index",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "A"
+                          },
+                          {
+                            "op": "add",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "j"
+                              },
+                              {
+                                "op": "number",
+                                "value": "1"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "role": "invariant",
+        "text": "Endpoints remain within array.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "number",
+                  "value": "0"
+                },
+                {
+                  "op": "symbol",
+                  "value": "L"
+                }
+              ]
+            },
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "L"
+                },
+                {
+                  "op": "symbol",
+                  "value": "U"
+                }
+              ]
+            },
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "U"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "role": "invariant",
+        "text": "Every matching index is in the remaining interval.",
+        "expression": {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "j",
+              "domain": "integer"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "number",
+                            "value": "0"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "n"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "op": "index",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "A"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "k"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "L"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "U"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "role": "variant",
+        "text": "Width decreases on every non-returning iteration.",
+        "expression": {
+          "op": "sub",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "U"
+            },
+            {
+              "op": "symbol",
+              "value": "L"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "concept": "binary-search",
+    "key": "first-not-less-boundary",
+    "kind": "specification",
+    "title": "Binary search for the first key not less than a target",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/ODSA/Books/cnu/cpsc270/spring-2025/CNUCPSC270SP2025/html/SortedSearch.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Boundary-search variant derived from sorted-array halving; total key order, half-open interval; result may be n. This is a boundary-finding variant, not the existing equality-return array-range search contract.",
+    "text": "Keep [L,U) initially [0,n). At midpoint m, advance L to m+1 if A[m]<k; otherwise set U=m. At L=U return p=L. This is an insertion index, not necessarily a matching index: check equality only if p<n. For [2,4,4,9] and k=4 the result is 1; for k=10 it is 4. Empty input returns 0.",
+    "variableDomains": {
+      "A": "finite zero-indexed sequence of keys in a total order",
+      "n": "nonnegative integer, length of A",
+      "k": "target key",
+      "L": "integer lower endpoint",
+      "U": "integer exclusive upper endpoint",
+      "p": "integer insertion index"
+    },
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "Sorted array of length n.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "len",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "A"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "j",
+                  "domain": "integer"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "number",
+                            "value": "0"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "sub",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "n"
+                              },
+                              {
+                                "op": "number",
+                                "value": "1"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "index",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "A"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "index",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "A"
+                          },
+                          {
+                            "op": "add",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "j"
+                              },
+                              {
+                                "op": "number",
+                                "value": "1"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "role": "invariant",
+        "text": "Endpoints within array.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "number",
+                  "value": "0"
+                },
+                {
+                  "op": "symbol",
+                  "value": "L"
+                }
+              ]
+            },
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "L"
+                },
+                {
+                  "op": "symbol",
+                  "value": "U"
+                }
+              ]
+            },
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "U"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "role": "invariant",
+        "text": "Before L all keys are smaller, at or beyond U all keys are at least k.",
+        "expression": {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "j",
+              "domain": "integer"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "number",
+                        "value": "0"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "n"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "implies",
+                    "args": [
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "L"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "index",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "A"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "j"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "k"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "implies",
+                    "args": [
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "U"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "ge",
+                        "args": [
+                          {
+                            "op": "index",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "A"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "j"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "k"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "role": "postcondition",
+        "text": "p partitions the keys into smaller and not smaller.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "number",
+                  "value": "0"
+                },
+                {
+                  "op": "symbol",
+                  "value": "p"
+                }
+              ]
+            },
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "p"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "j",
+                  "domain": "integer"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "number",
+                            "value": "0"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "n"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "implies",
+                        "args": [
+                          {
+                            "op": "lt",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "j"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "p"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "lt",
+                            "args": [
+                              {
+                                "op": "index",
+                                "args": [
+                                  {
+                                    "op": "symbol",
+                                    "value": "A"
+                                  },
+                                  {
+                                    "op": "symbol",
+                                    "value": "j"
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "k"
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "op": "implies",
+                        "args": [
+                          {
+                            "op": "le",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "p"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "j"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "ge",
+                            "args": [
+                              {
+                                "op": "index",
+                                "args": [
+                                  {
+                                    "op": "symbol",
+                                    "value": "A"
+                                  },
+                                  {
+                                    "op": "symbol",
+                                    "value": "j"
+                                  }
+                                ]
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "k"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "role": "variant",
+        "text": "Width decreases.",
+        "expression": {
+          "op": "sub",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "U"
+            },
+            {
+              "op": "symbol",
+              "value": "L"
+            }
+          ]
+        }
+      }
+    ],
+    "complexity": [
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "O(log2(n+1))",
+        "boundExpression": {
+          "op": "big_o",
+          "args": [
+            {
+              "op": "log2",
+              "args": [
+                {
+                  "op": "add",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "n"
+                    },
+                    {
+                      "op": "number",
+                      "value": "1"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "model": "comparison model",
+        "assumptions": [
+          "One key comparison per probe; interval width at most halves."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "linear-search",
+    "key": "scan-prefix-invariant",
+    "kind": "specification",
+    "title": "First-match linear search preserves an examined-prefix invariant",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all/fall-2019/Public_Instance/html/BinarySearch.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Forward sequential scan with equality test and no input mutation.",
+    "text": "Start at i=0. Before examining index i, no index below i contains k. If the current key equals k, return i; otherwise advance. When i=n, the examined prefix covers the whole input, so an absent result is correct. The variant n-i decreases on each unsuccessful iteration.",
+    "variableDomains": {
+      "A": "finite zero-indexed sequence of equality-comparable keys",
+      "n": "nonnegative integer, length of A",
+      "k": "target key",
+      "i": "integer scan position"
+    },
+    "conditions": [
+      {
+        "role": "invariant",
+        "text": "All indices before i are nonmatching; i lies in [0,n].",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "number",
+                  "value": "0"
+                },
+                {
+                  "op": "symbol",
+                  "value": "i"
+                }
+              ]
+            },
+            {
+              "op": "le",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "i"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "j",
+                  "domain": "integer"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "number",
+                            "value": "0"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "i"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "ne",
+                    "args": [
+                      {
+                        "op": "index",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "A"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "k"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "role": "variant",
+        "text": "Unexamined positions.",
+        "expression": {
+          "op": "sub",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "n"
+            },
+            {
+              "op": "symbol",
+              "value": "i"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "concept": "sorted-search-input",
+    "key": "adjacent-order-test",
+    "kind": "observation",
+    "title": "Checking adjacent pairs is sufficient under transitivity",
+    "sourceIri": "https://xlinux.nist.gov/dads/HTML/sort.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Finite nondecreasing sequences under a transitive total order; n equals length of A.",
+    "text": "Comparing all pairs is unnecessary to test sortedness. If every adjacent pair is nondecreasing, transitivity across the intervening positions gives the same order for every earlier and later pair. Conversely, pairwise order includes adjacent pairs. Empty and one-element sequences satisfy the condition without a comparison.",
+    "variableDomains": {
+      "A": "finite zero-indexed sequence of keys in a total order",
+      "n": "nonnegative integer, length of A"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "j",
+          "domain": "integer"
+        }
+      ],
+      "body": {
+        "op": "implies",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "le",
+                "args": [
+                  {
+                    "op": "number",
+                    "value": "0"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "j"
+                  }
+                ]
+              },
+              {
+                "op": "lt",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "j"
+                  },
+                  {
+                    "op": "sub",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "n"
+                      },
+                      {
+                        "op": "number",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "le",
+            "args": [
+              {
+                "op": "index",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "A"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "j"
+                  }
+                ]
+              },
+              {
+                "op": "index",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "A"
+                  },
+                  {
+                    "op": "add",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      },
+                      {
+                        "op": "number",
+                        "value": "1"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "complexity": [
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "O(n)",
+        "boundExpression": {
+          "op": "big_o",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "n"
+            }
+          ]
+        },
+        "model": "comparison model",
+        "assumptions": [
+          "Sequential adjacent-pair scan; at most max(0,n-1) comparisons."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c16028",
+    "key": "sorting-contract-two-obligations",
+    "kind": "definition",
+    "title": "A sorting contract requires both order and preservation",
+    "sourceIri": "https://xlinux.nist.gov/dads/HTML/sort.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Finite sequences of records, total order on keys. The AST represents the order obligation only; multiset equality is stated separately.",
+    "text": "A correct ascending sort returns an ordered rearrangement of its input, preserving all input occurrences and multiplicities. For input [3,1,1], [1,1,3] is a valid result, [1,3] loses an occurrence, and [1,1,1] changes a value. Even though the latter two are ordered, neither is a valid sort.",
+    "variableDomains": {
+      "B": "output sequence of ordered keys",
+      "n": "nonnegative integer, length of input and output"
+    },
+    "conditions": [
+      {
+        "role": "postcondition",
+        "text": "Output keys are nondecreasing.",
+        "expression": {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "j",
+              "domain": "integer"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "number",
+                        "value": "0"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      },
+                      {
+                        "op": "sub",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "n"
+                          },
+                          {
+                            "op": "number",
+                            "value": "1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "le",
+                "args": [
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "B"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "B"
+                      },
+                      {
+                        "op": "add",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "number",
+                            "value": "1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "role": "postcondition",
+        "text": "A bijection from output occurrence positions to input occurrence positions preserves the records."
+      }
+    ]
+  },
+  {
+    "concept": "sorting-stability",
+    "key": "equal-key-occurrences",
+    "kind": "definition",
+    "title": "Stability preserves relative order within equal-key groups",
+    "sourceIri": "https://xlinux.nist.gov/dads/HTML/stable.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Records have a key and distinct occurrence identity. p maps original occurrence indices to output indices.",
+    "text": "A stable sort must maintain the input ordering of occurrences whose keys compare equal. With input [(2,a),(1,b),(2,c)], either ordering of a and c is allowed by a plain sorting contract, but only [(1,b),(2,a),(2,c)] preserves stability. Stability is a property of a specified implementation, not a consequence of sortedness.",
+    "variableDomains": {
+      "A": "finite zero-indexed sequence of keys in a total order",
+      "n": "nonnegative integer, length of A",
+      "p": "bijection from input occurrence index to output index"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "i",
+          "domain": "integer"
+        },
+        {
+          "var": "j",
+          "domain": "integer"
+        }
+      ],
+      "body": {
+        "op": "implies",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "number",
+                        "value": "0"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "n"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "number",
+                        "value": "0"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "n"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "lt",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "i"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "j"
+                  }
+                ]
+              },
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "lt",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "p"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "i"
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "p"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "j"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "opencs-c42615",
+    "key": "comparison-model-scope",
+    "kind": "definition",
+    "title": "Comparison sorting depends on relative key order",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/OpenDSA/StandaloneModules/20231208151338/html/SortingLowerBound.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Deterministic comparison-only model for distinct keys; output is a permutation of input records.",
+    "text": "A comparison sort chooses its rearrangement using outcomes of key comparisons. Numeric key representations cannot be inspected to bypass these comparisons. The comparison lower bound does not prohibit counting or radix methods from being faster on appropriately restricted representations."
+  },
+  {
+    "concept": "comparison-sort-decision-tree",
+    "key": "binary-outcomes-distinct-keys",
+    "kind": "observation",
+    "title": "Decision-tree paths represent comparison outcomes",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/OpenDSA/StandaloneModules/20231208151338/html/SortingLowerBound.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Deterministic sorting of n distinct keys; comparisons between different keys have two possible outcomes.",
+    "text": "An internal node models a comparison and each outgoing branch selects the next action. A leaf determines the permutation of input positions emitted. Every one of the n! strict input orders requires a distinct leaf. A binary tree of maximum depth d has no more than 2^d leaves, so d is at least ceil(log2(n!)). This counts comparisons, not swaps."
+  },
+  {
+    "concept": "comparison-sorting-lower-bound",
+    "key": "factorial-leaf-count-argument",
+    "kind": "observation",
+    "title": "Why worst-case comparison sorting needs n log n comparisons",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/OpenDSA/StandaloneModules/20231208151338/html/SortingLowerBound.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Deterministic comparison-only sorting, arbitrary distinct key orders, n>=2. Authored proof sketch; not a certified proof.",
+    "text": "For a decision tree with a leaf for every permutation, worst-case depth is at least log2(n!). The last ceil(n/2) factors of n! are at least n/2, so log2(n!) is at least (n/2)log2(n/2). This yields an asymptotic Ω(n log n) worst-case lower bound, not a lower bound for each input or a non-comparison model.",
+    "variableDomains": {
+      "n": "nonnegative integer, input length"
+    },
+    "complexity": [
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Omega(n log2 n)",
+        "model": "deterministic comparison-only model",
+        "assumptions": [
+          "All n! strict orders are admissible; comparisons alone reveal order."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c35199",
+    "key": "sorted-prefix-construction",
+    "kind": "specification",
+    "title": "Insertion sort grows a sorted prefix",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/ODSA/Books/pubbook/odsa-all/fall-2019/Public_Instance/html/InsertionSort.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. In-place ascending insertion sort using strict adjacent swaps; random-access array.",
+    "text": "Before iteration i, prefix [0,i) is sorted and is a rearrangement of the original prefix. Move the next record leftward only across strictly greater keys; prefix [0,i+1) becomes sorted. The unprocessed suffix is untouched. Equal keys are never crossed. Starting with [4,2,3], completed prefixes are [4], [2,4], [2,3,4].",
+    "variableDomains": {
+      "A": "finite zero-indexed sequence of keys in a total order",
+      "n": "nonnegative integer, length of A",
+      "i": "integer prefix length"
+    },
+    "conditions": [
+      {
+        "role": "invariant",
+        "text": "Processed prefix is sorted.",
+        "expression": {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "j",
+              "domain": "integer"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "number",
+                        "value": "0"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      },
+                      {
+                        "op": "sub",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "i"
+                          },
+                          {
+                            "op": "number",
+                            "value": "1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "le",
+                "args": [
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      },
+                      {
+                        "op": "add",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "number",
+                            "value": "1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      },
+      {
+        "role": "invariant",
+        "text": "Original prefix occurrences preserved; unprocessed suffix unchanged."
+      }
+    ],
+    "complexity": [
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "best",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "n"
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Already sorted; early inner-loop exit."
+        ]
+      },
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n^2)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Reverse order, distinct keys."
+        ]
+      },
+      {
+        "measuredQuantity": "auxiliary space",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "O(1)",
+        "boundExpression": {
+          "op": "big_o",
+          "args": [
+            {
+              "op": "number",
+              "value": "1"
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Iterative in-place adjacent-swap implementation; constant-size records or references."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c41255",
+    "key": "minimum-selection-counterexample",
+    "kind": "specification",
+    "title": "Selection sort fixes one smallest remaining key per pass",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/OpenDSA/StandaloneModules/20231208151338/html/SelectionSort.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Minimum-to-front selection sort using one direct swap per pass. Retain the first minimum on ties.",
+    "text": "At each position i, select a minimum of suffix [i,n) and exchange it with A[i]. The fixed prefix contains the smallest i keys in order and every prefix key is at most every suffix key. A direct swap need not be stable: [(2,a),(2,b),(1,c)] becomes [(1,c),(2,b),(2,a)] after selecting the minimum; the final equal-key order is reversed.",
+    "variableDomains": {
+      "A": "finite zero-indexed sequence of keys in a total order",
+      "n": "nonnegative integer, length of A",
+      "i": "integer prefix length"
+    },
+    "conditions": [
+      {
+        "role": "invariant",
+        "text": "Every fixed key is at most every unprocessed key.",
+        "expression": {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "j",
+              "domain": "integer"
+            },
+            {
+              "var": "k",
+              "domain": "integer"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "le",
+                        "args": [
+                          {
+                            "op": "number",
+                            "value": "0"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "lt",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "j"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "i"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "k"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "k"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "n"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "le",
+                "args": [
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "j"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "k"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      }
+    ],
+    "complexity": [
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "scoped",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n^2)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Always scan entire suffix; exactly n(n-1)/2 comparisons."
+        ]
+      },
+      {
+        "measuredQuantity": "record swaps",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "O(n)",
+        "boundExpression": {
+          "op": "big_o",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "n"
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "At most one direct swap per pass."
+        ]
+      },
+      {
+        "measuredQuantity": "auxiliary space",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "O(1)",
+        "boundExpression": {
+          "op": "big_o",
+          "args": [
+            {
+              "op": "number",
+              "value": "1"
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Iterative in-place implementation."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c33039",
+    "key": "adjacent-exchanges-suffix",
+    "kind": "specification",
+    "title": "Bubble sort pushes the largest remaining key into place",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/OpenDSA/StandaloneModules/20231208151338/html/BubbleSort.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Ascending left-to-right bubble passes with strict greater-than exchange and shrinking suffix; early exit is optional.",
+    "text": "Compare adjacent keys, swapping only when the left exceeds the right. After a pass over the active prefix, a maximum reaches its last position. Shrinking the active range maintains an ordered suffix. Strict comparisons preserve equal-key occurrence order. An already sorted array still costs quadratic comparisons with fixed passes, but a no-swap exit detects it in a single pass.",
+    "variableDomains": {
+      "n": "nonnegative integer, input length"
+    },
+    "conditions": [
+      {
+        "role": "invariant",
+        "text": "After each pass, the fixed suffix is sorted and its keys are at least all active-prefix keys."
+      },
+      {
+        "role": "postcondition",
+        "text": "If a complete pass makes no swaps, the active prefix is ordered."
+      }
+    ],
+    "complexity": [
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n^2)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Shrinking passes; reverse sorted distinct input."
+        ]
+      },
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "best",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "n"
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "No-swap early exit; already sorted."
+        ]
+      },
+      {
+        "measuredQuantity": "key comparisons",
+        "case": "scoped",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n^2)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Fixed shrinking passes, no early exit."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "algorithm-merge-sequence",
+    "key": "two-frontier-merge",
+    "kind": "specification",
+    "title": "Merge consumes two sorted inputs in order",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/ODSA/Books/erau/cs315/fall-2026/Tuesday_and_Thursday/html/Mergesort.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Two independently sorted finite arrays A and B of lengths m and n, output C; choose left on equal keys.",
+    "text": "Maintain consumed prefixes A[0,i) and B[0,j). Append the smaller of the remaining head keys, preferring A on ties, then advance its cursor. When either input is exhausted append the rest of the other. The output prefix is ordered and preserves exactly the consumed occurrences. Left-first tie handling preserves cross-half stability when A preceded B in the original sequence.",
+    "variableDomains": {
+      "A": "first sorted array",
+      "B": "second sorted array",
+      "C": "output sequence",
+      "i": "first cursor",
+      "j": "second cursor",
+      "m": "length of A",
+      "n": "length of B"
+    },
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "Both sequences are ordered by the same comparator."
+      },
+      {
+        "role": "invariant",
+        "text": "Output length equals total consumed records.",
+        "expression": {
+          "op": "eq",
+          "args": [
+            {
+              "op": "len",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "C"
+                }
+              ]
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "i"
+                },
+                {
+                  "op": "symbol",
+                  "value": "j"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      {
+        "role": "invariant",
+        "text": "Output contains exactly the consumed prefixes in sorted order."
+      },
+      {
+        "role": "variant",
+        "text": "Remaining unconsumed occurrences.",
+        "expression": {
+          "op": "sub",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "m"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            },
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "i"
+                },
+                {
+                  "op": "symbol",
+                  "value": "j"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "complexity": [
+      {
+        "measuredQuantity": "running time",
+        "case": "worst",
+        "variable": "m+n",
+        "variableMeaning": "combined input length",
+        "bound": "Theta(m+n)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "add",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "m"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Every input occurrence emitted once; output allocated separately."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "opencs-c32507",
+    "key": "balanced-recursion-and-buffer",
+    "kind": "specification",
+    "title": "Merge sort divides, sorts and merges",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/ODSA/Books/erau/cs315/fall-2026/Tuesday_and_Thursday/html/Mergesort.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Top-down balanced array merge sort, reusable buffer and recursive calls, constant-time comparisons and record copies.",
+    "text": "For length at most one return unchanged. Otherwise divide into two nearly equal contiguous halves, recursively sort each, and merge. By induction on length, both shorter halves become ordered rearrangements and merge combines their occurrences without loss. A left-first tie rule in merge preserves stability. Each level processes O(n) records and there are O(log n) levels.",
+    "variableDomains": {
+      "n": "nonnegative integer, input length"
+    },
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "Finite array with consistent key comparator."
+      },
+      {
+        "role": "variant",
+        "text": "Both recursive calls receive strictly shorter arrays when n>=2."
+      },
+      {
+        "role": "postcondition",
+        "text": "Output sorted and occurrences preserved; stable with left-first merge."
+      }
+    ],
+    "complexity": [
+      {
+        "measuredQuantity": "running time",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n log2 n)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "log2",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "n"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Balanced splitting; ordinary full merge at each nontrivial call; n>=2."
+        ]
+      },
+      {
+        "measuredQuantity": "auxiliary space",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "O(n)",
+        "boundExpression": {
+          "op": "big_o",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "n"
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Reusable buffer of n records and O(log n) call frames."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "algo-quicksort",
+    "key": "partition-contract-and-pivot-scope",
+    "kind": "specification",
+    "title": "Quicksort relies on a partition contract",
+    "sourceIri": "https://opendsa-server.cs.vt.edu/ODSA/Books/Catalog/html/Quicksort.html",
+    "claimScope": "algorithm-variant",
+    "scopeNote": "Authored exposition based on the cited source. Two-way quicksort on distinct keys with linear-time in-place partition placing the pivot in its final position; no stack-depth optimization. Each active partition chooses uniformly among its own records for the expected-cost claim.",
+    "text": "Choose a pivot, partition the subarray into keys smaller than the pivot, the pivot itself, and keys greater than the pivot. Sort the two outer portions recursively. Partition must preserve input occurrences; recursive intervals exclude the pivot. Balanced partitions give logarithmic depth; extreme pivots yield linear depth. Uniform random pivot selection gives expected Θ(n log n) running time, not a worst-case guarantee.",
+    "variableDomains": {
+      "n": "nonnegative integer, input length"
+    },
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "Distinct keys under total order; valid pivot."
+      },
+      {
+        "role": "postcondition",
+        "text": "Partition preserves records and orders every left key below pivot and every right key above it."
+      },
+      {
+        "role": "variant",
+        "text": "Both subproblem lengths strictly smaller."
+      }
+    ],
+    "complexity": [
+      {
+        "measuredQuantity": "running time",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n^2)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Repeated extreme pivots; linear work per partition."
+        ]
+      },
+      {
+        "measuredQuantity": "running time",
+        "case": "average",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "Theta(n log2 n)",
+        "boundExpression": {
+          "op": "big_theta",
+          "args": [
+            {
+              "op": "mul",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "log2",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "n"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Expectation over uniform random pivot choices for fixed distinct-key input; n>=2."
+        ]
+      },
+      {
+        "measuredQuantity": "auxiliary stack space",
+        "case": "worst",
+        "variable": "n",
+        "variableMeaning": "number of input records",
+        "bound": "O(n)",
+        "boundExpression": {
+          "op": "big_o",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "n"
+            }
+          ]
+        },
+        "model": "unit-cost word RAM with constant-time key comparisons and record moves",
+        "assumptions": [
+          "Recursive two-sided implementation with no tail-call elimination; each frame uses O(1) words."
+        ]
+      }
+    ]
+  },
+  {
+    "concept": "algo-big-omega",
+    "key": "eventual-lower-bound",
+    "kind": "definition",
+    "title": "Big Omega as an eventual asymptotic lower bound",
+    "sourceIri": "https://xlinux.nist.gov/dads/HTML/omegaCapital.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Algorithms convention of eventual lower bounds, f and g nonnegative real-valued functions over nonnegative integers. AST encodes the quantified right-hand condition.",
+    "text": "For algorithms, f belongs to Ω(g) when fixed constants c>0 and n0>=0 exist such that f(n)>=c g(n) for every n>=n0. It is not a statement about one test input, and is not little omega (which demands eventual domination for every positive multiplier).",
+    "variableDomains": {
+      "f": "function from nonnegative integers to nonnegative reals",
+      "g": "function from nonnegative integers to nonnegative reals"
+    },
+    "expression": {
+      "op": "exists",
+      "bindings": [
+        {
+          "var": "c",
+          "domain": "positive_real"
+        },
+        {
+          "var": "n0",
+          "domain": "nonnegative_integer"
+        }
+      ],
+      "body": {
+        "op": "forall",
+        "bindings": [
+          {
+            "var": "n",
+            "domain": "nonnegative_integer"
+          }
+        ],
+        "body": {
+          "op": "implies",
+          "args": [
+            {
+              "op": "ge",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "n"
+                },
+                {
+                  "op": "symbol",
+                  "value": "n0"
+                }
+              ]
+            },
+            {
+              "op": "ge",
+              "args": [
+                {
+                  "op": "apply",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "f"
+                    },
+                    {
+                      "op": "symbol",
+                      "value": "n"
+                    }
+                  ]
+                },
+                {
+                  "op": "mul",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "c"
+                    },
+                    {
+                      "op": "apply",
+                      "args": [
+                        {
+                          "op": "symbol",
+                          "value": "g"
+                        },
+                        {
+                          "op": "symbol",
+                          "value": "n"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
   }
 ]
