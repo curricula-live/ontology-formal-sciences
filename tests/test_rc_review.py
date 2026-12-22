@@ -20,7 +20,9 @@ def test_candidate_review_packet_is_reproducible_and_unassessed(tmp_path):
     receipt_name = ("school-pass7-pilot-review-digests.json"
                     if "pass7_chapter_readiness" in manifest["quality"]
                     else "school-pass6-review-digests.json")
-    receipt = read(ROOT / "reviews/quality" / receipt_name)
+    versioned = ROOT / "reviews/quality" / f"school-pass7-review-{checksum(directory / 'manifest.json')}.json"
+    receipt_path = versioned if versioned.is_file() else ROOT / "reviews/quality" / receipt_name
+    receipt = read(receipt_path)
     assert set(receipt) == {"coverage.json", "independent-review.json"}
     for name, digest in receipt.items():
         assert checksum(tmp_path / name) == digest
