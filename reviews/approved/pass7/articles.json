@@ -3470,5 +3470,2973 @@
         }
       }
     }
+  },
+  {
+    "concept": "set-membership",
+    "key": "membership-is-not-inclusion",
+    "kind": "definition",
+    "title": "Membership and inclusion have different operand roles",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Elementary sets, no multiplicities.",
+    "text": "Membership x∈A states that x is one element of A. Inclusion B⊆A states that every element of B is an element of A. If A={1,{2}}, then 1∈A and {2}∈A, but 2∉A; {1}⊆A. An element may itself be a set, which does not identify membership with inclusion."
+  },
+  {
+    "concept": "empty-set",
+    "key": "empty-membership-and-singleton",
+    "kind": "definition",
+    "title": "An empty set has no elements",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Classical elementary set theory; U is an ambient set containing possible elements of E.",
+    "text": "E is empty exactly when no x in U belongs to E, provided E⊆U. The set {∅} is not empty because it contains one element. All sets with no elements coincide by extensionality, and the empty set is included in every set.",
+    "variableDomains": {
+      "E": "subset of ambient universe U"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "U"
+        }
+      ],
+      "body": {
+        "op": "not",
+        "args": [
+          {
+            "op": "member",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "x"
+              },
+              {
+                "op": "symbol",
+                "value": "E"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "subset",
+    "key": "included-set-examples",
+    "kind": "definition",
+    "title": "A subset may be the whole set",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Sets of elements from a common universe U.",
+    "text": "If A={1,2}, its subsets are ∅, {1}, {2}, and A. A subset may equal its containing set; the proper-subset requirement excludes equality. The set {3} is not a subset of A, as its element is missing from A."
+  },
+  {
+    "concept": "subset-relation",
+    "key": "membership-implication",
+    "kind": "definition",
+    "title": "Inclusion is a universally quantified implication",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A and B are subsets of a shared universe U. AST states the membership condition, not an operator for inclusion.",
+    "text": "A⊆B means every member of A belongs to B. To disprove inclusion it suffices to find one member of A absent from B. If A is empty the implication holds for all elements because its antecedent is never true.",
+    "variableDomains": {
+      "A": "subset of common universe U",
+      "B": "subset of common universe U"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "U"
+        }
+      ],
+      "body": {
+        "op": "implies",
+        "args": [
+          {
+            "op": "member",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "x"
+              },
+              {
+                "op": "symbol",
+                "value": "A"
+              }
+            ]
+          },
+          {
+            "op": "member",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "x"
+              },
+              {
+                "op": "symbol",
+                "value": "B"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "proper-subset-relation",
+    "key": "strict-inclusion-witness",
+    "kind": "definition",
+    "title": "Proper inclusion requires a missing member of the larger set",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A and B are subsets of a shared universe U.",
+    "text": "A is a proper subset of B exactly when all elements of A belong to B and at least one element of B is absent from A. For finite sets this forces |A|<|B|, but equal cardinalities of infinite sets do not rule out proper inclusion.",
+    "variableDomains": {
+      "A": "subset of common universe U",
+      "B": "subset of common universe U"
+    },
+    "expression": {
+      "op": "and",
+      "args": [
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "U"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "A"
+                  }
+                ]
+              },
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "B"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "op": "exists",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "U"
+            }
+          ],
+          "body": {
+            "op": "and",
+            "args": [
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "B"
+                  }
+                ]
+              },
+              {
+                "op": "not",
+                "args": [
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "proper-subset-characterization",
+    "key": "inclusion-plus-distinctness",
+    "kind": "observation",
+    "title": "Proper inclusion is inclusion without equality",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Classical elementary set theory; A and B have elements in U.",
+    "text": "Under set extensionality, inclusion A⊆B together with A≠B is equivalent to A⊆B plus a witness in B that is missing from A. If B had no such witness, both inclusions would hold and extensionality would give A=B. This is a proof sketch, not a certified proof.",
+    "variableDomains": {
+      "A": "subset of common universe U",
+      "B": "subset of common universe U"
+    },
+    "expression": {
+      "op": "iff",
+      "args": [
+        {
+          "op": "and",
+          "args": [
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "x",
+                  "domain": "U"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "B"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "op": "ne",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "A"
+                },
+                {
+                  "op": "symbol",
+                  "value": "B"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "op": "and",
+          "args": [
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "x",
+                  "domain": "U"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "A"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "B"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "op": "exists",
+              "bindings": [
+                {
+                  "var": "x",
+                  "domain": "U"
+                }
+              ],
+              "body": {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "B"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "not",
+                    "args": [
+                      {
+                        "op": "member",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "x"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "A"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "concept": "set-union",
+    "key": "membership-characterization",
+    "kind": "definition",
+    "title": "Union combines membership alternatives",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A, B and their union C are subsets of a common universe U.",
+    "text": "An element belongs to A∪B if it belongs to at least one operand. The disjunction is inclusive: an element shared by the two operands still belongs to the result, once. For {1,2} and {2,3}, the union is {1,2,3}.",
+    "variableDomains": {
+      "A": "subset of common universe U",
+      "B": "subset of common universe U",
+      "C": "candidate result subset of U"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "U"
+        }
+      ],
+      "body": {
+        "op": "iff",
+        "args": [
+          {
+            "op": "member",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "x"
+              },
+              {
+                "op": "symbol",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "op": "or",
+            "args": [
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "A"
+                  }
+                ]
+              },
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "B"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "set-intersection",
+    "key": "membership-characterization",
+    "kind": "definition",
+    "title": "Intersection requires both memberships",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A, B and their intersection C are subsets of a common universe U.",
+    "text": "An element belongs to A∩B exactly when it belongs to A and B. Thus A∩B⊆A and A∩B⊆B. Disjoint sets have empty intersection; nonempty sets need not intersect. For {1,2} and {3,4}, the intersection is empty.",
+    "variableDomains": {
+      "A": "subset of common universe U",
+      "B": "subset of common universe U",
+      "C": "candidate result subset of U"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "U"
+        }
+      ],
+      "body": {
+        "op": "iff",
+        "args": [
+          {
+            "op": "member",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "x"
+              },
+              {
+                "op": "symbol",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "A"
+                  }
+                ]
+              },
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "B"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "set-difference",
+    "key": "membership-characterization",
+    "kind": "definition",
+    "title": "Set difference is directional",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A, B and C are subsets of a common universe U; C is A minus B.",
+    "text": "An element of A\\B must be in A and absent from B. With A={1,2}, B={2,3}, the results A\\B={1} and B\\A={3} differ. Unlike union and intersection, difference is not commutative in general.",
+    "variableDomains": {
+      "A": "subset of common universe U",
+      "B": "subset of common universe U",
+      "C": "candidate result subset of U"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "U"
+        }
+      ],
+      "body": {
+        "op": "iff",
+        "args": [
+          {
+            "op": "member",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "x"
+              },
+              {
+                "op": "symbol",
+                "value": "C"
+              }
+            ]
+          },
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "A"
+                  }
+                ]
+              },
+              {
+                "op": "not",
+                "args": [
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "B"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "power-set",
+    "key": "subsets-as-elements",
+    "kind": "definition",
+    "title": "The power set contains subsets as its elements",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A is any set with elements in U. Candidate S is itself a subset of U and P is the power set of A.",
+    "text": "S∈P(A) exactly when S⊆A. In particular P(∅)={∅}, and P({a,b}) consists of ∅, {a}, {b}, and {a,b} when a and b are distinct. If A has n distinct elements, an independent include/exclude choice for each yields 2^n subsets, including one subset when n=0.",
+    "variableDomains": {
+      "A": "subset of U",
+      "S": "candidate subset of U",
+      "P": "power set of A"
+    },
+    "expression": {
+      "op": "iff",
+      "args": [
+        {
+          "op": "member",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "S"
+            },
+            {
+              "op": "symbol",
+              "value": "P"
+            }
+          ]
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "U"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "S"
+                  }
+                ]
+              },
+              {
+                "op": "member",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "A"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "cartesian-product",
+    "key": "ordered-pairs-and-empty-factors",
+    "kind": "definition",
+    "title": "Cartesian products preserve the roles of the factors",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-sets.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Finite sets A and B; ordered pairs, not unordered pairs. Tuple construction is not encoded by the current AST.",
+    "text": "A×B contains each ordered pair (a,b) with a∈A and b∈B. For A={1,2} and B={x}, the pairs are (1,x),(2,x), whereas B×A has (x,1),(x,2). The number of pairs for finite sets is |A|·|B|. An empty factor makes the result empty."
+  },
+  {
+    "concept": "math-binary-relation",
+    "key": "relation-pair-roles-and-predicate-view",
+    "kind": "definition",
+    "title": "A binary relation selects pairs from a Cartesian product",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A and B are designated sets. R is a subset of A×B; the AST may use its curried characteristic predicate R(a)(b).",
+    "text": "A binary relation from A to B records selected ordered pairs. A graph of a function is one special case; a relation may link one source to several targets, or to none. With A={1,2}, B={x,y}, R={(1,x),(1,y)} is a relation but is not the graph of a total function A→B."
+  },
+  {
+    "concept": "relation-transitivity",
+    "key": "composable-pair-condition",
+    "kind": "definition",
+    "title": "Transitivity closes a chain of two relation steps",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A homogeneous relation on A; R is its Boolean characteristic predicate A→(A→Bool).",
+    "text": "If xRy and yRz hold then transitivity requires xRz. This condition makes no assertion about reflexivity or symmetry. On {1,2,3}, a relation containing only (1,2) and (2,3) is not transitive because (1,3) is absent.",
+    "variableDomains": {
+      "R": "curried Boolean characteristic predicate A to (A to Bool)"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "A"
+        },
+        {
+          "var": "y",
+          "domain": "A"
+        },
+        {
+          "var": "z",
+          "domain": "A"
+        }
+      ],
+      "body": {
+        "op": "implies",
+        "args": [
+          {
+            "op": "and",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "R"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "y"
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "R"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "z"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "apply",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "R"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              },
+              {
+                "op": "symbol",
+                "value": "z"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "math-equivalence-relation",
+    "key": "three-law-characterization",
+    "kind": "definition",
+    "title": "Equivalence combines reflexivity, symmetry and transitivity",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A homogeneous relation R represented by its curried Boolean characteristic predicate.",
+    "text": "Reflexivity relates each element to itself; symmetry reverses each related pair; transitivity connects consecutive related pairs. Parity agreement on integers satisfies all three: reversing equality of remainders or combining two equalities preserves agreement. Strict numerical order is transitive but not reflexive or symmetric.",
+    "variableDomains": {
+      "R": "curried Boolean characteristic predicate A to (A to Bool)"
+    },
+    "expression": {
+      "op": "and",
+      "args": [
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "apply",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "R"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              },
+              {
+                "op": "symbol",
+                "value": "x"
+              }
+            ]
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            },
+            {
+              "var": "y",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "R"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "y"
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "R"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            },
+            {
+              "var": "y",
+              "domain": "A"
+            },
+            {
+              "var": "z",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "x"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "y"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "z"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "R"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "z"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "partial-order",
+    "key": "three-law-characterization",
+    "kind": "definition",
+    "title": "A non-strict partial order permits incomparable elements",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A homogeneous relation R represented by its curried Boolean characteristic predicate; non-strict convention.",
+    "text": "A partial order is reflexive, antisymmetric and transitive. Antisymmetry states that two-way comparability forces equality, not that no pair may go both ways. Set inclusion is a partial order; on subsets of {1,2}, {1} and {2} are incomparable. A total order adds comparability of every pair.",
+    "variableDomains": {
+      "R": "curried Boolean characteristic predicate A to (A to Bool)"
+    },
+    "expression": {
+      "op": "and",
+      "args": [
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "apply",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "R"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              },
+              {
+                "op": "symbol",
+                "value": "x"
+              }
+            ]
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            },
+            {
+              "var": "y",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "x"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "y"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "y"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            },
+            {
+              "var": "y",
+              "domain": "A"
+            },
+            {
+              "var": "z",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "x"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "y"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "z"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "R"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "z"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "partial-order",
+    "key": "totality-additional-obligation",
+    "kind": "observation",
+    "title": "Totality is an additional property of a partial order",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. R is already a non-strict partial order on A. The expression encodes the extra comparability condition.",
+    "text": "A partial order becomes total if, for every x and y, at least one of xRy and yRx holds. Numerical ≤ on integers is total. Divisibility on positive integers is only partial: neither 2 divides 3 nor 3 divides 2. Sorting by a scalar key assumes more than a generic partial order.",
+    "variableDomains": {
+      "R": "curried Boolean characteristic predicate A to (A to Bool)"
+    },
+    "conditions": [
+      {
+        "role": "precondition",
+        "text": "The relation is a non-strict partial order.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "x",
+                  "domain": "A"
+                }
+              ],
+              "body": {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "R"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              }
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "x",
+                  "domain": "A"
+                },
+                {
+                  "var": "y",
+                  "domain": "A"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "apply",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "R"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "y"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "apply",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "R"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "y"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "x"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "x",
+                  "domain": "A"
+                },
+                {
+                  "var": "y",
+                  "domain": "A"
+                },
+                {
+                  "var": "z",
+                  "domain": "A"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "and",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "apply",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "R"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "x"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "y"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "apply",
+                            "args": [
+                              {
+                                "op": "symbol",
+                                "value": "R"
+                              },
+                              {
+                                "op": "symbol",
+                                "value": "y"
+                              }
+                            ]
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "z"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "x"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "z"
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "A"
+        },
+        {
+          "var": "y",
+          "domain": "A"
+        }
+      ],
+      "body": {
+        "op": "or",
+        "args": [
+          {
+            "op": "apply",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "R"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              },
+              {
+                "op": "symbol",
+                "value": "y"
+              }
+            ]
+          },
+          {
+            "op": "apply",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "R"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "y"
+                  }
+                ]
+              },
+              {
+                "op": "symbol",
+                "value": "x"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "set-partition",
+    "key": "unique-block-membership",
+    "kind": "definition",
+    "title": "Partitions cover without overlapping",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A is a nonempty set; F is a family of candidate blocks, each a subset of A. For the AST, x ranges over A, B and C over F.",
+    "text": "A partition consists of nonempty blocks such that each element of A belongs to exactly one block. The family {{1,2},{3}} partitions {1,2,3}; {{1,2},{2,3}} is not a partition because 2 appears twice. A family omitting 3 does not cover A. The empty-set convention is not addressed here.",
+    "variableDomains": {},
+    "expression": {
+      "op": "and",
+      "args": [
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "B",
+              "domain": "F"
+            }
+          ],
+          "body": {
+            "op": "exists",
+            "bindings": [
+              {
+                "var": "x",
+                "domain": "A"
+              }
+            ],
+            "body": {
+              "op": "member",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "x"
+                },
+                {
+                  "op": "symbol",
+                  "value": "B"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "exists",
+            "bindings": [
+              {
+                "var": "B",
+                "domain": "F"
+              }
+            ],
+            "body": {
+              "op": "member",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "x"
+                },
+                {
+                  "op": "symbol",
+                  "value": "B"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            },
+            {
+              "var": "B",
+              "domain": "F"
+            },
+            {
+              "var": "C",
+              "domain": "F"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "B"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "member",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "C"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "B"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "C"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "math-equivalence-relation",
+    "key": "classes-and-partitions",
+    "kind": "observation",
+    "title": "Equivalence classes and partitions determine each other",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_gt-relations.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Equivalence relation on a nonempty set A, with equivalence class of a defined by all x such that aRx.",
+    "text": "Reflexivity puts a in its class, so classes are nonempty and cover A. If two classes share an element, symmetry and transitivity force their representatives to be related, hence the classes coincide. Conversely, relating elements lying in the same partition block gives reflexivity, symmetry and transitivity. The constructions recover one another."
+  },
+  {
+    "concept": "function",
+    "key": "total-single-valued-relation",
+    "kind": "definition",
+    "title": "A function assigns one output to every domain element",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A is the domain, B is the codomain. R is the candidate relation's curried characteristic predicate. Totality and uniqueness are represented separately.",
+    "text": "A relation defines a total function A→B exactly when each a has some related b in B and any two related outputs for a are equal. The graph {(1,x),(2,x)} is a function from {1,2} to {x,y}, although y is unused. A relation with a missing input or two distinct outputs for an input is not such a function.",
+    "variableDomains": {
+      "R": "curried Boolean characteristic predicate A to (B to Bool)"
+    },
+    "expression": {
+      "op": "and",
+      "args": [
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "a",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "exists",
+            "bindings": [
+              {
+                "var": "b",
+                "domain": "B"
+              }
+            ],
+            "body": {
+              "op": "apply",
+              "args": [
+                {
+                  "op": "apply",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "R"
+                    },
+                    {
+                      "op": "symbol",
+                      "value": "a"
+                    }
+                  ]
+                },
+                {
+                  "op": "symbol",
+                  "value": "b"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "a",
+              "domain": "A"
+            },
+            {
+              "var": "b",
+              "domain": "B"
+            },
+            {
+              "var": "c",
+              "domain": "B"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "b"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "R"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "a"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "c"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "b"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "c"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "function",
+    "key": "injectivity-condition",
+    "kind": "observation",
+    "title": "Injectivity concerns distinct inputs, not coverage",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Total function f:A→B. Quantified x and y range over A.",
+    "text": "Injectivity means equal outputs imply equal inputs; equivalently distinct inputs have distinct outputs. Sending 0 and 1 to 5 violates injectivity. Mapping 0↦2 and 1↦4 into {2,4,6} is injective but not surjective.",
+    "variableDomains": {
+      "f": "total function A to B"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "A"
+        },
+        {
+          "var": "y",
+          "domain": "A"
+        }
+      ],
+      "body": {
+        "op": "implies",
+        "args": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "f"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "f"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "y"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "eq",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "x"
+              },
+              {
+                "op": "symbol",
+                "value": "y"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "function",
+    "key": "surjectivity-condition",
+    "kind": "observation",
+    "title": "Surjectivity depends on the specified codomain",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Total function f:A→B; y ranges over B, x ranges over A.",
+    "text": "Surjectivity requires every element of B to occur as an output. The rule n↦2n on integers is not surjective onto the integers because odd values are missing, but the same rule with the even integers as codomain is surjective. A formula alone does not determine surjectivity.",
+    "variableDomains": {
+      "f": "total function A to B"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "y",
+          "domain": "B"
+        }
+      ],
+      "body": {
+        "op": "exists",
+        "bindings": [
+          {
+            "var": "x",
+            "domain": "A"
+          }
+        ],
+        "body": {
+          "op": "eq",
+          "args": [
+            {
+              "op": "apply",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "f"
+                },
+                {
+                  "op": "symbol",
+                  "value": "x"
+                }
+              ]
+            },
+            {
+              "op": "symbol",
+              "value": "y"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "concept": "function",
+    "key": "bijection-and-inverse",
+    "kind": "observation",
+    "title": "A bijection admits a two-sided inverse",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Total functions between given sets A and B. Infinite sets allowed. The AST describes the required inverse laws for candidate g, not existence of g.",
+    "text": "A bijection is both injective and surjective. For every b in B, surjectivity provides a preimage a and injectivity makes it unique, so g(b)=a defines the inverse B→A. Conversely, a left inverse forces injectivity and a right inverse forces surjectivity. For f(n)=n+3 on integers the inverse is g(n)=n−3.",
+    "variableDomains": {
+      "f": "total function A to B",
+      "g": "candidate total inverse B to A"
+    },
+    "conditions": [
+      {
+        "role": "assumption",
+        "text": "f is injective and surjective when constructing its inverse.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "x",
+                  "domain": "A"
+                },
+                {
+                  "var": "y",
+                  "domain": "A"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "f"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "x"
+                          }
+                        ]
+                      },
+                      {
+                        "op": "apply",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "f"
+                          },
+                          {
+                            "op": "symbol",
+                            "value": "y"
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "op": "eq",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  }
+                ]
+              }
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "y",
+                  "domain": "B"
+                }
+              ],
+              "body": {
+                "op": "exists",
+                "bindings": [
+                  {
+                    "var": "x",
+                    "domain": "A"
+                  }
+                ],
+                "body": {
+                  "op": "eq",
+                  "args": [
+                    {
+                      "op": "apply",
+                      "args": [
+                        {
+                          "op": "symbol",
+                          "value": "f"
+                        },
+                        {
+                          "op": "symbol",
+                          "value": "x"
+                        }
+                      ]
+                    },
+                    {
+                      "op": "symbol",
+                      "value": "y"
+                    }
+                  ]
+                }
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "expression": {
+      "op": "and",
+      "args": [
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "eq",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "g"
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "f"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "symbol",
+                "value": "x"
+              }
+            ]
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "y",
+              "domain": "B"
+            }
+          ],
+          "body": {
+            "op": "eq",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "f"
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "g"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "symbol",
+                "value": "y"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "function-composition",
+    "key": "domain-compatibility-and-order",
+    "kind": "definition",
+    "title": "Composition applies the inner function first",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Total f:A→B and g:B→C, h:A→C. More general compositions require range containment, not necessarily equal intermediate sets.",
+    "text": "Composition h=g∘f evaluates x first by f and then by g. For f(x)=x+1 and g(x)=2x on integers, (g∘f)(3)=8 but (f∘g)(3)=7, so composition is not generally commutative. If the outputs of f fall outside the domain of g then this total composition is not defined.",
+    "variableDomains": {
+      "f": "total function A to B",
+      "g": "total function B to C",
+      "h": "candidate composite A to C"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "A"
+        }
+      ],
+      "body": {
+        "op": "eq",
+        "args": [
+          {
+            "op": "apply",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "h"
+              },
+              {
+                "op": "symbol",
+                "value": "x"
+              }
+            ]
+          },
+          {
+            "op": "apply",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "g"
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "f"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "identity-function",
+    "key": "identity-neutral-for-composition",
+    "kind": "observation",
+    "title": "Identity functions act as composition units",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. A and B are arbitrary sets; f:A→B, iA:A→A and iB:B→B are identity functions.",
+    "text": "Since iA(x)=x, f(iA(x))=f(x). Since iB(y)=y, iB(f(x))=f(x). Identities therefore act as right and left units for the composition with matching source and target. The identity on an empty set is the empty function.",
+    "variableDomains": {
+      "f": "total function A to B",
+      "iA": "identity on A",
+      "iB": "identity on B"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "x",
+          "domain": "A"
+        }
+      ],
+      "body": {
+        "op": "and",
+        "args": [
+          {
+            "op": "eq",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "f"
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "iA"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "f"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "op": "eq",
+            "args": [
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "iB"
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "f"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "apply",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "f"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "finite-sequence",
+    "key": "indexed-family-not-set",
+    "kind": "definition",
+    "title": "A finite sequence retains positions and repeated values",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_structures-functions.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Zero-indexed sequence of length n, n≥0, over a value set A; sequence regarded as a function from indices 0 through n−1 to A.",
+    "text": "A sequence is specified by its length and the value assigned to each position. The sequences (2,3,2) and (2,2,3) have the same set of values but are unequal. Equality of sequences of the same length requires agreement at every index. An empty sequence has length zero and no valid index.",
+    "variableDomains": {
+      "a": "finite sequence",
+      "b": "finite sequence",
+      "n": "common nonnegative length of a and b"
+    },
+    "conditions": [
+      {
+        "role": "assumption",
+        "text": "Both sequences have length n.",
+        "expression": {
+          "op": "and",
+          "args": [
+            {
+              "op": "eq",
+              "args": [
+                {
+                  "op": "len",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "a"
+                    }
+                  ]
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            },
+            {
+              "op": "eq",
+              "args": [
+                {
+                  "op": "len",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "b"
+                    }
+                  ]
+                },
+                {
+                  "op": "symbol",
+                  "value": "n"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "expression": {
+      "op": "iff",
+      "args": [
+        {
+          "op": "eq",
+          "args": [
+            {
+              "op": "symbol",
+              "value": "a"
+            },
+            {
+              "op": "symbol",
+              "value": "b"
+            }
+          ]
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "i",
+              "domain": "integer"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "and",
+                "args": [
+                  {
+                    "op": "le",
+                    "args": [
+                      {
+                        "op": "number",
+                        "value": "0"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "lt",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "n"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "a"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "index",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "b"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "i"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "permutation",
+    "key": "finite-bijection-occurrence-view",
+    "kind": "definition",
+    "title": "Permutations are bijections of occurrence positions",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_counting-combperm.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. A finite set of n distinguishable elements or n positions, n≥0.",
+    "text": "A permutation maps every element of a finite carrier to exactly one carrier element and uses each target exactly once. On n indexed records it reassigns occurrence positions, even if some keys are equal. Selecting destinations successively gives n! permutations; for n=0 the empty bijection is the unique permutation.",
+    "variableDomains": {
+      "f": "total function A to A for finite carrier A"
+    },
+    "expression": {
+      "op": "and",
+      "args": [
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "x",
+              "domain": "A"
+            },
+            {
+              "var": "y",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "implies",
+            "args": [
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "f"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "x"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "f"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "y"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "op": "eq",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "x"
+                  },
+                  {
+                    "op": "symbol",
+                    "value": "y"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "y",
+              "domain": "A"
+            }
+          ],
+          "body": {
+            "op": "exists",
+            "bindings": [
+              {
+                "var": "x",
+                "domain": "A"
+              }
+            ],
+            "body": {
+              "op": "eq",
+              "args": [
+                {
+                  "op": "apply",
+                  "args": [
+                    {
+                      "op": "symbol",
+                      "value": "f"
+                    },
+                    {
+                      "op": "symbol",
+                      "value": "x"
+                    }
+                  ]
+                },
+                {
+                  "op": "symbol",
+                  "value": "y"
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "number-naturals",
+    "key": "zero-and-successor",
+    "kind": "observation",
+    "title": "Natural number indexing starts at zero in this ontology",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Convention N includes zero, as recorded by the existing canonical concept.",
+    "text": "Natural numbers begin with 0 and each n has successor n+1. A finite initial segment of length n is the set of numbers k satisfying 0≤k<n, so it is empty when n=0. Other texts may start natural numbers at 1; statements using induction or length should state their convention."
+  },
+  {
+    "concept": "logic-proof-induction",
+    "key": "base-step-conclusion",
+    "kind": "definition",
+    "title": "Ordinary induction needs a base and a universal step",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html",
+    "claimScope": "descriptive",
+    "scopeNote": "Authored exposition based on the cited source. Predicate P on nonnegative integers; induction starts at zero. AST expresses the induction principle, not a proof of any particular P.",
+    "text": "Establish P(0), then for arbitrary k≥0 prove P(k+1) assuming P(k). The induction principle yields P(n) for every n≥0. The step alone is insufficient: P(n) given by n≥1 has a valid successor step but fails the base.",
+    "variableDomains": {
+      "P": "Boolean predicate on nonnegative integers"
+    },
+    "expression": {
+      "op": "implies",
+      "args": [
+        {
+          "op": "and",
+          "args": [
+            {
+              "op": "apply",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "P"
+                },
+                {
+                  "op": "number",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "k",
+                  "domain": "nonnegative_integer"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "P"
+                      },
+                      {
+                        "op": "symbol",
+                        "value": "k"
+                      }
+                    ]
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "P"
+                      },
+                      {
+                        "op": "add",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "k"
+                          },
+                          {
+                            "op": "number",
+                            "value": "1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "n",
+              "domain": "nonnegative_integer"
+            }
+          ],
+          "body": {
+            "op": "apply",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "P"
+              },
+              {
+                "op": "symbol",
+                "value": "n"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "logic-induction-hypothesis",
+    "key": "scope-of-assumption",
+    "kind": "observation",
+    "title": "An induction hypothesis is a local assumption",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_seq-induction.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Ordinary induction from zero for a predicate P on natural numbers.",
+    "text": "In the step, choose an arbitrary k and temporarily assume P(k). The assumption is discharged when establishing P(k)⇒P(k+1). It does not grant P(k+1) in advance, nor does it mean every P(n) has already been proved.",
+    "variableDomains": {
+      "P": "Boolean predicate on nonnegative integers"
+    },
+    "expression": {
+      "op": "forall",
+      "bindings": [
+        {
+          "var": "k",
+          "domain": "nonnegative_integer"
+        }
+      ],
+      "body": {
+        "op": "implies",
+        "args": [
+          {
+            "op": "apply",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "P"
+              },
+              {
+                "op": "symbol",
+                "value": "k"
+              }
+            ]
+          },
+          {
+            "op": "apply",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "P"
+              },
+              {
+                "op": "add",
+                "args": [
+                  {
+                    "op": "symbol",
+                    "value": "k"
+                  },
+                  {
+                    "op": "number",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  {
+    "concept": "logic-induction-step",
+    "key": "strong-induction-variant",
+    "kind": "observation",
+    "title": "Strong induction uses all preceding cases",
+    "sourceIri": "https://discrete.openmathbooks.org/dmoi4/sec_seq-strong-induction.html",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Predicate P on natural numbers, base P(0). For step k, hypotheses range over j≤k.",
+    "text": "In strong induction one establishes P(k+1) using the assumptions P(j) for all 0≤j≤k. This is convenient when a recurrence or construction calls upon smaller arguments not necessarily equal to k. Ordinary and strong induction prove the same natural-number properties: ordinary induction can prove the stronger accumulated predicate Q(k)=all P(j) for j≤k.",
+    "variableDomains": {
+      "P": "Boolean predicate on nonnegative integers"
+    },
+    "expression": {
+      "op": "implies",
+      "args": [
+        {
+          "op": "and",
+          "args": [
+            {
+              "op": "apply",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "P"
+                },
+                {
+                  "op": "number",
+                  "value": "0"
+                }
+              ]
+            },
+            {
+              "op": "forall",
+              "bindings": [
+                {
+                  "var": "k",
+                  "domain": "nonnegative_integer"
+                }
+              ],
+              "body": {
+                "op": "implies",
+                "args": [
+                  {
+                    "op": "forall",
+                    "bindings": [
+                      {
+                        "var": "j",
+                        "domain": "nonnegative_integer"
+                      }
+                    ],
+                    "body": {
+                      "op": "implies",
+                      "args": [
+                        {
+                          "op": "le",
+                          "args": [
+                            {
+                              "op": "symbol",
+                              "value": "j"
+                            },
+                            {
+                              "op": "symbol",
+                              "value": "k"
+                            }
+                          ]
+                        },
+                        {
+                          "op": "apply",
+                          "args": [
+                            {
+                              "op": "symbol",
+                              "value": "P"
+                            },
+                            {
+                              "op": "symbol",
+                              "value": "j"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "op": "apply",
+                    "args": [
+                      {
+                        "op": "symbol",
+                        "value": "P"
+                      },
+                      {
+                        "op": "add",
+                        "args": [
+                          {
+                            "op": "symbol",
+                            "value": "k"
+                          },
+                          {
+                            "op": "number",
+                            "value": "1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "op": "forall",
+          "bindings": [
+            {
+              "var": "n",
+              "domain": "nonnegative_integer"
+            }
+          ],
+          "body": {
+            "op": "apply",
+            "args": [
+              {
+                "op": "symbol",
+                "value": "P"
+              },
+              {
+                "op": "symbol",
+                "value": "n"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  {
+    "concept": "structural-induction",
+    "key": "constructor-specific-obligations",
+    "kind": "observation",
+    "title": "Structural induction follows the constructors of a type",
+    "sourceIri": "https://lean-lang.org/theorem_proving_in_lean4/Inductive-Types/",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Finite lists generated by empty and cons; analogous principles depend on the constructors of their own inductive type.",
+    "text": "To establish P for every finite list, prove P([]), then for arbitrary head x and tail xs prove P(x::xs) assuming P(xs). For a binary tree with two recursive subtrees the constructor step instead gets hypotheses for both subtrees. Induction follows the formation rules, not an arbitrary ordering of values."
+  },
+  {
+    "concept": "opencs-c43008",
+    "key": "contradiction-classical-scope",
+    "kind": "observation",
+    "title": "Proof by contradiction requires a stated logical setting",
+    "sourceIri": "https://plato.stanford.edu/archives/sum2026/entries/logic-classical/",
+    "claimScope": "scoped",
+    "scopeNote": "Authored exposition based on the cited source. Classical propositional logic; p is Boolean in the expression. This does not claim double-negation elimination in constructive logic.",
+    "text": "Assume ¬P and derive a contradiction using valid premises. In classical logic, this establishes P. The corresponding derivation without the classical principle gives ¬¬P, which does not in general imply P in intuitionistic logic. Deriving an actual contradiction is essential; failure to find a counterexample is not enough.",
+    "variableDomains": {
+      "p": "Boolean proposition"
+    },
+    "expression": {
+      "op": "implies",
+      "args": [
+        {
+          "op": "not",
+          "args": [
+            {
+              "op": "not",
+              "args": [
+                {
+                  "op": "symbol",
+                  "value": "p"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "op": "symbol",
+          "value": "p"
+        }
+      ]
+    }
   }
 ]
