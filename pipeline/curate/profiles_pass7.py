@@ -39,14 +39,23 @@ def make_entry(raw: dict) -> dict:
         "language": "en",
         "text": text,
     }
+    domains = raw.get("variableDomains", {})
+    if not isinstance(domains, dict) or not all(
+        isinstance(k, str) and k.strip() and isinstance(v, str) and v.strip()
+        for k, v in domains.items()
+    ):
+        raise ValueError("variableDomains must map symbol names to nonempty domain descriptions")
+    free_vars = frozenset(domains)
+    if domains:
+        item["variableDomains"] = domains
     if "expression" in raw:
-        validate_expression(raw["expression"])
+        validate_expression(raw["expression"], free_vars=free_vars)
         item["expression"] = raw["expression"]
     if "conditions" in raw:
-        validate_conditions(raw["conditions"])
+        validate_conditions(raw["conditions"], free_vars=free_vars)
         item["conditions"] = raw["conditions"]
     if "complexity" in raw:
-        validate_complexity(raw["complexity"])
+        validate_complexity(raw["complexity"], free_vars=free_vars)
         item["complexity"] = raw["complexity"]
     if "reviewState" in raw and raw["reviewState"] != "editorial-candidate":
         raise ValueError(f"Pass 7 entries cannot self-promote reviewState: {raw['reviewState']!r}")

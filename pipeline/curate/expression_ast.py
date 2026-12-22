@@ -6,9 +6,11 @@ Unsupported operators or malformed bindings raise ValueError rather than evaluat
 """
 from __future__ import annotations
 
+from decimal import Decimal, InvalidOperation
+
 # Mapping: op -> (min_arity, max_arity) where max_arity=None means unbounded.
 UNARY_OPS = {"not", "len", "log2", "floor", "ceil", "big_o", "big_theta"}
-BINARY_OPS = {"eq", "ne", "lt", "le", "gt", "ge", "sub", "div", "implies", "iff", "index"}
+BINARY_OPS = {"eq", "ne", "lt", "le", "gt", "ge", "sub", "div", "implies", "iff", "index", "member", "apply"}
 NARY_OPS = {"and", "or", "add", "mul"}
 QUANTIFIER_OPS = {"forall", "exists"}
 VALID_CONDITION_ROLES = {"precondition", "postcondition", "invariant", "variant", "assumption"}
@@ -24,28 +26,35 @@ REQUIRED_COMPLEXITY_FIELDS = (
 )
 
 
-def validate_expression(node: object, *, bound_vars: frozenset[str] = frozenset()) -> None:
-    """Validate a structured expression AST node strictly without evaluating it."""
+def validate_expression(node: object, *, bound_vars: frozenset[str] = frozenset(), free_vars: frozenset[str] | None = None) -> None:
+    """Validate syntax and optional declared symbol scope; not semantic typing or proof."""
     if not isinstance(node, dict):
         raise ValueError(f"Expression node must be a dict, got {type(node).__name__}")
     op = node.get("op")
     if not isinstance(op, str) or not op:
         raise ValueError(f"Expression node missing non-empty 'op': {node!r}")
 
+    expected = {"op", "value"} if op in {"symbol", "number"} else ({"op", "bindings", "body"} if op in QUANTIFIER_OPS else {"op", "args"})
+    if set(node) - expected:
+        raise ValueError(f"Unexpected fields in {op}: {set(node) - expected}")
+
     if op == "symbol":
         val = node.get("value")
         if not isinstance(val, str) or not val.strip():
             raise ValueError(f"symbol node requires non-empty string 'value': {node!r}")
-        if "args" in node:
-            raise ValueError(f"symbol node must not carry 'args': {node!r}")
+        if free_vars is not None and val not in free_vars and val not in bound_vars:
+            raise ValueError(f"Undeclared symbol: {val!r}")
         return
 
     if op == "number":
         val = node.get("value")
         if not isinstance(val, (str, int, float)) or isinstance(val, bool) or str(val).strip() == "":
             raise ValueError(f"number node requires numeric or numeric-string 'value': {node!r}")
-        if "args" in node:
-            raise ValueError(f"number node must not carry 'args': {node!r}")
+        try:
+            if not Decimal(str(val)).is_finite():
+                raise ValueError(f"Nonfinite number: {val!r}")
+        except InvalidOperation as exc:
+            raise ValueError(f"Invalid numeric literal: {val!r}") from exc
         return
 
     if op in QUANTIFIER_OPS:
@@ -62,11 +71,15 @@ def validate_expression(node: object, *, bound_vars: frozenset[str] = frozenset(
                 raise ValueError(f"Quantifier binding missing non-empty 'var': {binding!r}")
             if not isinstance(domain, str) or not domain.strip():
                 raise ValueError(f"Quantifier binding missing non-empty 'domain': {binding!r}")
+            if set(binding) != {"var", "domain"}:
+                raise ValueError(f"Unexpected binding fields: {binding!r}")
+            if var in new_vars or (free_vars is not None and var in free_vars):
+                raise ValueError(f"Duplicate or shadowing binding: {var!r}")
             new_vars.add(var)
         body = node.get("body")
         if body is None:
             raise ValueError(f"Quantifier '{op}' requires a 'body' expression: {node!r}")
-        validate_expression(body, bound_vars=frozenset(new_vars))
+        validate_expression(body, bound_vars=frozenset(new_vars), free_vars=free_vars)
         return
 
     args = node.get("args")
@@ -86,10 +99,10 @@ def validate_expression(node: object, *, bound_vars: frozenset[str] = frozenset(
         raise ValueError(f"Unsupported expression operator: '{op}'")
 
     for child in args:
-        validate_expression(child, bound_vars=bound_vars)
+        validate_expression(child, bound_vars=bound_vars, free_vars=free_vars)
 
 
-def validate_conditions(conditions: object) -> None:
+def validate_conditions(conditions: object, *, free_vars: frozenset[str] | None = None) -> None:
     """Validate optional condition entries preserving role, prose text, and optional AST."""
     if not isinstance(conditions, list) or not conditions:
         raise ValueError("'conditions' must be a non-empty list when present")
@@ -103,10 +116,10 @@ def validate_conditions(conditions: object) -> None:
         if not isinstance(text, str) or not text.strip():
             raise ValueError(f"Condition entry requires non-empty prose 'text': {item!r}")
         if "expression" in item:
-            validate_expression(item["expression"])
+            validate_expression(item["expression"], free_vars=free_vars)
 
 
-def validate_complexity(claims: object) -> None:
+def validate_complexity(claims: object, *, free_vars: frozenset[str] | None = None) -> None:
     """Validate structured complexity claims ensuring quantity/case/model separation."""
     if not isinstance(claims, list) or not claims:
         raise ValueError("'complexity' must be a non-empty list when present")
@@ -123,4 +136,4 @@ def validate_complexity(claims: object) -> None:
         if item["case"] not in VALID_COMPLEXITY_CASES:
             raise ValueError(f"Invalid complexity case: {item['case']!r}")
         if "boundExpression" in item:
-            validate_expression(item["boundExpression"])
+            validate_expression(item["boundExpression"], free_vars=free_vars)

@@ -155,3 +155,30 @@ def test_scientific_regression_distinctions_present():
     sc = by_key["opencs-c13317/search-contract-variants"]
     assert "arbitrary-match" in sc["text"].lower()
     assert "first-match" in sc["text"].lower()
+
+
+@pytest.mark.parametrize("node", [
+    {"op": "number", "value": "not-a-number"},
+    {"op": "number", "value": "NaN"},
+    {"op": "number", "value": "1", "body": {"op": "number", "value": "2"}},
+    {"op": "symbol", "value": "undeclared"},
+    {"op": "forall", "bindings": [{"var":"x","domain":"integer"}, {"var":"x","domain":"integer"}],
+     "body":{"op":"symbol","value":"x"}},
+])
+def test_pass7_rejects_malformed_or_undeclared_expressions(node):
+    with pytest.raises(ValueError):
+        validate_expression(node, free_vars=frozenset())
+
+
+def test_pass7_membership_and_function_application_are_structured():
+    by_key = {item["id"].split("/pass7/")[1]: item for item in entries()}
+    ext = by_key["set/extensionality-definition"]["expression"]
+    assert ext["args"][1]["body"]["args"][0]["op"] == "member"
+    big_o = by_key["algo-big-o/formal-quantifier-definition"]["expression"]
+    assert big_o["args"][0]["op"] == "member"
+    assert big_o["args"][1]["body"]["body"]["args"][1]["args"][0]["op"] == "apply"
+    search = by_key["opencs-c13317/search-contract-variants"]["conditions"][1]["expression"]
+    assert search["op"] == "or"
+    absent = search["args"][1]
+    assert absent["args"][0]["args"][1]["value"] == "-1"
+    assert absent["args"][1]["op"] == "forall"

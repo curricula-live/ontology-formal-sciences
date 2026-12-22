@@ -16,7 +16,11 @@ def test_strata_use_a_total_budget_and_stable_rank():
 def test_candidate_review_packet_is_reproducible_and_unassessed(tmp_path):
     directory = ROOT / "dist"
     generate(directory, tmp_path)
-    receipt = read(ROOT / "reviews/quality/school-pass6-review-digests.json")
+    manifest = read(directory / "manifest.json")
+    receipt_name = ("school-pass7-pilot-review-digests.json"
+                    if "pass7_chapter_readiness" in manifest["quality"]
+                    else "school-pass6-review-digests.json")
+    receipt = read(ROOT / "reviews/quality" / receipt_name)
     assert set(receipt) == {"coverage.json", "independent-review.json"}
     for name, digest in receipt.items():
         assert checksum(tmp_path / name) == digest
